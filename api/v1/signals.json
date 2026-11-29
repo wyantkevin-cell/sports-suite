@@ -10,6 +10,18 @@
       "name": "NBA B2B fade \u2014 gated (desk signal)"
     },
     {
+      "description": "Our five best findings in one card: CFB totals unders, CFB passing unders, CFB rushing yards, next-man-up starter overs, and NBA underdog fades. The card we post to X each day.",
+      "id": "best",
+      "n_signals": 1,
+      "name": "What We Found"
+    },
+    {
+      "description": "The bot-facing view of the tradeable Best Findings: NMU starter overs at plus money, CFB totals UNDER fades, NBA dog fades, and gated NBA B2B fades. Each row is a copy of its source-card row (same pick_id, same price fields) with a source_component field \u2014 trade each pick_id once. CFB passing + rushing are Best Findings components but are not Kalshi-tradeable and are excluded.",
+      "id": "best_findings",
+      "n_signals": 1,
+      "name": "Best Findings (bot card)"
+    },
+    {
       "description": "Only our two best-tested pick types: college basketball moneylines and NBA assists, where our number and the book's number are close. Up to 5 a day.",
       "id": "bf",
       "n_signals": 3,
@@ -35,7 +47,7 @@
     }
   ],
   "date": "2026-11-29",
-  "generated_at_pt": "2026-11-29 07:45:05 PST",
+  "generated_at_pt": "2026-11-29 12:00:02 PST",
   "halt_reason": "Kevin ordered all live Kalshi trading halted 2026-11-24 10:40 PT; Grok confirmed execution 2026-11-25. Paper-only until Kevin explicitly resumes live trading. Kalshi account is $0.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -49,6 +61,43 @@
   "name": "Sim Says bot API \u2014 today's signals",
   "note": "Paper signals from the Sim Says experiment board. These are our numbers vs the book's numbers \u2014 not promises, not proven winners. Check `date` before trading: an old date means a stale file. Empty `signals` means no signals today \u2014 never trade yesterday's.",
   "signals": [
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-11-29",
+      "description": "Donovan Clingan (POR) over 2.5 assists",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-11-29 07:47:53 PST",
+      "edge_pp": 2.24,
+      "family": "NBA:assists",
+      "game_date": "2026-11-29",
+      "game_id": "2026-11-29-NBA-POR-NOP",
+      "line": 2.5,
+      "line_odds": "154",
+      "market": "assists",
+      "market_prob": 0.3937,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4161,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "NOP",
+      "pick_id": "20261129-NMU-POR-donovan-clingan-assists",
+      "player": "Donovan Clingan",
+      "selected_at_pt": "2026-11-29 07:47:53 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-11-29 15:00 PT",
+      "status": "pregame",
+      "team": "POR",
+      "type": "prop",
+      "value_pct": null
+    },
     {
       "bot_tradeable": false,
       "card": {
@@ -529,6 +578,51 @@
       "team": "HOF",
       "type": "moneyline",
       "value_pct": 2.45
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best_findings",
+        "name": "Best Findings (bot card)"
+      },
+      "date": "2026-11-29",
+      "description": "Donovan Clingan (POR) over 2.5 assists \u2014 next man up (Damian Lillard out)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-11-29 07:44:30 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 2.24,
+      "family": "NBA:assists",
+      "game_date": "2026-11-29",
+      "game_id": "2026-11-29-NBA-POR-NOP",
+      "line": 2.5,
+      "line_odds": "154",
+      "market": "assists",
+      "market_prob": 0.3937,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4161,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 2,
+          "player": "Damian Lillard"
+        }
+      ],
+      "opponent": "NOP",
+      "pick_id": "20261129-NMU-POR-donovan-clingan-assists",
+      "player": "Donovan Clingan",
+      "selected_at_pt": "2026-11-29 07:44:30 PST",
+      "side": "over",
+      "source_component": "nmu",
+      "sport": "NBA",
+      "start_time_pt": "2026-11-29 15:00 PT",
+      "status": "pregame",
+      "team": "POR",
+      "type": "prop",
+      "value_pct": 5.69
     },
     {
       "bot_tradeable": false,
