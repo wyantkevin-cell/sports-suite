@@ -4,7 +4,37 @@
       "description": "Our five best findings in one card: CFB totals unders, CFB passing unders, CFB rushing yards, next-man-up starter overs, and NBA underdog fades. The card we post to X each day.",
       "id": "best",
       "name": "What We Found",
-      "picks": [],
+      "picks": [
+        {
+          "absence_no": 2,
+          "component": "nmu",
+          "date": "2026-11-29",
+          "description": "Donovan Clingan (POR) over 2.5 assists",
+          "family": "NBA:assists",
+          "game_date": "2026-11-29",
+          "kind": "straight",
+          "line": 2.5,
+          "line_odds": "154",
+          "market": "assists",
+          "market_prob": 0.3937,
+          "model_prob": 0.4161,
+          "opponent": "NOP",
+          "outcome": null,
+          "paper": true,
+          "pick_id": "20261129-NMU-POR-donovan-clingan-assists",
+          "player": "Donovan Clingan",
+          "profit": null,
+          "selected_at_pt": "2026-11-29 07:47:53 PST",
+          "side": "over",
+          "source_card": "NMU paper tracker",
+          "sport": "NBA",
+          "stake": 100.0,
+          "start_time_pt": "15:00",
+          "team": "POR",
+          "type": "prop",
+          "variant": "BEST_FINDINGS"
+        }
+      ],
       "record": {
         "losses": 51,
         "n": 87,
@@ -546,7 +576,7 @@
     }
   ],
   "date": "2026-11-29",
-  "generated_pt": "2026-11-29 07:28:08 PST",
+  "generated_pt": "2026-11-29 07:48:05 PST",
   "name": "Experiment board \u2014 five ways of picking",
   "notes": [
     "Five ways of picking bets, each tracked on its own at $100 flat. None is proven. The record decides.",
