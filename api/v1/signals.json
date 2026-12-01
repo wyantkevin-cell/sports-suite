@@ -10,10 +10,22 @@
       "name": "NBA B2B fade \u2014 gated (desk signal)"
     },
     {
+      "description": "The bot-facing view of the tradeable Best Findings: NMU starter overs at plus money, CFB totals UNDER fades, NBA dog fades, and gated NBA B2B fades. Each row is a copy of its source-card row (same pick_id, same price fields) with a source_component field \u2014 trade each pick_id once. CFB passing + rushing are Best Findings components but are not Kalshi-tradeable and are excluded.",
+      "id": "best_findings",
+      "n_signals": 1,
+      "name": "Best Findings (bot card)"
+    },
+    {
       "description": "Only our two best-tested pick types: college basketball moneylines and NBA assists, where our number and the book's number are close. Up to 5 a day.",
       "id": "bf",
       "n_signals": 3,
       "name": "What Tested Best"
+    },
+    {
+      "description": "Fade the NBA underdog golds: when Model A's >=3c side is the underdog, the favorite is the pick. NBA underdog golds are 3-19 \u2014 the edge is that record, not the model's number.",
+      "id": "gold_fades",
+      "n_signals": 1,
+      "name": "Test Card 7 \u2014 NBA dog fades"
     },
     {
       "description": "Picks with a moderate edge over the book \u2014 no more than 20% \u2014 ranked by how likely they are to hit. Up to 5 a day.",
@@ -29,7 +41,7 @@
     }
   ],
   "date": "2026-12-01",
-  "generated_at_pt": "2026-12-01 07:12:13 PST",
+  "generated_at_pt": "2026-12-01 12:00:05 PST",
   "halt_reason": "Kevin ordered all live Kalshi trading halted 2026-11-24 10:40 PT; Grok confirmed execution 2026-11-25. Paper-only until Kevin explicitly resumes live trading. Kalshi account is $0.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -523,6 +535,87 @@
       "team": "CHSO",
       "type": "moneyline",
       "value_pct": 1.23
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "gold_fades",
+        "name": "Test Card 7 \u2014 NBA dog fades"
+      },
+      "date": "2026-12-01",
+      "description": "PHI to win vs MEM (fade)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-01 10:40:53 PST",
+      "edge_c": 5.1,
+      "edge_pp": -7.66,
+      "fade": true,
+      "faded_side": "MEM",
+      "family": "ML:NBA",
+      "game_date": "2026-12-01",
+      "game_id": "2026-12-01-NBA-PHI-MEM",
+      "line": null,
+      "line_odds": "-179",
+      "market": "moneyline",
+      "market_prob": 0.6416,
+      "markets": {
+        "kalshi": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec01memphi",
+        "novig": "https://novig.com/event-markets/01a224a8-70de-73a0-8296-7ea3174ca6af",
+        "polymarket": "https://polymarket.us/event/nba-mem-phi-2026-12-01"
+      },
+      "model_prob": 0.565,
+      "model_version": "ALL_IN v1.2",
+      "opponent": "MEM",
+      "pick_id": "20261201-G05",
+      "player": null,
+      "selected_at_pt": "2026-12-01 10:40:53 PST",
+      "side": "home",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-01 16:00 PT",
+      "status": "pregame",
+      "team": "PHI",
+      "type": "moneyline",
+      "value_pct": -11.94
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best_findings",
+        "name": "Best Findings (bot card)"
+      },
+      "date": "2026-12-01",
+      "description": "PHI to win vs MEM (fade)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-01 10:40:53 PST",
+      "edge_c": 5.1,
+      "edge_pp": -7.66,
+      "fade": true,
+      "faded_side": "MEM",
+      "family": "ML:NBA",
+      "game_date": "2026-12-01",
+      "game_id": "2026-12-01-NBA-PHI-MEM",
+      "line": null,
+      "line_odds": "-179",
+      "market": "moneyline",
+      "market_prob": 0.6416,
+      "markets": {
+        "kalshi": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec01memphi",
+        "novig": "https://novig.com/event-markets/01a224a8-70de-73a0-8296-7ea3174ca6af",
+        "polymarket": "https://polymarket.us/event/nba-mem-phi-2026-12-01"
+      },
+      "model_prob": 0.565,
+      "model_version": "ALL_IN v1.2",
+      "opponent": "MEM",
+      "pick_id": "20261201-G05",
+      "player": null,
+      "selected_at_pt": "2026-12-01 10:40:53 PST",
+      "side": "home",
+      "source_component": "gold_fades",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-01 16:00 PT",
+      "status": "pregame",
+      "team": "PHI",
+      "type": "moneyline",
+      "value_pct": -11.94
     }
   ],
   "trading_halted": true,
