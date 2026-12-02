@@ -4,7 +4,37 @@
       "description": "Our five best findings in one card: CFB totals unders, CFB passing unders, CFB rushing yards, next-man-up starter overs, and NBA underdog fades. The card we post to X each day.",
       "id": "best",
       "name": "What We Found",
-      "picks": [],
+      "picks": [
+        {
+          "absence_no": 1,
+          "component": "nmu",
+          "date": "2026-12-02",
+          "description": "Andrew Nembhard (IND) over 7.5 assists",
+          "family": "NBA:assists",
+          "game_date": "2026-12-02",
+          "kind": "straight",
+          "line": 7.5,
+          "line_odds": "104",
+          "market": "assists",
+          "market_prob": 0.4902,
+          "model_prob": 0.4922,
+          "opponent": "ATL",
+          "outcome": null,
+          "paper": true,
+          "pick_id": "20261202-NMU-IND-andrew-nembhard-assists",
+          "player": "Andrew Nembhard",
+          "profit": null,
+          "selected_at_pt": "2026-12-02 07:48:34 PST",
+          "side": "over",
+          "source_card": "NMU paper tracker",
+          "sport": "NBA",
+          "stake": 100.0,
+          "start_time_pt": "17:00",
+          "team": "IND",
+          "type": "prop",
+          "variant": "BEST_FINDINGS"
+        }
+      ],
       "record": {
         "losses": 52,
         "n": 89,
@@ -546,7 +576,7 @@
     }
   ],
   "date": "2026-12-02",
-  "generated_pt": "2026-12-02 07:34:37 PST",
+  "generated_pt": "2026-12-02 07:48:56 PST",
   "name": "Experiment board \u2014 five ways of picking",
   "notes": [
     "Five ways of picking bets, each tracked on its own at $100 flat. None is proven. The record decides.",
