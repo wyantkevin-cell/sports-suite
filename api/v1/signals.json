@@ -8,10 +8,16 @@
       "id": "b2b_fade",
       "n_signals": 0,
       "name": "NBA B2B fade \u2014 gated (desk signal)"
+    },
+    {
+      "description": "NBA starter overs at plus money when a high-usage teammate is out. Backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp \u2014 the edge is the role change, not the model number. 1-contract live test from Nov 19.",
+      "id": "nmu",
+      "n_signals": 1,
+      "name": "Next-man-up starter overs"
     }
   ],
   "date": "2026-12-02",
-  "generated_at_pt": "2026-12-02 07:18:21 PST",
+  "generated_at_pt": "2026-12-02 07:46:03 PST",
   "halt_reason": "Kevin ordered all live Kalshi trading halted 2026-11-24 10:40 PT; Grok confirmed execution 2026-11-25. Paper-only until Kevin explicitly resumes live trading. Kalshi account is $0.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -24,7 +30,52 @@
   },
   "name": "Sim Says bot API \u2014 today's signals",
   "note": "Paper signals from the Sim Says experiment board. These are our numbers vs the book's numbers \u2014 not promises, not proven winners. Check `date` before trading: an old date means a stale file. Empty `signals` means no signals today \u2014 never trade yesterday's.",
-  "signals": [],
+  "signals": [
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "nmu",
+        "name": "Next-man-up starter overs"
+      },
+      "date": "2026-12-02",
+      "description": "Andrew Nembhard (IND) over 7.5 assists \u2014 next man up (Tyrese Haliburton out)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-02 07:45:02 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 0.2,
+      "family": "NBA:assists",
+      "game_date": "2026-12-02",
+      "game_id": "2026-12-02-NBA-ATL-IND",
+      "line": 7.5,
+      "line_odds": "104",
+      "market": "assists",
+      "market_prob": 0.4902,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4922,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 1,
+          "player": "Tyrese Haliburton"
+        }
+      ],
+      "opponent": "ATL",
+      "pick_id": "20261202-NMU-IND-andrew-nembhard-assists",
+      "player": "Andrew Nembhard",
+      "selected_at_pt": "2026-12-02 07:45:02 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-02 17:00 PT",
+      "status": "pregame",
+      "team": "IND",
+      "type": "prop",
+      "value_pct": 0.41
+    }
+  ],
   "trading_halted": true,
   "version": "1.4"
 }
