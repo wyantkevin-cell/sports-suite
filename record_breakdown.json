@@ -26,74 +26,75 @@
     "20261128",
     "20261129",
     "20261130",
-    "20261201"
+    "20261201",
+    "20261202"
   ],
   "by_prop": [
     {
-      "hit_rate": 0.5133,
+      "hit_rate": 0.511,
       "key": "NBA:points",
       "label": "NBA points",
-      "losses": 1005,
-      "n_graded": 2065,
+      "losses": 1070,
+      "n_graded": 2188,
       "pushes": 0,
-      "quoted_avg": 0.5726,
-      "quoted_n": 2065,
-      "wins": 1060
+      "quoted_avg": 0.5717,
+      "quoted_n": 2188,
+      "wins": 1118
     },
     {
-      "hit_rate": 0.5441,
+      "hit_rate": 0.5443,
       "key": "NBA:rebounds",
       "label": "NBA rebounds",
-      "losses": 842,
-      "n_graded": 1847,
+      "losses": 894,
+      "n_graded": 1962,
       "pushes": 0,
-      "quoted_avg": 0.5795,
-      "quoted_n": 1847,
-      "wins": 1005
+      "quoted_avg": 0.5789,
+      "quoted_n": 1962,
+      "wins": 1068
     },
     {
-      "hit_rate": 0.5468,
+      "hit_rate": 0.5492,
       "key": "NHL:shots on goal",
       "label": "NHL shots on goal",
-      "losses": 798,
-      "n_graded": 1761,
+      "losses": 806,
+      "n_graded": 1788,
       "pushes": 0,
-      "quoted_avg": 0.5663,
-      "quoted_n": 1761,
-      "wins": 963
+      "quoted_avg": 0.5664,
+      "quoted_n": 1788,
+      "wins": 982
     },
     {
-      "hit_rate": 0.5518,
+      "hit_rate": 0.555,
       "key": "NBA:3-pointers",
       "label": "NBA 3-pointers",
-      "losses": 679,
-      "n_graded": 1515,
+      "losses": 716,
+      "n_graded": 1609,
       "pushes": 0,
-      "quoted_avg": 0.5864,
-      "quoted_n": 1515,
-      "wins": 836
+      "quoted_avg": 0.5859,
+      "quoted_n": 1609,
+      "wins": 893
     },
     {
-      "hit_rate": 0.5504,
+      "hit_rate": 0.5489,
       "key": "NBA:assists",
       "label": "NBA assists",
-      "losses": 665,
-      "n_graded": 1479,
+      "losses": 710,
+      "n_graded": 1574,
       "pushes": 0,
-      "quoted_avg": 0.5812,
-      "quoted_n": 1479,
-      "wins": 814
+      "quoted_avg": 0.581,
+      "quoted_n": 1574,
+      "wins": 864
     },
     {
-      "hit_rate": 0.7621,
+      "hit_rate": 0.7586,
       "key": "ML:CBB",
       "label": "College basketball moneyline",
-      "losses": 345,
-      "n_graded": 1450,
+      "losses": 367,
+      "n_graded": 1520,
       "pushes": 0,
-      "quoted_avg": 0.775,
-      "quoted_n": 1450,
-      "wins": 1105
+      "quoted_avg": 0.7734,
+      "quoted_n": 1520,
+      "wins": 1153
     },
     {
       "hit_rate": 0.5292,
@@ -107,6 +108,17 @@
       "wins": 616
     },
     {
+      "hit_rate": 0.4533,
+      "key": "SPR:CBB",
+      "label": "College basketball spread",
+      "losses": 550,
+      "n_graded": 1006,
+      "pushes": 0,
+      "quoted_avg": null,
+      "quoted_n": 0,
+      "wins": 456
+    },
+    {
       "hit_rate": 0.5179,
       "key": "CFB:receiving yards",
       "label": "College football receiving yards",
@@ -118,26 +130,15 @@
       "wins": 520
     },
     {
-      "hit_rate": 0.4506,
-      "key": "SPR:CBB",
-      "label": "College basketball spread",
-      "losses": 523,
-      "n_graded": 952,
-      "pushes": 0,
-      "quoted_avg": null,
-      "quoted_n": 0,
-      "wins": 429
-    },
-    {
-      "hit_rate": 0.5053,
+      "hit_rate": 0.504,
       "key": "TOT:CBB",
       "label": "College basketball total",
-      "losses": 463,
-      "n_graded": 936,
+      "losses": 490,
+      "n_graded": 988,
       "pushes": 0,
       "quoted_avg": null,
       "quoted_n": 0,
-      "wins": 473
+      "wins": 498
     },
     {
       "hit_rate": 0.1744,
@@ -173,15 +174,26 @@
       "wins": 327
     },
     {
-      "hit_rate": 0.5331,
+      "hit_rate": 0.5382,
       "key": "CBB:points",
       "label": "College basketball points",
-      "losses": 261,
-      "n_graded": 559,
+      "losses": 278,
+      "n_graded": 602,
       "pushes": 0,
-      "quoted_avg": 0.5502,
-      "quoted_n": 559,
-      "wins": 298
+      "quoted_avg": 0.5489,
+      "quoted_n": 602,
+      "wins": 324
+    },
+    {
+      "hit_rate": 0.5374,
+      "key": "CBB:rebounds",
+      "label": "College basketball rebounds",
+      "losses": 260,
+      "n_graded": 562,
+      "pushes": 0,
+      "quoted_avg": 0.5691,
+      "quoted_n": 562,
+      "wins": 302
     },
     {
       "hit_rate": 0.4982,
@@ -195,26 +207,15 @@
       "wins": 274
     },
     {
-      "hit_rate": 0.5298,
-      "key": "CBB:rebounds",
-      "label": "College basketball rebounds",
-      "losses": 245,
-      "n_graded": 521,
-      "pushes": 0,
-      "quoted_avg": 0.5686,
-      "quoted_n": 521,
-      "wins": 276
-    },
-    {
-      "hit_rate": 0.5542,
+      "hit_rate": 0.5535,
       "key": "CBB:assists",
       "label": "College basketball assists",
-      "losses": 181,
-      "n_graded": 406,
+      "losses": 196,
+      "n_graded": 439,
       "pushes": 0,
-      "quoted_avg": 0.5694,
-      "quoted_n": 406,
-      "wins": 225
+      "quoted_avg": 0.5707,
+      "quoted_n": 439,
+      "wins": 243
     },
     {
       "hit_rate": 0.4185,
@@ -239,6 +240,28 @@
       "wins": 180
     },
     {
+      "hit_rate": 0.6269,
+      "key": "ML:NBA",
+      "label": "NBA moneyline",
+      "losses": 75,
+      "n_graded": 201,
+      "pushes": 0,
+      "quoted_avg": 0.6983,
+      "quoted_n": 201,
+      "wins": 126
+    },
+    {
+      "hit_rate": 0.5431,
+      "key": "ML:NHL",
+      "label": "NHL moneyline",
+      "losses": 90,
+      "n_graded": 197,
+      "pushes": 0,
+      "quoted_avg": 0.5791,
+      "quoted_n": 197,
+      "wins": 107
+    },
+    {
       "hit_rate": 0.4872,
       "key": "SPR:CFB",
       "label": "College football spread",
@@ -248,28 +271,6 @@
       "quoted_avg": null,
       "quoted_n": 0,
       "wins": 95
-    },
-    {
-      "hit_rate": 0.5464,
-      "key": "ML:NHL",
-      "label": "NHL moneyline",
-      "losses": 88,
-      "n_graded": 194,
-      "pushes": 0,
-      "quoted_avg": 0.5794,
-      "quoted_n": 194,
-      "wins": 106
-    },
-    {
-      "hit_rate": 0.6263,
-      "key": "ML:NBA",
-      "label": "NBA moneyline",
-      "losses": 71,
-      "n_graded": 190,
-      "pushes": 0,
-      "quoted_avg": 0.6965,
-      "quoted_n": 190,
-      "wins": 119
     },
     {
       "hit_rate": 0.4731,
@@ -283,15 +284,15 @@
       "wins": 88
     },
     {
-      "hit_rate": 0.4329,
+      "hit_rate": 0.4286,
       "key": "TOT:NBA",
       "label": "NBA total",
-      "losses": 93,
-      "n_graded": 164,
+      "losses": 100,
+      "n_graded": 175,
       "pushes": 0,
       "quoted_avg": null,
       "quoted_n": 0,
-      "wins": 71
+      "wins": 75
     },
     {
       "hit_rate": 0.4914,
@@ -351,26 +352,26 @@
   ],
   "by_sport": [
     {
-      "hit_rate": 0.5379,
+      "hit_rate": 0.5376,
       "key": "NBA",
       "label": "NBA",
-      "losses": 3355,
-      "n_graded": 7260,
+      "losses": 3565,
+      "n_graded": 7709,
       "pushes": 0,
-      "quoted_avg": 0.5825,
-      "quoted_n": 7096,
-      "wins": 3905
+      "quoted_avg": 0.5819,
+      "quoted_n": 7534,
+      "wins": 4144
     },
     {
-      "hit_rate": 0.5817,
+      "hit_rate": 0.5816,
       "key": "CBB",
       "label": "College basketball",
-      "losses": 2018,
-      "n_graded": 4824,
+      "losses": 2141,
+      "n_graded": 5117,
       "pushes": 0,
       "quoted_avg": null,
-      "quoted_n": 2936,
-      "wins": 2806
+      "quoted_n": 3123,
+      "wins": 2976
     },
     {
       "hit_rate": 0.446,
@@ -395,15 +396,15 @@
       "wins": 1346
     },
     {
-      "hit_rate": 0.5468,
+      "hit_rate": 0.5486,
       "key": "NHL",
       "label": "NHL",
-      "losses": 886,
-      "n_graded": 1955,
+      "losses": 896,
+      "n_graded": 1985,
       "pushes": 0,
-      "quoted_avg": 0.5676,
-      "quoted_n": 1955,
-      "wins": 1069
+      "quoted_avg": 0.5677,
+      "quoted_n": 1985,
+      "wins": 1089
     },
     {
       "hit_rate": 0.5529,
@@ -417,7 +418,7 @@
       "wins": 47
     }
   ],
-  "generated_pt": "2026-12-02 07:21:27 PST",
+  "generated_pt": "2026-12-03 06:50:35 PST",
   "name": "Forecast record \u2014 breakdown",
   "notes": [
     "Forecast record: every graded forecast on the board, not the dollar record on Our Bets.",
@@ -425,6 +426,6 @@
     "Totals and spreads leans carry no quoted chance, so their rows show none.",
     "Soccer moneylines combine all six leagues."
   ],
-  "total_graded": 20254,
+  "total_graded": 21026,
   "total_pushes": 5
 }
