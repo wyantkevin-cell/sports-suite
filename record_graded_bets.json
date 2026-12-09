@@ -32,7 +32,8 @@
     "20261204",
     "20261205",
     "20261206",
-    "20261207"
+    "20261207",
+    "20261208"
   ],
   "game_dates": [
     "2026-11-05",
@@ -67,9 +68,10 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
-  "generated_pt": "2026-12-08 06:45:37 PST",
+  "generated_pt": "2026-12-09 07:03:40 PST",
   "name": "Forecast record \u2014 graded bets",
   "notes": [
     "Every graded forecast on the board, grouped by sport then bet type. No dollars, no ROI \u2014 the dollar record stays only on Our Bets.",
@@ -81,6 +83,24 @@
       "groups": [
         {
           "bets": [
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Boston Celtics to win",
+              "line": null,
+              "model_prob": 0.5398,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "San Antonio Spurs to win",
+              "line": null,
+              "model_prob": 0.6855,
+              "result": "won",
+              "side": "away"
+            },
             {
               "actual": null,
               "date": "2026-12-07",
@@ -2056,12 +2076,30 @@
           "key": "moneyline",
           "label": "Moneylines",
           "losses": 83,
-          "n_graded": 219,
+          "n_graded": 221,
           "pushes": 0,
-          "wins": 136
+          "wins": 138
         },
         {
           "bets": [
+            {
+              "actual": "208",
+              "date": "2026-12-08",
+              "label": "Boston Celtics at Atlanta Hawks, total over 216.5",
+              "line": 216.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "200",
+              "date": "2026-12-08",
+              "label": "San Antonio Spurs at Memphis Grizzlies, total over 218.5",
+              "line": 218.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
             {
               "actual": "209",
               "date": "2026-12-07",
@@ -3784,13 +3822,355 @@
           ],
           "key": "totals",
           "label": "Totals",
-          "losses": 108,
-          "n_graded": 191,
+          "losses": 110,
+          "n_graded": 193,
           "pushes": 0,
           "wins": 83
         },
         {
           "bets": [
+            {
+              "actual": "16",
+              "date": "2026-12-08",
+              "label": "Aaron Wiggins under 13.5 points",
+              "line": 13.5,
+              "model_prob": 0.5024,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "16",
+              "date": "2026-12-08",
+              "label": "Aaron Wiggins under 14.5 points",
+              "line": 14.5,
+              "model_prob": 0.5064,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "15",
+              "date": "2026-12-08",
+              "label": "Cam Spencer over 12.5 points",
+              "line": 12.5,
+              "model_prob": 0.5172,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "15",
+              "date": "2026-12-08",
+              "label": "Cam Spencer over 14.5 points",
+              "line": 14.5,
+              "model_prob": 0.5001,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "17",
+              "date": "2026-12-08",
+              "label": "Cedric Coward over 15.5 points",
+              "line": 15.5,
+              "model_prob": 0.5136,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "17",
+              "date": "2026-12-08",
+              "label": "Cedric Coward over 16.5 points",
+              "line": 16.5,
+              "model_prob": 0.4999,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "11",
+              "date": "2026-12-08",
+              "label": "Corey Kispert over 8.5 points",
+              "line": 8.5,
+              "model_prob": 0.5027,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "13",
+              "date": "2026-12-08",
+              "label": "Deaaron Fox under 13.5 points",
+              "line": 13.5,
+              "model_prob": 0.5184,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "16",
+              "date": "2026-12-08",
+              "label": "Derrick White over 12.5 points",
+              "line": 12.5,
+              "model_prob": 0.5015,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "16",
+              "date": "2026-12-08",
+              "label": "Derrick White under 13.5 points",
+              "line": 13.5,
+              "model_prob": 0.5028,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "16",
+              "date": "2026-12-08",
+              "label": "Devin Vassell over 11.5 points",
+              "line": 11.5,
+              "model_prob": 0.5007,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Dylan Harper over 18.5 points",
+              "line": 18.5,
+              "model_prob": 0.5025,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "11",
+              "date": "2026-12-08",
+              "label": "Dyson Daniels under 9.5 points",
+              "line": 9.5,
+              "model_prob": 0.5011,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "8",
+              "date": "2026-12-08",
+              "label": "Isaiah Stewart over 8.5 points",
+              "line": 8.5,
+              "model_prob": 0.5324,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "14",
+              "date": "2026-12-08",
+              "label": "Jalen Johnson over 20.5 points",
+              "line": 20.5,
+              "model_prob": 0.5138,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Jaylen Wells over 9.5 points",
+              "line": 9.5,
+              "model_prob": 0.501,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Jaylen Wells under 10.5 points",
+              "line": 10.5,
+              "model_prob": 0.5018,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "33",
+              "date": "2026-12-08",
+              "label": "Jayson Tatum under 25.5 points",
+              "line": 25.5,
+              "model_prob": 0.5003,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "33",
+              "date": "2026-12-08",
+              "label": "Jayson Tatum under 26.5 points",
+              "line": 26.5,
+              "model_prob": 0.5065,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Jordan Walsh over 4.5 points",
+              "line": 4.5,
+              "model_prob": 0.5028,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Julian Champagnie over 8.5 points",
+              "line": 8.5,
+              "model_prob": 0.5252,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Julian Champagnie over 9.5 points",
+              "line": 9.5,
+              "model_prob": 0.5011,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Keldon Johnson over 6.5 points",
+              "line": 6.5,
+              "model_prob": 0.5043,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Kingston Flemings under 7.5 points",
+              "line": 7.5,
+              "model_prob": 0.5141,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Kris Murray under 6.5 points",
+              "line": 6.5,
+              "model_prob": 0.4995,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Mitchell Robinson over 4.5 points",
+              "line": 4.5,
+              "model_prob": 0.5002,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "8",
+              "date": "2026-12-08",
+              "label": "Neemias Queta over 7.5 points",
+              "line": 7.5,
+              "model_prob": 0.6087,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "8",
+              "date": "2026-12-08",
+              "label": "Neemias Queta over 9.5 points",
+              "line": 9.5,
+              "model_prob": 0.521,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "19",
+              "date": "2026-12-08",
+              "label": "Onyeka Okongwu over 12.5 points",
+              "line": 12.5,
+              "model_prob": 0.5007,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "9",
+              "date": "2026-12-08",
+              "label": "Paul George under 18.5 points",
+              "line": 18.5,
+              "model_prob": 0.508,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "20",
+              "date": "2026-12-08",
+              "label": "Payton Pritchard under 13.5 points",
+              "line": 13.5,
+              "model_prob": 0.4997,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Sam Hauser over 5.5 points",
+              "line": 5.5,
+              "model_prob": 0.5273,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "20",
+              "date": "2026-12-08",
+              "label": "Stephon Castle over 16.5 points",
+              "line": 16.5,
+              "model_prob": 0.5282,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "10",
+              "date": "2026-12-08",
+              "label": "Taylor Hendricks over 7.5 points",
+              "line": 7.5,
+              "model_prob": 0.5087,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "35",
+              "date": "2026-12-08",
+              "label": "Victor Wembanyama over 30.5 points",
+              "line": 30.5,
+              "model_prob": 0.5004,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Zach Edey over 7.5 points",
+              "line": 7.5,
+              "model_prob": 0.5142,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Zach Edey under 8.5 points",
+              "line": 8.5,
+              "model_prob": 0.5008,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Zuby Ejiofor over 4.5 points",
+              "line": 4.5,
+              "model_prob": 0.501,
+              "result": "lost",
+              "side": "over"
+            },
             {
               "actual": "17",
               "date": "2026-12-07",
@@ -25736,13 +26116,292 @@
           ],
           "key": "NBA:points",
           "label": "Points",
-          "losses": 1191,
-          "n_graded": 2438,
+          "losses": 1210,
+          "n_graded": 2476,
           "pushes": 0,
-          "wins": 1247
+          "wins": 1266
         },
         {
           "bets": [
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Aaron Wiggins under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5135,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Baylor Scheierman under 2.5 rebounds",
+              "line": 2.5,
+              "model_prob": 0.5056,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Cam Spencer under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.553,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "8",
+              "date": "2026-12-08",
+              "label": "Cedric Coward under 7.5 rebounds",
+              "line": 7.5,
+              "model_prob": 0.5399,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Deaaron Fox under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5144,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Derrick White under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5169,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Devin Vassell under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5236,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Dylan Harper over 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.5002,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "10",
+              "date": "2026-12-08",
+              "label": "Dyson Daniels under 8.5 rebounds",
+              "line": 8.5,
+              "model_prob": 0.5202,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Isaiah Stewart under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.55,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Jalen Johnson over 9.5 rebounds",
+              "line": 9.5,
+              "model_prob": 0.5017,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Jaylen Wells under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5545,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "10",
+              "date": "2026-12-08",
+              "label": "Jayson Tatum under 8.5 rebounds",
+              "line": 8.5,
+              "model_prob": 0.5351,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Jordan Walsh under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5605,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Julian Champagnie under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.5421,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Keldon Johnson over 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5437,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Kingston Flemings under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.55,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Kris Murray under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5131,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Kris Murray under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.5637,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "15",
+              "date": "2026-12-08",
+              "label": "Mitchell Robinson under 6.5 rebounds",
+              "line": 6.5,
+              "model_prob": 0.5564,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Neemias Queta under 6.5 rebounds",
+              "line": 6.5,
+              "model_prob": 0.5041,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "14",
+              "date": "2026-12-08",
+              "label": "Onyeka Okongwu under 7.5 rebounds",
+              "line": 7.5,
+              "model_prob": 0.5305,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Paul George under 5.5 rebounds",
+              "line": 5.5,
+              "model_prob": 0.5437,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Payton Pritchard under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5658,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Sam Hauser under 2.5 rebounds",
+              "line": 2.5,
+              "model_prob": 0.5313,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Stephon Castle under 5.5 rebounds",
+              "line": 5.5,
+              "model_prob": 0.54,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Taylor Hendricks over 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5024,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "14",
+              "date": "2026-12-08",
+              "label": "Victor Wembanyama under 12.5 rebounds",
+              "line": 12.5,
+              "model_prob": 0.5399,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "11",
+              "date": "2026-12-08",
+              "label": "Zach Edey under 6.5 rebounds",
+              "line": 6.5,
+              "model_prob": 0.5187,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "11",
+              "date": "2026-12-08",
+              "label": "Zach Edey under 7.5 rebounds",
+              "line": 7.5,
+              "model_prob": 0.5603,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Zuby Ejiofor under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5434,
+              "result": "won",
+              "side": "under"
+            },
             {
               "actual": "2",
               "date": "2026-12-07",
@@ -45429,13 +46088,247 @@
           ],
           "key": "NBA:rebounds",
           "label": "Rebounds",
-          "losses": 1007,
-          "n_graded": 2187,
+          "losses": 1023,
+          "n_graded": 2218,
           "pushes": 0,
-          "wins": 1180
+          "wins": 1195
         },
         {
           "bets": [
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Aaron Wiggins under 2.5 3-pointers",
+              "line": 2.5,
+              "model_prob": 0.5254,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Cam Spencer over 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.5578,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Cedric Coward over 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.5911,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Corey Kispert over 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.5437,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Deaaron Fox over 0.5 3-pointers",
+              "line": 0.5,
+              "model_prob": 0.6083,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Deaaron Fox under 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.6544,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Derrick White under 2.5 3-pointers",
+              "line": 2.5,
+              "model_prob": 0.5752,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Devin Vassell over 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.5672,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Dylan Harper under 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.5785,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Dyson Daniels over 0.5 3-pointers",
+              "line": 0.5,
+              "model_prob": 0.5288,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Isaiah Stewart over 0.5 3-pointers",
+              "line": 0.5,
+              "model_prob": 0.5521,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Jalen Johnson under 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.5708,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Jaylen Wells over 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.5206,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Jayson Tatum over 2.5 3-pointers",
+              "line": 2.5,
+              "model_prob": 0.5088,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Jordan Walsh over 0.5 3-pointers",
+              "line": 0.5,
+              "model_prob": 0.5665,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Julian Champagnie under 2.5 3-pointers",
+              "line": 2.5,
+              "model_prob": 0.5283,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Keldon Johnson under 0.5 3-pointers",
+              "line": 0.5,
+              "model_prob": 0.5076,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Kingston Flemings under 0.5 3-pointers",
+              "line": 0.5,
+              "model_prob": 0.5144,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Kris Murray over 0.5 3-pointers",
+              "line": 0.5,
+              "model_prob": 0.5588,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Onyeka Okongwu over 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.539,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Paul George over 2.5 3-pointers",
+              "line": 2.5,
+              "model_prob": 0.5092,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Payton Pritchard under 2.5 3-pointers",
+              "line": 2.5,
+              "model_prob": 0.5476,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Sam Hauser over 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.53,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Stephon Castle under 2.5 3-pointers",
+              "line": 2.5,
+              "model_prob": 0.5682,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Taylor Hendricks under 1.5 3-pointers",
+              "line": 1.5,
+              "model_prob": 0.6138,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Victor Wembanyama under 2.5 3-pointers",
+              "line": 2.5,
+              "model_prob": 0.5657,
+              "result": "lost",
+              "side": "under"
+            },
             {
               "actual": "2",
               "date": "2026-12-07",
@@ -61504,13 +62397,238 @@
           ],
           "key": "NBA:3-pointers",
           "label": "3-pointers",
-          "losses": 790,
-          "n_graded": 1785,
+          "losses": 802,
+          "n_graded": 1811,
           "pushes": 0,
-          "wins": 995
+          "wins": 1009
         },
         {
           "bets": [
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Aaron Wiggins under 2.5 assists",
+              "line": 2.5,
+              "model_prob": 0.5856,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Cam Spencer over 4.5 assists",
+              "line": 4.5,
+              "model_prob": 0.6481,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Cam Spencer under 5.5 assists",
+              "line": 5.5,
+              "model_prob": 0.5021,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Cedric Coward under 3.5 assists",
+              "line": 3.5,
+              "model_prob": 0.5691,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Corey Kispert under 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5983,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Deaaron Fox under 5.5 assists",
+              "line": 5.5,
+              "model_prob": 0.5414,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Derrick White under 4.5 assists",
+              "line": 4.5,
+              "model_prob": 0.5394,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Devin Vassell over 2.5 assists",
+              "line": 2.5,
+              "model_prob": 0.5151,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Dylan Harper under 4.5 assists",
+              "line": 4.5,
+              "model_prob": 0.5446,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Dyson Daniels under 5.5 assists",
+              "line": 5.5,
+              "model_prob": 0.5265,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Dyson Daniels under 6.5 assists",
+              "line": 6.5,
+              "model_prob": 0.5789,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Jalen Johnson under 5.5 assists",
+              "line": 5.5,
+              "model_prob": 0.5168,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Jaylen Wells under 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5986,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Jayson Tatum under 6.5 assists",
+              "line": 6.5,
+              "model_prob": 0.5134,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Julian Champagnie under 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5385,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Keldon Johnson over 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.504,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Kingston Flemings under 4.5 assists",
+              "line": 4.5,
+              "model_prob": 0.5509,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Kris Murray under 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5288,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Neemias Queta under 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5118,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "8",
+              "date": "2026-12-08",
+              "label": "Onyeka Okongwu under 2.5 assists",
+              "line": 2.5,
+              "model_prob": 0.5811,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Paul George under 3.5 assists",
+              "line": 3.5,
+              "model_prob": 0.5356,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Payton Pritchard under 4.5 assists",
+              "line": 4.5,
+              "model_prob": 0.5289,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Stephon Castle over 6.5 assists",
+              "line": 6.5,
+              "model_prob": 0.5458,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Victor Wembanyama under 3.5 assists",
+              "line": 3.5,
+              "model_prob": 0.569,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Zuby Ejiofor under 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5753,
+              "result": "won",
+              "side": "under"
+            },
             {
               "actual": "4",
               "date": "2026-12-07",
@@ -77354,23 +78472,518 @@
           ],
           "key": "NBA:assists",
           "label": "Assists",
-          "losses": 780,
-          "n_graded": 1760,
+          "losses": 790,
+          "n_graded": 1785,
           "pushes": 0,
-          "wins": 980
+          "wins": 995
         }
       ],
       "key": "NBA",
       "label": "NBA",
-      "losses": 3959,
-      "n_graded": 8580,
+      "losses": 4018,
+      "n_graded": 8704,
       "pushes": 0,
-      "wins": 4621
+      "wins": 4686
     },
     {
       "groups": [
         {
           "bets": [
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "ARK to win",
+              "line": null,
+              "model_prob": 0.9205,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "ASU to win",
+              "line": null,
+              "model_prob": 0.7441,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "BALL to win",
+              "line": null,
+              "model_prob": 0.7046,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "BEL to win",
+              "line": null,
+              "model_prob": 0.5332,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "BRAD to win",
+              "line": null,
+              "model_prob": 0.7775,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "CONN to win",
+              "line": null,
+              "model_prob": 0.9967,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "COR to win",
+              "line": null,
+              "model_prob": 0.7399,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "CSU to win",
+              "line": null,
+              "model_prob": 0.7272,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "DEN to win",
+              "line": null,
+              "model_prob": 0.5184,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "DEP to win",
+              "line": null,
+              "model_prob": 0.8776,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "DSU to win",
+              "line": null,
+              "model_prob": 0.5033,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "DUKE to win",
+              "line": null,
+              "model_prob": 0.9328,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "ETSU to win",
+              "line": null,
+              "model_prob": 0.8554,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "EWU to win",
+              "line": null,
+              "model_prob": 0.9906,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "GCU to win",
+              "line": null,
+              "model_prob": 0.9547,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "GMU to win",
+              "line": null,
+              "model_prob": 0.896,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "HC to win",
+              "line": null,
+              "model_prob": 0.9244,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "HOF to win",
+              "line": null,
+              "model_prob": 0.6822,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "HOU to win",
+              "line": null,
+              "model_prob": 0.7309,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "ILL to win",
+              "line": null,
+              "model_prob": 0.6795,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "JOES to win",
+              "line": null,
+              "model_prob": 0.779,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "KSU to win",
+              "line": null,
+              "model_prob": 0.9309,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "MAN to win",
+              "line": null,
+              "model_prob": 0.6038,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "MONM to win",
+              "line": null,
+              "model_prob": 0.7678,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "MONT to win",
+              "line": null,
+              "model_prob": 0.695,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "ND to win",
+              "line": null,
+              "model_prob": 0.8171,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "NDSU to win",
+              "line": null,
+              "model_prob": 0.5342,
+              "result": "lost",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "NEB to win",
+              "line": null,
+              "model_prob": 0.5644,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "NKU to win",
+              "line": null,
+              "model_prob": 0.9964,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "PRIN to win",
+              "line": null,
+              "model_prob": 0.8047,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "PROV to win",
+              "line": null,
+              "model_prob": 0.9073,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "PRST to win",
+              "line": null,
+              "model_prob": 0.9957,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "SDST to win",
+              "line": null,
+              "model_prob": 0.7752,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "SF to win",
+              "line": null,
+              "model_prob": 0.8567,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "SJSU to win",
+              "line": null,
+              "model_prob": 0.6147,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "SJU to win",
+              "line": null,
+              "model_prob": 0.9088,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "SMU to win",
+              "line": null,
+              "model_prob": 0.9642,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "STBK to win",
+              "line": null,
+              "model_prob": 0.9923,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "SYR to win",
+              "line": null,
+              "model_prob": 0.8015,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "TAR to win",
+              "line": null,
+              "model_prob": 0.9626,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "TCU to win",
+              "line": null,
+              "model_prob": 0.9874,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "TEX to win",
+              "line": null,
+              "model_prob": 0.9753,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "TTU to win",
+              "line": null,
+              "model_prob": 0.9415,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "TXST to win",
+              "line": null,
+              "model_prob": 0.7167,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "UK to win",
+              "line": null,
+              "model_prob": 0.9809,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "UMBC to win",
+              "line": null,
+              "model_prob": 0.7728,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "USC to win",
+              "line": null,
+              "model_prob": 0.643,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "UTC to win",
+              "line": null,
+              "model_prob": 0.7092,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "UVA to win",
+              "line": null,
+              "model_prob": 0.9801,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "VAL to win",
+              "line": null,
+              "model_prob": 0.9916,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "WAKE to win",
+              "line": null,
+              "model_prob": 0.9349,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "WASH to win",
+              "line": null,
+              "model_prob": 0.8603,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "WIN to win",
+              "line": null,
+              "model_prob": 0.9959,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "WIS to win",
+              "line": null,
+              "model_prob": 0.5437,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "WIU to win",
+              "line": null,
+              "model_prob": 0.9549,
+              "result": "won",
+              "side": "home"
+            },
             {
               "actual": null,
               "date": "2026-12-07",
@@ -93115,13 +94728,364 @@
           ],
           "key": "moneyline",
           "label": "Moneylines",
-          "losses": 434,
-          "n_graded": 1749,
+          "losses": 441,
+          "n_graded": 1804,
           "pushes": 0,
-          "wins": 1315
+          "wins": 1363
         },
         {
           "bets": [
+            {
+              "actual": "162",
+              "date": "2026-12-08",
+              "label": "ALA at HOU, total under 157.5",
+              "line": 157.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "139",
+              "date": "2026-12-08",
+              "label": "ALST at TCU, total over 144.5",
+              "line": 144.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "112",
+              "date": "2026-12-08",
+              "label": "BCU at UVA, total under 153.5",
+              "line": 153.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "130",
+              "date": "2026-12-08",
+              "label": "BEL at UAB, total over 147.5",
+              "line": 147.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "131",
+              "date": "2026-12-08",
+              "label": "BING at DSU, total over 134.5",
+              "line": 134.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "117",
+              "date": "2026-12-08",
+              "label": "BRY at UK, total over 145.5",
+              "line": 145.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "100",
+              "date": "2026-12-08",
+              "label": "BUCK at UMBC, total over 139.5",
+              "line": 139.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "138",
+              "date": "2026-12-08",
+              "label": "COLG at SYR, total over 141.5",
+              "line": 141.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "151",
+              "date": "2026-12-08",
+              "label": "DEN at KC, total over 143.5",
+              "line": 143.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "143",
+              "date": "2026-12-08",
+              "label": "EVAN at BALL, total over 138.5",
+              "line": 138.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "149",
+              "date": "2026-12-08",
+              "label": "FAIR at PROV, total over 140.5",
+              "line": 140.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "130",
+              "date": "2026-12-08",
+              "label": "GB at BRAD, total over 135.5",
+              "line": 135.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "170",
+              "date": "2026-12-08",
+              "label": "HAMP at WAKE, total over 141.5",
+              "line": 141.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "128",
+              "date": "2026-12-08",
+              "label": "HOF at COLU, total over 133.5",
+              "line": 133.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "168",
+              "date": "2026-12-08",
+              "label": "ILL at MINN, total under 162.5",
+              "line": 162.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "124",
+              "date": "2026-12-08",
+              "label": "JKST at TEX, total under 156.5",
+              "line": 156.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "137",
+              "date": "2026-12-08",
+              "label": "L-MD at MAN, total over 143.5",
+              "line": 143.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "141",
+              "date": "2026-12-08",
+              "label": "LAS at MONM, total under 148.5",
+              "line": 148.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "151",
+              "date": "2026-12-08",
+              "label": "LBSU at SJSU, total over 144.5",
+              "line": 144.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "126",
+              "date": "2026-12-08",
+              "label": "LIU at ND, total over 146.5",
+              "line": 146.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "151",
+              "date": "2026-12-08",
+              "label": "MER at ASU, total under 151.5",
+              "line": 151.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "160",
+              "date": "2026-12-08",
+              "label": "MILW at SDST, total over 147.5",
+              "line": 147.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "157",
+              "date": "2026-12-08",
+              "label": "MORG at GMU, total over 142.5",
+              "line": 142.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "136",
+              "date": "2026-12-08",
+              "label": "MVSU at CONN, total under 141.5",
+              "line": 141.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "161",
+              "date": "2026-12-08",
+              "label": "NDSU at IDHO, total under 150.5",
+              "line": 150.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "167",
+              "date": "2026-12-08",
+              "label": "NEB at PSU, total under 153.5",
+              "line": 153.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "124",
+              "date": "2026-12-08",
+              "label": "NWST at GCU, total under 145.5",
+              "line": 145.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "155",
+              "date": "2026-12-08",
+              "label": "OAK at ARK, total over 151.5",
+              "line": 151.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "117",
+              "date": "2026-12-08",
+              "label": "OMA at TTU, total over 144.5",
+              "line": 144.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "170",
+              "date": "2026-12-08",
+              "label": "PRES at ETSU, total over 133.5",
+              "line": 133.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "127",
+              "date": "2026-12-08",
+              "label": "PUR at WIS, total over 139.5",
+              "line": 139.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "173",
+              "date": "2026-12-08",
+              "label": "QUC at CSU, total under 166.5",
+              "line": 166.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "108",
+              "date": "2026-12-08",
+              "label": "RGV at TXST, total over 138.5",
+              "line": 138.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "123",
+              "date": "2026-12-08",
+              "label": "SDAK at MONT, total over 139.5",
+              "line": 139.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "150",
+              "date": "2026-12-08",
+              "label": "SUU at WASH, total over 148.5",
+              "line": 148.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "159",
+              "date": "2026-12-08",
+              "label": "UALB at COR, total under 162.5",
+              "line": 162.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "137",
+              "date": "2026-12-08",
+              "label": "UGA at DUKE, total over 154.5",
+              "line": 154.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "125",
+              "date": "2026-12-08",
+              "label": "USC at USD, total over 148.5",
+              "line": 148.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "140",
+              "date": "2026-12-08",
+              "label": "WAG at SJU, total under 142.5",
+              "line": 142.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "under"
+            },
             {
               "actual": "146",
               "date": "2026-12-07",
@@ -103538,13 +105502,373 @@
           ],
           "key": "totals",
           "label": "Totals",
-          "losses": 580,
-          "n_graded": 1157,
+          "losses": 601,
+          "n_graded": 1196,
           "pushes": 0,
-          "wins": 577
+          "wins": 595
         },
         {
           "bets": [
+            {
+              "actual": "ARK won by 27",
+              "date": "2026-12-08",
+              "label": "ARK -24.5 vs OAK",
+              "line": -24.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "ASU won by 25",
+              "date": "2026-12-08",
+              "label": "ASU -19.5 vs MER",
+              "line": -19.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "EVAN won by 9",
+              "date": "2026-12-08",
+              "label": "BALL -3.5 vs EVAN",
+              "line": -3.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "GB won by 10",
+              "date": "2026-12-08",
+              "label": "BRAD -1.5 vs GB",
+              "line": -1.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "CONN won by 36",
+              "date": "2026-12-08",
+              "label": "CONN -41.5 vs MVSU",
+              "line": -41.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "COR won by 19",
+              "date": "2026-12-08",
+              "label": "COR -9.5 vs UALB",
+              "line": -9.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "CSU won by 3",
+              "date": "2026-12-08",
+              "label": "CSU -11.5 vs QUC",
+              "line": -11.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "DEN won by 3",
+              "date": "2026-12-08",
+              "label": "DEN +2.5 vs KC",
+              "line": 2.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": "DUKE won by 11",
+              "date": "2026-12-08",
+              "label": "DUKE -12.5 vs UGA",
+              "line": -12.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "ETSU won by 6",
+              "date": "2026-12-08",
+              "label": "ETSU -6.5 vs PRES",
+              "line": -6.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "GCU won by 16",
+              "date": "2026-12-08",
+              "label": "GCU -23.5 vs NWST",
+              "line": -23.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "HOF won by 10",
+              "date": "2026-12-08",
+              "label": "HOF +5.5 vs COLU",
+              "line": 5.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": "HOU won by 6",
+              "date": "2026-12-08",
+              "label": "HOU -11.5 vs ALA",
+              "line": -11.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "ILL won by 14",
+              "date": "2026-12-08",
+              "label": "ILL -11.5 vs MINN",
+              "line": -11.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": "TEX won by 42",
+              "date": "2026-12-08",
+              "label": "JKST +38.5 vs TEX",
+              "line": 38.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "away"
+            },
+            {
+              "actual": "JOES won by 11",
+              "date": "2026-12-08",
+              "label": "JOES -9.5 vs BU",
+              "line": -9.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "KSU won by 15",
+              "date": "2026-12-08",
+              "label": "KSU -15.5 vs IUIN",
+              "line": -15.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "MAN won by 11",
+              "date": "2026-12-08",
+              "label": "MAN -4.5 vs L-MD",
+              "line": -4.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "DEP won by 22",
+              "date": "2026-12-08",
+              "label": "ME +28.5 vs DEP",
+              "line": 28.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": "LAS won by 5",
+              "date": "2026-12-08",
+              "label": "MONM +1.5 vs LAS",
+              "line": 1.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "SDAK won by 7",
+              "date": "2026-12-08",
+              "label": "MONT -3.5 vs SDAK",
+              "line": -3.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "GMU won by 29",
+              "date": "2026-12-08",
+              "label": "MORG +28.5 vs GMU",
+              "line": 28.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "away"
+            },
+            {
+              "actual": "ND won by 34",
+              "date": "2026-12-08",
+              "label": "ND -24.5 vs LIU",
+              "line": -24.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "TTU won by 41",
+              "date": "2026-12-08",
+              "label": "OMA +32.5 vs TTU",
+              "line": 32.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "away"
+            },
+            {
+              "actual": "PROV won by 37",
+              "date": "2026-12-08",
+              "label": "PROV -23.5 vs FAIR",
+              "line": -23.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "NEB won by 29",
+              "date": "2026-12-08",
+              "label": "PSU +7.5 vs NEB",
+              "line": 7.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "SDST won by 8",
+              "date": "2026-12-08",
+              "label": "SDST -5.5 vs MILW",
+              "line": -5.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "SJSU won by 9",
+              "date": "2026-12-08",
+              "label": "SJSU -7.5 vs LBSU",
+              "line": -7.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "SMU won by 57",
+              "date": "2026-12-08",
+              "label": "SMU -17.5 vs UTSA",
+              "line": -17.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "SYR won by 24",
+              "date": "2026-12-08",
+              "label": "SYR -13.5 vs COLG",
+              "line": -13.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "TCU won by 37",
+              "date": "2026-12-08",
+              "label": "TCU -32.5 vs ALST",
+              "line": -32.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "TXST won by 6",
+              "date": "2026-12-08",
+              "label": "TXST -11.5 vs RGV",
+              "line": -11.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "BEL won by 6",
+              "date": "2026-12-08",
+              "label": "UAB -6.5 vs BEL",
+              "line": -6.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "UK won by 33",
+              "date": "2026-12-08",
+              "label": "UK -23.5 vs BRY",
+              "line": -23.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "BUCK won by 2",
+              "date": "2026-12-08",
+              "label": "UMBC -4.5 vs BUCK",
+              "line": -4.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "USC won by 7",
+              "date": "2026-12-08",
+              "label": "USC -11.5 vs USD",
+              "line": -11.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "away"
+            },
+            {
+              "actual": "UVA won by 28",
+              "date": "2026-12-08",
+              "label": "UVA -31.5 vs BCU",
+              "line": -31.5,
+              "model_prob": null,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": "SJU won by 30",
+              "date": "2026-12-08",
+              "label": "WAG +37.5 vs SJU",
+              "line": 37.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "away"
+            },
+            {
+              "actual": "WAKE won by 42",
+              "date": "2026-12-08",
+              "label": "WAKE -22.5 vs HAMP",
+              "line": -22.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": "WASH won by 24",
+              "date": "2026-12-08",
+              "label": "WASH -18.5 vs SUU",
+              "line": -18.5,
+              "model_prob": null,
+              "result": "won",
+              "side": "home"
+            },
             {
               "actual": "FOR won by 1",
               "date": "2026-12-07",
@@ -114177,13 +116501,229 @@
           ],
           "key": "spreads",
           "label": "Spreads",
-          "losses": 641,
-          "n_graded": 1181,
+          "losses": 661,
+          "n_graded": 1221,
           "pushes": 0,
-          "wins": 540
+          "wins": 560
         },
         {
           "bets": [
+            {
+              "actual": "20",
+              "date": "2026-12-08",
+              "label": "Aden Holloway under 13.5 points",
+              "line": 13.5,
+              "model_prob": 0.53,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "15",
+              "date": "2026-12-08",
+              "label": "Amari Allen under 14.5 points",
+              "line": 14.5,
+              "model_prob": 0.5132,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "20",
+              "date": "2026-12-08",
+              "label": "Andrej Stojakovic under 19.5 points",
+              "line": 19.5,
+              "model_prob": 0.5316,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "14",
+              "date": "2026-12-08",
+              "label": "Boden Kapke under 12.5 points",
+              "line": 12.5,
+              "model_prob": 0.5237,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "23",
+              "date": "2026-12-08",
+              "label": "Braden Frager over 16.5 points",
+              "line": 16.5,
+              "model_prob": 0.5154,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Brant Byers over 9.5 points",
+              "line": 9.5,
+              "model_prob": 0.5943,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "9",
+              "date": "2026-12-08",
+              "label": "Cale Jacobsen under 9.5 points",
+              "line": 9.5,
+              "model_prob": 0.6054,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "9",
+              "date": "2026-12-08",
+              "label": "Cayden Boozer under 9.5 points",
+              "line": 9.5,
+              "model_prob": 0.5204,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "10",
+              "date": "2026-12-08",
+              "label": "Dame Sarr under 10.5 points",
+              "line": 10.5,
+              "model_prob": 0.5142,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Dasonte Bowen over 9.5 points",
+              "line": 9.5,
+              "model_prob": 0.5773,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "26",
+              "date": "2026-12-08",
+              "label": "Dedan Thomas under 17.5 points",
+              "line": 17.5,
+              "model_prob": 0.6303,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Ethan Brown over 10.5 points",
+              "line": 10.5,
+              "model_prob": 0.5226,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Isaac Asuma under 14.5 points",
+              "line": 14.5,
+              "model_prob": 0.5216,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "11",
+              "date": "2026-12-08",
+              "label": "Ivan Juric under 15.5 points",
+              "line": 15.5,
+              "model_prob": 0.5106,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "21",
+              "date": "2026-12-08",
+              "label": "Joaquim Boumtje Boumtje over 10.5 points",
+              "line": 10.5,
+              "model_prob": 0.5202,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "17",
+              "date": "2026-12-08",
+              "label": "John Blackwell under 14.5 points",
+              "line": 14.5,
+              "model_prob": 0.5197,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "17",
+              "date": "2026-12-08",
+              "label": "Joseph Tugler under 9.5 points",
+              "line": 9.5,
+              "model_prob": 0.5265,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "21",
+              "date": "2026-12-08",
+              "label": "Kyan Evans over 11.5 points",
+              "line": 11.5,
+              "model_prob": 0.5177,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Mercy Miller under 19.5 points",
+              "line": 19.5,
+              "model_prob": 0.5563,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Patrick Ngongba under 15.5 points",
+              "line": 15.5,
+              "model_prob": 0.5122,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "12",
+              "date": "2026-12-08",
+              "label": "Pryce Sandfort under 19.5 points",
+              "line": 19.5,
+              "model_prob": 0.5714,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "10",
+              "date": "2026-12-08",
+              "label": "Quentin Coleman under 15.5 points",
+              "line": 15.5,
+              "model_prob": 0.5043,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Roko Prkacin under 11.5 points",
+              "line": 11.5,
+              "model_prob": 0.5082,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "10",
+              "date": "2026-12-08",
+              "label": "Tomislav Ivisic over 8.5 points",
+              "line": 8.5,
+              "model_prob": 0.5514,
+              "result": "won",
+              "side": "over"
+            },
             {
               "actual": "9",
               "date": "2026-12-07",
@@ -121306,13 +123846,220 @@
           ],
           "key": "CBB:points",
           "label": "Points",
-          "losses": 371,
-          "n_graded": 791,
+          "losses": 381,
+          "n_graded": 815,
           "pushes": 0,
-          "wins": 420
+          "wins": 434
         },
         {
           "bets": [
+            {
+              "actual": "10",
+              "date": "2026-12-08",
+              "label": "Amari Allen under 6.5 rebounds",
+              "line": 6.5,
+              "model_prob": 0.6315,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "8",
+              "date": "2026-12-08",
+              "label": "Andrej Stojakovic under 5.5 rebounds",
+              "line": 5.5,
+              "model_prob": 0.5753,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Boden Kapke under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.5138,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Braden Frager under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5228,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Brant Byers under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5931,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Cale Jacobsen under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.5894,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Cayden Boozer under 3.5 rebounds",
+              "line": 3.5,
+              "model_prob": 0.5293,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "10",
+              "date": "2026-12-08",
+              "label": "Dame Sarr under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.6052,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Dasonte Bowen over 2.5 rebounds",
+              "line": 2.5,
+              "model_prob": 0.5297,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Dedan Thomas over 2.5 rebounds",
+              "line": 2.5,
+              "model_prob": 0.5116,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Ethan Brown under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.5464,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Isaac Asuma under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.5127,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Ivan Juric over 12.5 rebounds",
+              "line": 12.5,
+              "model_prob": 0.501,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "11",
+              "date": "2026-12-08",
+              "label": "Joaquim Boumtje Boumtje under 5.5 rebounds",
+              "line": 5.5,
+              "model_prob": 0.5494,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "John Blackwell under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.5375,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Joseph Tugler over 6.5 rebounds",
+              "line": 6.5,
+              "model_prob": 0.501,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Kyan Evans over 2.5 rebounds",
+              "line": 2.5,
+              "model_prob": 0.5956,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Mercy Miller under 6.5 rebounds",
+              "line": 6.5,
+              "model_prob": 0.6022,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Patrick Ngongba under 7.5 rebounds",
+              "line": 7.5,
+              "model_prob": 0.5661,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Pryce Sandfort under 5.5 rebounds",
+              "line": 5.5,
+              "model_prob": 0.5839,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Quentin Coleman under 6.5 rebounds",
+              "line": 6.5,
+              "model_prob": 0.5441,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Roko Prkacin under 6.5 rebounds",
+              "line": 6.5,
+              "model_prob": 0.5261,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "6",
+              "date": "2026-12-08",
+              "label": "Tomislav Ivisic under 4.5 rebounds",
+              "line": 4.5,
+              "model_prob": 0.5464,
+              "result": "lost",
+              "side": "under"
+            },
             {
               "actual": "9",
               "date": "2026-12-07",
@@ -128030,13 +130777,193 @@
           ],
           "key": "CBB:rebounds",
           "label": "Rebounds",
-          "losses": 344,
-          "n_graded": 746,
+          "losses": 355,
+          "n_graded": 769,
           "pushes": 0,
-          "wins": 402
+          "wins": 414
         },
         {
           "bets": [
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Amari Allen under 4.5 assists",
+              "line": 4.5,
+              "model_prob": 0.5,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Andrej Stojakovic over 2.5 assists",
+              "line": 2.5,
+              "model_prob": 0.5449,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Boden Kapke under 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5925,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Braden Frager over 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5299,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Brant Byers under 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5164,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Cale Jacobsen over 3.5 assists",
+              "line": 3.5,
+              "model_prob": 0.52,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Cayden Boozer under 4.5 assists",
+              "line": 4.5,
+              "model_prob": 0.5249,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Dame Sarr over 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5794,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "7",
+              "date": "2026-12-08",
+              "label": "Dasonte Bowen under 5.5 assists",
+              "line": 5.5,
+              "model_prob": 0.5821,
+              "result": "lost",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Dedan Thomas under 6.5 assists",
+              "line": 6.5,
+              "model_prob": 0.55,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Ethan Brown over 3.5 assists",
+              "line": 3.5,
+              "model_prob": 0.5269,
+              "result": "lost",
+              "side": "over"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Isaac Asuma over 3.5 assists",
+              "line": 3.5,
+              "model_prob": 0.5853,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Ivan Juric under 2.5 assists",
+              "line": 2.5,
+              "model_prob": 0.5768,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Joseph Tugler over 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5743,
+              "result": "won",
+              "side": "over"
+            },
+            {
+              "actual": "5",
+              "date": "2026-12-08",
+              "label": "Kyan Evans under 6.5 assists",
+              "line": 6.5,
+              "model_prob": 0.5368,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "2",
+              "date": "2026-12-08",
+              "label": "Mercy Miller under 3.5 assists",
+              "line": 3.5,
+              "model_prob": 0.5662,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "3",
+              "date": "2026-12-08",
+              "label": "Pryce Sandfort under 3.5 assists",
+              "line": 3.5,
+              "model_prob": 0.629,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "1",
+              "date": "2026-12-08",
+              "label": "Quentin Coleman under 5.5 assists",
+              "line": 5.5,
+              "model_prob": 0.5691,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "0",
+              "date": "2026-12-08",
+              "label": "Roko Prkacin under 2.5 assists",
+              "line": 2.5,
+              "model_prob": 0.5714,
+              "result": "won",
+              "side": "under"
+            },
+            {
+              "actual": "4",
+              "date": "2026-12-08",
+              "label": "Tomislav Ivisic over 1.5 assists",
+              "line": 1.5,
+              "model_prob": 0.5976,
+              "result": "won",
+              "side": "over"
+            },
             {
               "actual": "1",
               "date": "2026-12-07",
@@ -133323,18 +136250,18 @@
           ],
           "key": "CBB:assists",
           "label": "Assists",
-          "losses": 258,
-          "n_graded": 587,
+          "losses": 265,
+          "n_graded": 607,
           "pushes": 0,
-          "wins": 329
+          "wins": 342
         }
       ],
       "key": "CBB",
       "label": "College basketball",
-      "losses": 2628,
-      "n_graded": 6211,
+      "losses": 2704,
+      "n_graded": 6412,
       "pushes": 0,
-      "wins": 3583
+      "wins": 3708
     },
     {
       "groups": [
@@ -200399,6 +203326,96 @@
           "bets": [
             {
               "actual": null,
+              "date": "2026-12-08",
+              "label": "Avalanche to win",
+              "line": null,
+              "model_prob": 0.529,
+              "result": "lost",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Canadiens to win",
+              "line": null,
+              "model_prob": 0.522,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Hurricanes to win",
+              "line": null,
+              "model_prob": 0.7596,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Jets to win",
+              "line": null,
+              "model_prob": 0.5589,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Panthers to win",
+              "line": null,
+              "model_prob": 0.5137,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Penguins to win",
+              "line": null,
+              "model_prob": 0.618,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Predators to win",
+              "line": null,
+              "model_prob": 0.5661,
+              "result": "lost",
+              "side": "away"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Senators to win",
+              "line": null,
+              "model_prob": 0.6342,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Sharks to win",
+              "line": null,
+              "model_prob": 0.5346,
+              "result": "won",
+              "side": "home"
+            },
+            {
+              "actual": null,
+              "date": "2026-12-08",
+              "label": "Wild to win",
+              "line": null,
+              "model_prob": 0.5887,
+              "result": "lost",
+              "side": "home"
+            },
+            {
+              "actual": null,
               "date": "2026-12-07",
               "label": "Avalanche to win",
               "line": null,
@@ -202515,10 +205532,10 @@
           ],
           "key": "moneyline",
           "label": "Moneylines",
-          "losses": 100,
-          "n_graded": 235,
+          "losses": 104,
+          "n_graded": 245,
           "pushes": 0,
-          "wins": 135
+          "wins": 141
         },
         {
           "bets": [
@@ -222252,10 +225269,10 @@
       ],
       "key": "NHL",
       "label": "NHL",
-      "losses": 1093,
-      "n_graded": 2426,
+      "losses": 1097,
+      "n_graded": 2436,
       "pushes": 0,
-      "wins": 1333
+      "wins": 1339
     },
     {
       "groups": [
@@ -223043,6 +226060,6 @@
       "wins": 47
     }
   ],
-  "total_graded": 24730,
+  "total_graded": 25065,
   "total_pushes": 5
 }
