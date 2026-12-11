@@ -2,6 +2,66 @@
   "flags": [
     {
       "commence_time": "2026-12-12T00:00:00Z",
+      "edge_pp": 1.46,
+      "ev_pct": 7.0,
+      "event_id": "d5ac1b0d08861581572acb32e34e2068",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 1.46,
+        "novig_taker": 4.62,
+        "prophetx_taker": 5.02
+      },
+      "flagged_at": "2026-12-11T22:02:32.079574+00:00",
+      "game": "South Carolina St Bulldogs @ Northern Kentucky Norse",
+      "id": "6f0a910b90f08ca3",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2229,
+      "pinnacle_last_update": "2026-12-11T22:02:25Z",
+      "pinnacle_quote_age_secs": 7.1,
+      "point": null,
+      "side": "South Carolina St Bulldogs",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2083,
+      "soft_price_american": 380,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T00:00:00Z",
+      "edge_pp": 1.24,
+      "ev_pct": 5.88,
+      "event_id": "d5ac1b0d08861581572acb32e34e2068",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.35,
+        "novig_taker": 3.51,
+        "prophetx_taker": 3.91
+      },
+      "flagged_at": "2026-12-11T22:02:32.079574+00:00",
+      "game": "South Carolina St Bulldogs @ Northern Kentucky Norse",
+      "id": "7bd0c3e222fda85f",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2229,
+      "pinnacle_last_update": "2026-12-11T22:02:25Z",
+      "pinnacle_quote_age_secs": 7.1,
+      "point": null,
+      "side": "South Carolina St Bulldogs",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.2105,
+      "soft_price_american": 375,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T00:00:00Z",
       "edge_pp": 0.92,
       "ev_pct": 5.53,
       "event_id": "e1091f31d4ae8e1e43076ded5e7eba25",
@@ -148,6 +208,35 @@
       ]
     },
     {
+      "commence_time": "2026-12-12T02:30:00Z",
+      "edge_pp": 0.5,
+      "ev_pct": 4.99,
+      "event_id": "e0f08ede4b58f9b29e8eb7f1be85089e",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.3,
+        "novig_taker": 2.29,
+        "prophetx_taker": 2.74
+      },
+      "flagged_at": "2026-12-11T22:02:32.079574+00:00",
+      "game": "Lamar Cardinals @ Oregon St Beavers",
+      "id": "2214d93155752e13",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1061,
+      "pinnacle_last_update": "2026-12-11T22:02:25Z",
+      "pinnacle_quote_age_secs": 7.1,
+      "point": null,
+      "side": "Lamar Cardinals",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.101,
+      "soft_price_american": 890,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-12T03:00:00Z",
       "edge_pp": 1.02,
       "ev_pct": 9.16,
@@ -229,6 +318,35 @@
       "soft_book": "fanatics",
       "soft_implied_prob": 0.1176,
       "soft_price_american": 750,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T03:00:00Z",
+      "edge_pp": 0.45,
+      "ev_pct": 2.96,
+      "event_id": "b464ae57f9535d0f7ebd67c98340d571",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.96,
+        "novig_taker": 0.42,
+        "prophetx_taker": 0.84
+      },
+      "flagged_at": "2026-12-11T22:02:32.079574+00:00",
+      "game": "Northern Iowa Panthers @ UC Irvine Anteaters",
+      "id": "de4b6f8c7397c14a",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1584,
+      "pinnacle_last_update": "2026-12-11T22:02:25Z",
+      "pinnacle_quote_age_secs": 7.1,
+      "point": null,
+      "side": "Northern Iowa Panthers",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1538,
+      "soft_price_american": 550,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -945,7 +1063,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-11T21:02:35.226098+00:00",
+  "generated_at": "2026-12-11T22:02:34.377351+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
