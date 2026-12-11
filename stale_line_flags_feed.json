@@ -134,6 +134,33 @@
     },
     {
       "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 2.43,
+      "ev_pct": 13.6,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 7.85,
+        "novig_taker": 11.14,
+        "prophetx_taker": 11.55
+      },
+      "flagged_at": "2026-12-11T17:02:21.980415+00:00",
+      "game": "Tennessee Titans @ Detroit Lions",
+      "id": "6fba8b981e3cbb46",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2029,
+      "point": null,
+      "side": "Tennessee Titans",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1786,
+      "soft_price_american": 460,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
       "edge_pp": 2.21,
       "ev_pct": 11.75,
       "execution_tier": "taker_viable",
@@ -233,6 +260,33 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.1887,
       "soft_price_american": 430,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 1.24,
+      "ev_pct": 6.5,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.83,
+        "novig_taker": 4.07,
+        "prophetx_taker": 4.48
+      },
+      "flagged_at": "2026-12-11T17:02:21.980415+00:00",
+      "game": "Tennessee Titans @ Detroit Lions",
+      "id": "6aa6c7d267330d8a",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2029,
+      "point": null,
+      "side": "Tennessee Titans",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1905,
+      "soft_price_american": 425,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -474,9 +528,62 @@
         "novig_taker",
         "prophetx_taker"
       ]
+    },
+    {
+      "commence_time": "2027-01-02T20:30:00Z",
+      "edge_pp": 3.07,
+      "ev_pct": 6.3,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 2.71,
+        "novig_taker": 4.76,
+        "prophetx_taker": 5.02
+      },
+      "flagged_at": "2026-12-11T17:02:21.980415+00:00",
+      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+      "id": "9e225ad656ffe225",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.5185,
+      "point": null,
+      "side": "Louisiana Tech Bulldogs",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.4878,
+      "soft_price_american": 105,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2027-01-02T20:30:00Z",
+      "edge_pp": 1.64,
+      "ev_pct": 3.52,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.22,
+        "novig_taker": 1.92,
+        "prophetx_taker": 2.18
+      },
+      "flagged_at": "2026-12-11T17:02:21.980415+00:00",
+      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+      "id": "a640ec64e2c06ad3",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4815,
+      "point": null,
+      "side": "Memphis Tigers",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.4651,
+      "soft_price_american": 115,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
     }
   ],
-  "generated_at": "2026-12-11T16:02:29.758119+00:00",
+  "generated_at": "2026-12-11T17:02:29.349724+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
