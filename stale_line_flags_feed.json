@@ -1,6 +1,111 @@
 {
   "flags": [
     {
+      "commence_time": "2026-12-12T00:00:00Z",
+      "edge_pp": 0.92,
+      "ev_pct": 5.53,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.3,
+        "novig_taker": 3.03,
+        "prophetx_taker": 3.45
+      },
+      "flagged_at": "2026-12-11T15:02:27.280985+00:00",
+      "game": "Army Knights @ Columbia Lions",
+      "id": "cf5d962bd4cc2263",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1759,
+      "point": null,
+      "side": "Army Knights",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T01:30:00Z",
+      "edge_pp": 0.97,
+      "ev_pct": 3.21,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.67,
+        "novig_taker": 1.12,
+        "prophetx_taker": 1.47
+      },
+      "flagged_at": "2026-12-11T15:02:27.280985+00:00",
+      "game": "Wichita St Shockers @ Kansas St Wildcats",
+      "id": "e1f394abcf9900ea",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3127,
+      "point": null,
+      "side": "Kansas St Wildcats",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.303,
+      "soft_price_american": 230,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T01:30:00Z",
+      "edge_pp": 0.97,
+      "ev_pct": 3.21,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.67,
+        "novig_taker": 1.12,
+        "prophetx_taker": 1.47
+      },
+      "flagged_at": "2026-12-11T15:02:27.280985+00:00",
+      "game": "Wichita St Shockers @ Kansas St Wildcats",
+      "id": "0360c9a24404fb64",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3127,
+      "point": null,
+      "side": "Kansas St Wildcats",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.303,
+      "soft_price_american": 230,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T02:30:00Z",
+      "edge_pp": 0.66,
+      "ev_pct": 6.28,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.02,
+        "novig_taker": 3.6,
+        "prophetx_taker": 4.04
+      },
+      "flagged_at": "2026-12-11T15:02:27.280985+00:00",
+      "game": "Lamar Cardinals @ Oregon St Beavers",
+      "id": "5c396aa842a232b8",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1119,
+      "point": null,
+      "side": "Lamar Cardinals",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1053,
+      "soft_price_american": 850,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-13T18:00:00Z",
       "edge_pp": 1.23,
       "ev_pct": 15.96,
@@ -47,6 +152,33 @@
       "soft_book": "draftkings",
       "soft_implied_prob": 0.1883,
       "soft_price_american": 431,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 1.9,
+      "ev_pct": 10.35,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.64,
+        "novig_taker": 7.9,
+        "prophetx_taker": 8.31
+      },
+      "flagged_at": "2026-12-11T15:02:27.280985+00:00",
+      "game": "Tennessee Titans @ Detroit Lions",
+      "id": "655c05c05a060cfe",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2029,
+      "point": null,
+      "side": "Tennessee Titans",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1838,
+      "soft_price_american": 444,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -292,7 +424,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-11T14:02:39.339381+00:00",
+  "generated_at": "2026-12-11T15:02:38.910683+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
