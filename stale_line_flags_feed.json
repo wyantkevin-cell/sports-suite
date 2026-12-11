@@ -106,6 +106,85 @@
       ]
     },
     {
+      "commence_time": "2026-12-12T03:00:00Z",
+      "edge_pp": 1.02,
+      "ev_pct": 9.16,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 2.94,
+        "novig_taker": 6.49,
+        "prophetx_taker": 6.94
+      },
+      "flagged_at": "2026-12-11T19:02:26.163585+00:00",
+      "game": "Montana St Bobcats @ San Diego St Aztecs",
+      "id": "28de775fa6519f2d",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1213,
+      "point": null,
+      "side": "Montana St Bobcats",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1111,
+      "soft_price_american": 800,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T03:00:00Z",
+      "edge_pp": 0.5,
+      "ev_pct": 4.31,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.88,
+        "novig_taker": 1.66,
+        "prophetx_taker": 2.1
+      },
+      "flagged_at": "2026-12-11T19:02:26.163585+00:00",
+      "game": "Montana St Bobcats @ San Diego St Aztecs",
+      "id": "aa38fd949b7d2d38",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1213,
+      "point": null,
+      "side": "Montana St Bobcats",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1163,
+      "soft_price_american": 760,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T03:00:00Z",
+      "edge_pp": 0.36,
+      "ev_pct": 3.1,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.08,
+        "novig_taker": 0.45,
+        "prophetx_taker": 0.89
+      },
+      "flagged_at": "2026-12-11T19:02:26.163585+00:00",
+      "game": "Montana St Bobcats @ San Diego St Aztecs",
+      "id": "4b90061be5cbb8ea",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1213,
+      "point": null,
+      "side": "Montana St Bobcats",
+      "soft_book": "fanatics",
+      "soft_implied_prob": 0.1176,
+      "soft_price_american": 750,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-13T18:00:00Z",
       "edge_pp": 1.23,
       "ev_pct": 15.96,
@@ -635,9 +714,62 @@
         "novig_taker",
         "prophetx_taker"
       ]
+    },
+    {
+      "commence_time": "2027-01-02T20:30:00Z",
+      "edge_pp": 1.88,
+      "ev_pct": 3.28,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.3,
+        "novig_taker": 2.0,
+        "prophetx_taker": 2.22
+      },
+      "flagged_at": "2026-12-11T19:02:26.163585+00:00",
+      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+      "id": "8e97bc58dbf60338",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.5933,
+      "point": null,
+      "side": "Memphis Tigers",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.5745,
+      "soft_price_american": -135,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2027-01-02T20:30:00Z",
+      "edge_pp": 1.7,
+      "ev_pct": 2.96,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.01,
+        "novig_taker": 1.69,
+        "prophetx_taker": 1.9
+      },
+      "flagged_at": "2026-12-11T19:02:26.163585+00:00",
+      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+      "id": "bb1db4b82a7b54ad",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.5933,
+      "point": null,
+      "side": "Memphis Tigers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.5763,
+      "soft_price_american": -136,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
     }
   ],
-  "generated_at": "2026-12-11T18:02:31.238085+00:00",
+  "generated_at": "2026-12-11T19:02:34.648837+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
