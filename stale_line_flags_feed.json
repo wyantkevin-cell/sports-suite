@@ -215,6 +215,33 @@
     },
     {
       "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 1.87,
+      "ev_pct": 10.15,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.44,
+        "novig_taker": 7.7,
+        "prophetx_taker": 8.11
+      },
+      "flagged_at": "2026-12-11T18:02:22.922953+00:00",
+      "game": "Tennessee Titans @ Detroit Lions",
+      "id": "0c3436245941d9e5",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2029,
+      "point": null,
+      "side": "Tennessee Titans",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1842,
+      "soft_price_american": 443,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
       "edge_pp": 1.81,
       "ev_pct": 9.43,
       "execution_tier": "taker_viable",
@@ -316,6 +343,33 @@
       "soft_price_american": 160,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T21:25:00Z",
+      "edge_pp": 1.37,
+      "ev_pct": 6.42,
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.91,
+        "novig_taker": 4.06,
+        "prophetx_taker": 4.45
+      },
+      "flagged_at": "2026-12-11T18:02:22.922953+00:00",
+      "game": "New York Giants @ Seattle Seahawks",
+      "id": "5915752c731fbd3d",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2264,
+      "point": null,
+      "side": "New York Giants",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2128,
+      "soft_price_american": 370,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -583,7 +637,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-11T17:02:29.349724+00:00",
+  "generated_at": "2026-12-11T18:02:31.238085+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
