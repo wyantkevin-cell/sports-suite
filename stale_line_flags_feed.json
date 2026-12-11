@@ -89,6 +89,36 @@
     },
     {
       "commence_time": "2026-12-12T02:30:00Z",
+      "edge_pp": 0.67,
+      "ev_pct": 6.99,
+      "event_id": "e0f08ede4b58f9b29e8eb7f1be85089e",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.66,
+        "novig_taker": 4.28,
+        "prophetx_taker": 4.73
+      },
+      "flagged_at": "2026-12-11T20:02:28.773647+00:00",
+      "game": "Lamar Cardinals @ Oregon St Beavers",
+      "id": "32767bb2ef7d5514",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1019,
+      "pinnacle_last_update": "2026-12-11T20:02:31Z",
+      "pinnacle_quote_age_secs": -2.2,
+      "point": null,
+      "side": "Lamar Cardinals",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.0952,
+      "soft_price_american": 950,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T02:30:00Z",
       "edge_pp": 0.66,
       "ev_pct": 6.28,
       "event_id": "e0f08ede4b58f9b29e8eb7f1be85089e",
@@ -650,6 +680,35 @@
       ]
     },
     {
+      "commence_time": "2026-12-29T22:30:00Z",
+      "edge_pp": 1.73,
+      "ev_pct": 3.46,
+      "event_id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.04,
+        "novig_taker": 1.96,
+        "prophetx_taker": 2.21
+      },
+      "flagged_at": "2026-12-11T20:02:28.773647+00:00",
+      "game": "Oklahoma State Cowboys @ Clemson Tigers",
+      "id": "df71c7633bd25079",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.5173,
+      "pinnacle_last_update": "2026-12-11T20:02:19Z",
+      "pinnacle_quote_age_secs": 9.8,
+      "point": null,
+      "side": "Clemson Tigers",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.5,
+      "soft_price_american": 100,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-30T16:30:00Z",
       "edge_pp": 1.58,
       "ev_pct": 5.6,
@@ -856,7 +915,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-11T19:55:56.161628+00:00",
+  "generated_at": "2026-12-11T20:02:38.221320+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
