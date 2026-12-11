@@ -2,6 +2,36 @@
   "flags": [
     {
       "commence_time": "2026-12-12T00:00:00Z",
+      "edge_pp": 1.75,
+      "ev_pct": 11.4,
+      "event_id": "e1091f31d4ae8e1e43076ded5e7eba25",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 5.48,
+        "novig_taker": 8.86,
+        "prophetx_taker": 9.28
+      },
+      "flagged_at": "2026-12-11T23:02:28.867747+00:00",
+      "game": "Army Knights @ Columbia Lions",
+      "id": "bd2daec9156786c4",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1714,
+      "pinnacle_last_update": "2026-12-11T23:01:58Z",
+      "pinnacle_quote_age_secs": 30.9,
+      "point": null,
+      "side": "Army Knights",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1538,
+      "soft_price_american": 550,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T00:00:00Z",
       "edge_pp": 1.46,
       "ev_pct": 7.0,
       "event_id": "d5ac1b0d08861581572acb32e34e2068",
@@ -1063,7 +1093,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-11T22:02:34.377351+00:00",
+  "generated_at": "2026-12-11T23:02:31.504667+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
