@@ -11,14 +11,33 @@
       "record": {
         "losses": 8,
         "n": 28,
-        "pending": 0,
+        "pending": 1,
         "profit": 959.11,
         "pushes": 0,
         "roi_pct": 34.3,
         "wins": 20
       },
       "source_card": "CFB Passing Card",
-      "today": []
+      "today": [
+        {
+          "component": "cfb_passing",
+          "description": "Jackson Gutierrez (NAVY) under 90.5 passing yards",
+          "game_date": "2026-12-12",
+          "line": 90.5,
+          "line_odds": "-114",
+          "market": "passing yards",
+          "opponent": "ARMY",
+          "outcome": null,
+          "pick_id": "20261212-TC801",
+          "player": "Jackson Gutierrez",
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB Passing Card",
+          "sport": "CFB",
+          "start_time_pt": "12:00",
+          "team": "NAVY"
+        }
+      ]
     },
     "cfb_rushing": {
       "backtest": {
@@ -40,14 +59,33 @@
       "record": {
         "losses": 15,
         "n": 18,
-        "pending": 1,
+        "pending": 2,
         "profit": -1236.84,
         "pushes": 0,
         "roi_pct": -68.7,
         "wins": 3
       },
       "source_card": "Model B board",
-      "today": []
+      "today": [
+        {
+          "component": "cfb_rushing",
+          "description": "Bryson Luter (ARMY) over 28.5 rushing yards",
+          "game_date": "2026-12-12",
+          "line": 28.5,
+          "line_odds": "-114",
+          "market": "rushing yards",
+          "opponent": "NAVY",
+          "outcome": null,
+          "pick_id": "prop|2026-12-12|CFB|bryson luter|ARMY|rushing yards|28.5|over",
+          "player": "Bryson Luter",
+          "profit": null,
+          "side": "over",
+          "source_card": "Model B board",
+          "sport": "CFB",
+          "start_time_pt": "12:00",
+          "team": "ARMY"
+        }
+      ]
     },
     "cfb_totals": {
       "backtest": {
@@ -61,14 +99,33 @@
       "record": {
         "losses": 30,
         "n": 48,
-        "pending": 0,
+        "pending": 1,
         "profit": -1348.04,
         "pushes": 0,
         "roi_pct": -28.1,
         "wins": 18
       },
       "source_card": "CFB totals fade (desk signal)",
-      "today": []
+      "today": [
+        {
+          "component": "cfb_totals",
+          "description": "Under 38.5 total points \u2014 fade the model's over lean",
+          "game_date": "2026-12-12",
+          "line": 38.5,
+          "line_odds": "-115",
+          "market": "total",
+          "opponent": "ARMY",
+          "outcome": null,
+          "pick_id": "2026-12-12-CTF01",
+          "player": null,
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB totals fade (desk signal)",
+          "sport": "CFB",
+          "start_time_pt": "2026-12-12 12:00 PT",
+          "team": "NAVY"
+        }
+      ]
     },
     "nba_dog_fade": {
       "backtest": {
@@ -117,14 +174,14 @@
     }
   },
   "date": "2026-12-12",
-  "generated_at_pt": "2026-12-12 06:59:16 PST",
+  "generated_at_pt": "2026-12-12 07:11:42 PST",
   "name": "Best Findings Card",
   "note": "One composite card from our five best findings. Live record is cumulative from Nov 18, 2026 (first day: 1-2, -$112.28). Nov 19 brought rule changes (NHL gold dropped from the composite, next-man-up starter overs added), not a reset. Backtest numbers are evidence, not the record.",
   "paper": true,
   "record": {
     "losses": 64,
     "n": 108,
-    "pending": 1,
+    "pending": 4,
     "profit": -2357.77,
     "pushes": 0,
     "roi_pct": -21.8,
@@ -132,16 +189,128 @@
   },
   "record_start": "2026-11-12",
   "stake": 100,
-  "straights": [],
+  "straights": [
+    {
+      "component": "cfb_totals",
+      "description": "Under 38.5 total points \u2014 fade the model's over lean",
+      "game_date": "2026-12-12",
+      "line": 38.5,
+      "line_odds": "-115",
+      "market": "total",
+      "opponent": "ARMY",
+      "outcome": null,
+      "pick_id": "2026-12-12-CTF01",
+      "player": null,
+      "profit": null,
+      "side": "under",
+      "source_card": "CFB totals fade (desk signal)",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-12 12:00 PT",
+      "team": "NAVY"
+    },
+    {
+      "component": "cfb_passing",
+      "description": "Jackson Gutierrez (NAVY) under 90.5 passing yards",
+      "game_date": "2026-12-12",
+      "line": 90.5,
+      "line_odds": "-114",
+      "market": "passing yards",
+      "opponent": "ARMY",
+      "outcome": null,
+      "pick_id": "20261212-TC801",
+      "player": "Jackson Gutierrez",
+      "profit": null,
+      "side": "under",
+      "source_card": "CFB Passing Card",
+      "sport": "CFB",
+      "start_time_pt": "12:00",
+      "team": "NAVY"
+    },
+    {
+      "component": "cfb_rushing",
+      "description": "Bryson Luter (ARMY) over 28.5 rushing yards",
+      "game_date": "2026-12-12",
+      "line": 28.5,
+      "line_odds": "-114",
+      "market": "rushing yards",
+      "opponent": "NAVY",
+      "outcome": null,
+      "pick_id": "prop|2026-12-12|CFB|bryson luter|ARMY|rushing yards|28.5|over",
+      "player": "Bryson Luter",
+      "profit": null,
+      "side": "over",
+      "source_card": "Model B board",
+      "sport": "CFB",
+      "start_time_pt": "12:00",
+      "team": "ARMY"
+    }
+  ],
   "today": {
     "by_component": {
-      "cfb_passing": [],
-      "cfb_rushing": [],
-      "cfb_totals": [],
+      "cfb_passing": [
+        {
+          "component": "cfb_passing",
+          "description": "Jackson Gutierrez (NAVY) under 90.5 passing yards",
+          "game_date": "2026-12-12",
+          "line": 90.5,
+          "line_odds": "-114",
+          "market": "passing yards",
+          "opponent": "ARMY",
+          "outcome": null,
+          "pick_id": "20261212-TC801",
+          "player": "Jackson Gutierrez",
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB Passing Card",
+          "sport": "CFB",
+          "start_time_pt": "12:00",
+          "team": "NAVY"
+        }
+      ],
+      "cfb_rushing": [
+        {
+          "component": "cfb_rushing",
+          "description": "Bryson Luter (ARMY) over 28.5 rushing yards",
+          "game_date": "2026-12-12",
+          "line": 28.5,
+          "line_odds": "-114",
+          "market": "rushing yards",
+          "opponent": "NAVY",
+          "outcome": null,
+          "pick_id": "prop|2026-12-12|CFB|bryson luter|ARMY|rushing yards|28.5|over",
+          "player": "Bryson Luter",
+          "profit": null,
+          "side": "over",
+          "source_card": "Model B board",
+          "sport": "CFB",
+          "start_time_pt": "12:00",
+          "team": "ARMY"
+        }
+      ],
+      "cfb_totals": [
+        {
+          "component": "cfb_totals",
+          "description": "Under 38.5 total points \u2014 fade the model's over lean",
+          "game_date": "2026-12-12",
+          "line": 38.5,
+          "line_odds": "-115",
+          "market": "total",
+          "opponent": "ARMY",
+          "outcome": null,
+          "pick_id": "2026-12-12-CTF01",
+          "player": null,
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB totals fade (desk signal)",
+          "sport": "CFB",
+          "start_time_pt": "2026-12-12 12:00 PT",
+          "team": "NAVY"
+        }
+      ],
       "nba_dog_fade": [],
       "nmu": []
     },
     "date": "2026-12-12",
-    "n": 0
+    "n": 3
   }
 }
