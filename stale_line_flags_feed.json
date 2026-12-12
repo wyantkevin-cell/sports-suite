@@ -321,6 +321,35 @@
       ]
     },
     {
+      "commence_time": "2026-12-12T20:00:00Z",
+      "edge_pp": 0.83,
+      "ev_pct": 2.64,
+      "event_id": "886882c65e4c3ecf9202d42b90e11095",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.17,
+        "novig_taker": 0.58,
+        "prophetx_taker": 0.92
+      },
+      "flagged_at": "2026-12-12T19:47:34.364644+00:00",
+      "game": "Florida St Seminoles @ Texas A&M Aggies",
+      "id": "4be31f881d382b05",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3208,
+      "pinnacle_last_update": "2026-12-12T19:47:12Z",
+      "pinnacle_quote_age_secs": 22.4,
+      "point": null,
+      "side": "Florida St Seminoles",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3125,
+      "soft_price_american": 220,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-12T21:00:00Z",
       "edge_pp": 4.63,
       "ev_pct": 11.34,
@@ -2028,7 +2057,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T19:32:39.413344+00:00",
+  "generated_at": "2026-12-12T19:47:37.953177+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
