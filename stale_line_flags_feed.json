@@ -1,6 +1,35 @@
 {
   "flags": [
     {
+      "commence_time": "2026-12-12T22:10:00Z",
+      "edge_pp": 0.76,
+      "ev_pct": 2.88,
+      "event_id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.28,
+        "novig_taker": 0.67,
+        "prophetx_taker": 1.04
+      },
+      "flagged_at": "2026-12-12T21:32:29.243615+00:00",
+      "game": "Milwaukee Bucks @ Memphis Grizzlies",
+      "id": "07526e3152bbec25",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2707,
+      "pinnacle_last_update": "2026-12-12T21:32:20Z",
+      "pinnacle_quote_age_secs": 9.2,
+      "point": null,
+      "side": "Milwaukee Bucks",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2632,
+      "soft_price_american": 280,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-12T22:30:00Z",
       "edge_pp": 2.68,
       "ev_pct": 7.78,
@@ -1914,7 +1943,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T21:17:37.332289+00:00",
+  "generated_at": "2026-12-12T21:32:35.733799+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
