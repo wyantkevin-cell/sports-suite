@@ -10,6 +10,12 @@
       "name": "NBA B2B fade \u2014 gated (desk signal)"
     },
     {
+      "description": "Our five best findings in one card: CFB totals unders, CFB passing unders, CFB rushing yards, next-man-up starter overs, and NBA underdog fades. The card we post to X each day.",
+      "id": "best",
+      "n_signals": 3,
+      "name": "What We Found"
+    },
+    {
       "description": "The bot-facing view of the tradeable Best Findings: NMU starter overs at plus money, CFB totals UNDER fades, NBA dog fades, and gated NBA B2B fades. Each row is a copy of its source-card row (same pick_id, same price fields) with a source_component field \u2014 trade each pick_id once. CFB passing + rushing are Best Findings components but are not Kalshi-tradeable and are excluded.",
       "id": "best_findings",
       "n_signals": 1,
@@ -47,7 +53,7 @@
     }
   ],
   "date": "2026-12-12",
-  "generated_at_pt": "2026-12-12 07:10:10 PST",
+  "generated_at_pt": "2026-12-12 07:11:55 PST",
   "halt_reason": "Kevin ordered all live Kalshi trading halted 2026-11-24 10:40 PT; Grok confirmed execution 2026-11-25. Paper-only until Kevin explicitly resumes live trading. Kalshi account is $0.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -61,6 +67,117 @@
   "name": "Sim Says bot API \u2014 today's signals",
   "note": "Paper signals from the Sim Says experiment board. These are our numbers vs the book's numbers \u2014 not promises, not proven winners. Check `date` before trading: an old date means a stale file. Empty `signals` means no signals today \u2014 never trade yesterday's.",
   "signals": [
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-12",
+      "description": "Under 38.5 total points \u2014 fade the model's over lean",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-12 07:11:42 PST",
+      "edge_pp": -1.08,
+      "family": "TOT:CFB",
+      "game_date": "2026-12-12",
+      "game_id": "2026-12-12-NCAAF-ARMY-NAVY",
+      "line": 38.5,
+      "line_odds": "-115",
+      "market": "total",
+      "market_prob": 0.5108,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.5,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "ARMY",
+      "pick_id": "2026-12-12-CTF01",
+      "player": null,
+      "selected_at_pt": "2026-12-12 07:11:42 PST",
+      "side": "under",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-12 12:00 PT",
+      "status": "pregame",
+      "team": "NAVY",
+      "type": "total",
+      "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-12",
+      "description": "Jackson Gutierrez (NAVY) under 90.5 passing yards",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-12 07:11:42 PST",
+      "edge_pp": null,
+      "family": "CFB:PASS",
+      "game_date": "2026-12-12",
+      "game_id": "2026-12-12-NCAAF-ARMY-NAVY",
+      "line": 90.5,
+      "line_odds": "-114",
+      "market": "passing yards",
+      "market_prob": 0.5327,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": null,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "ARMY",
+      "pick_id": "20261212-TC801",
+      "player": "Jackson Gutierrez",
+      "selected_at_pt": "2026-12-12 07:11:42 PST",
+      "side": "under",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-12 12:00 PT",
+      "status": "pregame",
+      "team": "NAVY",
+      "type": "prop",
+      "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-12",
+      "description": "Bryson Luter (ARMY) over 28.5 rushing yards",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-12 07:11:42 PST",
+      "edge_pp": -2.95,
+      "family": "CFB:rushing yards",
+      "game_date": "2026-12-12",
+      "game_id": "2026-12-12-NCAAF-ARMY-NAVY",
+      "line": 28.5,
+      "line_odds": "-114",
+      "market": "rushing yards",
+      "market_prob": 0.5327,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.5032,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "NAVY",
+      "pick_id": "prop|2026-12-12|CFB|bryson luter|ARMY|rushing yards|28.5|over",
+      "player": "Bryson Luter",
+      "selected_at_pt": "2026-12-12 07:11:42 PST",
+      "side": "over",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-12 12:00 PT",
+      "status": "pregame",
+      "team": "ARMY",
+      "type": "prop",
+      "value_pct": null
+    },
     {
       "bot_tradeable": false,
       "card": {
