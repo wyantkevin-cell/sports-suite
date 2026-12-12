@@ -89,6 +89,35 @@
     },
     {
       "commence_time": "2026-12-12T19:00:00Z",
+      "edge_pp": 0.8,
+      "ev_pct": 4.0,
+      "event_id": "88a82bd0782809f166236b977c871b55",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.6,
+        "novig_taker": 1.6,
+        "prophetx_taker": 2.0
+      },
+      "flagged_at": "2026-12-12T14:47:31.066537+00:00",
+      "game": "Stonehill Skyhawks @ UMass Lowell River Hawks",
+      "id": "9d72735c18e2a3d8",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.208,
+      "pinnacle_last_update": "2026-12-12T14:47:16Z",
+      "pinnacle_quote_age_secs": 15.1,
+      "point": null,
+      "side": "Stonehill Skyhawks",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.2,
+      "soft_price_american": 400,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T19:00:00Z",
       "edge_pp": 1.24,
       "ev_pct": 3.04,
       "event_id": "62044ddaf042fbb92d821ff42619e810",
@@ -372,6 +401,35 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.3571,
       "soft_price_american": 180,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T00:00:00Z",
+      "edge_pp": 1.46,
+      "ev_pct": 3.0,
+      "event_id": "597ccce0a1548c354f9e2dce496f3b13",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.6,
+        "novig_taker": 1.46,
+        "prophetx_taker": 1.71
+      },
+      "flagged_at": "2026-12-12T14:47:31.066537+00:00",
+      "game": "Samford Bulldogs @ Presbyterian Blue Hose",
+      "id": "ac47c599efe5bdfe",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.5,
+      "pinnacle_last_update": "2026-12-12T14:47:16Z",
+      "pinnacle_quote_age_secs": 15.1,
+      "point": null,
+      "side": "Presbyterian Blue Hose",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.4854,
+      "soft_price_american": 106,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -1472,7 +1530,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T14:32:32.861312+00:00",
+  "generated_at": "2026-12-12T14:47:34.088723+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
