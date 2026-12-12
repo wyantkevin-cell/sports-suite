@@ -1,64 +1,6 @@
 {
   "flags": [
     {
-      "commence_time": "2026-12-12T23:30:00Z",
-      "edge_pp": 0.76,
-      "ev_pct": 3.44,
-      "event_id": "3a82ba4162e44874c8c6f67fe5f1e865",
-      "execution_tier": "taker_viable",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -2.0,
-        "novig_taker": 1.11,
-        "prophetx_taker": 1.5
-      },
-      "flagged_at": "2026-12-12T19:32:35.009711+00:00",
-      "game": "Mississippi St Bulldogs @ Marquette Golden Eagles",
-      "id": "600f71fd90406306",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.2299,
-      "pinnacle_last_update": "2026-12-12T19:32:25Z",
-      "pinnacle_quote_age_secs": 10.0,
-      "point": null,
-      "side": "Mississippi St Bulldogs",
-      "soft_book": "hardrockbet",
-      "soft_implied_prob": 0.2222,
-      "soft_price_american": 350,
-      "sport": "basketball_ncaab",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "commence_time": "2026-12-12T23:30:00Z",
-      "edge_pp": 1.15,
-      "ev_pct": 2.64,
-      "event_id": "c4887e2cf1790e3f4c46e100d3e1d4d7",
-      "execution_tier": "taker_viable",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.32,
-        "novig_taker": 0.94,
-        "prophetx_taker": 1.23
-      },
-      "flagged_at": "2026-12-12T15:17:31.386267+00:00",
-      "game": "DePaul Blue Demons @ Saint Louis Billikens",
-      "id": "4fef83b951555347",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.4463,
-      "pinnacle_last_update": "2026-12-12T15:17:24Z",
-      "pinnacle_quote_age_secs": 7.4,
-      "point": null,
-      "side": "DePaul Blue Demons",
-      "soft_book": "hardrockbet",
-      "soft_implied_prob": 0.4348,
-      "soft_price_american": 130,
-      "sport": "basketball_ncaab",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
       "commence_time": "2026-12-13T00:00:00Z",
       "edge_pp": 1.43,
       "ev_pct": 8.43,
@@ -754,6 +696,36 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.1818,
       "soft_price_american": 450,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 1.92,
+      "ev_pct": 10.53,
+      "event_id": "a31f461ccd92e1072f23ccfae281ae9a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.81,
+        "novig_taker": 8.08,
+        "prophetx_taker": 8.49
+      },
+      "flagged_at": "2026-12-12T23:32:28.663708+00:00",
+      "game": "Tennessee Titans @ Detroit Lions",
+      "id": "524784d6aada6feb",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2021,
+      "pinnacle_last_update": "2026-12-12T23:32:06Z",
+      "pinnacle_quote_age_secs": 22.7,
+      "point": null,
+      "side": "Tennessee Titans",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1828,
+      "soft_price_american": 447,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -1856,7 +1828,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T23:17:41.778729+00:00",
+  "generated_at": "2026-12-12T23:32:33.981631+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
