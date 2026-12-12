@@ -88,6 +88,64 @@
       ]
     },
     {
+      "commence_time": "2026-12-12T18:00:00Z",
+      "edge_pp": 0.58,
+      "ev_pct": 2.7,
+      "event_id": "0e64697a49df013874ddcbed762a3676",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.79,
+        "novig_taker": 0.35,
+        "prophetx_taker": 0.74
+      },
+      "flagged_at": "2026-12-12T15:32:31.237878+00:00",
+      "game": "Miami (OH) RedHawks @ High Point Panthers",
+      "id": "42a21e7b435b1075",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2209,
+      "pinnacle_last_update": "2026-12-12T15:32:28Z",
+      "pinnacle_quote_age_secs": 3.2,
+      "point": null,
+      "side": "Miami (OH) RedHawks",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2151,
+      "soft_price_american": 365,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T18:00:00Z",
+      "edge_pp": 0.82,
+      "ev_pct": 2.55,
+      "event_id": "1c1e59c34772786fa60707775e235b1a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.19,
+        "novig_taker": 0.52,
+        "prophetx_taker": 0.86
+      },
+      "flagged_at": "2026-12-12T15:32:31.237878+00:00",
+      "game": "Boston Univ. Terriers @ Maine Black Bears",
+      "id": "9d73a30afbdead94",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3308,
+      "pinnacle_last_update": "2026-12-12T15:32:28Z",
+      "pinnacle_quote_age_secs": 3.2,
+      "point": null,
+      "side": "Maine Black Bears",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3226,
+      "soft_price_american": 210,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-12T19:00:00Z",
       "edge_pp": 0.8,
       "ev_pct": 4.0,
@@ -695,6 +753,34 @@
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T01:00:00Z",
+      "edge_pp": 0.31,
+      "ev_pct": 2.55,
+      "event_id": "bf6377588dcd71c8853a281933746024",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.6,
+        "novig_taker": -0.08,
+        "prophetx_taker": 0.35
+      },
+      "flagged_at": "2026-12-12T15:32:31.237878+00:00",
+      "game": "IUPUI Jaguars @ Loyola (Chi) Ramblers",
+      "id": "28a974efcefdc2a8",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1251,
+      "pinnacle_last_update": "2026-12-12T15:32:28Z",
+      "pinnacle_quote_age_secs": 3.2,
+      "point": null,
+      "side": "IUPUI Jaguars",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.122,
+      "soft_price_american": 720,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
         "prophetx_taker"
       ]
     },
@@ -1732,7 +1818,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T15:17:33.964938+00:00",
+  "generated_at": "2026-12-12T15:32:34.443834+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
