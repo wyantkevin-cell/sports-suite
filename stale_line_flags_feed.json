@@ -1,59 +1,31 @@
 {
   "flags": [
     {
-      "commence_time": "2026-12-12T01:30:00Z",
-      "edge_pp": 0.97,
-      "ev_pct": 3.21,
-      "event_id": "e93e8a035074c342ac4a658dfdc4688e",
+      "commence_time": "2026-12-12T02:30:00Z",
+      "edge_pp": 0.76,
+      "ev_pct": 7.91,
+      "event_id": "e0f08ede4b58f9b29e8eb7f1be85089e",
       "execution_tier": "taker_viable",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -1.67,
-        "novig_taker": 1.12,
-        "prophetx_taker": 1.47
+        "kalshi_taker": 1.58,
+        "novig_taker": 5.2,
+        "prophetx_taker": 5.65
       },
-      "flagged_at": "2026-12-11T15:02:27.280985+00:00",
-      "game": "Wichita St Shockers @ Kansas St Wildcats",
-      "id": "e1f394abcf9900ea",
+      "flagged_at": "2026-12-12T02:02:25.847297+00:00",
+      "game": "Lamar Cardinals @ Oregon St Beavers",
+      "id": "b6c83228477d9146",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.3127,
-      "pinnacle_last_update": "2026-12-11T15:02:12Z",
-      "pinnacle_quote_age_secs": 15.3,
+      "pinnacle_fair_prob": 0.1038,
+      "pinnacle_last_update": "2026-12-12T02:02:09Z",
+      "pinnacle_quote_age_secs": 16.8,
       "point": null,
-      "side": "Kansas St Wildcats",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.303,
-      "soft_price_american": 230,
+      "side": "Lamar Cardinals",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.0962,
+      "soft_price_american": 940,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "commence_time": "2026-12-12T01:30:00Z",
-      "edge_pp": 0.97,
-      "ev_pct": 3.21,
-      "event_id": "e93e8a035074c342ac4a658dfdc4688e",
-      "execution_tier": "taker_viable",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.67,
-        "novig_taker": 1.12,
-        "prophetx_taker": 1.47
-      },
-      "flagged_at": "2026-12-11T15:02:27.280985+00:00",
-      "game": "Wichita St Shockers @ Kansas St Wildcats",
-      "id": "0360c9a24404fb64",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.3127,
-      "pinnacle_last_update": "2026-12-11T15:02:12Z",
-      "pinnacle_quote_age_secs": 15.3,
-      "point": null,
-      "side": "Kansas St Wildcats",
-      "soft_book": "hardrockbet",
-      "soft_implied_prob": 0.303,
-      "soft_price_american": 230,
-      "sport": "basketball_ncaab",
-      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -139,6 +111,35 @@
       "point": null,
       "side": "Lamar Cardinals",
       "soft_book": "draftkings",
+      "soft_implied_prob": 0.101,
+      "soft_price_american": 890,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T02:30:00Z",
+      "edge_pp": 0.28,
+      "ev_pct": 2.73,
+      "event_id": "e0f08ede4b58f9b29e8eb7f1be85089e",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.56,
+        "novig_taker": 0.03,
+        "prophetx_taker": 0.48
+      },
+      "flagged_at": "2026-12-12T02:02:25.847297+00:00",
+      "game": "Lamar Cardinals @ Oregon St Beavers",
+      "id": "fbbad9ff5b7e16c6",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1038,
+      "pinnacle_last_update": "2026-12-12T02:02:09Z",
+      "pinnacle_quote_age_secs": 16.8,
+      "point": null,
+      "side": "Lamar Cardinals",
+      "soft_book": "fanduel",
       "soft_implied_prob": 0.101,
       "soft_price_american": 890,
       "sport": "basketball_ncaab",
@@ -1033,7 +1034,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T01:02:37.021886+00:00",
+  "generated_at": "2026-12-12T02:02:28.476234+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
