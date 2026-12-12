@@ -1180,6 +1180,36 @@
     },
     {
       "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 1.27,
+      "ev_pct": 6.69,
+      "event_id": "a31f461ccd92e1072f23ccfae281ae9a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 1.02,
+        "novig_taker": 4.26,
+        "prophetx_taker": 4.66
+      },
+      "flagged_at": "2026-12-12T22:02:43.842663+00:00",
+      "game": "Tennessee Titans @ Detroit Lions",
+      "id": "11faf35fc12a0f6a",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2021,
+      "pinnacle_last_update": "2026-12-12T22:02:34Z",
+      "pinnacle_quote_age_secs": 9.8,
+      "point": null,
+      "side": "Tennessee Titans",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1894,
+      "soft_price_american": 428,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
       "edge_pp": 1.24,
       "ev_pct": 6.5,
       "event_id": "a31f461ccd92e1072f23ccfae281ae9a",
@@ -1943,7 +1973,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T21:47:40.671663+00:00",
+  "generated_at": "2026-12-12T22:02:51.899791+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
