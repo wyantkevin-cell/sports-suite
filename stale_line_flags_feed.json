@@ -816,6 +816,35 @@
       ]
     },
     {
+      "commence_time": "2026-12-13T03:10:00Z",
+      "edge_pp": 0.94,
+      "ev_pct": 3.06,
+      "event_id": "5f054b2711b045e762f56ce49f345520",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.79,
+        "novig_taker": 0.98,
+        "prophetx_taker": 1.33
+      },
+      "flagged_at": "2026-12-12T19:17:32.249073+00:00",
+      "game": "Vancouver Canucks @ Los Angeles Kings",
+      "id": "449d2cf3aeb06f03",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3171,
+      "pinnacle_last_update": "2026-12-12T19:17:09Z",
+      "pinnacle_quote_age_secs": 23.2,
+      "point": null,
+      "side": "Vancouver Canucks",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.3077,
+      "soft_price_american": 225,
+      "sport": "icehockey_nhl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-13T18:00:00Z",
       "edge_pp": 1.75,
       "ev_pct": 24.54,
@@ -1911,7 +1940,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T19:02:47.331198+00:00",
+  "generated_at": "2026-12-12T19:17:37.398207+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
