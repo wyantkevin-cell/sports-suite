@@ -119,6 +119,35 @@
     },
     {
       "commence_time": "2026-12-12T19:00:00Z",
+      "edge_pp": 1.42,
+      "ev_pct": 3.46,
+      "event_id": "62044ddaf042fbb92d821ff42619e810",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.66,
+        "novig_taker": 1.69,
+        "prophetx_taker": 1.99
+      },
+      "flagged_at": "2026-12-12T18:47:38.341062+00:00",
+      "game": "Toledo Rockets @ Western Michigan Broncos",
+      "id": "51559e7d898f0cb7",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4258,
+      "pinnacle_last_update": "2026-12-12T18:47:32Z",
+      "pinnacle_quote_age_secs": 6.3,
+      "point": null,
+      "side": "Toledo Rockets",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.4115,
+      "soft_price_american": 143,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T19:00:00Z",
       "edge_pp": 1.24,
       "ev_pct": 3.04,
       "event_id": "62044ddaf042fbb92d821ff42619e810",
@@ -2084,7 +2113,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T18:32:58.479578+00:00",
+  "generated_at": "2026-12-12T18:47:44.408118+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
