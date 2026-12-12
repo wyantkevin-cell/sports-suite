@@ -2,6 +2,36 @@
   "flags": [
     {
       "commence_time": "2026-12-12T20:00:00Z",
+      "edge_pp": 1.86,
+      "ev_pct": 6.33,
+      "event_id": "11f1c9ae875844bacd622e204c0e7456",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 1.39,
+        "novig_taker": 4.21,
+        "prophetx_taker": 4.57
+      },
+      "flagged_at": "2026-12-12T19:32:35.009711+00:00",
+      "game": "Louisiana Ragin' Cajuns @ Oral Roberts Golden Eagles",
+      "id": "3c709edb1d181784",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3127,
+      "pinnacle_last_update": "2026-12-12T19:32:25Z",
+      "pinnacle_quote_age_secs": 10.0,
+      "point": null,
+      "side": "Louisiana Ragin' Cajuns",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.2941,
+      "soft_price_american": 240,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T20:00:00Z",
       "edge_pp": 0.46,
       "ev_pct": 5.76,
       "event_id": "0fe62570b647ecccfc2935aae458e074",
@@ -23,6 +53,35 @@
       "soft_book": "draftkings",
       "soft_implied_prob": 0.0806,
       "soft_price_american": 1140,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T20:00:00Z",
+      "edge_pp": 1.42,
+      "ev_pct": 4.77,
+      "event_id": "11f1c9ae875844bacd622e204c0e7456",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.14,
+        "novig_taker": 2.67,
+        "prophetx_taker": 3.02
+      },
+      "flagged_at": "2026-12-12T19:32:35.009711+00:00",
+      "game": "Louisiana Ragin' Cajuns @ Oral Roberts Golden Eagles",
+      "id": "e7383776ee430363",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3127,
+      "pinnacle_last_update": "2026-12-12T19:32:25Z",
+      "pinnacle_quote_age_secs": 10.0,
+      "point": null,
+      "side": "Louisiana Ragin' Cajuns",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2985,
+      "soft_price_american": 235,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -432,6 +491,35 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.3571,
       "soft_price_american": 180,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T23:30:00Z",
+      "edge_pp": 0.76,
+      "ev_pct": 3.44,
+      "event_id": "3a82ba4162e44874c8c6f67fe5f1e865",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.0,
+        "novig_taker": 1.11,
+        "prophetx_taker": 1.5
+      },
+      "flagged_at": "2026-12-12T19:32:35.009711+00:00",
+      "game": "Mississippi St Bulldogs @ Marquette Golden Eagles",
+      "id": "600f71fd90406306",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2299,
+      "pinnacle_last_update": "2026-12-12T19:32:25Z",
+      "pinnacle_quote_age_secs": 10.0,
+      "point": null,
+      "side": "Mississippi St Bulldogs",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.2222,
+      "soft_price_american": 350,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -1940,7 +2028,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T19:17:37.398207+00:00",
+  "generated_at": "2026-12-12T19:32:39.413344+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
