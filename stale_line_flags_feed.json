@@ -438,6 +438,64 @@
     },
     {
       "commence_time": "2026-12-12T22:30:00Z",
+      "edge_pp": 1.06,
+      "ev_pct": 2.95,
+      "event_id": "453a204f6b11bfe584f3f249c96dd1f9",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.55,
+        "novig_taker": 1.02,
+        "prophetx_taker": 1.34
+      },
+      "flagged_at": "2026-12-12T15:17:31.386267+00:00",
+      "game": "Montana Grizzlies @ Cal Poly Mustangs",
+      "id": "26d63cb4bd51a0b2",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3677,
+      "pinnacle_last_update": "2026-12-12T15:17:23Z",
+      "pinnacle_quote_age_secs": 8.4,
+      "point": null,
+      "side": "Montana Grizzlies",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3571,
+      "soft_price_american": 180,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T22:30:00Z",
+      "edge_pp": 1.06,
+      "ev_pct": 2.95,
+      "event_id": "453a204f6b11bfe584f3f249c96dd1f9",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.55,
+        "novig_taker": 1.02,
+        "prophetx_taker": 1.34
+      },
+      "flagged_at": "2026-12-12T15:17:31.386267+00:00",
+      "game": "Montana Grizzlies @ Cal Poly Mustangs",
+      "id": "22e9a158fa9ce71c",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3677,
+      "pinnacle_last_update": "2026-12-12T15:17:23Z",
+      "pinnacle_quote_age_secs": 8.4,
+      "point": null,
+      "side": "Montana Grizzlies",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3571,
+      "soft_price_american": 180,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T22:30:00Z",
       "edge_pp": 1.01,
       "ev_pct": 2.84,
       "event_id": "453a204f6b11bfe584f3f249c96dd1f9",
@@ -459,6 +517,35 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.3571,
       "soft_price_american": 180,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T23:30:00Z",
+      "edge_pp": 1.15,
+      "ev_pct": 2.64,
+      "event_id": "c4887e2cf1790e3f4c46e100d3e1d4d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.32,
+        "novig_taker": 0.94,
+        "prophetx_taker": 1.23
+      },
+      "flagged_at": "2026-12-12T15:17:31.386267+00:00",
+      "game": "DePaul Blue Demons @ Saint Louis Billikens",
+      "id": "4fef83b951555347",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4463,
+      "pinnacle_last_update": "2026-12-12T15:17:24Z",
+      "pinnacle_quote_age_secs": 7.4,
+      "point": null,
+      "side": "DePaul Blue Demons",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.4348,
+      "soft_price_american": 130,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -1645,7 +1732,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T15:02:33.847014+00:00",
+  "generated_at": "2026-12-12T15:17:33.964938+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
