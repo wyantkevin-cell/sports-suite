@@ -524,6 +524,35 @@
     },
     {
       "commence_time": "2026-12-12T20:00:00Z",
+      "edge_pp": 1.36,
+      "ev_pct": 2.99,
+      "event_id": "29ed06a76766eeb7dce05706762ada63",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.83,
+        "novig_taker": 1.35,
+        "prophetx_taker": 1.63
+      },
+      "flagged_at": "2026-12-12T16:17:30.503671+00:00",
+      "game": "Arkansas St Red Wolves @ St. Thomas (MN) Tommies",
+      "id": "dabdc11877e2db9f",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4681,
+      "pinnacle_last_update": "2026-12-12T16:17:07Z",
+      "pinnacle_quote_age_secs": 23.5,
+      "point": null,
+      "side": "Arkansas St Red Wolves",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.4545,
+      "soft_price_american": 120,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-12T20:00:00Z",
       "edge_pp": 0.25,
       "ev_pct": 2.93,
       "event_id": "27ea03044ec759fc4e3e4c6530fac4a6",
@@ -1525,6 +1554,35 @@
     },
     {
       "commence_time": "2026-12-13T21:25:00Z",
+      "edge_pp": 1.05,
+      "ev_pct": 5.09,
+      "event_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.47,
+        "novig_taker": 2.71,
+        "prophetx_taker": 3.11
+      },
+      "flagged_at": "2026-12-12T16:17:28.649404+00:00",
+      "game": "New York Giants @ Seattle Seahawks",
+      "id": "b68366f9cc41f359",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2167,
+      "pinnacle_last_update": "2026-12-12T16:17:26Z",
+      "pinnacle_quote_age_secs": 2.6,
+      "point": null,
+      "side": "New York Giants",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2062,
+      "soft_price_american": 385,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T21:25:00Z",
       "edge_pp": 0.91,
       "ev_pct": 2.99,
       "event_id": "6174916c7e2df8d1b80a88cfbd259d44",
@@ -1993,7 +2051,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T16:02:35.354485+00:00",
+  "generated_at": "2026-12-12T16:17:34.094181+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
