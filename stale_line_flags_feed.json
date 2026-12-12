@@ -1906,6 +1906,36 @@
     },
     {
       "commence_time": "2026-12-29T19:00:00Z",
+      "edge_pp": 1.35,
+      "ev_pct": 7.27,
+      "event_id": "1959255d1e50cb582a1aaece9ae0fa0e",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 1.57,
+        "novig_taker": 4.83,
+        "prophetx_taker": 5.23
+      },
+      "flagged_at": "2026-12-12T17:32:32.441149+00:00",
+      "game": "East Carolina Pirates @ South Carolina Gamecocks",
+      "id": "b3233e4e77990406",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1986,
+      "pinnacle_last_update": "2026-12-12T17:32:23Z",
+      "pinnacle_quote_age_secs": 9.4,
+      "point": null,
+      "side": "East Carolina Pirates",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1852,
+      "soft_price_american": 440,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-29T19:00:00Z",
       "edge_pp": 0.82,
       "ev_pct": 4.29,
       "event_id": "1959255d1e50cb582a1aaece9ae0fa0e",
@@ -2258,7 +2288,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-12T17:17:34.308490+00:00",
+  "generated_at": "2026-12-12T17:32:34.825345+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
