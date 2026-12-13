@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-13T19:30:03.709306Z",
+ "generated_at": "2026-12-13T19:39:56.257617Z",
  "pt_date": "2026-12-13",
  "public_url": "https://wyantkevin-cell.github.io/sports-suite/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-13T19:30:03.709306Z",
+   "generated_at": "2026-12-13T19:39:56.257617Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
    "generated_at": "2026-12-13T19:29:38.517786Z",
-   "age_s": 25.2,
+   "age_s": 617.7,
    "stale": false
   }
  },
@@ -84,7 +84,7 @@
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 25.2,
+   "slice_age_s": 617.7,
    "slice_generated_at": "2026-12-13T19:29:38.517786Z"
   },
   "polymarket_us": {
@@ -110,8 +110,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-13T19:28:59.574272Z",
-   "daemon_heartbeat_age_s": 64.1,
+   "last_successful_scan_at": "2026-12-13T19:39:19.733710Z",
+   "daemon_heartbeat_age_s": 36.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -137,12 +137,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-13T19:30:03.709306Z"
+    "cash_balance_usd": "2026-12-13T19:39:56.257617Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-13T19:30:03.709306Z"
+   "slice_generated_at": "2026-12-13T19:39:56.257617Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -233,8 +233,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-13T19:28:59.574272Z",
-   "daemon_heartbeat_age_s": 64.1,
+   "last_successful_scan_at": "2026-12-13T19:39:19.733710Z",
+   "daemon_heartbeat_age_s": 36.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -260,12 +260,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-13T19:30:03.709306Z"
+    "cash_balance_usd": "2026-12-13T19:39:56.257617Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-13T19:30:03.709306Z"
+   "slice_generated_at": "2026-12-13T19:39:56.257617Z"
   },
   "novig": {
    "venue": "novig",
@@ -402,7 +402,7 @@
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 25.2,
+   "slice_age_s": 617.7,
    "slice_generated_at": "2026-12-13T19:29:38.517786Z"
   }
  },
@@ -435,6 +435,6 @@
  "notes": [
   "null = not verified (never estimated)",
   "loss_budget_left_usd is per account: 10.00 + realized P&L - open stake at risk",
-  "the box publishes every 5 min when something changed and at least every 15 min; fills/exits trigger an immediate refresh"
+  "the box checks every 5 min and publishes when something changed (at most one commit per 5 min) and at least every 30 min; a fill/exit forces an immediate refresh"
  ]
 }
