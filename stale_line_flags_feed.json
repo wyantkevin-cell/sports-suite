@@ -2,6 +2,36 @@
   "flags": [
     {
       "commence_time": "2026-12-13T02:00:00Z",
+      "edge_pp": 1.32,
+      "ev_pct": 9.37,
+      "event_id": "e3f2c8a31aa009c447680838ea0dc84a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 3.36,
+        "novig_taker": 6.79,
+        "prophetx_taker": 7.22
+      },
+      "flagged_at": "2026-12-13T01:47:31.632868+00:00",
+      "game": "Central Arkansas Bears @ Colorado Buffaloes",
+      "id": "68b8cfb21f578ac2",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.154,
+      "pinnacle_last_update": "2026-12-13T01:47:26Z",
+      "pinnacle_quote_age_secs": 5.6,
+      "point": null,
+      "side": "Central Arkansas Bears",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1408,
+      "soft_price_american": 610,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T02:00:00Z",
       "edge_pp": 1.23,
       "ev_pct": 8.19,
       "event_id": "e3f2c8a31aa009c447680838ea0dc84a",
@@ -26,6 +56,64 @@
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T02:00:00Z",
+      "edge_pp": 0.85,
+      "ev_pct": 5.83,
+      "event_id": "e3f2c8a31aa009c447680838ea0dc84a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.15,
+        "novig_taker": 3.27,
+        "prophetx_taker": 3.69
+      },
+      "flagged_at": "2026-12-13T01:47:31.632868+00:00",
+      "game": "Central Arkansas Bears @ Colorado Buffaloes",
+      "id": "9ef87a0de4182c25",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.154,
+      "pinnacle_last_update": "2026-12-13T01:47:26Z",
+      "pinnacle_quote_age_secs": 5.6,
+      "point": null,
+      "side": "Central Arkansas Bears",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1456,
+      "soft_price_american": 587,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T02:00:00Z",
+      "edge_pp": 0.59,
+      "ev_pct": 3.98,
+      "event_id": "e3f2c8a31aa009c447680838ea0dc84a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.98,
+        "novig_taker": 1.42,
+        "prophetx_taker": 1.85
+      },
+      "flagged_at": "2026-12-13T01:47:31.632868+00:00",
+      "game": "Central Arkansas Bears @ Colorado Buffaloes",
+      "id": "317d92bd57ce62d3",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.154,
+      "pinnacle_last_update": "2026-12-13T01:47:26Z",
+      "pinnacle_quote_age_secs": 5.6,
+      "point": null,
+      "side": "Central Arkansas Bears",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1481,
+      "soft_price_american": 575,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
         "novig_taker",
         "prophetx_taker"
       ]
@@ -1774,7 +1862,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T01:32:38.781728+00:00",
+  "generated_at": "2026-12-13T01:47:35.563078+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
