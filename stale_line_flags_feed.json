@@ -559,6 +559,35 @@
     },
     {
       "commence_time": "2026-12-13T22:00:00Z",
+      "edge_pp": 0.44,
+      "ev_pct": 3.7,
+      "event_id": "84c5fff1fe1f30de29fd0b8762ffead9",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.47,
+        "novig_taker": 1.06,
+        "prophetx_taker": 1.5
+      },
+      "flagged_at": "2026-12-13T19:47:34.847601+00:00",
+      "game": "North Dakota St Bison @ Illinois St Redbirds",
+      "id": "03c8b9400d763327",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1234,
+      "pinnacle_last_update": "2026-12-13T19:47:30Z",
+      "pinnacle_quote_age_secs": 4.8,
+      "point": null,
+      "side": "North Dakota St Bison",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.119,
+      "soft_price_american": 740,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T22:00:00Z",
       "edge_pp": 1.4,
       "ev_pct": 3.58,
       "event_id": "b06ff280e727f7dceae029e4d2de49bf",
@@ -1263,7 +1292,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T19:32:38.802874+00:00",
+  "generated_at": "2026-12-13T19:47:40.618143+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
