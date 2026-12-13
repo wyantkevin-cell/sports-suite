@@ -1,35 +1,6 @@
 {
   "flags": [
     {
-      "commence_time": "2026-12-13T00:40:00Z",
-      "edge_pp": 1.23,
-      "ev_pct": 3.0,
-      "event_id": "ce52f05acc97569d227181b0b9bc145d",
-      "execution_tier": "taker_viable",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.14,
-        "novig_taker": 1.22,
-        "prophetx_taker": 1.52
-      },
-      "flagged_at": "2026-12-12T00:02:29.155352+00:00",
-      "game": "Orlando Magic @ Philadelphia 76ers",
-      "id": "516db40b94d05a70",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.4204,
-      "pinnacle_last_update": "2026-12-12T00:02:28Z",
-      "pinnacle_quote_age_secs": 1.2,
-      "point": null,
-      "side": "Orlando Magic",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.4082,
-      "soft_price_american": 145,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
       "commence_time": "2026-12-13T01:00:00Z",
       "edge_pp": 1.6,
       "ev_pct": 6.17,
@@ -55,6 +26,35 @@
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T01:00:00Z",
+      "edge_pp": 1.17,
+      "ev_pct": 3.64,
+      "event_id": "d64d91fa755cd70d0be7edd0c70a9376",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.1,
+        "novig_taker": 1.61,
+        "prophetx_taker": 1.95
+      },
+      "flagged_at": "2026-12-13T00:47:31.161562+00:00",
+      "game": "Kansas Jayhawks @ UConn Huskies",
+      "id": "d75822f86eefb4c7",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3343,
+      "pinnacle_last_update": "2026-12-13T00:47:10Z",
+      "pinnacle_quote_age_secs": 21.2,
+      "point": null,
+      "side": "Kansas Jayhawks",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3226,
+      "soft_price_american": 210,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
         "novig_taker",
         "prophetx_taker"
       ]
@@ -1772,7 +1772,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T00:32:37.914769+00:00",
+  "generated_at": "2026-12-13T00:47:35.642465+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
