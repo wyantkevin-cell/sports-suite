@@ -957,6 +957,35 @@
     },
     {
       "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 1.07,
+      "ev_pct": 3.11,
+      "event_id": "8d6d7dd08decb2aa6a9c523ff507c94a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.48,
+        "novig_taker": 1.14,
+        "prophetx_taker": 1.47
+      },
+      "flagged_at": "2026-12-13T14:47:30.095304+00:00",
+      "game": "Navy Midshipmen @ West Florida Argonauts",
+      "id": "b3475201776354b4",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3555,
+      "pinnacle_last_update": "2026-12-13T14:47:26Z",
+      "pinnacle_quote_age_secs": 4.1,
+      "point": null,
+      "side": "Navy Midshipmen",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3448,
+      "soft_price_american": 190,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
       "edge_pp": 1.14,
       "ev_pct": 2.95,
       "event_id": "f7fba6b1804e02292ee0ce4738484258",
@@ -1748,6 +1777,64 @@
       ]
     },
     {
+      "commence_time": "2026-12-13T22:00:00Z",
+      "edge_pp": 1.4,
+      "ev_pct": 3.58,
+      "event_id": "b06ff280e727f7dceae029e4d2de49bf",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.67,
+        "novig_taker": 1.76,
+        "prophetx_taker": 2.06
+      },
+      "flagged_at": "2026-12-13T14:47:30.095304+00:00",
+      "game": "Pepperdine Waves @ Sacramento St Hornets",
+      "id": "54dd969600301a35",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4062,
+      "pinnacle_last_update": "2026-12-13T14:47:26Z",
+      "pinnacle_quote_age_secs": 4.1,
+      "point": null,
+      "side": "Sacramento St Hornets",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3922,
+      "soft_price_american": 155,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T22:00:00Z",
+      "edge_pp": 1.4,
+      "ev_pct": 3.58,
+      "event_id": "b06ff280e727f7dceae029e4d2de49bf",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.67,
+        "novig_taker": 1.76,
+        "prophetx_taker": 2.06
+      },
+      "flagged_at": "2026-12-13T14:47:30.095304+00:00",
+      "game": "Pepperdine Waves @ Sacramento St Hornets",
+      "id": "6f3bb22b464856d0",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4062,
+      "pinnacle_last_update": "2026-12-13T14:47:26Z",
+      "pinnacle_quote_age_secs": 4.1,
+      "point": null,
+      "side": "Sacramento St Hornets",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3922,
+      "soft_price_american": 155,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-19T20:30:00Z",
       "edge_pp": 0.47,
       "ev_pct": 4.95,
@@ -2220,7 +2307,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T14:32:34.950309+00:00",
+  "generated_at": "2026-12-13T14:47:33.026734+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
