@@ -841,6 +841,35 @@
     },
     {
       "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 0.97,
+      "ev_pct": 4.89,
+      "event_id": "a31f461ccd92e1072f23ccfae281ae9a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.72,
+        "novig_taker": 2.49,
+        "prophetx_taker": 2.89
+      },
+      "flagged_at": "2026-12-13T14:17:29.648961+00:00",
+      "game": "Tennessee Titans @ Detroit Lions",
+      "id": "ab5f6fb8b6e7a184",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2081,
+      "pinnacle_last_update": "2026-12-13T14:17:23Z",
+      "pinnacle_quote_age_secs": 6.6,
+      "point": null,
+      "side": "Tennessee Titans",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1984,
+      "soft_price_american": 404,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
       "edge_pp": 1.42,
       "ev_pct": 4.41,
       "event_id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
@@ -863,6 +892,35 @@
       "soft_implied_prob": 0.3226,
       "soft_price_american": 210,
       "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 0.81,
+      "ev_pct": 4.06,
+      "event_id": "a31f461ccd92e1072f23ccfae281ae9a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.54,
+        "novig_taker": 1.66,
+        "prophetx_taker": 2.06
+      },
+      "flagged_at": "2026-12-13T14:17:29.648961+00:00",
+      "game": "Tennessee Titans @ Detroit Lions",
+      "id": "b84b7df2fd497d8b",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2081,
+      "pinnacle_last_update": "2026-12-13T14:17:23Z",
+      "pinnacle_quote_age_secs": 6.6,
+      "point": null,
+      "side": "Tennessee Titans",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.2,
+      "soft_price_american": 400,
+      "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "novig_taker",
         "prophetx_taker"
@@ -1068,6 +1126,65 @@
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T19:00:00Z",
+      "edge_pp": 1.83,
+      "ev_pct": 3.84,
+      "event_id": "1e8c008a6115d10dbfca82e3a4733e62",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.17,
+        "novig_taker": 2.27,
+        "prophetx_taker": 2.53
+      },
+      "flagged_at": "2026-12-13T14:17:30.838996+00:00",
+      "game": "Monmouth Hawks @ Robert Morris Colonials",
+      "id": "06ab310a6e048286",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4945,
+      "pinnacle_last_update": "2026-12-13T14:17:15Z",
+      "pinnacle_quote_age_secs": 15.8,
+      "point": null,
+      "side": "Robert Morris Colonials",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.4762,
+      "soft_price_american": 110,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T19:00:00Z",
+      "edge_pp": 1.37,
+      "ev_pct": 2.85,
+      "event_id": "1e8c008a6115d10dbfca82e3a4733e62",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.78,
+        "novig_taker": 1.29,
+        "prophetx_taker": 1.55
+      },
+      "flagged_at": "2026-12-13T14:17:30.838996+00:00",
+      "game": "Monmouth Hawks @ Robert Morris Colonials",
+      "id": "66e0397ad9464fca",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4945,
+      "pinnacle_last_update": "2026-12-13T14:17:15Z",
+      "pinnacle_quote_age_secs": 15.8,
+      "point": null,
+      "side": "Robert Morris Colonials",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.4808,
+      "soft_price_american": 108,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
         "novig_taker",
         "prophetx_taker"
       ]
@@ -2043,7 +2160,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T14:02:42.002861+00:00",
+  "generated_at": "2026-12-13T14:17:34.678182+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
