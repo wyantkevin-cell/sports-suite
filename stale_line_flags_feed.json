@@ -773,6 +773,36 @@
     },
     {
       "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 2.53,
+      "ev_pct": 8.61,
+      "event_id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 3.67,
+        "novig_taker": 6.49,
+        "prophetx_taker": 6.85
+      },
+      "flagged_at": "2026-12-13T02:32:32.042085+00:00",
+      "game": "East Carolina Pirates @ Appalachian St Mountaineers",
+      "id": "751817000deab947",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3194,
+      "pinnacle_last_update": "2026-12-13T02:32:13Z",
+      "pinnacle_quote_age_secs": 19.0,
+      "point": null,
+      "side": "East Carolina Pirates",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.2941,
+      "soft_price_american": 240,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
       "edge_pp": 0.71,
       "ev_pct": 8.53,
       "event_id": "2c6added7199a59f1e9dae8492c29da4",
@@ -885,6 +915,36 @@
       "soft_implied_prob": 0.1887,
       "soft_price_american": 430,
       "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T18:00:00Z",
+      "edge_pp": 2.09,
+      "ev_pct": 7.01,
+      "event_id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 2.1,
+        "novig_taker": 4.91,
+        "prophetx_taker": 5.26
+      },
+      "flagged_at": "2026-12-13T02:32:32.042085+00:00",
+      "game": "East Carolina Pirates @ Appalachian St Mountaineers",
+      "id": "3b83aefdd26d16c0",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3194,
+      "pinnacle_last_update": "2026-12-13T02:32:13Z",
+      "pinnacle_quote_age_secs": 19.0,
+      "point": null,
+      "side": "East Carolina Pirates",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2985,
+      "soft_price_american": 235,
+      "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
         "novig_taker",
@@ -1802,7 +1862,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T02:17:35.953764+00:00",
+  "generated_at": "2026-12-13T02:32:37.368340+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
