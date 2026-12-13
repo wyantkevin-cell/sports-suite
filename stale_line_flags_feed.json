@@ -1132,6 +1132,36 @@
     },
     {
       "commence_time": "2026-12-13T19:00:00Z",
+      "edge_pp": 0.78,
+      "ev_pct": 6.67,
+      "event_id": "c9ecf427e55fea31c4aebf4fbe6d9c81",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.48,
+        "novig_taker": 4.02,
+        "prophetx_taker": 4.46
+      },
+      "flagged_at": "2026-12-13T14:32:32.170539+00:00",
+      "game": "American Eagles @ Maryland-Eastern Shore Hawks",
+      "id": "7fce77f44f84ec87",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.124,
+      "pinnacle_last_update": "2026-12-13T14:32:22Z",
+      "pinnacle_quote_age_secs": 10.2,
+      "point": null,
+      "side": "Maryland-Eastern Shore Hawks",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1163,
+      "soft_price_american": 760,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T19:00:00Z",
       "edge_pp": 1.83,
       "ev_pct": 3.84,
       "event_id": "1e8c008a6115d10dbfca82e3a4733e62",
@@ -1563,6 +1593,36 @@
       "soft_book": "hardrockbet",
       "soft_implied_prob": 0.4255,
       "soft_price_american": 135,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T22:00:00Z",
+      "edge_pp": 0.86,
+      "ev_pct": 7.42,
+      "event_id": "84c5fff1fe1f30de29fd0b8762ffead9",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 1.23,
+        "novig_taker": 4.77,
+        "prophetx_taker": 5.21
+      },
+      "flagged_at": "2026-12-13T14:32:32.170539+00:00",
+      "game": "North Dakota St Bison @ Illinois St Redbirds",
+      "id": "55a6cfb93ee01e91",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1249,
+      "pinnacle_last_update": "2026-12-13T14:32:22Z",
+      "pinnacle_quote_age_secs": 10.2,
+      "point": null,
+      "side": "North Dakota St Bison",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1163,
+      "soft_price_american": 760,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -2160,7 +2220,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T14:17:34.678182+00:00",
+  "generated_at": "2026-12-13T14:32:34.950309+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
