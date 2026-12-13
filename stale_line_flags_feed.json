@@ -1,35 +1,6 @@
 {
   "flags": [
     {
-      "commence_time": "2026-12-13T20:30:00Z",
-      "edge_pp": 0.6,
-      "ev_pct": 3.76,
-      "event_id": "7c444ddb55ce2a52c0e99c09da3fc6e5",
-      "execution_tier": "taker_viable",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -2.12,
-        "novig_taker": 1.24,
-        "prophetx_taker": 1.66
-      },
-      "flagged_at": "2026-12-13T17:02:30.053844+00:00",
-      "game": "LSU Tigers @ Houston Cougars",
-      "id": "e68a91b2c9e61491",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.1657,
-      "pinnacle_last_update": "2026-12-13T17:02:23Z",
-      "pinnacle_quote_age_secs": 7.1,
-      "point": null,
-      "side": "LSU Tigers",
-      "soft_book": "draftkings",
-      "soft_implied_prob": 0.1597,
-      "soft_price_american": 526,
-      "sport": "basketball_ncaab",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
       "commence_time": "2026-12-13T21:00:00Z",
       "edge_pp": 1.66,
       "ev_pct": 4.14,
@@ -83,6 +54,36 @@
       "soft_price_american": 150,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-13T21:25:00Z",
+      "edge_pp": 1.32,
+      "ev_pct": 6.58,
+      "event_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.98,
+        "novig_taker": 4.18,
+        "prophetx_taker": 4.58
+      },
+      "flagged_at": "2026-12-13T20:32:31.276157+00:00",
+      "game": "New York Giants @ Seattle Seahawks",
+      "id": "3942f29fe8920ee2",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2132,
+      "pinnacle_last_update": "2026-12-13T20:32:29Z",
+      "pinnacle_quote_age_secs": 2.3,
+      "point": null,
+      "side": "New York Giants",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2,
+      "soft_price_american": 400,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -1263,7 +1264,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T20:17:40.177802+00:00",
+  "generated_at": "2026-12-13T20:32:38.898762+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
