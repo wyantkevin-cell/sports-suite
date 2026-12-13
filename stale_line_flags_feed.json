@@ -909,6 +909,35 @@
       ]
     },
     {
+      "commence_time": "2026-12-28T19:00:00Z",
+      "edge_pp": 1.63,
+      "ev_pct": 2.72,
+      "event_id": "a4b7793adf371b39719d8a86e500e038",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.08,
+        "novig_taker": 1.52,
+        "prophetx_taker": 1.72
+      },
+      "flagged_at": "2026-12-13T20:02:46.952408+00:00",
+      "game": "Army Black Knights @ Virginia Tech Hokies",
+      "id": "7346f1b35306d8b1",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.6163,
+      "pinnacle_last_update": "2026-12-13T20:02:30Z",
+      "pinnacle_quote_age_secs": 17.0,
+      "point": null,
+      "side": "Virginia Tech Hokies",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.6,
+      "soft_price_american": -150,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-29T19:00:00Z",
       "edge_pp": 1.35,
       "ev_pct": 7.27,
@@ -1292,7 +1321,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T19:47:40.618143+00:00",
+  "generated_at": "2026-12-13T20:02:52.671797+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
