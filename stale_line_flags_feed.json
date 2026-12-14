@@ -89,6 +89,35 @@
       ]
     },
     {
+      "commence_time": "2026-12-14T16:00:00Z",
+      "edge_pp": 0.96,
+      "ev_pct": 3.08,
+      "event_id": "ade0901d6061c1bd87c96db1f08147af",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.73,
+        "novig_taker": 1.02,
+        "prophetx_taker": 1.36
+      },
+      "flagged_at": "2026-12-14T14:17:29.771475+00:00",
+      "game": "Queens University Royals @ Sacred Heart Pioneers",
+      "id": "a6724e9c6e0f584b",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3221,
+      "pinnacle_last_update": "2026-12-14T14:17:14Z",
+      "pinnacle_quote_age_secs": 15.8,
+      "point": null,
+      "side": "Sacred Heart Pioneers",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.3125,
+      "soft_price_american": 220,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-15T00:40:00Z",
       "edge_pp": 0.83,
       "ev_pct": 3.63,
@@ -592,6 +621,35 @@
       ]
     },
     {
+      "commence_time": "2026-12-18T19:30:00Z",
+      "edge_pp": 0.99,
+      "ev_pct": 5.37,
+      "event_id": "8e52a80ab735764d2b74aa0eeeac9978",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.33,
+        "novig_taker": 2.93,
+        "prophetx_taker": 3.33
+      },
+      "flagged_at": "2026-12-14T14:17:31.137027+00:00",
+      "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
+      "id": "532908748b68bb1c",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1951,
+      "pinnacle_last_update": "2026-12-14T14:16:59Z",
+      "pinnacle_quote_age_secs": 32.1,
+      "point": null,
+      "side": "Cincinnati Bearcats",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1852,
+      "soft_price_american": 440,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-19T20:30:00Z",
       "edge_pp": 0.57,
       "ev_pct": 5.69,
@@ -764,6 +822,36 @@
       "soft_price_american": -150,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-29T19:00:00Z",
+      "edge_pp": 1.76,
+      "ev_pct": 9.16,
+      "event_id": "1959255d1e50cb582a1aaece9ae0fa0e",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 3.51,
+        "novig_taker": 6.74,
+        "prophetx_taker": 7.14
+      },
+      "flagged_at": "2026-12-14T14:17:31.137027+00:00",
+      "game": "East Carolina Pirates @ South Carolina Gamecocks",
+      "id": "983b081195e93a5e",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2099,
+      "pinnacle_last_update": "2026-12-14T14:16:59Z",
+      "pinnacle_quote_age_secs": 32.1,
+      "point": null,
+      "side": "East Carolina Pirates",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1923,
+      "soft_price_american": 420,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -1268,7 +1356,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T14:07:39.187243+00:00",
+  "generated_at": "2026-12-14T14:17:33.688089+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
