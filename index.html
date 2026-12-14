@@ -970,6 +970,47 @@ html[data-theme="terminal"] :focus-visible{outline:2px solid var(--accent);outli
 .support-full code{word-break:break-all;font-size:13px}
 .support-qr{width:160px;height:160px;max-width:70vw}
 .support-details summary{cursor:pointer}
+
+/* ===== Sim Says identity skin (rework Dec 14 2026): broadsheet x terminal ===== */
+:root{--ss-accent:#b3341f;--ss-paper:#f6f1e7;--ss-hair:#b9b09a}
+@media (prefers-color-scheme: dark){:root{--ss-accent:#e05a33;--ss-paper:#171a17;--ss-hair:#3d4038}}
+html[data-theme="dark"]{--ss-accent:#e05a33;--ss-paper:#171a17;--ss-hair:#3d4038}
+.ss{font-family:var(--serif,Georgia,serif)}
+.ss *{border-radius:0!important}
+.ss-head{display:flex;align-items:baseline;gap:14px;border-top:3px solid var(--ink);padding-top:10px;margin:30px 0 14px;flex-wrap:wrap}
+.ss-head .no{font-family:var(--mono);font-size:12px;color:var(--ss-accent);font-weight:700}
+.ss-head h2,.ss-head h3{font-family:var(--serif,Georgia,serif);font-weight:900;font-size:28px;letter-spacing:-.01em;margin:0}
+.ss-head .note{margin-left:auto;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:right}
+.ss-box{border:1px solid var(--ink);padding:20px 22px;background:var(--ss-paper)}
+.ss-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.ss-big{font-family:var(--serif,Georgia,serif);font-weight:900;font-size:44px;line-height:1;margin:8px 0 4px}
+.ss-big small{font-size:22px;font-weight:700}
+.ss p{font-size:15.5px;line-height:1.5}
+.ss-killed{list-style:none;margin:0;padding:0}
+.ss-killed li{padding:9px 0;border-bottom:1px solid var(--ss-hair);font-size:16px}
+.ss-killed s{text-decoration-color:var(--ss-accent);text-decoration-thickness:2px;font-weight:700}
+.ss-killed .why{display:block;font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:2px;text-transform:uppercase;letter-spacing:.03em}
+.ss-killed .why b{color:var(--ss-accent)}
+.ss-infowrap{position:relative;display:inline-block;vertical-align:middle}
+button.ss-info{width:20px;height:20px;min-width:20px;min-height:20px;line-height:18px;text-align:center;cursor:pointer;font-family:var(--mono);font-size:11px;font-style:italic;background:none;color:var(--muted);border:1px solid var(--ss-hair);border-radius:50%!important;padding:0;margin-left:7px}
+button.ss-info:hover,button.ss-info[aria-expanded="true"]{color:#fff;background:var(--ss-accent);border-color:var(--ss-accent)}
+.ss-pop{display:none;position:absolute;z-index:40;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:min(300px,78vw);background:var(--bg);color:var(--ink);border:1px solid var(--ink);border-top:3px solid var(--ss-accent);padding:13px 15px;text-align:left;font-family:var(--serif,Georgia,serif);font-size:14px;line-height:1.5;box-shadow:6px 6px 0 rgba(0,0,0,.14)}
+.ss-pop b{color:var(--ss-accent)}
+.ss-pop .pt{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.ss-infowrap.open .ss-pop{display:block}
+.ss-tier{margin-top:26px}
+.ss-tier-head{display:flex;align-items:baseline;gap:12px;border-top:3px double var(--ink);padding-top:10px;flex-wrap:wrap}
+.ss-tier-head h3{font-family:var(--serif,Georgia,serif);font-weight:900;font-size:24px;margin:0}
+.ss-forced{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:#fff;background:var(--ss-accent);padding:2px 7px;text-transform:uppercase}
+.ss-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:10px 0;border-bottom:1px solid var(--ss-hair);flex-wrap:wrap}
+.ss-row .t{font-family:var(--serif,Georgia,serif);font-weight:900;font-size:18px}
+.ss-row .d{font-family:var(--mono);font-size:11.5px;color:var(--muted);text-align:right}
+.ss-stars{color:var(--ss-accent);letter-spacing:2px;font-size:13px;white-space:nowrap}
+.ss-dead .t{text-decoration:line-through;text-decoration-color:var(--ss-accent);text-decoration-thickness:2px}
+.ss-research{border:1px solid var(--ink)}
+.ss-research .ss-row{padding:16px 20px}
+.ss-verdict{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--ss-accent);color:var(--ss-accent);padding:2px 7px;white-space:nowrap}
+@media(max-width:640px){.ss-pop{left:auto;right:-24px;transform:none}.ss-row .d{text-align:left}}
 </style>
 </head>
 <body>
@@ -1338,6 +1379,52 @@ html[data-theme="terminal"] :focus-visible{outline:2px solid var(--accent);outli
   <section class="panel" id="panel-record" role="tabpanel" aria-labelledby="tab-record" tabindex="0" hidden>
     <h1>How have <em>we done?</em></h1>
     <p class="sub">Every pick tracked at $100.</p>
+    
+    <!-- ============ RECORD REBUILD (rework step 2, Dec 14 2026) ============ -->
+    <div class="ss" id="ssRecordClv">
+      <div class="ss-head"><span class="no">§01</span><h2>Closing-line value</h2>
+      <span class="ss-infowrap"><button type="button" class="ss-info" aria-expanded="false" aria-label="About The scoreboard">i</button><span class="ss-pop"><span class="pt">The scoreboard</span>CLV measures whether our fill prices beat the sharp closing line, net of fees both ways. <b>We do not publish estimates</b> — no number until the grader lands in the desk feed. First read at n≥50 fills; verdict at 200–300. P&amp;L is secondary and always shown with n. Reference book is named; Pinnacle and Circa strata are never mixed silently.</span></span>
+      <span class="note">CLV first · P&amp;L second</span></div>
+      <div class="ss-box">
+        <div class="ss-label">CLV net of fees · real fill prices</div>
+        <div class="ss-big" id="ssClvNum">—<small> grading</small></div>
+        <p id="ssClvNote">Grading in progress. The desk feed does not carry CLV yet, so we publish no number rather than an estimate. This section upgrades automatically when the grader lands.</p>
+      </div>
+      <div class="ss-head"><span class="no">§02</span><h2>The killed list</h2>
+      <span class="ss-infowrap"><button type="button" class="ss-info" aria-expanded="false" aria-label="About Public and permanent">i</button><span class="ss-pop"><span class="pt">Public and permanent</span>Every dead strategy stays visible with the number that killed it. <b>Nothing quietly disappears.</b> Killed by pre-registered rules where they exist; forward paper samples labeled with n.</span></span>
+      <span class="note">Public · Permanent</span></div>
+      <div class="ss-box"><ul class="ss-killed"><li><s>Board-as-edge picks</s><span class="why">Died Dec 7 — <b>stale roster, ACL pick listed</b></span></li><li><s>Fade the public</s><span class="why">Backtest — <b>no edge</b>; expert consensus 50.3%, n=9,659</span></li><li><s>Worst-unit mismatch</s><span class="why">Opponents of worst defense cover <b>49.1%</b>, n=3,124 — no edge</span></li><li><s>Steam chasing</s><span class="why">Dead end in Dec 7–8 sweep — <b>zero proven edges</b></span></li><li><s>NBA assists fades</s><span class="why">Forward — <b>−10.0% ROI, n=284</b> graded</span></li><li><s>CBB assists fades</s><span class="why">Forward — <b>−11.7% ROI, n=297</b> graded</span></li><li><s>Weather longshot NO</s><span class="why">Dec 1–3 reruns breakeven, <b>fees below zero</b>; confirmed dead Dec 13</span></li><li><s>TD model v2</s><span class="why">Killed — <b>sim TD model did not beat market</b></span></li><li><s>NHL home moneyline fade</s><span class="why">Forward — <b>−32.0% ROI, n=49</b>; dies by its own rule at n=50</span></li></ul></div>
+    </div>
+    <script>
+    (function(){
+      fetch("https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json?v="+Date.now())
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var clv=d.clv||(d.totals||{}).clv||null;
+          if(clv&&clv.net_fees_pct!=null){
+            document.getElementById("ssClvNum").textContent=Number(clv.net_fees_pct).toFixed(2)+"%";
+            document.getElementById("ssClvNote").textContent="n="+(clv.n==null?"—":clv.n)+" fills graded against the sharp close, net of fees on real fill prices.";
+          }
+        }).catch(function(){});
+    })();
+    </script>
+    
+<script>
+(function(){
+document.querySelectorAll('button.ss-info').forEach(function(btn){
+  if(btn.dataset.ssBound)return;btn.dataset.ssBound="1";
+  btn.addEventListener('click',function(e){e.stopPropagation();
+    var wrap=btn.closest('.ss-infowrap'),was=wrap.classList.contains('open');
+    document.querySelectorAll('.ss-infowrap.open').forEach(function(w){w.classList.remove('open');w.querySelector('button.ss-info').setAttribute('aria-expanded','false');});
+    if(!was){wrap.classList.add('open');btn.setAttribute('aria-expanded','true');}});
+});
+document.addEventListener('click',function(){
+  document.querySelectorAll('.ss-infowrap.open').forEach(function(w){w.classList.remove('open');w.querySelector('button.ss-info').setAttribute('aria-expanded','false');});
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.dispatchEvent(new Event('click'));});
+})();
+</script>
+
     <div class="rows" id="experimentRecordRows"><p class="empty-note">Loading the record&hellip;</p></div>
     <section class="block" aria-label="Cards off the board" id="experimentShelvedSection" hidden>
       <h3>Cards off the board &mdash; still grading</h3>
