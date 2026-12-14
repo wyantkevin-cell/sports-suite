@@ -304,6 +304,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-15T01:15:00Z",
+      "edge_pp": 1.09,
+      "ev_pct": 3.59,
+      "event_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.29,
+        "novig_taker": 1.5,
+        "prophetx_taker": 1.85
+      },
+      "flagged_at": "2026-12-14T22:17:29.422703+00:00",
+      "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+      "id": "6de7a91cdb547fde",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3139,
+      "pinnacle_last_update": "2026-12-14T22:17:22Z",
+      "pinnacle_quote_age_secs": 7.4,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Pittsburgh Steelers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.303,
+      "soft_price_american": 230,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-15T01:30:00Z",
       "edge_pp": 0.76,
       "ev_pct": 17.37,
@@ -2623,7 +2653,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T22:02:43.084738+00:00",
+  "generated_at": "2026-12-14T22:17:40.304454+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
