@@ -1037,7 +1037,6 @@ button.ss-info:hover,button.ss-info[aria-expanded="true"]{color:#fff;background:
     <button type="button" role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" data-tab="overview">Home</button>
     <button type="button" role="tab" id="tab-gameforecasts" aria-selected="false" aria-controls="panel-gameforecasts" data-tab="gameforecasts" tabindex="-1">Game forecasts</button>
     <button type="button" role="tab" id="tab-scores" aria-selected="false" aria-controls="panel-scores" data-tab="scores" tabindex="-1">Scores</button>
-    <button type="button" role="tab" id="tab-bets" aria-selected="false" aria-controls="panel-bets" data-tab="bets" tabindex="-1">Our Bets</button>
     <button type="button" role="tab" id="tab-record" aria-selected="false" aria-controls="panel-record" data-tab="record" tabindex="-1">Our record</button>
     <button type="button" role="tab" id="tab-strategies" aria-selected="false" aria-controls="panel-strategies" data-tab="strategies" tabindex="-1">Strategies</button>
     <button type="button" role="tab" id="tab-books" aria-selected="false" aria-controls="panel-books" data-tab="books" tabindex="-1">Sportsbooks</button>
@@ -1127,7 +1126,6 @@ button.ss-info:hover,button.ss-info[aria-expanded="true"]{color:#fff;background:
       <div class="toollist">
         <button type="button" data-goto="gameforecasts" data-gf-section="gf-moneyline">Who wins? <span>Who we think wins each game &rarr;</span></button>
         <button type="button" data-goto="gameforecasts" data-gf-section="gf-totals">Totals <span>Our total next to the book&rsquo;s &rarr;</span></button>
-        <button type="button" data-goto="bets">Our Bets <span>Today&rsquo;s experiments &rarr;</span></button>
         <button type="button" data-goto="record">Our record <span>Finished bets. Wins and losses. &rarr;</span></button>
       </div>
     </section>
@@ -1365,17 +1363,8 @@ button.ss-info:hover,button.ss-info[aria-expanded="true"]{color:#fff;background:
   </section>
 
   <!-- ============ OUR RECORD ============ -->
-  <!-- ============ OUR BETS ============ -->
-  <section class="panel" id="panel-bets" role="tabpanel" aria-labelledby="tab-bets" tabindex="0" hidden>
-    <div class="bets-hero">
-      <h1>Our Bets</h1>
-      <span class="bets-date" id="betsDate" hidden></span>
-      <p>Every pick tracked at $100.</p>
-      <div class="freshness"></div>
-    </div>
-    <div id="experimentBoard"><div class="empty-state"><p>Loading today&rsquo;s picks&hellip;</p></div></div>
-    <p class="note">How each one works: <a class="doclink" href="#docs" data-goto="docs">How it works &rarr;</a></p>
-  </section>
+  <!-- Our Bets removed rework step 5 Dec 14 2026: Best Plays/More Plays/paper cards archived, feeds keep logging silently -->
+
 
   <section class="panel" id="panel-record" role="tabpanel" aria-labelledby="tab-record" tabindex="0" hidden>
     <h1>How have <em>we done?</em></h1>
@@ -6920,7 +6909,7 @@ function expMpSports(picks){
   return order;
 }
 function renderExperimentBoard(){
-  var host=$("experimentBoard");
+  var host=$("experimentBoard"); if(!host) return;
   if(!host) return;
   if(!EXPERIMENT_BOARD||!Array.isArray(EXPERIMENT_BOARD.approaches)){
     host.innerHTML='<div class="empty-state"><p>Today&rsquo;s picks didn&rsquo;t load &mdash; check back after the morning update.</p></div>';
@@ -8852,7 +8841,7 @@ function seasonPct(v,oneDecimal){
   return (oneDecimal?(Math.round(v*10)/10):Math.round(v))+"%";
 }
 try{renderBets();}catch(e){}
-try{loadMorePlays();}catch(e){}
+/* loadMorePlays retired step 5: feed logs silently, site does not render */
 try{loadExperimentBoard();}catch(e){}
 try{loadRecordEras();}catch(e){}
 try{applyCardWatermarks();}catch(e){}
