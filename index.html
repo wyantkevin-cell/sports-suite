@@ -17,7 +17,7 @@
    @media (prefers-color-scheme: dark) rule in the styles below stays as
    the fallback for when scripts are off. */
 (function(){var t=null;try{t=localStorage.getItem("sports-tools-style");}catch(e){}
-if(t&&["classic","dark","minimal","terminal"].indexOf(t)>-1){document.documentElement.dataset.theme=t;return;}
+if(t==="minimal")t="classic";if(t==="terminal")t="dark";if(t&&["classic","dark"].indexOf(t)>-1){document.documentElement.dataset.theme=t;return;}
 var dark=false;try{dark=window.matchMedia("(prefers-color-scheme: dark)").matches;}catch(e){}
 document.documentElement.dataset.theme=dark?"dark":"classic";})();
 </script>
@@ -1011,13 +1011,31 @@ button.ss-info:hover,button.ss-info[aria-expanded="true"]{color:#fff;background:
 .ss-research .ss-row{padding:16px 20px}
 .ss-verdict{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--ss-accent);color:var(--ss-accent);padding:2px 7px;white-space:nowrap}
 @media(max-width:640px){.ss-pop{left:auto;right:-24px;transform:none}.ss-row .d{text-align:left}}
+
+/* Rework step 7: Day/Night identity */
+html[data-theme="classic"]{--bg:#f6f1e7;--panel:#efe8d8;--panel2:#e9e0cb;--ink:#17150f;--muted:#4a463c;--line:#b9b09a;--accent:#b3341f;--accent-ink:#ffffff;--accent-soft:#f3ddd4}
+html[data-theme="dark"]{--bg:#101210;--panel:#171a17;--panel2:#1e221e;--ink:#e9e2d0;--muted:#a79f8a;--line:#3d4038;--accent:#e05a33;--accent-ink:#101210;--accent-soft:#2b1d16}
+.ss-masthead{border-top:6px solid var(--ink);margin-top:14px}
+.ss-masthead .inner{border-top:1px solid var(--ink);border-bottom:3px double var(--ink);padding:22px 0 14px;text-align:center}
+.ss-masthead .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
+.ss-nameplate{font-family:var(--serif,Georgia,serif);font-weight:900;font-size:clamp(52px,9vw,104px);line-height:.95;margin:6px 0}
+.ss-nameplate .the{font-size:.32em;letter-spacing:.22em;vertical-align:.9em;margin-right:.18em}
+.ss-brandline{font-family:var(--serif,Georgia,serif);font-style:italic;font-size:clamp(16px,2.4vw,22px)}
+.ss-brandline b{font-style:normal;color:var(--ss-accent)}
+.ss-dateline{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:9px 2px 0;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
+.ss-tape{background:var(--ink);color:var(--bg);overflow:hidden;margin-top:14px;font-family:var(--mono);font-size:12px;white-space:nowrap}
+.ss-tape .run{display:inline-block;padding:8px 0;animation:sstape 46s linear infinite}
+.ss-tape b{color:var(--ss-accent)}
+@keyframes sstape{to{transform:translateX(-50%)}}
+.ss-footer{border-top:3px double var(--ink);margin-top:40px;padding:16px 0 30px;font-family:var(--mono);font-size:12px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.ss-footer button{background:none;border:1px solid var(--ink);color:var(--ink);font-family:var(--mono);font-size:12px;padding:6px 12px;cursor:pointer;text-transform:uppercase;letter-spacing:.08em}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="strip">
     <div class="left"><img class="brand-logo" src="data:image/png;base64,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" alt="Sim Says logo"><span class="badge">Sim Says</span></div>
-    <div class="strip-right"><span class="meta" id="stripUpdated">Updated today</span><a class="settings-btn" href="https://x.com/TheSimSays" target="_blank" rel="noopener" style="text-decoration:none" aria-label="Follow Sim Says on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>Follow on X</a><div style="position:relative">
+    <div class="strip-right"><span class="meta" id="stripUpdated">Updated today</span><a class="settings-btn" href="https://x.com/TheSimSays" target="_blank" rel="noopener" style="text-decoration:none" aria-label="Follow Sim Says on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>Follow on X</a><button type="button" class="settings-btn" id="editionToggle" aria-label="Toggle Day Night edition">&#9684; Day / Night</button><div style="position:relative">
       <button type="button" class="settings-btn" id="settingsBtn" aria-expanded="false" aria-controls="settingsPanel">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
         Settings
@@ -1025,19 +1043,37 @@ button.ss-info:hover,button.ss-info[aria-expanded="true"]{color:#fff;background:
       <div class="settings-panel" id="settingsPanel" hidden>
         <p class="settings-title">Settings</p>
         <div class="settings-section"><p class="settings-label" id="viewLabel">View &mdash; Player picks</p><div class="segmented" role="group" aria-labelledby="viewLabel"><button type="button" data-prop-view="tiles" aria-pressed="true">Tiles</button><button type="button" data-prop-view="list" aria-pressed="false">List</button></div><p class="settings-hint" id="viewHint">Tiles show each prop as a card with full details.</p></div>
-        <div class="settings-section"><p class="settings-label" id="styleLabel">Style</p><div class="set-style-list" role="group" aria-labelledby="styleLabel"><button type="button" class="set-style" data-style-opt="classic" aria-pressed="true"><span>Classic</span><span class="in-use">In use</span></button><button type="button" class="set-style" data-style-opt="dark" aria-pressed="false"><span>Dark sportsbook</span><span class="in-use">In use</span></button><button type="button" class="set-style" data-style-opt="minimal" aria-pressed="false"><span>Minimal</span><span class="in-use">In use</span></button><button type="button" class="set-style" data-style-opt="terminal" aria-pressed="false"><span>Terminal</span><span class="in-use">In use</span></button></div></div>
+        <div class="settings-section"><p class="settings-label" id="styleLabel">Style</p><div class="set-style-list" role="group" aria-labelledby="styleLabel"><button type="button" class="set-style" data-style-opt="classic" aria-pressed="true"><span>Day edition</span><span class="in-use">In use</span></button><button type="button" class="set-style" data-style-opt="dark" aria-pressed="false"><span>Night edition</span><span class="in-use">In use</span></button></div></div>
         <div class="settings-section"><button type="button" class="btn secondary reopen-onboard" style="width:100%;justify-content:center">Show the welcome message again</button></div>
         <div class="settings-section"><button type="button" class="btn feedback-send" id="copyFeedbackEmailBtn">Copy feedback email</button><p class="feedback-email">feedback@thesimsays.com</p></div>
       </div>
     </div></div>
   </div>
-  <div class="tabbar-nav" id="tabbarNav">
+  <header class="ss-masthead"><div class="inner">
+<div class="kicker">A trading desk, published</div>
+<div class="ss-nameplate"><span class="the">THE</span>Sim Says</div>
+<p class="ss-brandline">Everyone else sells picks. <b>We publish evidence.</b></p>
+</div><div class="ss-dateline"><span>Fremont, California</span><span id="ssDateline">Morning Edition</span><span>Vol. I &middot; No. 4</span></div></header>
+<div class="ss-tape" aria-label="Desk ticker"><span class="run" id="ssTape">DESK LIVE &middot; $2 MAX/TRADE &middot; $10 MAX LOSS/DAY/ACCOUNT &middot; FEE-ADJUSTED VS SHARP FAIR &middot; CLV IS THE SCOREBOARD &middot; </span></div>
+<script>
+(function(){
+ var d=new Date();
+ document.getElementById("ssDateline").textContent=d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"})+" — "+(d.getHours()<12?"Morning":d.getHours()<17?"Afternoon":"Evening")+" Edition";
+ var t=document.getElementById("editionToggle");
+ if(t)t.addEventListener("click",function(){var cur=document.documentElement.getAttribute("data-theme");var next=cur==="dark"?"classic":"dark";if(typeof setTheme==="function")setTheme(next);else document.documentElement.setAttribute("data-theme",next);});
+ function tape(txt){var el=document.getElementById("ssTape");el.textContent=txt+txt;}
+ fetch("https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json?v="+Date.now()).then(function(r){return r.json();}).then(function(f){
+   var t=f.totals||{};var s="DESK TOTAL "+(t.cash_balance_usd==null?"—":"$"+Number(t.cash_balance_usd).toFixed(2))+" · "+(t.open_positions==null?"—":t.open_positions)+" OPEN (SIDES AFTER EXIT) · $2 MAX/TRADE · $10 MAX LOSS/DAY/ACCOUNT · CLV IS THE SCOREBOARD · ";
+   fetch("https://thesimsays.com/stale_line_flags_feed.json?v="+Date.now()).then(function(r){return r.json();}).then(function(fl){tape(s+(fl.flags||[]).length+" LIVE FLAGS (SIDES AFTER GRADING) · ");}).catch(function(){tape(s);});
+ }).catch(function(){});
+})();
+</script>
+<div class="tabbar-nav" id="tabbarNav">
     <button type="button" class="tabbar-arrow" id="tabScrollLeft" aria-label="Scroll tabs left">&#8249;</button>
     <div class="tabbar" role="tablist" aria-label="Sports tools">
-    <button type="button" role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" data-tab="overview">Home</button>
-    <button type="button" role="tab" id="tab-record" aria-selected="false" aria-controls="panel-record" data-tab="record" tabindex="-1">Our record</button>
+    <button type="button" role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" data-tab="overview">Desk</button>
+    <button type="button" role="tab" id="tab-record" aria-selected="false" aria-controls="panel-record" data-tab="record" tabindex="-1">Record</button>
     <button type="button" role="tab" id="tab-strategies" aria-selected="false" aria-controls="panel-strategies" data-tab="strategies" tabindex="-1">Strategies</button>
-    <button type="button" role="tab" id="tab-books" aria-selected="false" aria-controls="panel-books" data-tab="books" tabindex="-1">Sportsbooks</button>
     <button type="button" role="tab" id="tab-docs" aria-selected="false" aria-controls="panel-docs" data-tab="docs" tabindex="-1">Research</button>
   </div>
     <button type="button" class="tabbar-arrow" id="tabScrollRight" aria-label="Scroll tabs right">&#8250;</button>
@@ -3804,7 +3840,7 @@ else if(tabs.some(function(t){return t.getAttribute("data-tab")===initialHash;})
 var currentTheme="classic";
 var THEME_KEY="sports-tools-style";
 function setTheme(name){
-  if(["classic","dark","minimal","terminal"].indexOf(name)===-1) name="classic";
+  if(name==="minimal")name="classic";if(name==="terminal")name="dark";if(["classic","dark"].indexOf(name)===-1) name="classic";
   currentTheme=name;
   document.documentElement.setAttribute("data-theme",name);
   try{localStorage.setItem(THEME_KEY,name);}catch(e){}
@@ -3824,7 +3860,7 @@ try{
        in the style switcher without saving it, so a later change to
        the device setting still takes effect on the next visit. */
     var preTheme=document.documentElement.getAttribute("data-theme");
-    if(preTheme&&["classic","dark","minimal","terminal"].indexOf(preTheme)>-1){
+    if(preTheme&&["classic","dark"].indexOf(preTheme)>-1){
       currentTheme=preTheme;
       Array.prototype.forEach.call(document.querySelectorAll("[data-style-opt]"),function(b){
         b.setAttribute("aria-pressed",b.getAttribute("data-style-opt")===preTheme?"true":"false");
@@ -8673,6 +8709,10 @@ try{var bvf=$("breakdownViewFilter");if(bvf) bvf.addEventListener("change",funct
   });
 })();
 </script>
+<footer class="ss-footer"><span>&ldquo;Nobody ever went broke taking profit.&rdquo;</span>
+<button type="button" role="tab" id="tab-books" aria-selected="false" aria-controls="panel-books" data-tab="books" tabindex="-1">Sportsbooks &amp; referrals</button>
+<a href="https://x.com/TheSimSays" target="_blank" rel="noopener">Follow on X</a>
+<span>Everyone else sells picks. We publish evidence.</span></footer>
 </body>
 </html>
 
