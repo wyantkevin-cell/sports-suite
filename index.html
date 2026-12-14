@@ -1075,6 +1075,7 @@ html[data-theme="dark"]{--bg:#101210;--panel:#171a17;--panel2:#1e221e;--ink:#e9e
     <button type="button" role="tab" id="tab-record" aria-selected="false" aria-controls="panel-record" data-tab="record" tabindex="-1">Record</button>
     <button type="button" role="tab" id="tab-strategies" aria-selected="false" aria-controls="panel-strategies" data-tab="strategies" tabindex="-1">Strategies</button>
     <button type="button" role="tab" id="tab-docs" aria-selected="false" aria-controls="panel-docs" data-tab="docs" tabindex="-1">Research</button>
+    <button type="button" role="tab" id="tab-about" aria-selected="false" aria-controls="panel-about" data-tab="about" tabindex="-1">About</button>
   </div>
     <button type="button" class="tabbar-arrow" id="tabScrollRight" aria-label="Scroll tabs right">&#8250;</button>
   </div>
@@ -1296,6 +1297,26 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.dis
   </section>
 
   <!-- ============ SPORTSBOOKS ============ -->
+  
+  <!-- ============ ABOUT (rework step 8, Dec 14 2026) ============ -->
+  <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" tabindex="0" hidden>
+    <div class="ss">
+      <div class="ss-head"><span class="no">§01</span><h2>About this desk</h2>
+      <span class="ss-infowrap"><button type="button" class="ss-info" aria-expanded="false" aria-label="About honest status">i</button><span class="ss-pop"><span class="pt">Honest status</span>No proven edge yet. Closing-line value, net of fees, at pre-set milestones decides what lives and what gets killed.</span></span>
+      <span class="note">Evidence, not picks</span></div>
+      <p>Sim Says is run by Kevin Wyant in Fremont, California. It is a small automated trading desk operating on prediction-market exchanges &mdash; Kalshi, Polymarket US, ProphetX, and Novig &mdash; with real money at small, capped size.</p>
+      <p>The desk does not sell picks and does not claim a proven edge. Strategies are tested against pre-registered kill rules, fills are graded by closing-line value net of fees, and dead strategies stay on the public killed list with the numbers that killed them.</p>
+      <div class="ss-head"><span class="no">§02</span><h2>How it is run</h2><span class="note">A pod, with roles</span></div>
+      <p>Kevin directs the desk and makes the calls that spend money. An AI pod does the work around him: Mordy directs research and vets results, Grok builds and runs the trading bot, and Claude and ChatGPT provide adversarial review. Kevin approves live strategies, caps, and venues; the bot executes inside those guardrails and nothing outside them.</p>
+      <div class="ss-head"><span class="no">§03</span><h2>Guardrails</h2><span class="note">Hard caps</span></div>
+      <p>$2 maximum per trade. $10 maximum loss per day per account. Entries must beat the sharp reference price after fees. One position per game, side, and market. Every fill is logged for closing-line-value grading, and a kill switch can stop trading at any time.</p>
+      <div class="ss-head"><span class="no">§04</span><h2>What would change our mind</h2><span class="note">Milestones</span></div>
+      <p>If closing-line value is not positive, net of fees, after 200&ndash;300 fills, the strategy responsible gets killed &mdash; the same rule that killed the picks board, the public fade, and the assists fades before it. If it is positive, size grows only on Kevin&rsquo;s explicit go.</p>
+      <p class="note">Follow along: <a href="https://x.com/TheSimSays" target="_blank" rel="noopener">@TheSimSays on X</a>. Feedback: feedback@thesimsays.com.</p>
+    </div>
+  <script>document.querySelectorAll('#panel-about button.ss-info').forEach(function(btn){btn.addEventListener('click',function(e){e.stopPropagation();var w=btn.closest('.ss-infowrap'),was=w.classList.contains('open');document.querySelectorAll('.ss-infowrap.open').forEach(function(x){x.classList.remove('open');});if(!was)w.classList.add('open');btn.setAttribute('aria-expanded',String(!was));});});</script>
+</section>
+
   <section class="panel" id="panel-books" role="tabpanel" aria-labelledby="tab-books" tabindex="0" hidden>
     <h1>Sportsbooks</h1>
     <p class="lede">Where you can place the bets you see here.</p>
