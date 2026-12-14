@@ -1041,7 +1041,7 @@ button.ss-info:hover,button.ss-info[aria-expanded="true"]{color:#fff;background:
     <button type="button" role="tab" id="tab-record" aria-selected="false" aria-controls="panel-record" data-tab="record" tabindex="-1">Our record</button>
     <button type="button" role="tab" id="tab-strategies" aria-selected="false" aria-controls="panel-strategies" data-tab="strategies" tabindex="-1">Strategies</button>
     <button type="button" role="tab" id="tab-books" aria-selected="false" aria-controls="panel-books" data-tab="books" tabindex="-1">Sportsbooks</button>
-    <button type="button" role="tab" id="tab-docs" aria-selected="false" aria-controls="panel-docs" data-tab="docs" tabindex="-1">How it works</button>
+    <button type="button" role="tab" id="tab-docs" aria-selected="false" aria-controls="panel-docs" data-tab="docs" tabindex="-1">Research</button>
   </div>
     <button type="button" class="tabbar-arrow" id="tabScrollRight" aria-label="Scroll tabs right">&#8250;</button>
   </div>
@@ -1579,6 +1579,32 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.dis
         <li><a href="#doc-models">Our models</a></li>
       </ul>
     </nav>
+    
+    <!-- ============ RESEARCH INDEX (rework step 4, Dec 14 2026) ============ -->
+    <div class="ss" id="ssResearch">
+      <div class="ss-head"><span class="no">§01</span><h2>Research library</h2>
+      <span class="ss-infowrap"><button type="button" class="ss-info" aria-expanded="false" aria-label="About Verdict labels">i</button><span class="ss-pop"><span class="pt">Verdict labels</span>Every piece is dated and verdict-labeled: <b>proven / paper / dead</b>. No undated evergreen claims. Paper means hypothesis under test, not evidence of edge.</span></span>
+      <span class="note">Dated · Verdict-labeled</span></div>
+      <div class="ss-research"><div class="ss-row"><span class="t">What professionals actually do<span style="display:block;font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:400;margin-top:3px">Dec 11, 2026</span></span><span class="ss-verdict">Paper</span><span class="d" style="flex:1 1 100%;text-align:left;font-family:var(--serif,Georgia,serif);font-size:15px;color:var(--ink)">Price, not prediction: bet better than the de-vigged sharp close, measure CLV not profit. Ranked replication: promo harvesting, stale-line scanner, line shopping, prop outliers, news speed. Main-line models last.</span></div><div class="ss-row"><span class="t">Implementation plan — professional betting<span style="display:block;font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:400;margin-top:3px">Dec 11, 2026</span></span><span class="ss-verdict">Paper</span><span class="d" style="flex:1 1 100%;text-align:left;font-family:var(--serif,Georgia,serif);font-size:15px;color:var(--ink)">The desk build order from the professionals report: scanner first, CLV grading, kill rules pre-registered. Live micro-pilots are labeled forced where they skipped the paper gate.</span></div><div class="ss-row"><span class="t">Fee tables by venue<span style="display:block;font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:400;margin-top:3px">Dec 10, 2026 · updated Dec 14</span></span><span class="ss-verdict">Proven</span><span class="d" style="flex:1 1 100%;text-align:left;font-family:var(--serif,Georgia,serif);font-size:15px;color:var(--ink)">At 50¢ taker cost per 100 contracts: Kalshi $1.75, Novig $0.75, ProphetX $0.625. Polymarket US API rate confirmed 0.0695 coefficient with 70% taker rebate through Dec 31 — overcharged fills under specialist review.</span></div><div class="ss-row"><span class="t">California platforms & bonus review<span style="display:block;font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:400;margin-top:3px">Dec 13, 2026</span></span><span class="ss-verdict">Paper</span><span class="d" style="flex:1 1 100%;text-align:left;font-family:var(--serif,Georgia,serif);font-size:15px;color:var(--ink)">Every CA-usable platform mapped: used, unused, bonus terms. Gemini Predictions and SmackTok were the unused candidates; OG.com has no public retail API and stays manual.</span></div><div class="ss-row"><span class="t">Exit-strategy design<span style="display:block;font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:400;margin-top:3px">Dec 13–14, 2026</span></span><span class="ss-verdict">Paper</span><span class="d" style="flex:1 1 100%;text-align:left;font-family:var(--serif,Georgia,serif);font-size:15px;color:var(--ink)">Tiered exits by entry price, hedge only where cash-out does not exist (Novig/ProphetX), sell on Kalshi/Polymarket. Paired grading vs hold-to-resolution, net fees both ways; overlay survives only if paired Δ CI excludes zero at n≥50.</span></div><div class="ss-row"><span class="t">Backtest verdicts — zero proven edges<span style="display:block;font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:400;margin-top:3px">Dec 7–8, 2026</span></span><span class="ss-verdict">Dead</span><span class="d" style="flex:1 1 100%;text-align:left;font-family:var(--serif,Georgia,serif);font-size:15px;color:var(--ink)">Full sweep found zero proven edges. Worst-unit 49.1% (n=3,124), expert consensus 50.3% (n=9,659), fade-public and steam dead. Paper leads only: wind unders, totals-up fade, halftime trailer, TC8.</span></div></div>
+      <p class="note" style="margin-top:14px">Strategy tiers: <a href="#strategies" data-goto="strategies">Strategies</a> · Killed list and CLV: <a href="#record" data-goto="record">Our record</a> · Methods detail below.</p>
+    </div>
+    
+<script>
+(function(){
+document.querySelectorAll('button.ss-info').forEach(function(btn){
+  if(btn.dataset.ssBound)return;btn.dataset.ssBound="1";
+  btn.addEventListener('click',function(e){e.stopPropagation();
+    var wrap=btn.closest('.ss-infowrap'),was=wrap.classList.contains('open');
+    document.querySelectorAll('.ss-infowrap.open').forEach(function(w){w.classList.remove('open');w.querySelector('button.ss-info').setAttribute('aria-expanded','false');});
+    if(!was){wrap.classList.add('open');btn.setAttribute('aria-expanded','true');}});
+});
+document.addEventListener('click',function(){
+  document.querySelectorAll('.ss-infowrap.open').forEach(function(w){w.classList.remove('open');w.querySelector('button.ss-info').setAttribute('aria-expanded','false');});
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.dispatchEvent(new Event('click'));});
+})();
+</script>
+
     <h1>How it works, <em>in plain words.</em></h1>
     <p class="lede">This site is an experiment tracker. It tests whether our models can beat the market. It gives a chance for every game, and it keeps a public record of how its forecasts and experiments did &mdash; including the ones that lost.</p>
     <p class="lede" style="margin-top:10px">The numbers are early. They are still proving themselves. So <a href="#record" data-goto="record">Our record</a> shows every settled pick with its result and date. Look there before you trust any number here.</p>
