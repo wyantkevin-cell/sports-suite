@@ -32,6 +32,37 @@
     },
     {
       "commence_time": "2026-12-15T00:00:00Z",
+      "edge_pp": 2.16,
+      "ev_pct": 4.53,
+      "event_id": "552f77d3391bce3b40165e8ae40f8220",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.86,
+        "novig_taker": 2.96,
+        "prophetx_taker": 3.22
+      },
+      "flagged_at": "2026-12-14T23:17:31.967048+00:00",
+      "game": "Towson Tigers @ Howard Bison",
+      "id": "147db18840cfbdae",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4978,
+      "pinnacle_last_update": "2026-12-14T23:17:22Z",
+      "pinnacle_quote_age_secs": 10.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Howard Bison",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.4762,
+      "soft_price_american": 110,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-15T00:00:00Z",
       "edge_pp": 0.58,
       "ev_pct": 2.86,
       "event_id": "88205a7c65a254c1bbb2729cd125dc05",
@@ -1650,6 +1681,36 @@
     },
     {
       "commence_time": "2026-12-19T22:00:00Z",
+      "edge_pp": 0.55,
+      "ev_pct": 3.15,
+      "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.63,
+        "novig_taker": 0.67,
+        "prophetx_taker": 1.08
+      },
+      "flagged_at": "2026-12-14T23:17:29.580509+00:00",
+      "game": "Seattle Seahawks @ Philadelphia Eagles",
+      "id": "15bd7bf6ec5ff9ab",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1794,
+      "pinnacle_last_update": "2026-12-14T23:17:14Z",
+      "pinnacle_quote_age_secs": 15.6,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Philadelphia Eagles",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.1739,
+      "soft_price_american": 475,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T22:00:00Z",
       "edge_pp": 0.52,
       "ev_pct": 2.97,
       "event_id": "171aba127aaad3dcbe32a02fc194eb32",
@@ -2775,7 +2836,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T23:02:48.381300+00:00",
+  "generated_at": "2026-12-14T23:17:43.967883+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
