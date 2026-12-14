@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "generated_at_pt": "2026-12-13 12:00:05 PST",
+  "date": "2026-12-14",
+  "generated_at_pt": "2026-12-14 10:10:12 PST",
   "name": "Sim Says bot API \u2014 per-card records",
   "note": "Live-graded straights only, $100 flat per bet. Voids are excluded from W-L and P&L. No backtest is blended in. None of these cards is proven \u2014 the record decides.",
   "records": [
@@ -26,15 +26,15 @@
         "name": "Likely Hits"
       },
       "description": "Picks with a moderate edge over the book \u2014 no more than 20% \u2014 ranked by how likely they are to hit. Up to 5 a day.",
-      "losses": 51,
-      "n": 150,
-      "profit": -270.4,
+      "losses": 52,
+      "n": 155,
+      "profit": -159.3,
       "pushes": 0,
       "record_start": "2026-11-09",
-      "roi_pct": -1.8,
+      "roi_pct": -1.0,
       "stake_per_bet_usd": 100,
       "voids": 1,
-      "wins": 99
+      "wins": 103
     },
     {
       "card": {
@@ -42,15 +42,15 @@
         "name": "Random Check"
       },
       "description": "Five picks drawn at random from the board each day, as a check \u2014 if random beats a method, the method is not doing anything.",
-      "losses": 66,
-      "n": 149,
-      "profit": -965.83,
+      "losses": 68,
+      "n": 154,
+      "profit": -988.6,
       "pushes": 0,
       "record_start": "2026-11-09",
-      "roi_pct": -6.5,
+      "roi_pct": -6.4,
       "stake_per_bet_usd": 100,
       "voids": 2,
-      "wins": 83
+      "wins": 86
     },
     {
       "card": {
@@ -58,15 +58,15 @@
         "name": "What Tested Best"
       },
       "description": "Only our two best-tested pick types: college basketball moneylines and NBA assists, where our number and the book's number are close. Up to 5 a day.",
-      "losses": 35,
-      "n": 90,
-      "profit": -839.83,
+      "losses": 37,
+      "n": 93,
+      "profit": -994.38,
       "pushes": 0,
       "record_start": "2026-11-11",
-      "roi_pct": -9.3,
+      "roi_pct": -10.7,
       "stake_per_bet_usd": 100,
       "voids": 1,
-      "wins": 55
+      "wins": 56
     },
     {
       "card": {
@@ -83,6 +83,23 @@
       "stake_per_bet_usd": 100,
       "voids": null,
       "wins": 20
+    },
+    {
+      "card": {
+        "id": "gold_fades",
+        "name": "Test Card 7 \u2014 NBA dog fades"
+      },
+      "description": "Fade the NBA underdog golds: when Model A's >=3c side is the underdog, the favorite is the pick. NBA underdog golds are 3-19 \u2014 the edge is that record, not the model's number.",
+      "losses": 17,
+      "n": 32,
+      "note": "Fades grade inside Test Card 7 \u2014 this is the shared Test Card 7 record, not a fade-only tally.",
+      "profit": -859.66,
+      "pushes": 0,
+      "record_start": "2026-11-15",
+      "roi_pct": -26.9,
+      "stake_per_bet_usd": 100,
+      "voids": 0,
+      "wins": 15
     }
   ],
   "version": "1.4"
