@@ -213,6 +213,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-15T00:40:00Z",
+      "edge_pp": 0.77,
+      "ev_pct": 2.8,
+      "event_id": "d046e964a12354295244efb4fedeff55",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.28,
+        "novig_taker": 0.62,
+        "prophetx_taker": 0.98
+      },
+      "flagged_at": "2026-12-14T18:17:35.033833+00:00",
+      "game": "Washington Wizards @ Boston Celtics",
+      "id": "d0de22bca5c0da81",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2816,
+      "pinnacle_last_update": "2026-12-14T18:17:22Z",
+      "pinnacle_quote_age_secs": 13.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Washington Wizards",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.274,
+      "soft_price_american": 265,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-15T01:10:00Z",
       "edge_pp": 0.86,
       "ev_pct": 3.15,
@@ -1947,7 +1977,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T18:02:34.149504+00:00",
+  "generated_at": "2026-12-14T18:17:41.660721+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
