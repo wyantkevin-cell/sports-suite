@@ -62,6 +62,66 @@
     },
     {
       "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 1.56,
+      "ev_pct": 12.49,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 6.36,
+        "novig_taker": 9.87,
+        "prophetx_taker": 10.3
+      },
+      "flagged_at": "2026-12-14T03:17:32.474785+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "70ee33d030a6ea7b",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1406,
+      "pinnacle_last_update": "2026-12-14T03:17:29Z",
+      "pinnacle_quote_age_secs": 3.5,
+      "point": null,
+      "side": "Los Angeles Chargers",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.125,
+      "soft_price_american": 700,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 1.24,
+      "ev_pct": 9.68,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 3.58,
+        "novig_taker": 7.06,
+        "prophetx_taker": 7.5
+      },
+      "flagged_at": "2026-12-14T03:17:32.474785+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "ea2b57c3eeb70808",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1406,
+      "pinnacle_last_update": "2026-12-14T03:17:29Z",
+      "pinnacle_quote_age_secs": 3.5,
+      "point": null,
+      "side": "Los Angeles Chargers",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1282,
+      "soft_price_american": 680,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 1.07,
       "ev_pct": 8.27,
       "event_id": "790af233087803c297861901ffa271d7",
@@ -261,6 +321,36 @@
       "soft_price_american": 950,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-20T21:25:00Z",
+      "edge_pp": 1.64,
+      "ev_pct": 5.4,
+      "event_id": "77396e9d565860fbfd05779028223a8a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.52,
+        "novig_taker": 3.31,
+        "prophetx_taker": 3.66
+      },
+      "flagged_at": "2026-12-14T03:17:32.474785+00:00",
+      "game": "Dallas Cowboys @ Los Angeles Rams",
+      "id": "8ba5083ef0c5283d",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3194,
+      "pinnacle_last_update": "2026-12-14T03:17:29Z",
+      "pinnacle_quote_age_secs": 3.5,
+      "point": null,
+      "side": "Dallas Cowboys",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.303,
+      "soft_price_american": 230,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -738,7 +828,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T03:02:38.045864+00:00",
+  "generated_at": "2026-12-14T03:17:39.888140+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
