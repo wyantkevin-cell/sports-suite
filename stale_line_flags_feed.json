@@ -1,6 +1,124 @@
 {
   "flags": [
     {
+      "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 2.36,
+      "ev_pct": 20.04,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 13.86,
+        "novig_taker": 17.39,
+        "prophetx_taker": 17.83
+      },
+      "flagged_at": "2026-12-14T00:47:33.456290+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "4f5c722bc170dd64",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1412,
+      "pinnacle_last_update": "2026-12-14T00:47:23Z",
+      "pinnacle_quote_age_secs": 10.5,
+      "point": null,
+      "side": "Los Angeles Chargers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1176,
+      "soft_price_american": 750,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 2.07,
+      "ev_pct": 17.21,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 11.05,
+        "novig_taker": 14.57,
+        "prophetx_taker": 15.01
+      },
+      "flagged_at": "2026-12-14T00:47:33.456290+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "3dc03c1890a286b5",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1412,
+      "pinnacle_last_update": "2026-12-14T00:47:23Z",
+      "pinnacle_quote_age_secs": 10.5,
+      "point": null,
+      "side": "Los Angeles Chargers",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1205,
+      "soft_price_american": 730,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.79,
+      "ev_pct": 5.92,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.15,
+        "novig_taker": 3.32,
+        "prophetx_taker": 3.75
+      },
+      "flagged_at": "2026-12-14T00:47:33.456290+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "ea03884dbdba32d3",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1412,
+      "pinnacle_last_update": "2026-12-14T00:47:23Z",
+      "pinnacle_quote_age_secs": 10.5,
+      "point": null,
+      "side": "Los Angeles Chargers",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1333,
+      "soft_price_american": 650,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.79,
+      "ev_pct": 5.92,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.15,
+        "novig_taker": 3.32,
+        "prophetx_taker": 3.75
+      },
+      "flagged_at": "2026-12-14T00:47:33.456290+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "5a99149d97058fa1",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1412,
+      "pinnacle_last_update": "2026-12-14T00:47:23Z",
+      "pinnacle_quote_age_secs": 10.5,
+      "point": null,
+      "side": "Los Angeles Chargers",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.1333,
+      "soft_price_american": 650,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-19T20:30:00Z",
       "edge_pp": 0.57,
       "ev_pct": 5.69,
@@ -531,7 +649,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T00:32:40.830013+00:00",
+  "generated_at": "2026-12-14T00:47:40.452297+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
