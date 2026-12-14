@@ -1253,6 +1253,68 @@
     },
     {
       "commence_time": "2026-12-19T22:00:00Z",
+      "edge_pp": 2.65,
+      "ev_pct": 16.44,
+      "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 10.57,
+        "novig_taker": 13.92,
+        "prophetx_taker": 14.34
+      },
+      "flagged_at": "2026-12-14T21:02:33.008195+00:00",
+      "game": "Seattle Seahawks @ Philadelphia Eagles",
+      "id": "41bf6e1198f733e4",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1878,
+      "pinnacle_last_update": "2026-12-14T21:02:02Z",
+      "pinnacle_quote_age_secs": 31.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Philadelphia Eagles",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1613,
+      "soft_price_american": 520,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T22:00:00Z",
+      "edge_pp": 1.39,
+      "ev_pct": 7.99,
+      "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 2.21,
+        "novig_taker": 5.51,
+        "prophetx_taker": 5.92
+      },
+      "flagged_at": "2026-12-14T21:02:33.008195+00:00",
+      "game": "Seattle Seahawks @ Philadelphia Eagles",
+      "id": "26fab8c39e31cee6",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1878,
+      "pinnacle_last_update": "2026-12-14T21:02:02Z",
+      "pinnacle_quote_age_secs": 31.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Philadelphia Eagles",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1739,
+      "soft_price_american": 475,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T22:00:00Z",
       "edge_pp": 1.07,
       "ev_pct": 5.77,
       "event_id": "171aba127aaad3dcbe32a02fc194eb32",
@@ -2286,7 +2348,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T20:47:39.512828+00:00",
+  "generated_at": "2026-12-14T21:02:40.752494+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
