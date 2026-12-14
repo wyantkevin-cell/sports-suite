@@ -10,9 +10,15 @@
       "name": "NBA B2B fade \u2014 gated (desk signal)"
     },
     {
+      "description": "Our five best findings in one card: CFB totals unders, CFB passing unders, CFB rushing yards, next-man-up starter overs, and NBA underdog fades. The card we post to X each day.",
+      "id": "best",
+      "n_signals": 2,
+      "name": "What We Found"
+    },
+    {
       "description": "The bot-facing view of the tradeable Best Findings: NMU starter overs at plus money, CFB totals UNDER fades, NBA dog fades, and gated NBA B2B fades. Each row is a copy of its source-card row (same pick_id, same price fields) with a source_component field \u2014 trade each pick_id once. CFB passing + rushing are Best Findings components but are not Kalshi-tradeable and are excluded.",
       "id": "best_findings",
-      "n_signals": 1,
+      "n_signals": 3,
       "name": "Best Findings (bot card)"
     },
     {
@@ -41,8 +47,8 @@
     }
   ],
   "date": "2026-12-14",
-  "generated_at_pt": "2026-12-14 10:45:16 PST",
-  "halt_reason": "Kevin ordered all live Kalshi trading halted 2026-11-24 10:40 PT; Grok confirmed execution 2026-11-25. Paper-only until Kevin explicitly resumes live trading. Kalshi account is $0.",
+  "generated_at_pt": "2026-12-14 11:59:58 PST",
+  "halt_reason": "Kevin halted these legacy Kalshi signal strategies 2026-11-24; they stay paper-only / not bot-tradeable. This flag does NOT halt Kevin's live desk (armed Dec 11-12, Grok bot on the stale-line feed within $2/$10 guardrails) -- it only gates the old bot-API signals and the retired kalshi_favorite_buyer / kalshi_longshot_fade / kalshi_nba_prop_edge scripts. Reconciled 2026-12-14: do not lift this flag to 'fix' the desk; lifting it would re-enable dead strategies.",
   "halt_since": "2026-11-24",
   "holds": {
     "b2b_fade": {
@@ -55,6 +61,120 @@
   "name": "Sim Says bot API \u2014 today's signals",
   "note": "Paper signals from the Sim Says experiment board. These are our numbers vs the book's numbers \u2014 not promises, not proven winners. Check `date` before trading: an old date means a stale file. Empty `signals` means no signals today \u2014 never trade yesterday's.",
   "signals": [
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-14",
+      "description": "Jake Laravia (LAL) over 7.5 points",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-14 10:47:52 PST",
+      "edge_pp": 0.12,
+      "family": "NBA:points",
+      "game_date": "2026-12-14",
+      "game_id": "2026-12-14-NBA-LAL-NOP",
+      "line": 7.5,
+      "line_odds": "104",
+      "market": "points",
+      "market_prob": 0.4902,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4914,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "NOP",
+      "pick_id": "20261214-NMU-LAL-jake-laravia-points",
+      "player": "Jake Laravia",
+      "selected_at_pt": "2026-12-14 10:47:52 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-14 19:00 PT",
+      "status": "pregame",
+      "team": "LAL",
+      "type": "prop",
+      "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-14",
+      "description": "Matisse Thybulle (LAL) over 7.5 points",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-14 10:47:52 PST",
+      "edge_pp": 0.14,
+      "family": "NBA:points",
+      "game_date": "2026-12-14",
+      "game_id": "2026-12-14-NBA-LAL-NOP",
+      "line": 7.5,
+      "line_odds": "102",
+      "market": "points",
+      "market_prob": 0.495,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4964,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "NOP",
+      "pick_id": "20261214-NMU-LAL-matisse-thybulle-points",
+      "player": "Matisse Thybulle",
+      "selected_at_pt": "2026-12-14 10:47:52 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-14 19:00 PT",
+      "status": "pregame",
+      "team": "LAL",
+      "type": "prop",
+      "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "gold_fades",
+        "name": "Test Card 7 \u2014 NBA dog fades"
+      },
+      "date": "2026-12-14",
+      "description": "HOU to win vs NYK (fade)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-14 10:47:52 PST",
+      "edge_c": null,
+      "edge_pp": -6.36,
+      "fade": true,
+      "faded_side": null,
+      "family": "ML:NBA",
+      "game_date": "2026-12-14",
+      "game_id": "2026-12-14-NBA-HOU-NYK",
+      "line": null,
+      "line_odds": "-179",
+      "market": "moneyline",
+      "market_prob": 0.6416,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.578,
+      "model_version": "ALL_IN v1.2",
+      "opponent": "NYK",
+      "pick_id": "20261214-G05",
+      "player": null,
+      "selected_at_pt": "2026-12-14 10:47:52 PST",
+      "side": "home",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-14 17:30 PT",
+      "status": "pregame",
+      "team": "HOU",
+      "type": "moneyline",
+      "value_pct": null
+    },
     {
       "bot_tradeable": false,
       "card": {
@@ -428,17 +548,17 @@
     {
       "bot_tradeable": false,
       "card": {
-        "id": "gold_fades",
-        "name": "Test Card 7 \u2014 NBA dog fades"
+        "id": "best_findings",
+        "name": "Best Findings (bot card)"
       },
       "date": "2026-12-14",
       "description": "HOU to win vs NYK (fade)",
       "early_flag": true,
-      "early_logged_at_pt": "2026-12-14 06:22:35 PST",
-      "edge_c": 3.8,
+      "early_logged_at_pt": "2026-12-14 10:47:52 PST",
+      "edge_c": null,
       "edge_pp": -6.36,
       "fade": true,
-      "faded_side": "NYK",
+      "faded_side": null,
       "family": "ML:NBA",
       "game_date": "2026-12-14",
       "game_id": "2026-12-14-NBA-HOU-NYK",
@@ -447,23 +567,24 @@
       "market": "moneyline",
       "market_prob": 0.6416,
       "markets": {
-        "kalshi": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec14nykhou",
-        "novig": "https://novig.com/event-markets/01a267f4-e2ec-7150-afa8-b5e89b550c4c",
-        "polymarket": "https://polymarket.us/event/nba-nyk-hou-2026-12-14"
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
       },
       "model_prob": 0.578,
       "model_version": "ALL_IN v1.2",
       "opponent": "NYK",
       "pick_id": "20261214-G05",
       "player": null,
-      "selected_at_pt": "2026-12-14 06:22:35 PST",
+      "selected_at_pt": "2026-12-14 10:47:52 PST",
       "side": "home",
+      "source_component": "gold_fades",
       "sport": "NBA",
       "start_time_pt": "2026-12-14 17:30 PT",
       "status": "pregame",
       "team": "HOU",
       "type": "moneyline",
-      "value_pct": -9.91
+      "value_pct": null
     },
     {
       "bot_tradeable": false,
@@ -472,39 +593,88 @@
         "name": "Best Findings (bot card)"
       },
       "date": "2026-12-14",
-      "description": "HOU to win vs NYK (fade)",
+      "description": "Matisse Thybulle (LAL) over 7.5 points \u2014 next man up (Luka Doncic out)",
       "early_flag": true,
-      "early_logged_at_pt": "2026-12-14 06:22:35 PST",
-      "edge_c": 3.8,
-      "edge_pp": -6.36,
-      "fade": true,
-      "faded_side": "NYK",
-      "family": "ML:NBA",
+      "early_logged_at_pt": "2026-12-14 10:44:49 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 0.14,
+      "family": "NBA:points",
       "game_date": "2026-12-14",
-      "game_id": "2026-12-14-NBA-HOU-NYK",
-      "line": null,
-      "line_odds": "-179",
-      "market": "moneyline",
-      "market_prob": 0.6416,
+      "game_id": "2026-12-14-NBA-LAL-NOP",
+      "line": 7.5,
+      "line_odds": "102",
+      "market": "points",
+      "market_prob": 0.495,
       "markets": {
-        "kalshi": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec14nykhou",
-        "novig": "https://novig.com/event-markets/01a267f4-e2ec-7150-afa8-b5e89b550c4c",
-        "polymarket": "https://polymarket.us/event/nba-nyk-hou-2026-12-14"
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
       },
-      "model_prob": 0.578,
-      "model_version": "ALL_IN v1.2",
-      "opponent": "NYK",
-      "pick_id": "20261214-G05",
-      "player": null,
-      "selected_at_pt": "2026-12-14 06:22:35 PST",
-      "side": "home",
-      "source_component": "gold_fades",
+      "model_prob": 0.4964,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 2,
+          "player": "Luka Doncic"
+        }
+      ],
+      "opponent": "NOP",
+      "pick_id": "20261214-NMU-LAL-matisse-thybulle-points",
+      "player": "Matisse Thybulle",
+      "selected_at_pt": "2026-12-14 10:44:49 PST",
+      "side": "over",
+      "source_component": "nmu",
       "sport": "NBA",
-      "start_time_pt": "2026-12-14 17:30 PT",
+      "start_time_pt": "2026-12-14 19:00 PT",
       "status": "pregame",
-      "team": "HOU",
-      "type": "moneyline",
-      "value_pct": -9.91
+      "team": "LAL",
+      "type": "prop",
+      "value_pct": 0.28
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best_findings",
+        "name": "Best Findings (bot card)"
+      },
+      "date": "2026-12-14",
+      "description": "Jake Laravia (LAL) over 7.5 points \u2014 next man up (Luka Doncic out)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-14 10:44:49 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 0.12,
+      "family": "NBA:points",
+      "game_date": "2026-12-14",
+      "game_id": "2026-12-14-NBA-LAL-NOP",
+      "line": 7.5,
+      "line_odds": "104",
+      "market": "points",
+      "market_prob": 0.4902,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4914,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 2,
+          "player": "Luka Doncic"
+        }
+      ],
+      "opponent": "NOP",
+      "pick_id": "20261214-NMU-LAL-jake-laravia-points",
+      "player": "Jake Laravia",
+      "selected_at_pt": "2026-12-14 10:44:49 PST",
+      "side": "over",
+      "source_component": "nmu",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-14 19:00 PT",
+      "status": "pregame",
+      "team": "LAL",
+      "type": "prop",
+      "value_pct": 0.24
     },
     {
       "bot_tradeable": false,
