@@ -32,10 +32,16 @@
       "id": "r",
       "n_signals": 5,
       "name": "Random Check"
+    },
+    {
+      "description": "NBA starter overs at plus money when a high-usage teammate is out. Backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp \u2014 the edge is the role change, not the model number. 1-contract live test from Nov 19.",
+      "id": "nmu",
+      "n_signals": 2,
+      "name": "Next-man-up starter overs"
     }
   ],
   "date": "2026-12-14",
-  "generated_at_pt": "2026-12-14 10:10:12 PST",
+  "generated_at_pt": "2026-12-14 10:45:16 PST",
   "halt_reason": "Kevin ordered all live Kalshi trading halted 2026-11-24 10:40 PT; Grok confirmed execution 2026-11-25. Paper-only until Kevin explicitly resumes live trading. Kalshi account is $0.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -499,6 +505,94 @@
       "team": "HOU",
       "type": "moneyline",
       "value_pct": -9.91
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "nmu",
+        "name": "Next-man-up starter overs"
+      },
+      "date": "2026-12-14",
+      "description": "Matisse Thybulle (LAL) over 7.5 points \u2014 next man up (Luka Doncic out)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-14 10:44:49 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 0.14,
+      "family": "NBA:points",
+      "game_date": "2026-12-14",
+      "game_id": "2026-12-14-NBA-LAL-NOP",
+      "line": 7.5,
+      "line_odds": "102",
+      "market": "points",
+      "market_prob": 0.495,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4964,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 2,
+          "player": "Luka Doncic"
+        }
+      ],
+      "opponent": "NOP",
+      "pick_id": "20261214-NMU-LAL-matisse-thybulle-points",
+      "player": "Matisse Thybulle",
+      "selected_at_pt": "2026-12-14 10:44:49 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-14 19:00 PT",
+      "status": "pregame",
+      "team": "LAL",
+      "type": "prop",
+      "value_pct": 0.28
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "nmu",
+        "name": "Next-man-up starter overs"
+      },
+      "date": "2026-12-14",
+      "description": "Jake Laravia (LAL) over 7.5 points \u2014 next man up (Luka Doncic out)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-14 10:44:49 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 0.12,
+      "family": "NBA:points",
+      "game_date": "2026-12-14",
+      "game_id": "2026-12-14-NBA-LAL-NOP",
+      "line": 7.5,
+      "line_odds": "104",
+      "market": "points",
+      "market_prob": 0.4902,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4914,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 2,
+          "player": "Luka Doncic"
+        }
+      ],
+      "opponent": "NOP",
+      "pick_id": "20261214-NMU-LAL-jake-laravia-points",
+      "player": "Jake Laravia",
+      "selected_at_pt": "2026-12-14 10:44:49 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-14 19:00 PT",
+      "status": "pregame",
+      "team": "LAL",
+      "type": "prop",
+      "value_pct": 0.24
     }
   ],
   "trading_halted": true,
