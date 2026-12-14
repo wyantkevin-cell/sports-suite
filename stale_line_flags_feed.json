@@ -367,6 +367,66 @@
     },
     {
       "commence_time": "2026-12-15T02:00:00Z",
+      "edge_pp": 1.69,
+      "ev_pct": 4.06,
+      "event_id": "89593ae8eeeffb9c47ef5f8b672514f8",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.02,
+        "novig_taker": 2.31,
+        "prophetx_taker": 2.6
+      },
+      "flagged_at": "2026-12-14T21:32:34.317583+00:00",
+      "game": "Cal Baptist Lancers @ UC Davis Aggies",
+      "id": "ea5dd94babb3483c",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4336,
+      "pinnacle_last_update": "2026-12-14T21:32:27Z",
+      "pinnacle_quote_age_secs": 7.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Cal Baptist Lancers",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.4167,
+      "soft_price_american": 140,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-15T02:00:00Z",
+      "edge_pp": 1.34,
+      "ev_pct": 3.19,
+      "event_id": "89593ae8eeeffb9c47ef5f8b672514f8",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.87,
+        "novig_taker": 1.45,
+        "prophetx_taker": 1.74
+      },
+      "flagged_at": "2026-12-14T21:32:34.317583+00:00",
+      "game": "Cal Baptist Lancers @ UC Davis Aggies",
+      "id": "7fa9379b6eec119c",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4336,
+      "pinnacle_last_update": "2026-12-14T21:32:27Z",
+      "pinnacle_quote_age_secs": 7.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Cal Baptist Lancers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.4202,
+      "soft_price_american": 138,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-15T02:00:00Z",
       "edge_pp": 1.11,
       "ev_pct": 2.95,
       "event_id": "8967de45fc89cfc8d5ee0ef7321f96b4",
@@ -2440,7 +2500,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T21:17:41.931055+00:00",
+  "generated_at": "2026-12-14T21:32:37.651377+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
