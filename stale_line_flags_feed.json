@@ -824,6 +824,37 @@
     },
     {
       "commence_time": "2026-12-18T19:30:00Z",
+      "edge_pp": 1.74,
+      "ev_pct": 10.46,
+      "event_id": "8e52a80ab735764d2b74aa0eeeac9978",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.63,
+        "novig_taker": 7.96,
+        "prophetx_taker": 8.38
+      },
+      "flagged_at": "2026-12-14T19:02:36.919167+00:00",
+      "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
+      "id": "cd53f30a28e0907c",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1841,
+      "pinnacle_last_update": "2026-12-14T19:02:35Z",
+      "pinnacle_quote_age_secs": 1.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Cincinnati Bearcats",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T19:30:00Z",
       "edge_pp": 1.76,
       "ev_pct": 10.03,
       "event_id": "8e52a80ab735764d2b74aa0eeeac9978",
@@ -972,6 +1003,37 @@
       "soft_price_american": 440,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T20:30:00Z",
+      "edge_pp": 1.14,
+      "ev_pct": 11.24,
+      "event_id": "72454370ae4133ce910736bd79a3035c",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.95,
+        "novig_taker": 8.54,
+        "prophetx_taker": 8.99
+      },
+      "flagged_at": "2026-12-14T19:02:36.919167+00:00",
+      "game": "Boise State Broncos @ Texas Longhorns",
+      "id": "14231e243e1680b6",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1124,
+      "pinnacle_last_update": "2026-12-14T19:02:35Z",
+      "pinnacle_quote_age_secs": 1.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Boise State Broncos",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.101,
+      "soft_price_american": 890,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -1454,6 +1516,37 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.1786,
       "soft_price_american": 460,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-29T19:00:00Z",
+      "edge_pp": 1.76,
+      "ev_pct": 10.04,
+      "event_id": "1959255d1e50cb582a1aaece9ae0fa0e",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.27,
+        "novig_taker": 7.57,
+        "prophetx_taker": 7.98
+      },
+      "flagged_at": "2026-12-14T19:02:36.919167+00:00",
+      "game": "East Carolina Pirates @ South Carolina Gamecocks",
+      "id": "f510f1f4f46fb755",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.193,
+      "pinnacle_last_update": "2026-12-14T19:02:35Z",
+      "pinnacle_quote_age_secs": 1.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "East Carolina Pirates",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1754,
+      "soft_price_american": 470,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -2070,7 +2163,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-14T18:47:35.358191+00:00",
+  "generated_at": "2026-12-14T19:02:47.205407+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
