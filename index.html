@@ -1016,6 +1016,70 @@ html[data-theme="terminal"] :focus-visible{outline:2px solid var(--accent);outli
     <p class="lede">Every experiment public. Every result graded. We show what works and what doesn&rsquo;t.</p>
     <div class="freshness"></div>
 
+    <!-- ============ DESK STRIP (rework step 1, Dec 14 2026) ============ -->
+    <section class="block" id="deskStrip" aria-label="Live trading desk">
+      <p class="kicker">The Desk &middot; Live</p>
+      <h2>Everyone else sells picks. We publish evidence.</h2>
+      <p class="sub">Real money, small caps, every fill graded against the sharp close. Balances and CLV are current; open positions show as a count only &mdash; sides publish after exit or settlement. Flags show count and EV only, never sides pre-event.</p>
+      <div id="deskVenues" class="rows"><p class="sub">Loading venue balances&hellip;</p></div>
+      <div id="deskMeta" class="rows"></div>
+      <p class="note" id="deskStale" hidden><b>Stale feed warning:</b> desk data is over 2 hours old. Numbers below may not be current &mdash; the bot does not trade on stale data, and neither should you trust it.</p>
+      <p class="note" id="deskUpdated"></p>
+      <p class="note"><b>Guardrails:</b> $2 max/trade &middot; $10 max loss/day/account &middot; fee-adjusted vs sharp fair (Circa reference while Pinnacle is absent) &middot; kill switch anytime.</p>
+    </section>
+    <script>
+    (function(){
+      var VENUES=[["kalshi","Kalshi"],["polymarket_us","Polymarket US"],["prophetx","ProphetX"],["novig","Novig"]];
+      function money(v){return v==null?"—":"$"+Number(v).toFixed(2);}
+      function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+      function row(a,b,c){return '<div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>'+a+'</b><span>'+b+'</span></div><div style="text-align:right"><div class="num" style="font-size:20px">'+c+'</div></div></div>';}
+      fetch("https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json?v="+Date.now())
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var html="";
+          VENUES.forEach(function(pair){
+            var v=(d.venues||{})[pair[0]]||{};
+            var open=v.open_positions_count==null?"—":v.open_positions_count;
+            html+=row(esc(pair[1]),open+" open position"+(open===1?"":"s")+" (sides publish after exit)",money(v.cash_balance_usd));
+          });
+          var t=d.totals||{};
+          html+=row("Desk total",(t.open_positions==null?"—":t.open_positions)+" open positions across venues",money(t.cash_balance_usd));
+          document.getElementById("deskVenues").innerHTML=html;
+          var clv=d.clv||t.clv||null;
+          var meta="";
+          if(clv&&clv.net_fees_pct!=null){
+            meta+=row("CLV net of fees","n="+(clv.n==null?"—":clv.n)+" fills, real fill prices",Number(clv.net_fees_pct).toFixed(2)+"%");
+          }else{
+            meta+=row("CLV net of fees","the scoreboard &mdash; fills graded against the sharp close","Grading in progress");
+          }
+          document.getElementById("deskMeta").innerHTML=meta;
+          var gen=d.generated_at?new Date(d.generated_at):null;
+          if(gen&&!isNaN(gen)){
+            document.getElementById("deskUpdated").textContent="Desk feed updated "+gen.toLocaleString()+".";
+            var ageH=(Date.now()-gen.getTime())/3600000;
+            var hr=new Date().getHours();
+            if(ageH>2&&hr>=6&&hr<23){document.getElementById("deskStale").hidden=false;}
+          }
+        })
+        .catch(function(){
+          document.getElementById("deskVenues").innerHTML='<p class="sub">Desk feed unavailable right now. No numbers shown rather than stale ones.</p>';
+        });
+      fetch("https://thesimsays.com/stale_line_flags_feed.json?v="+Date.now())
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var flags=d.flags||[];
+          var b={"2.5–5% EV":0,"5–10% EV":0,"10%+ EV":0};
+          flags.forEach(function(f){var e=Number(f.ev_pct);if(e<5)b["2.5–5% EV"]++;else if(e<10)b["5–10% EV"]++;else b["10%+ EV"]++;});
+          var dist=Object.keys(b).map(function(k){return b[k]+" at "+k;}).join(" · ");
+          var el=document.createElement("div");
+          el.innerHTML=row("Live stale-line flags",dist+" &mdash; sides revealed after grading",flags.length);
+          document.getElementById("deskMeta").appendChild(el.firstChild);
+        })
+        .catch(function(){});
+    })();
+    </script>
+
+
     <section class="block" aria-label="All tools">
       <h2>Everything else</h2>
       <div class="toollist">
