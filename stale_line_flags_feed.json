@@ -311,6 +311,37 @@
     },
     {
       "commence_time": "2026-12-16T00:00:00Z",
+      "edge_pp": 0.43,
+      "ev_pct": 8.71,
+      "event_id": "9cf58a40e1dd3e408d93d17139bf7388",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 2.06,
+        "novig_taker": 5.86,
+        "prophetx_taker": 6.33
+      },
+      "flagged_at": "2026-12-15T22:32:34.837061+00:00",
+      "game": "UNC Greensboro Spartans @ Seton Hall Pirates",
+      "id": "9a2b475b59485712",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0538,
+      "pinnacle_last_update": "2026-12-15T22:31:56Z",
+      "pinnacle_quote_age_secs": 38.8,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "UNC Greensboro Spartans",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.0495,
+      "soft_price_american": 1920,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-16T00:00:00Z",
       "edge_pp": 1.85,
       "ev_pct": 8.32,
       "event_id": "bfe30f8add3223d633f69e4ac6a5b318",
@@ -4939,7 +4970,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T22:17:40.120703+00:00",
+  "generated_at": "2026-12-15T22:32:41.368129+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
