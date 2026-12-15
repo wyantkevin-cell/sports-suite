@@ -308,6 +308,66 @@
     },
     {
       "commence_time": "2026-12-16T00:00:00Z",
+      "edge_pp": 0.82,
+      "ev_pct": 3.29,
+      "event_id": "ca7ec20063f525b9cd1503c5b4cf7957",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.96,
+        "novig_taker": 1.04,
+        "prophetx_taker": 1.42
+      },
+      "flagged_at": "2026-12-15T14:47:32.282231+00:00",
+      "game": "Delaware Blue Hens @ Duquesne Dukes",
+      "id": "f33c896889b909fa",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2582,
+      "pinnacle_last_update": "2026-12-15T14:47:24Z",
+      "pinnacle_quote_age_secs": 8.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Delaware Blue Hens",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.25,
+      "soft_price_american": 300,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-16T00:00:00Z",
+      "edge_pp": 0.82,
+      "ev_pct": 3.29,
+      "event_id": "ca7ec20063f525b9cd1503c5b4cf7957",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.96,
+        "novig_taker": 1.04,
+        "prophetx_taker": 1.42
+      },
+      "flagged_at": "2026-12-15T14:47:32.282231+00:00",
+      "game": "Delaware Blue Hens @ Duquesne Dukes",
+      "id": "cb3dfc0a81773429",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2582,
+      "pinnacle_last_update": "2026-12-15T14:47:24Z",
+      "pinnacle_quote_age_secs": 8.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Delaware Blue Hens",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.25,
+      "soft_price_american": 300,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-16T00:00:00Z",
       "edge_pp": 0.15,
       "ev_pct": 3.13,
       "event_id": "9cf58a40e1dd3e408d93d17139bf7388",
@@ -3231,7 +3291,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T14:32:46.762849+00:00",
+  "generated_at": "2026-12-15T14:47:38.777989+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
