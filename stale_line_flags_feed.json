@@ -2417,6 +2417,36 @@
     {
       "commence_time": "2026-12-19T22:00:00Z",
       "edge_pp": 0.75,
+      "ev_pct": 4.36,
+      "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.44,
+        "novig_taker": 1.87,
+        "prophetx_taker": 2.29
+      },
+      "flagged_at": "2026-12-15T18:47:29.274372+00:00",
+      "game": "Seattle Seahawks @ Philadelphia Eagles",
+      "id": "cd8b4a5a270515d2",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1787,
+      "pinnacle_last_update": "2026-12-15T18:47:25Z",
+      "pinnacle_quote_age_secs": 4.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Philadelphia Eagles",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1712,
+      "soft_price_american": 484,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T22:00:00Z",
+      "edge_pp": 0.75,
       "ev_pct": 4.3,
       "event_id": "171aba127aaad3dcbe32a02fc194eb32",
       "execution_tier": "taker_viable",
@@ -3813,7 +3843,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T18:32:40.854375+00:00",
+  "generated_at": "2026-12-15T18:47:34.698510+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
