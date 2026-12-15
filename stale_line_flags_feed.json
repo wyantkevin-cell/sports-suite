@@ -823,6 +823,67 @@
     },
     {
       "commence_time": "2026-12-16T01:45:00Z",
+      "edge_pp": 1.56,
+      "ev_pct": 5.3,
+      "event_id": "d77a9b6856a0d33536b4cfb5969965fb",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.36,
+        "novig_taker": 3.18,
+        "prophetx_taker": 3.54
+      },
+      "flagged_at": "2026-12-15T18:32:31.091244+00:00",
+      "game": "Sam Houston St Bearkats @ Omaha Mavericks",
+      "id": "f230d979a0a21f21",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3097,
+      "pinnacle_last_update": "2026-12-15T18:32:12Z",
+      "pinnacle_quote_age_secs": 19.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Omaha Mavericks",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.2941,
+      "soft_price_american": 240,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-16T01:45:00Z",
+      "edge_pp": 1.12,
+      "ev_pct": 3.75,
+      "event_id": "d77a9b6856a0d33536b4cfb5969965fb",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.16,
+        "novig_taker": 1.65,
+        "prophetx_taker": 2.0
+      },
+      "flagged_at": "2026-12-15T18:32:31.091244+00:00",
+      "game": "Sam Houston St Bearkats @ Omaha Mavericks",
+      "id": "4ed5efb450de9845",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3097,
+      "pinnacle_last_update": "2026-12-15T18:32:12Z",
+      "pinnacle_quote_age_secs": 19.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Omaha Mavericks",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2985,
+      "soft_price_american": 235,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-16T01:45:00Z",
       "edge_pp": 0.96,
       "ev_pct": 2.98,
       "event_id": "d77a9b6856a0d33536b4cfb5969965fb",
@@ -2129,6 +2190,37 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.1562,
       "soft_price_american": 540,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T22:00:00Z",
+      "edge_pp": 1.87,
+      "ev_pct": 11.68,
+      "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 5.8,
+        "novig_taker": 9.16,
+        "prophetx_taker": 9.58
+      },
+      "flagged_at": "2026-12-15T18:32:29.537058+00:00",
+      "game": "Seattle Seahawks @ Philadelphia Eagles",
+      "id": "cb37a56c99e087e5",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1787,
+      "pinnacle_last_update": "2026-12-15T18:32:00Z",
+      "pinnacle_quote_age_secs": 29.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Philadelphia Eagles",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.16,
+      "soft_price_american": 525,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -3721,7 +3813,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T18:17:48.135843+00:00",
+  "generated_at": "2026-12-15T18:32:40.854375+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
