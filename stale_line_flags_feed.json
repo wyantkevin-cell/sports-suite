@@ -1310,6 +1310,36 @@
     },
     {
       "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.46,
+      "ev_pct": 3.07,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.88,
+        "novig_taker": 0.52,
+        "prophetx_taker": 0.94
+      },
+      "flagged_at": "2026-12-15T15:32:41.319351+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "d5c8677c7feef232",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1538,
+      "pinnacle_last_update": "2026-12-15T15:32:29Z",
+      "pinnacle_quote_age_secs": 12.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1493,
+      "soft_price_american": 570,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 0.36,
       "ev_pct": 2.65,
       "event_id": "790af233087803c297861901ffa271d7",
@@ -3322,7 +3352,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T15:17:38.087770+00:00",
+  "generated_at": "2026-12-15T15:32:50.202096+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
