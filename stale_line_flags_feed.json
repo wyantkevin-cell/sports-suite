@@ -2,6 +2,37 @@
   "flags": [
     {
       "commence_time": "2026-12-15T01:10:00Z",
+      "edge_pp": 2.15,
+      "ev_pct": 4.51,
+      "event_id": "288428111619a0d62ffbfe45224bf9f9",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.84,
+        "novig_taker": 2.94,
+        "prophetx_taker": 3.2
+      },
+      "flagged_at": "2026-12-15T01:02:32.554075+00:00",
+      "game": "Golden State Warriors @ Memphis Grizzlies",
+      "id": "cd0168ddc83117f2",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4976,
+      "pinnacle_last_update": "2026-12-15T01:02:31Z",
+      "pinnacle_quote_age_secs": 1.6,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Golden State Warriors",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.4762,
+      "soft_price_american": 110,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-15T01:10:00Z",
       "edge_pp": 0.86,
       "ev_pct": 3.15,
       "event_id": "c4840ea749393e514e5c22fa27b3ee75",
@@ -2532,7 +2563,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T00:47:40.634377+00:00",
+  "generated_at": "2026-12-15T01:02:41.618463+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
