@@ -494,6 +494,36 @@
     },
     {
       "commence_time": "2026-12-16T00:00:00Z",
+      "edge_pp": 0.65,
+      "ev_pct": 4.52,
+      "event_id": "52d0957261de9a6b3f6e3dd561109495",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.48,
+        "novig_taker": 1.95,
+        "prophetx_taker": 2.38
+      },
+      "flagged_at": "2026-12-15T23:17:34.800944+00:00",
+      "game": "Indiana St Sycamores @ UIC Flames",
+      "id": "d395456d9e61589d",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1493,
+      "pinnacle_last_update": "2026-12-15T23:17:30Z",
+      "pinnacle_quote_age_secs": 4.8,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Indiana St Sycamores",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1429,
+      "soft_price_american": 600,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-16T00:00:00Z",
       "edge_pp": 0.99,
       "ev_pct": 4.45,
       "event_id": "ca7ec20063f525b9cd1503c5b4cf7957",
@@ -4908,7 +4938,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T23:02:50.206526+00:00",
+  "generated_at": "2026-12-15T23:17:37.417847+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
