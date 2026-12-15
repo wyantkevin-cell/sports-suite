@@ -64,6 +64,37 @@
     },
     {
       "commence_time": "2026-12-15T23:00:00Z",
+      "edge_pp": 0.66,
+      "ev_pct": 10.49,
+      "event_id": "8a40d0329e1294fd429bb8fb430c9979",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 3.93,
+        "novig_taker": 7.68,
+        "prophetx_taker": 8.15
+      },
+      "flagged_at": "2026-12-15T16:32:32.294819+00:00",
+      "game": "Stony Brook Seawolves @ Ohio State Buckeyes",
+      "id": "b29a9fe1ab6b1459",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0691,
+      "pinnacle_last_update": "2026-12-15T16:31:44Z",
+      "pinnacle_quote_age_secs": 48.3,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Stony Brook Seawolves",
+      "soft_book": "fanatics",
+      "soft_implied_prob": 0.0625,
+      "soft_price_american": 1500,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-15T23:00:00Z",
       "edge_pp": 0.24,
       "ev_pct": 3.58,
       "event_id": "8a40d0329e1294fd429bb8fb430c9979",
@@ -3505,7 +3536,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T16:17:41.462446+00:00",
+  "generated_at": "2026-12-15T16:32:36.767543+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
