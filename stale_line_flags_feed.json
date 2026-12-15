@@ -975,6 +975,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-16T01:00:00Z",
+      "edge_pp": 0.88,
+      "ev_pct": 3.07,
+      "event_id": "2bdfc1df763ab3de1015eb73a2a46619",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.93,
+        "novig_taker": 0.93,
+        "prophetx_taker": 1.28
+      },
+      "flagged_at": "2026-12-15T20:02:35.713253+00:00",
+      "game": "UC San Diego Tritons @ St. Thomas (MN) Tommies",
+      "id": "4e3b300781d51fca",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2945,
+      "pinnacle_last_update": "2026-12-15T20:02:12Z",
+      "pinnacle_quote_age_secs": 23.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "UC San Diego Tritons",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2857,
+      "soft_price_american": 250,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-16T01:45:00Z",
       "edge_pp": 1.56,
       "ev_pct": 5.3,
@@ -3237,6 +3267,37 @@
     },
     {
       "commence_time": "2026-12-20T00:30:00Z",
+      "edge_pp": 1.27,
+      "ev_pct": 5.4,
+      "event_id": "caa5491e80a29e45e2c769070ec1c5eb",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.05,
+        "novig_taker": 3.11,
+        "prophetx_taker": 3.49
+      },
+      "flagged_at": "2026-12-15T20:02:36.903249+00:00",
+      "game": "Texas Tech Red Raiders @ Miami Hurricanes",
+      "id": "08aaa836a861a8a9",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.248,
+      "pinnacle_last_update": "2026-12-15T20:02:16Z",
+      "pinnacle_quote_age_secs": 20.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Texas Tech Red Raiders",
+      "soft_book": "fanatics",
+      "soft_implied_prob": 0.2353,
+      "soft_price_american": 325,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-20T00:30:00Z",
       "edge_pp": 1.26,
       "ev_pct": 4.54,
       "event_id": "caa5491e80a29e45e2c769070ec1c5eb",
@@ -4453,7 +4514,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T19:47:43.112350+00:00",
+  "generated_at": "2026-12-15T20:02:41.105607+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
