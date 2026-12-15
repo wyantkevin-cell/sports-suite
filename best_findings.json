@@ -39,12 +39,12 @@
       "label": "CFB rushing yards",
       "record": {
         "losses": 15,
-        "n": 18,
-        "pending": 2,
-        "profit": -1236.84,
+        "n": 19,
+        "pending": 1,
+        "profit": -1149.12,
         "pushes": 0,
-        "roi_pct": -68.7,
-        "wins": 3
+        "roi_pct": -60.5,
+        "wins": 4
       },
       "source_card": "Model B board",
       "today": []
@@ -89,26 +89,7 @@
         "wins": 0
       },
       "source_card": "Biggest Edge Card",
-      "today": [
-        {
-          "component": "nba_dog_fade",
-          "description": "HOU to win vs NYK (fade)",
-          "game_date": "2026-12-14",
-          "line": null,
-          "line_odds": "-179",
-          "market": "moneyline",
-          "opponent": "NYK",
-          "outcome": "loss",
-          "pick_id": "20261214-G05",
-          "player": null,
-          "profit": -100.0,
-          "side": "home",
-          "source_card": "Biggest Edge Card",
-          "sport": "NBA",
-          "start_time_pt": "17:30",
-          "team": "HOU"
-        }
-      ]
+      "today": []
     },
     "nmu": {
       "backtest": {
@@ -132,183 +113,35 @@
         "wins": 3
       },
       "source_card": "NMU paper tracker",
-      "today": [
-        {
-          "component": "nmu",
-          "description": "Jake Laravia (LAL) over 7.5 points",
-          "game_date": "2026-12-14",
-          "line": 7.5,
-          "line_odds": "104",
-          "market": "points",
-          "opponent": "NOP",
-          "outcome": null,
-          "pick_id": "20261214-NMU-LAL-jake-laravia-points",
-          "player": "Jake Laravia",
-          "profit": null,
-          "side": "over",
-          "source_card": "NMU paper tracker",
-          "sport": "NBA",
-          "start_time_pt": "19:00",
-          "team": "LAL"
-        },
-        {
-          "component": "nmu",
-          "description": "Matisse Thybulle (LAL) over 7.5 points",
-          "game_date": "2026-12-14",
-          "line": 7.5,
-          "line_odds": "102",
-          "market": "points",
-          "opponent": "NOP",
-          "outcome": null,
-          "pick_id": "20261214-NMU-LAL-matisse-thybulle-points",
-          "player": "Matisse Thybulle",
-          "profit": null,
-          "side": "over",
-          "source_card": "NMU paper tracker",
-          "sport": "NBA",
-          "start_time_pt": "19:00",
-          "team": "LAL"
-        }
-      ]
+      "today": []
     }
   },
-  "date": "2026-12-14",
-  "generated_at_pt": "2026-12-14 21:31:48 PST",
+  "date": "2026-12-15",
+  "generated_at_pt": "2026-12-15 06:59:17 PST",
   "name": "Best Findings Card",
   "note": "One composite card from our five best findings. Live record is cumulative from Nov 18, 2026 (first day: 1-2, -$112.28). Nov 19 brought rule changes (NHL gold dropped from the composite, next-man-up starter overs added), not a reset. Backtest numbers are evidence, not the record.",
   "paper": true,
   "record": {
     "losses": 67,
-    "n": 111,
-    "pending": 4,
-    "profit": -2657.77,
+    "n": 112,
+    "pending": 3,
+    "profit": -2570.05,
     "pushes": 0,
-    "roi_pct": -23.9,
-    "wins": 44
+    "roi_pct": -22.9,
+    "wins": 45
   },
   "record_start": "2026-11-12",
   "stake": 100,
-  "straights": [
-    {
-      "component": "nmu",
-      "description": "Jake Laravia (LAL) over 7.5 points",
-      "game_date": "2026-12-14",
-      "line": 7.5,
-      "line_odds": "104",
-      "market": "points",
-      "opponent": "NOP",
-      "outcome": null,
-      "pick_id": "20261214-NMU-LAL-jake-laravia-points",
-      "player": "Jake Laravia",
-      "profit": null,
-      "side": "over",
-      "source_card": "NMU paper tracker",
-      "sport": "NBA",
-      "start_time_pt": "19:00",
-      "team": "LAL"
-    },
-    {
-      "component": "nmu",
-      "description": "Matisse Thybulle (LAL) over 7.5 points",
-      "game_date": "2026-12-14",
-      "line": 7.5,
-      "line_odds": "102",
-      "market": "points",
-      "opponent": "NOP",
-      "outcome": null,
-      "pick_id": "20261214-NMU-LAL-matisse-thybulle-points",
-      "player": "Matisse Thybulle",
-      "profit": null,
-      "side": "over",
-      "source_card": "NMU paper tracker",
-      "sport": "NBA",
-      "start_time_pt": "19:00",
-      "team": "LAL"
-    },
-    {
-      "component": "nba_dog_fade",
-      "description": "HOU to win vs NYK (fade)",
-      "game_date": "2026-12-14",
-      "line": null,
-      "line_odds": "-179",
-      "market": "moneyline",
-      "opponent": "NYK",
-      "outcome": "loss",
-      "pick_id": "20261214-G05",
-      "player": null,
-      "profit": -100.0,
-      "side": "home",
-      "source_card": "Biggest Edge Card",
-      "sport": "NBA",
-      "start_time_pt": "17:30",
-      "team": "HOU"
-    }
-  ],
+  "straights": [],
   "today": {
     "by_component": {
       "cfb_passing": [],
       "cfb_rushing": [],
       "cfb_totals": [],
-      "nba_dog_fade": [
-        {
-          "component": "nba_dog_fade",
-          "description": "HOU to win vs NYK (fade)",
-          "game_date": "2026-12-14",
-          "line": null,
-          "line_odds": "-179",
-          "market": "moneyline",
-          "opponent": "NYK",
-          "outcome": "loss",
-          "pick_id": "20261214-G05",
-          "player": null,
-          "profit": -100.0,
-          "side": "home",
-          "source_card": "Biggest Edge Card",
-          "sport": "NBA",
-          "start_time_pt": "17:30",
-          "team": "HOU"
-        }
-      ],
-      "nmu": [
-        {
-          "component": "nmu",
-          "description": "Jake Laravia (LAL) over 7.5 points",
-          "game_date": "2026-12-14",
-          "line": 7.5,
-          "line_odds": "104",
-          "market": "points",
-          "opponent": "NOP",
-          "outcome": null,
-          "pick_id": "20261214-NMU-LAL-jake-laravia-points",
-          "player": "Jake Laravia",
-          "profit": null,
-          "side": "over",
-          "source_card": "NMU paper tracker",
-          "sport": "NBA",
-          "start_time_pt": "19:00",
-          "team": "LAL"
-        },
-        {
-          "component": "nmu",
-          "description": "Matisse Thybulle (LAL) over 7.5 points",
-          "game_date": "2026-12-14",
-          "line": 7.5,
-          "line_odds": "102",
-          "market": "points",
-          "opponent": "NOP",
-          "outcome": null,
-          "pick_id": "20261214-NMU-LAL-matisse-thybulle-points",
-          "player": "Matisse Thybulle",
-          "profit": null,
-          "side": "over",
-          "source_card": "NMU paper tracker",
-          "sport": "NBA",
-          "start_time_pt": "19:00",
-          "team": "LAL"
-        }
-      ]
+      "nba_dog_fade": [],
+      "nmu": []
     },
-    "date": "2026-12-14",
-    "n": 3
+    "date": "2026-12-15",
+    "n": 0
   }
 }
