@@ -1008,6 +1008,36 @@
     },
     {
       "commence_time": "2026-12-17T00:10:00Z",
+      "edge_pp": 0.8,
+      "ev_pct": 4.5,
+      "event_id": "049474ab261099ef149b8dd94d7668fa",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.25,
+        "novig_taker": 2.04,
+        "prophetx_taker": 2.45
+      },
+      "flagged_at": "2026-12-16T15:17:33.694375+00:00",
+      "game": "Washington Wizards @ Boston Celtics",
+      "id": "450aa5681d758936",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1866,
+      "pinnacle_last_update": "2026-12-16T15:17:29Z",
+      "pinnacle_quote_age_secs": 4.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Washington Wizards",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1786,
+      "soft_price_american": 460,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T00:10:00Z",
       "edge_pp": 0.48,
       "ev_pct": 2.64,
       "event_id": "049474ab261099ef149b8dd94d7668fa",
@@ -1370,6 +1400,35 @@
       ]
     },
     {
+      "commence_time": "2026-12-17T01:00:00Z",
+      "edge_pp": 0.29,
+      "ev_pct": 2.63,
+      "event_id": "1487b768fe2ff0f35771f226f07bfcbd",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.6,
+        "novig_taker": -0.04,
+        "prophetx_taker": 0.4
+      },
+      "flagged_at": "2026-12-16T15:17:37.530851+00:00",
+      "game": "Winthrop Eagles @ North Texas Mean Green",
+      "id": "15876ab83fda472f",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1128,
+      "pinnacle_last_update": "2026-12-16T15:17:31Z",
+      "pinnacle_quote_age_secs": 6.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Winthrop Eagles",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1099,
+      "soft_price_american": 810,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-17T01:10:00Z",
       "edge_pp": 2.35,
       "ev_pct": 18.78,
@@ -1455,6 +1514,37 @@
       "soft_book": "draftkings",
       "soft_implied_prob": 0.1351,
       "soft_price_american": 640,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:10:00Z",
+      "edge_pp": 0.91,
+      "ev_pct": 6.17,
+      "event_id": "17d31bfbbb6873458ab165e698b20714",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.21,
+        "novig_taker": 3.61,
+        "prophetx_taker": 4.04
+      },
+      "flagged_at": "2026-12-16T15:17:33.694375+00:00",
+      "game": "Sacramento Kings @ Oklahoma City Thunder",
+      "id": "0ecf8e8e56f5dbff",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1573,
+      "pinnacle_last_update": "2026-12-16T15:17:29Z",
+      "pinnacle_quote_age_secs": 4.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Sacramento Kings",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1481,
+      "soft_price_american": 575,
       "sport": "basketball_nba",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -5400,7 +5490,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T15:02:39.287592+00:00",
+  "generated_at": "2026-12-16T15:17:44.483790+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
