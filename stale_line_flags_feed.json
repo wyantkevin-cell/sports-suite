@@ -2647,6 +2647,36 @@
     },
     {
       "commence_time": "2026-12-17T01:40:00Z",
+      "edge_pp": 0.77,
+      "ev_pct": 6.12,
+      "event_id": "7e166451c3b8a399a026860b1dd00ab6",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.01,
+        "novig_taker": 3.5,
+        "prophetx_taker": 3.93
+      },
+      "flagged_at": "2026-12-16T19:47:29.657851+00:00",
+      "game": "Milwaukee Bucks @ Houston Rockets",
+      "id": "8b174e2ce98c3987",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1327,
+      "pinnacle_last_update": "2026-12-16T19:47:27Z",
+      "pinnacle_quote_age_secs": 2.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Milwaukee Bucks",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.125,
+      "soft_price_american": 700,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:40:00Z",
       "edge_pp": 0.58,
       "ev_pct": 4.53,
       "event_id": "7e166451c3b8a399a026860b1dd00ab6",
@@ -6646,7 +6676,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T19:32:39.176509+00:00",
+  "generated_at": "2026-12-16T19:47:38.073580+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
