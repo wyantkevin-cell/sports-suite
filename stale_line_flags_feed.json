@@ -1918,6 +1918,36 @@
     },
     {
       "commence_time": "2026-12-17T01:30:00Z",
+      "edge_pp": 1.66,
+      "ev_pct": 4.14,
+      "event_id": "af8483d8a7159f73fddd74979251ea1a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.06,
+        "novig_taker": 2.34,
+        "prophetx_taker": 2.64
+      },
+      "flagged_at": "2026-12-16T17:17:32.601738+00:00",
+      "game": "Louisiana Tech Bulldogs @ Troy Trojans",
+      "id": "b0cb752eb81460c2",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4166,
+      "pinnacle_last_update": "2026-12-16T17:17:29Z",
+      "pinnacle_quote_age_secs": 3.6,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Troy Trojans",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.4,
+      "soft_price_american": 150,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:30:00Z",
       "edge_pp": 0.77,
       "ev_pct": 3.47,
       "event_id": "f35c65fab6966da6e008ef09d7b72f6f",
@@ -1970,6 +2000,36 @@
       "soft_book": "hardrockbet",
       "soft_implied_prob": 0.2222,
       "soft_price_american": 350,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:30:00Z",
+      "edge_pp": 1.33,
+      "ev_pct": 3.31,
+      "event_id": "af8483d8a7159f73fddd74979251ea1a",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.87,
+        "novig_taker": 1.52,
+        "prophetx_taker": 1.82
+      },
+      "flagged_at": "2026-12-16T17:17:32.601738+00:00",
+      "game": "Louisiana Tech Bulldogs @ Troy Trojans",
+      "id": "031fcb1bcefedb4a",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4166,
+      "pinnacle_last_update": "2026-12-16T17:17:29Z",
+      "pinnacle_quote_age_secs": 3.6,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Troy Trojans",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.4032,
+      "soft_price_american": 148,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -3072,6 +3132,36 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.1852,
       "soft_price_american": 440,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T19:30:00Z",
+      "edge_pp": 0.75,
+      "ev_pct": 4.3,
+      "event_id": "8e52a80ab735764d2b74aa0eeeac9978",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.48,
+        "novig_taker": 1.82,
+        "prophetx_taker": 2.23
+      },
+      "flagged_at": "2026-12-16T17:17:33.714728+00:00",
+      "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
+      "id": "c1e1eb02b0edfa4b",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1814,
+      "pinnacle_last_update": "2026-12-16T17:17:09Z",
+      "pinnacle_quote_age_secs": 24.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Cincinnati Bearcats",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1739,
+      "soft_price_american": 475,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
         "novig_taker",
@@ -5980,7 +6070,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T17:02:52.136979+00:00",
+  "generated_at": "2026-12-16T17:17:42.465874+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
