@@ -2221,6 +2221,36 @@
     },
     {
       "commence_time": "2026-12-17T01:30:00Z",
+      "edge_pp": 1.08,
+      "ev_pct": 4.96,
+      "event_id": "f35c65fab6966da6e008ef09d7b72f6f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.52,
+        "novig_taker": 2.61,
+        "prophetx_taker": 3.0
+      },
+      "flagged_at": "2026-12-16T19:02:32.892273+00:00",
+      "game": "San Francisco Dons @ Texas State Bobcats",
+      "id": "0242137653549369",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2282,
+      "pinnacle_last_update": "2026-12-16T19:02:23Z",
+      "pinnacle_quote_age_secs": 9.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "San Francisco Dons",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2174,
+      "soft_price_american": 360,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:30:00Z",
       "edge_pp": 1.66,
       "ev_pct": 4.14,
       "event_id": "af8483d8a7159f73fddd74979251ea1a",
@@ -6463,7 +6493,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T18:47:41.552896+00:00",
+  "generated_at": "2026-12-16T19:02:42.313044+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
