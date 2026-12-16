@@ -368,6 +368,37 @@
     },
     {
       "commence_time": "2026-12-17T00:00:00Z",
+      "edge_pp": 1.18,
+      "ev_pct": 22.45,
+      "event_id": "35a2be91cee6b1e46f81cdca993942da",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 15.82,
+        "novig_taker": 19.61,
+        "prophetx_taker": 20.08
+      },
+      "flagged_at": "2026-12-16T16:47:32.747244+00:00",
+      "game": "Albany Great Danes @ St. Bonaventure Bonnies",
+      "id": "6f8bc7167ae26a23",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0644,
+      "pinnacle_last_update": "2026-12-16T16:47:00Z",
+      "pinnacle_quote_age_secs": 32.7,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Albany Great Danes",
+      "soft_book": "fanatics",
+      "soft_implied_prob": 0.0526,
+      "soft_price_american": 1800,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T00:00:00Z",
       "edge_pp": 0.93,
       "ev_pct": 19.56,
       "event_id": "35a2be91cee6b1e46f81cdca993942da",
@@ -3940,6 +3971,36 @@
     },
     {
       "commence_time": "2026-12-19T22:00:00Z",
+      "edge_pp": 0.59,
+      "ev_pct": 3.42,
+      "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.38,
+        "novig_taker": 0.93,
+        "prophetx_taker": 1.35
+      },
+      "flagged_at": "2026-12-16T16:47:31.224695+00:00",
+      "game": "Seattle Seahawks @ Philadelphia Eagles",
+      "id": "d4eb7da608b907fd",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1774,
+      "pinnacle_last_update": "2026-12-16T16:47:08Z",
+      "pinnacle_quote_age_secs": 23.2,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Philadelphia Eagles",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1715,
+      "soft_price_american": 483,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T22:00:00Z",
       "edge_pp": 0.64,
       "ev_pct": 3.41,
       "event_id": "171aba127aaad3dcbe32a02fc194eb32",
@@ -5919,7 +5980,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T16:32:45.101507+00:00",
+  "generated_at": "2026-12-16T16:47:36.355225+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
