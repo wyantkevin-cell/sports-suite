@@ -2618,6 +2618,37 @@
     },
     {
       "commence_time": "2026-12-17T01:10:00Z",
+      "edge_pp": 0.95,
+      "ev_pct": 7.11,
+      "event_id": "17d31bfbbb6873458ab165e698b20714",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 1.04,
+        "novig_taker": 4.51,
+        "prophetx_taker": 4.94
+      },
+      "flagged_at": "2026-12-16T23:47:33.484201+00:00",
+      "game": "Sacramento Kings @ Oklahoma City Thunder",
+      "id": "7853ec31c707dd02",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1428,
+      "pinnacle_last_update": "2026-12-16T23:47:21Z",
+      "pinnacle_quote_age_secs": 12.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Sacramento Kings",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1333,
+      "soft_price_american": 650,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:10:00Z",
       "edge_pp": 0.91,
       "ev_pct": 6.17,
       "event_id": "17d31bfbbb6873458ab165e698b20714",
@@ -7406,7 +7437,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T23:32:50.344358+00:00",
+  "generated_at": "2026-12-16T23:47:43.744802+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
