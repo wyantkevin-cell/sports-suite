@@ -38,10 +38,16 @@
       "id": "tc8",
       "n_signals": 1,
       "name": "College Football Passing Unders"
+    },
+    {
+      "description": "NBA starter overs at plus money when a high-usage teammate is out. Backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp \u2014 the edge is the role change, not the model number. 1-contract live test from Nov 19.",
+      "id": "nmu",
+      "n_signals": 1,
+      "name": "Next-man-up starter overs"
     }
   ],
   "date": "2026-12-16",
-  "generated_at_pt": "2026-12-16 10:10:14 PST",
+  "generated_at_pt": "2026-12-16 10:45:16 PST",
   "halt_reason": "Kevin halted these legacy Kalshi signal strategies 2026-11-24; they stay paper-only / not bot-tradeable. This flag does NOT halt Kevin's live desk (armed Dec 11-12, Grok bot on the stale-line feed within $2/$10 guardrails) -- it only gates the old bot-API signals and the retired kalshi_favorite_buyer / kalshi_longshot_fade / kalshi_nba_prop_edge scripts. Reconciled 2026-12-14: do not lift this flag to 'fix' the desk; lifting it would re-enable dead strategies.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -646,6 +652,50 @@
       "team": "USA",
       "type": "prop",
       "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "nmu",
+        "name": "Next-man-up starter overs"
+      },
+      "date": "2026-12-16",
+      "description": "Ryan Rollins (MIL) over 13.5 points \u2014 next man up (Jaime Jaquez Jr. out)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-16 10:44:50 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 0.57,
+      "family": "NBA:points",
+      "game_date": "2026-12-16",
+      "game_id": "2026-12-16-NBA-HOU-MIL",
+      "line": 13.5,
+      "line_odds": "104",
+      "market": "points",
+      "market_prob": 0.4902,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4959,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 2,
+          "player": "Jaime Jaquez Jr."
+        }
+      ],
+      "opponent": "HOU",
+      "pick_id": "20261216-NMU-MIL-ryan-rollins-points",
+      "player": "Ryan Rollins",
+      "selected_at_pt": "2026-12-16 10:44:50 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-16 17:30 PT",
+      "status": "pregame",
+      "team": "MIL",
+      "type": "prop",
+      "value_pct": 1.16
     }
   ],
   "trading_halted": true,
