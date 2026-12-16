@@ -11,14 +11,33 @@
       "record": {
         "losses": 10,
         "n": 30,
-        "pending": 0,
+        "pending": 1,
         "profit": 759.11,
         "pushes": 0,
         "roi_pct": 25.3,
         "wins": 20
       },
       "source_card": "CFB Passing Card",
-      "today": []
+      "today": [
+        {
+          "component": "cfb_passing",
+          "description": "Bishop Davenport (USA) under 193.5 passing yards",
+          "game_date": "2026-12-16",
+          "line": 193.5,
+          "line_odds": "-114",
+          "market": "passing yards",
+          "opponent": "FRES",
+          "outcome": null,
+          "pick_id": "20261216-TC801",
+          "player": "Bishop Davenport",
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB Passing Card",
+          "sport": "CFB",
+          "start_time_pt": "16:30",
+          "team": "USA"
+        }
+      ]
     },
     "cfb_rushing": {
       "backtest": {
@@ -40,14 +59,33 @@
       "record": {
         "losses": 15,
         "n": 19,
-        "pending": 2,
+        "pending": 3,
         "profit": -1149.12,
         "pushes": 0,
         "roi_pct": -60.5,
         "wins": 4
       },
       "source_card": "Model B board",
-      "today": []
+      "today": [
+        {
+          "component": "cfb_rushing",
+          "description": "Traevon Dunbar (USA) over 36.5 rushing yards",
+          "game_date": "2026-12-16",
+          "line": 36.5,
+          "line_odds": "-114",
+          "market": "rushing yards",
+          "opponent": "FRES",
+          "outcome": null,
+          "pick_id": "prop|2026-12-16|CFB|traevon dunbar|USA|rushing yards|36.5|over",
+          "player": "Traevon Dunbar",
+          "profit": null,
+          "side": "over",
+          "source_card": "Model B board",
+          "sport": "CFB",
+          "start_time_pt": "16:30",
+          "team": "USA"
+        }
+      ]
     },
     "cfb_totals": {
       "backtest": {
@@ -117,14 +155,14 @@
     }
   },
   "date": "2026-12-16",
-  "generated_at_pt": "2026-12-16 06:59:18 PST",
+  "generated_at_pt": "2026-12-16 07:22:20 PST",
   "name": "Best Findings Card",
   "note": "One composite card from our five best findings. Live record is cumulative from Nov 18, 2026 (first day: 1-2, -$112.28). Nov 19 brought rule changes (NHL gold dropped from the composite, next-man-up starter overs added), not a reset. Backtest numbers are evidence, not the record.",
   "paper": true,
   "record": {
     "losses": 68,
     "n": 116,
-    "pending": 2,
+    "pending": 4,
     "profit": -2373.14,
     "pushes": 0,
     "roi_pct": -20.5,
@@ -132,16 +170,91 @@
   },
   "record_start": "2026-11-12",
   "stake": 100,
-  "straights": [],
+  "straights": [
+    {
+      "component": "cfb_passing",
+      "description": "Bishop Davenport (USA) under 193.5 passing yards",
+      "game_date": "2026-12-16",
+      "line": 193.5,
+      "line_odds": "-114",
+      "market": "passing yards",
+      "opponent": "FRES",
+      "outcome": null,
+      "pick_id": "20261216-TC801",
+      "player": "Bishop Davenport",
+      "profit": null,
+      "side": "under",
+      "source_card": "CFB Passing Card",
+      "sport": "CFB",
+      "start_time_pt": "16:30",
+      "team": "USA"
+    },
+    {
+      "component": "cfb_rushing",
+      "description": "Traevon Dunbar (USA) over 36.5 rushing yards",
+      "game_date": "2026-12-16",
+      "line": 36.5,
+      "line_odds": "-114",
+      "market": "rushing yards",
+      "opponent": "FRES",
+      "outcome": null,
+      "pick_id": "prop|2026-12-16|CFB|traevon dunbar|USA|rushing yards|36.5|over",
+      "player": "Traevon Dunbar",
+      "profit": null,
+      "side": "over",
+      "source_card": "Model B board",
+      "sport": "CFB",
+      "start_time_pt": "16:30",
+      "team": "USA"
+    }
+  ],
   "today": {
     "by_component": {
-      "cfb_passing": [],
-      "cfb_rushing": [],
+      "cfb_passing": [
+        {
+          "component": "cfb_passing",
+          "description": "Bishop Davenport (USA) under 193.5 passing yards",
+          "game_date": "2026-12-16",
+          "line": 193.5,
+          "line_odds": "-114",
+          "market": "passing yards",
+          "opponent": "FRES",
+          "outcome": null,
+          "pick_id": "20261216-TC801",
+          "player": "Bishop Davenport",
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB Passing Card",
+          "sport": "CFB",
+          "start_time_pt": "16:30",
+          "team": "USA"
+        }
+      ],
+      "cfb_rushing": [
+        {
+          "component": "cfb_rushing",
+          "description": "Traevon Dunbar (USA) over 36.5 rushing yards",
+          "game_date": "2026-12-16",
+          "line": 36.5,
+          "line_odds": "-114",
+          "market": "rushing yards",
+          "opponent": "FRES",
+          "outcome": null,
+          "pick_id": "prop|2026-12-16|CFB|traevon dunbar|USA|rushing yards|36.5|over",
+          "player": "Traevon Dunbar",
+          "profit": null,
+          "side": "over",
+          "source_card": "Model B board",
+          "sport": "CFB",
+          "start_time_pt": "16:30",
+          "team": "USA"
+        }
+      ],
       "cfb_totals": [],
       "nba_dog_fade": [],
       "nmu": []
     },
     "date": "2026-12-16",
-    "n": 0
+    "n": 2
   }
 }
