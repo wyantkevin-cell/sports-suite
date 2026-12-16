@@ -2068,6 +2068,36 @@
     },
     {
       "commence_time": "2026-12-17T01:00:00Z",
+      "edge_pp": 0.51,
+      "ev_pct": 2.7,
+      "event_id": "9e6564fc834a2f53a556cb914be354f3",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.98,
+        "novig_taker": 0.27,
+        "prophetx_taker": 0.67
+      },
+      "flagged_at": "2026-12-16T20:32:33.543153+00:00",
+      "game": "UL Monroe Warhawks @ Louisiana Ragin' Cajuns",
+      "id": "c9e82ee8d584f671",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1938,
+      "pinnacle_last_update": "2026-12-16T20:32:30Z",
+      "pinnacle_quote_age_secs": 3.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "UL Monroe Warhawks",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1887,
+      "soft_price_american": 430,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:00:00Z",
       "edge_pp": 0.29,
       "ev_pct": 2.63,
       "event_id": "1487b768fe2ff0f35771f226f07bfcbd",
@@ -6887,7 +6917,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T20:17:36.532904+00:00",
+  "generated_at": "2026-12-16T20:32:38.283270+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
