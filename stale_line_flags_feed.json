@@ -431,6 +431,37 @@
     },
     {
       "commence_time": "2026-12-17T00:00:00Z",
+      "edge_pp": 0.63,
+      "ev_pct": 10.85,
+      "event_id": "35a2be91cee6b1e46f81cdca993942da",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.26,
+        "novig_taker": 8.02,
+        "prophetx_taker": 8.5
+      },
+      "flagged_at": "2026-12-16T15:32:35.706069+00:00",
+      "game": "Albany Great Danes @ St. Bonaventure Bonnies",
+      "id": "dc55c9f08621d77d",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0644,
+      "pinnacle_last_update": "2026-12-16T15:32:08Z",
+      "pinnacle_quote_age_secs": 27.7,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Albany Great Danes",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.0581,
+      "soft_price_american": 1620,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T00:00:00Z",
       "edge_pp": 0.31,
       "ev_pct": 7.84,
       "event_id": "16afaa64db13f295da5bb4ee2dc22c97",
@@ -2031,6 +2062,36 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.0833,
       "soft_price_american": 1100,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T02:00:00Z",
+      "edge_pp": 0.33,
+      "ev_pct": 3.68,
+      "event_id": "c8dd4830445257c753e0753651dfd444",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.68,
+        "novig_taker": 0.95,
+        "prophetx_taker": 1.41
+      },
+      "flagged_at": "2026-12-16T15:32:35.706069+00:00",
+      "game": "Utah Valley Wolverines @ Boise State Broncos",
+      "id": "b6bf1b15c542384d",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0943,
+      "pinnacle_last_update": "2026-12-16T15:32:08Z",
+      "pinnacle_quote_age_secs": 27.7,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Utah Valley Wolverines",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.0909,
+      "soft_price_american": 1000,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -5490,7 +5551,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T15:17:44.483790+00:00",
+  "generated_at": "2026-12-16T15:32:42.947945+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
