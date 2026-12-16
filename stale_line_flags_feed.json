@@ -1,6 +1,66 @@
 {
   "flags": [
     {
+      "commence_time": "2026-12-16T23:00:00Z",
+      "edge_pp": 0.71,
+      "ev_pct": 4.33,
+      "event_id": "0d39c8a6c2d8f2be3fa8d9c036291135",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.52,
+        "novig_taker": 1.82,
+        "prophetx_taker": 2.24
+      },
+      "flagged_at": "2026-12-16T17:32:33.191780+00:00",
+      "game": "Norfolk St Spartans @ Columbia Lions",
+      "id": "fffbeb4ab90bead1",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.171,
+      "pinnacle_last_update": "2026-12-16T17:32:31Z",
+      "pinnacle_quote_age_secs": 2.2,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Norfolk St Spartans",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1639,
+      "soft_price_american": 510,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-16T23:00:00Z",
+      "edge_pp": 0.44,
+      "ev_pct": 2.62,
+      "event_id": "0d39c8a6c2d8f2be3fa8d9c036291135",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.21,
+        "novig_taker": 0.12,
+        "prophetx_taker": 0.54
+      },
+      "flagged_at": "2026-12-16T17:32:33.191780+00:00",
+      "game": "Norfolk St Spartans @ Columbia Lions",
+      "id": "b15b8f7beb7a6715",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.171,
+      "pinnacle_last_update": "2026-12-16T17:32:31Z",
+      "pinnacle_quote_age_secs": 2.2,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Norfolk St Spartans",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-16T23:30:00Z",
       "edge_pp": 0.89,
       "ev_pct": 23.06,
@@ -1245,6 +1305,37 @@
       "soft_price_american": 450,
       "sport": "basketball_nba",
       "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:00:00Z",
+      "edge_pp": 0.51,
+      "ev_pct": 15.92,
+      "event_id": "7cfc39abd3a0663966fb5db36c3f3d2c",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 9.15,
+        "novig_taker": 13.02,
+        "prophetx_taker": 13.5
+      },
+      "flagged_at": "2026-12-16T17:32:33.191780+00:00",
+      "game": "Oral Roberts Golden Eagles @ Oklahoma St Cowboys",
+      "id": "e5eac11bc3766d29",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0374,
+      "pinnacle_last_update": "2026-12-16T17:32:00Z",
+      "pinnacle_quote_age_secs": 33.2,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Oral Roberts Golden Eagles",
+      "soft_book": "fanatics",
+      "soft_implied_prob": 0.0323,
+      "soft_price_american": 3000,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -6070,7 +6161,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T17:17:42.465874+00:00",
+  "generated_at": "2026-12-16T17:32:39.330929+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
