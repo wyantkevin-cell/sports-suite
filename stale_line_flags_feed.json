@@ -1401,6 +1401,66 @@
       ]
     },
     {
+      "commence_time": "2026-12-17T00:10:00Z",
+      "edge_pp": 0.47,
+      "ev_pct": 2.51,
+      "event_id": "049474ab261099ef149b8dd94d7668fa",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.17,
+        "novig_taker": 0.08,
+        "prophetx_taker": 0.48
+      },
+      "flagged_at": "2026-12-16T18:47:32.596735+00:00",
+      "game": "Washington Wizards @ Boston Celtics",
+      "id": "365de657c9bab334",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1934,
+      "pinnacle_last_update": "2026-12-16T18:47:28Z",
+      "pinnacle_quote_age_secs": 4.6,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Washington Wizards",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1887,
+      "soft_price_american": 430,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T00:10:00Z",
+      "edge_pp": 0.47,
+      "ev_pct": 2.51,
+      "event_id": "049474ab261099ef149b8dd94d7668fa",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.17,
+        "novig_taker": 0.08,
+        "prophetx_taker": 0.48
+      },
+      "flagged_at": "2026-12-16T18:47:32.596735+00:00",
+      "game": "Washington Wizards @ Boston Celtics",
+      "id": "834721f0963df183",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1934,
+      "pinnacle_last_update": "2026-12-16T18:47:28Z",
+      "pinnacle_quote_age_secs": 4.6,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Washington Wizards",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1887,
+      "soft_price_american": 430,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-17T00:40:00Z",
       "edge_pp": 1.29,
       "ev_pct": 3.1,
@@ -3067,6 +3127,36 @@
       "soft_book": "hardrockbet",
       "soft_implied_prob": 0.1667,
       "soft_price_american": 500,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.63,
+      "ev_pct": 4.19,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.75,
+        "novig_taker": 1.64,
+        "prophetx_taker": 2.07
+      },
+      "flagged_at": "2026-12-16T18:47:33.230529+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "2ebb1259ec8267eb",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1579,
+      "pinnacle_last_update": "2026-12-16T18:47:26Z",
+      "pinnacle_quote_age_secs": 7.2,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1515,
+      "soft_price_american": 560,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "novig_taker",
@@ -6373,7 +6463,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T18:32:38.247023+00:00",
+  "generated_at": "2026-12-16T18:47:41.552896+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
