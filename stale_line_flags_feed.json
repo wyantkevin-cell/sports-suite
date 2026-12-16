@@ -1,67 +1,6 @@
 {
   "flags": [
     {
-      "commence_time": "2026-12-16T01:11:00Z",
-      "edge_pp": 4.23,
-      "ev_pct": 6.66,
-      "event_id": "e57194a2289b9f9bbc6466242a468a0b",
-      "execution_tier": "taker_viable",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": 4.11,
-        "novig_taker": 5.57,
-        "prophetx_taker": 5.75
-      },
-      "flagged_at": "2026-12-15T23:32:31.336699+00:00",
-      "game": "San Antonio Spurs @ Cleveland Cavaliers",
-      "id": "270ddf751a772f0e",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.6773,
-      "pinnacle_last_update": "2026-12-15T23:32:10Z",
-      "pinnacle_quote_age_secs": 21.3,
-      "point": null,
-      "reference_book": "pinnacle",
-      "side": "San Antonio Spurs",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.635,
-      "soft_price_american": -174,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "kalshi_taker",
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "commence_time": "2026-12-16T01:11:00Z",
-      "edge_pp": 0.9,
-      "ev_pct": 2.79,
-      "event_id": "e57194a2289b9f9bbc6466242a468a0b",
-      "execution_tier": "taker_viable",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.95,
-        "novig_taker": 0.76,
-        "prophetx_taker": 1.1
-      },
-      "flagged_at": "2026-12-15T22:47:30.235161+00:00",
-      "game": "San Antonio Spurs @ Cleveland Cavaliers",
-      "id": "1109fe76121d11f1",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.3316,
-      "pinnacle_last_update": "2026-12-15T22:47:14Z",
-      "pinnacle_quote_age_secs": 16.2,
-      "point": null,
-      "reference_book": "pinnacle",
-      "side": "Cleveland Cavaliers",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.3226,
-      "soft_price_american": 210,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
       "commence_time": "2026-12-16T01:45:00Z",
       "edge_pp": 1.56,
       "ev_pct": 5.3,
@@ -116,6 +55,36 @@
       "soft_book": "betrivers",
       "soft_implied_prob": 0.2985,
       "soft_price_american": 235,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-16T01:45:00Z",
+      "edge_pp": 0.93,
+      "ev_pct": 3.3,
+      "event_id": "d77a9b6856a0d33536b4cfb5969965fb",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.73,
+        "novig_taker": 1.15,
+        "prophetx_taker": 1.5
+      },
+      "flagged_at": "2026-12-16T01:17:34.425994+00:00",
+      "game": "Sam Houston St Bearkats @ Omaha Mavericks",
+      "id": "424aa6220bac886d",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.291,
+      "pinnacle_last_update": "2026-12-16T01:17:19Z",
+      "pinnacle_quote_age_secs": 15.4,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Omaha Mavericks",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2817,
+      "soft_price_american": 255,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -3995,7 +3964,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T01:02:38.626483+00:00",
+  "generated_at": "2026-12-16T01:17:38.317471+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
