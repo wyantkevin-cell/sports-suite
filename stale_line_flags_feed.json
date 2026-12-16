@@ -613,6 +613,37 @@
     },
     {
       "commence_time": "2026-12-17T00:00:00Z",
+      "edge_pp": 1.09,
+      "ev_pct": 14.15,
+      "event_id": "4f291fc77d40e653f1eba2d3abdeb7c7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 7.69,
+        "novig_taker": 11.38,
+        "prophetx_taker": 11.84
+      },
+      "flagged_at": "2026-12-16T21:17:37.348944+00:00",
+      "game": "Florida Int'l Golden Panthers @ UCF Knights",
+      "id": "be44898a547ffb3b",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0878,
+      "pinnacle_last_update": "2026-12-16T21:17:24Z",
+      "pinnacle_quote_age_secs": 13.3,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Florida Int'l Golden Panthers",
+      "soft_book": "fanatics",
+      "soft_implied_prob": 0.0769,
+      "soft_price_american": 1200,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T00:00:00Z",
       "edge_pp": 0.94,
       "ev_pct": 12.65,
       "event_id": "4f291fc77d40e653f1eba2d3abdeb7c7",
@@ -7009,7 +7040,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T21:02:38.295082+00:00",
+  "generated_at": "2026-12-16T21:17:42.275565+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
