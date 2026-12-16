@@ -2827,6 +2827,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-18T00:10:00Z",
+      "edge_pp": 1.05,
+      "ev_pct": 3.35,
+      "event_id": "9f389d3b654443ab556f79e892f6ae37",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.46,
+        "novig_taker": 1.29,
+        "prophetx_taker": 1.63
+      },
+      "flagged_at": "2026-12-16T20:02:38.406398+00:00",
+      "game": "Los Angeles Kings @ Pittsburgh Penguins",
+      "id": "00149381d6599fd1",
+      "market": "spreads",
+      "pinnacle_fair_prob": 0.323,
+      "pinnacle_last_update": "2026-12-16T20:02:16Z",
+      "pinnacle_quote_age_secs": 22.4,
+      "point": -1.5,
+      "reference_book": "pinnacle",
+      "side": "Pittsburgh Penguins",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3125,
+      "soft_price_american": 220,
+      "sport": "icehockey_nhl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 2.36,
       "ev_pct": 20.04,
@@ -6676,7 +6706,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T19:47:38.073580+00:00",
+  "generated_at": "2026-12-16T20:02:44.575375+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
