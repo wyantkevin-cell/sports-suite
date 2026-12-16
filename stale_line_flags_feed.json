@@ -767,6 +767,36 @@
     },
     {
       "commence_time": "2026-12-17T00:00:00Z",
+      "edge_pp": 0.35,
+      "ev_pct": 5.7,
+      "event_id": "35a2be91cee6b1e46f81cdca993942da",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.87,
+        "novig_taker": 2.88,
+        "prophetx_taker": 3.35
+      },
+      "flagged_at": "2026-12-16T19:17:30.407447+00:00",
+      "game": "Albany Great Danes @ St. Bonaventure Bonnies",
+      "id": "6aacba674673de92",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0644,
+      "pinnacle_last_update": "2026-12-16T19:16:33Z",
+      "pinnacle_quote_age_secs": 57.4,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Albany Great Danes",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.061,
+      "soft_price_american": 1540,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T00:00:00Z",
       "edge_pp": 1.28,
       "ev_pct": 5.37,
       "event_id": "59ee9eccb57e35e8adb460ddef0a3040",
@@ -971,6 +1001,68 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.3175,
       "soft_price_american": 215,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T00:00:00Z",
+      "edge_pp": 1.66,
+      "ev_pct": 4.88,
+      "event_id": "2d4dc7d7f7caafd393fee14da5cf4cf5",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.25,
+        "novig_taker": 2.9,
+        "prophetx_taker": 3.23
+      },
+      "flagged_at": "2026-12-16T19:17:30.407447+00:00",
+      "game": "Longwood Lancers @ Elon Phoenix",
+      "id": "2072aa0a8d0d8598",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3555,
+      "pinnacle_last_update": "2026-12-16T19:17:12Z",
+      "pinnacle_quote_age_secs": 18.4,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Longwood Lancers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.339,
+      "soft_price_american": 195,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T00:00:00Z",
+      "edge_pp": 1.66,
+      "ev_pct": 4.88,
+      "event_id": "2d4dc7d7f7caafd393fee14da5cf4cf5",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.25,
+        "novig_taker": 2.9,
+        "prophetx_taker": 3.23
+      },
+      "flagged_at": "2026-12-16T19:17:30.407447+00:00",
+      "game": "Longwood Lancers @ Elon Phoenix",
+      "id": "b05845a98ccf69d8",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3555,
+      "pinnacle_last_update": "2026-12-16T19:17:12Z",
+      "pinnacle_quote_age_secs": 18.4,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Longwood Lancers",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.339,
+      "soft_price_american": 195,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -6493,7 +6585,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T19:02:42.313044+00:00",
+  "generated_at": "2026-12-16T19:17:37.020537+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
