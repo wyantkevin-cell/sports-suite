@@ -1401,6 +1401,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-17T00:40:00Z",
+      "edge_pp": 1.29,
+      "ev_pct": 3.1,
+      "event_id": "8f086ea69c49c3442192198a95bc79e8",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.98,
+        "novig_taker": 1.35,
+        "prophetx_taker": 1.64
+      },
+      "flagged_at": "2026-12-16T18:32:30.874392+00:00",
+      "game": "San Antonio Spurs @ Toronto Raptors",
+      "id": "b29a06a96898e9ac",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4296,
+      "pinnacle_last_update": "2026-12-16T18:32:10Z",
+      "pinnacle_quote_age_secs": 20.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "San Antonio Spurs",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.4167,
+      "soft_price_american": 140,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-17T01:00:00Z",
       "edge_pp": 0.51,
       "ev_pct": 15.92,
@@ -6343,7 +6373,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-16T18:17:39.361966+00:00",
+  "generated_at": "2026-12-16T18:32:38.247023+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
