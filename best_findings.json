@@ -18,26 +18,7 @@
         "wins": 20
       },
       "source_card": "CFB Passing Card",
-      "today": [
-        {
-          "component": "cfb_passing",
-          "description": "Bishop Davenport (USA) under 193.5 passing yards",
-          "game_date": "2026-12-16",
-          "line": 193.5,
-          "line_odds": "-114",
-          "market": "passing yards",
-          "opponent": "FRES",
-          "outcome": "loss",
-          "pick_id": "20261216-TC801",
-          "player": "Bishop Davenport",
-          "profit": -100.0,
-          "side": "under",
-          "source_card": "CFB Passing Card",
-          "sport": "CFB",
-          "start_time_pt": "16:30",
-          "team": "USA"
-        }
-      ]
+      "today": []
     },
     "cfb_rushing": {
       "backtest": {
@@ -57,35 +38,16 @@
       },
       "label": "CFB rushing yards",
       "record": {
-        "losses": 15,
-        "n": 19,
-        "pending": 3,
-        "profit": -1149.12,
+        "losses": 16,
+        "n": 21,
+        "pending": 1,
+        "profit": -1161.4,
         "pushes": 0,
-        "roi_pct": -60.5,
-        "wins": 4
+        "roi_pct": -55.3,
+        "wins": 5
       },
       "source_card": "Model B board",
-      "today": [
-        {
-          "component": "cfb_rushing",
-          "description": "Traevon Dunbar (USA) over 36.5 rushing yards",
-          "game_date": "2026-12-16",
-          "line": 36.5,
-          "line_odds": "-114",
-          "market": "rushing yards",
-          "opponent": "FRES",
-          "outcome": null,
-          "pick_id": "prop|2026-12-16|CFB|traevon dunbar|USA|rushing yards|36.5|over",
-          "player": "Traevon Dunbar",
-          "profit": null,
-          "side": "over",
-          "source_card": "Model B board",
-          "sport": "CFB",
-          "start_time_pt": "16:30",
-          "team": "USA"
-        }
-      ]
+      "today": []
     },
     "cfb_totals": {
       "backtest": {
@@ -151,166 +113,35 @@
         "wins": 5
       },
       "source_card": "NMU paper tracker",
-      "today": [
-        {
-          "component": "nmu",
-          "description": "Ryan Rollins (MIL) over 13.5 points",
-          "game_date": "2026-12-16",
-          "line": 13.5,
-          "line_odds": "104",
-          "market": "points",
-          "opponent": "HOU",
-          "outcome": null,
-          "pick_id": "20261216-NMU-MIL-ryan-rollins-points",
-          "player": "Ryan Rollins",
-          "profit": null,
-          "side": "over",
-          "source_card": "NMU paper tracker",
-          "sport": "NBA",
-          "start_time_pt": "17:30",
-          "team": "MIL"
-        }
-      ]
+      "today": []
     }
   },
-  "date": "2026-12-16",
-  "generated_at_pt": "2026-12-16 21:37:42 PST",
+  "date": "2026-12-17",
+  "generated_at_pt": "2026-12-17 06:59:20 PST",
   "name": "Best Findings Card",
   "note": "One composite card from our five best findings. Live record is cumulative from Nov 18, 2026 (first day: 1-2, -$112.28). Nov 19 brought rule changes (NHL gold dropped from the composite, next-man-up starter overs added), not a reset. Backtest numbers are evidence, not the record.",
   "paper": true,
   "record": {
-    "losses": 69,
-    "n": 117,
-    "pending": 4,
-    "profit": -2473.14,
+    "losses": 70,
+    "n": 119,
+    "pending": 2,
+    "profit": -2485.42,
     "pushes": 0,
-    "roi_pct": -21.1,
-    "wins": 48
+    "roi_pct": -20.9,
+    "wins": 49
   },
   "record_start": "2026-11-12",
   "stake": 100,
-  "straights": [
-    {
-      "component": "cfb_passing",
-      "description": "Bishop Davenport (USA) under 193.5 passing yards",
-      "game_date": "2026-12-16",
-      "line": 193.5,
-      "line_odds": "-114",
-      "market": "passing yards",
-      "opponent": "FRES",
-      "outcome": "loss",
-      "pick_id": "20261216-TC801",
-      "player": "Bishop Davenport",
-      "profit": -100.0,
-      "side": "under",
-      "source_card": "CFB Passing Card",
-      "sport": "CFB",
-      "start_time_pt": "16:30",
-      "team": "USA"
-    },
-    {
-      "component": "cfb_rushing",
-      "description": "Traevon Dunbar (USA) over 36.5 rushing yards",
-      "game_date": "2026-12-16",
-      "line": 36.5,
-      "line_odds": "-114",
-      "market": "rushing yards",
-      "opponent": "FRES",
-      "outcome": null,
-      "pick_id": "prop|2026-12-16|CFB|traevon dunbar|USA|rushing yards|36.5|over",
-      "player": "Traevon Dunbar",
-      "profit": null,
-      "side": "over",
-      "source_card": "Model B board",
-      "sport": "CFB",
-      "start_time_pt": "16:30",
-      "team": "USA"
-    },
-    {
-      "component": "nmu",
-      "description": "Ryan Rollins (MIL) over 13.5 points",
-      "game_date": "2026-12-16",
-      "line": 13.5,
-      "line_odds": "104",
-      "market": "points",
-      "opponent": "HOU",
-      "outcome": null,
-      "pick_id": "20261216-NMU-MIL-ryan-rollins-points",
-      "player": "Ryan Rollins",
-      "profit": null,
-      "side": "over",
-      "source_card": "NMU paper tracker",
-      "sport": "NBA",
-      "start_time_pt": "17:30",
-      "team": "MIL"
-    }
-  ],
+  "straights": [],
   "today": {
     "by_component": {
-      "cfb_passing": [
-        {
-          "component": "cfb_passing",
-          "description": "Bishop Davenport (USA) under 193.5 passing yards",
-          "game_date": "2026-12-16",
-          "line": 193.5,
-          "line_odds": "-114",
-          "market": "passing yards",
-          "opponent": "FRES",
-          "outcome": "loss",
-          "pick_id": "20261216-TC801",
-          "player": "Bishop Davenport",
-          "profit": -100.0,
-          "side": "under",
-          "source_card": "CFB Passing Card",
-          "sport": "CFB",
-          "start_time_pt": "16:30",
-          "team": "USA"
-        }
-      ],
-      "cfb_rushing": [
-        {
-          "component": "cfb_rushing",
-          "description": "Traevon Dunbar (USA) over 36.5 rushing yards",
-          "game_date": "2026-12-16",
-          "line": 36.5,
-          "line_odds": "-114",
-          "market": "rushing yards",
-          "opponent": "FRES",
-          "outcome": null,
-          "pick_id": "prop|2026-12-16|CFB|traevon dunbar|USA|rushing yards|36.5|over",
-          "player": "Traevon Dunbar",
-          "profit": null,
-          "side": "over",
-          "source_card": "Model B board",
-          "sport": "CFB",
-          "start_time_pt": "16:30",
-          "team": "USA"
-        }
-      ],
+      "cfb_passing": [],
+      "cfb_rushing": [],
       "cfb_totals": [],
       "nba_dog_fade": [],
-      "nmu": [
-        {
-          "component": "nmu",
-          "description": "Ryan Rollins (MIL) over 13.5 points",
-          "game_date": "2026-12-16",
-          "line": 13.5,
-          "line_odds": "104",
-          "market": "points",
-          "opponent": "HOU",
-          "outcome": null,
-          "pick_id": "20261216-NMU-MIL-ryan-rollins-points",
-          "player": "Ryan Rollins",
-          "profit": null,
-          "side": "over",
-          "source_card": "NMU paper tracker",
-          "sport": "NBA",
-          "start_time_pt": "17:30",
-          "team": "MIL"
-        }
-      ]
+      "nmu": []
     },
-    "date": "2026-12-16",
-    "n": 3
+    "date": "2026-12-17",
+    "n": 0
   }
 }
