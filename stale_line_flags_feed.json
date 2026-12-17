@@ -1,67 +1,6 @@
 {
   "flags": [
     {
-      "commence_time": "2026-12-17T00:40:00Z",
-      "edge_pp": 2.08,
-      "ev_pct": 4.2,
-      "event_id": "8f086ea69c49c3442192198a95bc79e8",
-      "execution_tier": "taker_viable",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": 0.66,
-        "novig_taker": 2.69,
-        "prophetx_taker": 2.94
-      },
-      "flagged_at": "2026-12-16T23:17:32.341381+00:00",
-      "game": "San Antonio Spurs @ Toronto Raptors",
-      "id": "79ff2a80a015e5ac",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.5158,
-      "pinnacle_last_update": "2026-12-16T23:17:27Z",
-      "pinnacle_quote_age_secs": 5.3,
-      "point": null,
-      "reference_book": "pinnacle",
-      "side": "Toronto Raptors",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.495,
-      "soft_price_american": 102,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "kalshi_taker",
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "commence_time": "2026-12-17T00:40:00Z",
-      "edge_pp": 1.29,
-      "ev_pct": 3.1,
-      "event_id": "8f086ea69c49c3442192198a95bc79e8",
-      "execution_tier": "taker_viable",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -0.98,
-        "novig_taker": 1.35,
-        "prophetx_taker": 1.64
-      },
-      "flagged_at": "2026-12-16T18:32:30.874392+00:00",
-      "game": "San Antonio Spurs @ Toronto Raptors",
-      "id": "b29a06a96898e9ac",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.4296,
-      "pinnacle_last_update": "2026-12-16T18:32:10Z",
-      "pinnacle_quote_age_secs": 20.9,
-      "point": null,
-      "reference_book": "pinnacle",
-      "side": "San Antonio Spurs",
-      "soft_book": "draftkings",
-      "soft_implied_prob": 0.4167,
-      "soft_price_american": 140,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
       "commence_time": "2026-12-17T01:00:00Z",
       "edge_pp": 0.51,
       "ev_pct": 15.92,
@@ -209,6 +148,37 @@
       "soft_book": "hardrockbet",
       "soft_implied_prob": 0.25,
       "soft_price_american": 300,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:00:00Z",
+      "edge_pp": 1.1,
+      "ev_pct": 6.14,
+      "event_id": "9e6564fc834a2f53a556cb914be354f3",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.39,
+        "novig_taker": 3.68,
+        "prophetx_taker": 4.09
+      },
+      "flagged_at": "2026-12-17T00:47:32.432186+00:00",
+      "game": "UL Monroe Warhawks @ Louisiana Ragin' Cajuns",
+      "id": "c5b11f74ef2d2605",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1895,
+      "pinnacle_last_update": "2026-12-17T00:47:16Z",
+      "pinnacle_quote_age_secs": 16.4,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "UL Monroe Warhawks",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1786,
+      "soft_price_american": 460,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -542,6 +512,36 @@
       "soft_book": "betrivers",
       "soft_implied_prob": 0.2564,
       "soft_price_american": 290,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:00:00Z",
+      "edge_pp": 0.77,
+      "ev_pct": 4.24,
+      "event_id": "9e6564fc834a2f53a556cb914be354f3",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.49,
+        "novig_taker": 1.79,
+        "prophetx_taker": 2.19
+      },
+      "flagged_at": "2026-12-17T00:47:32.432186+00:00",
+      "game": "UL Monroe Warhawks @ Louisiana Ragin' Cajuns",
+      "id": "c794b9599f778b37",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1895,
+      "pinnacle_last_update": "2026-12-17T00:47:16Z",
+      "pinnacle_quote_age_secs": 16.4,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "UL Monroe Warhawks",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.1818,
+      "soft_price_american": 450,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -1422,6 +1422,37 @@
       "soft_book": "betmgm",
       "soft_implied_prob": 0.1212,
       "soft_price_american": 725,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-17T01:40:00Z",
+      "edge_pp": 1.13,
+      "ev_pct": 10.5,
+      "event_id": "7e166451c3b8a399a026860b1dd00ab6",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.26,
+        "novig_taker": 7.82,
+        "prophetx_taker": 8.27
+      },
+      "flagged_at": "2026-12-17T00:47:30.553519+00:00",
+      "game": "Milwaukee Bucks @ Houston Rockets",
+      "id": "9da39ed66380ecf1",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1195,
+      "pinnacle_last_update": "2026-12-17T00:46:55Z",
+      "pinnacle_quote_age_secs": 35.6,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Milwaukee Bucks",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.1081,
+      "soft_price_american": 825,
       "sport": "basketball_nba",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -5647,6 +5678,66 @@
     },
     {
       "commence_time": "2027-01-02T17:00:00Z",
+      "edge_pp": 1.48,
+      "ev_pct": 4.07,
+      "event_id": "497a309c88d6879588346836f8b74c4f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.38,
+        "novig_taker": 2.16,
+        "prophetx_taker": 2.48
+      },
+      "flagged_at": "2026-12-17T00:47:33.071162+00:00",
+      "game": "Oklahoma Sooners @ Wisconsin Badgers",
+      "id": "cb27bf5f87218d1c",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3784,
+      "pinnacle_last_update": "2026-12-17T00:47:28Z",
+      "pinnacle_quote_age_secs": 5.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Wisconsin Badgers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3636,
+      "soft_price_american": 175,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2027-01-02T17:00:00Z",
+      "edge_pp": 1.48,
+      "ev_pct": 4.07,
+      "event_id": "497a309c88d6879588346836f8b74c4f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.38,
+        "novig_taker": 2.16,
+        "prophetx_taker": 2.48
+      },
+      "flagged_at": "2026-12-17T00:47:33.071162+00:00",
+      "game": "Oklahoma Sooners @ Wisconsin Badgers",
+      "id": "dfd3316276d92404",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3784,
+      "pinnacle_last_update": "2026-12-17T00:47:28Z",
+      "pinnacle_quote_age_secs": 5.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Wisconsin Badgers",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3636,
+      "soft_price_american": 175,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2027-01-02T17:00:00Z",
       "edge_pp": 0.92,
       "ev_pct": 2.57,
       "event_id": "497a309c88d6879588346836f8b74c4f",
@@ -5828,7 +5919,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T00:32:39.439532+00:00",
+  "generated_at": "2026-12-17T00:47:39.198943+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
