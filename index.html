@@ -1112,7 +1112,7 @@ html[data-theme="dark"] .settings-panel{background:#12002f!important;color:#fff!
  if(t)t.addEventListener("click",function(){var cur=document.documentElement.getAttribute("data-theme");var next=cur==="dark"?"classic":"dark";if(typeof setTheme==="function")setTheme(next);else document.documentElement.setAttribute("data-theme",next);});
  function tape(txt){var el=document.getElementById("ssTape");el.textContent=txt+txt;}
  fetch("https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json?v="+Date.now()).then(function(r){return r.json();}).then(function(f){
-   var t=f.totals||{};var s="DESK TOTAL "+(t.cash_balance_usd==null?"—":"$"+Number(t.cash_balance_usd).toFixed(2))+" · "+(t.open_positions==null?"—":t.open_positions)+" OPEN (SIDES AFTER EXIT) · $2 MAX/TRADE · $10 MAX LOSS/DAY/ACCOUNT · CLV IS THE SCOREBOARD · ";
+   var t=f.totals||{};var cash=t.cash_balance_usd,openStake=t.open_stake_at_risk_usd,port=(cash==null||openStake==null)?null:Number(cash)+Number(openStake);var s="DESK CASH "+(cash==null?"—":"$"+Number(cash).toFixed(2))+" · OPEN STAKE AT RISK "+(openStake==null?"—":"$"+Number(openStake).toFixed(2))+" · PORTFOLIO AT COST "+(port==null?"—":"$"+port.toFixed(2))+" · "+(t.open_positions==null?"—":t.open_positions)+" OPEN (SIDES AFTER EXIT) · $2 MAX/TRADE · $10 MAX LOSS/DAY/ACCOUNT · CLV IS THE SCOREBOARD · ";
    fetch("https://thesimsays.com/stale_line_flags_feed.json?v="+Date.now()).then(function(r){return r.json();}).then(function(fl){tape(s+(fl.flags||[]).length+" LIVE FLAGS (SIDES AFTER GRADING) · ");}).catch(function(){tape(s);});
  }).catch(function(){});
 })();
@@ -1159,10 +1159,13 @@ html[data-theme="dark"] .settings-panel{background:#12002f!important;color:#fff!
           VENUES.forEach(function(pair){
             var v=(d.venues||{})[pair[0]]||{};
             var open=v.open_positions_count==null?"—":v.open_positions_count;
-            html+=row(esc(pair[1]),open+" open position"+(open===1?"":"s")+" (sides publish after exit)",money(v.cash_balance_usd));
+            html+=row(esc(pair[1]),open+" open position"+(open===1?"":"s")+" (sides publish after exit) · cash",money(v.cash_balance_usd));
           });
           var t=d.totals||{};
-          html+=row("Desk total",(t.open_positions==null?"—":t.open_positions)+" open positions across venues",money(t.cash_balance_usd));
+          var port=(t.cash_balance_usd==null||t.open_stake_at_risk_usd==null)?null:Number(t.cash_balance_usd)+Number(t.open_stake_at_risk_usd);
+          html+=row("Cash","available cash across 5 venues",money(t.cash_balance_usd));
+          html+=row("Open stake at risk","total only &mdash; no open position details; sides publish after exit",money(t.open_stake_at_risk_usd));
+          html+=row("Portfolio at cost","cash + open stake at risk (not mark-to-market)",money(port));
           document.getElementById("deskVenues").innerHTML=html;
           var clv=d.clv||t.clv||null;
           var meta="";
@@ -1252,6 +1255,11 @@ html[data-theme="dark"] .settings-panel{background:#12002f!important;color:#fff!
       fetch("https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json?v="+Date.now())
         .then(function(r){return r.json();})
         .then(function(d){
+          var t=d.totals||{};function m(v){return v==null?"—":"$"+Number(v).toFixed(2);}
+          var rc=document.getElementById("recordCash"),ro=document.getElementById("recordOpenStake"),rp=document.getElementById("recordPortfolio");
+          if(rc)rc.textContent=m(t.cash_balance_usd);
+          if(ro)ro.textContent=m(t.open_stake_at_risk_usd);
+          if(rp)rp.textContent=m((t.cash_balance_usd==null||t.open_stake_at_risk_usd==null)?null:Number(t.cash_balance_usd)+Number(t.open_stake_at_risk_usd));
           var clv=d.clv||(d.totals||{}).clv||null;
           if(clv&&clv.net_fees_pct!=null){
             document.getElementById("ssClvNum").textContent=Number(clv.net_fees_pct).toFixed(2)+"%";
@@ -1282,6 +1290,9 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.dis
       <h3>Live bot desk &mdash; bot only</h3>
       <p class="sub">Real-money automated desk, $2 max per trade, settled positions only &mdash; open positions are never shown here. Manual bets are excluded. PnL is net of fees. Updated Dec 17, 2026.</p>
       <div class="rows">
+        <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Cash</b><span>available cash across 5 venues &middot; live from desk feed</span></div><div style="text-align:right"><div class="num" style="font-size:20px" id="recordCash">$201.50</div></div></div>
+        <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Open stake at risk</b><span>total only &mdash; no open position details; sides publish after exit</span></div><div style="text-align:right"><div class="num" style="font-size:20px" id="recordOpenStake">$11.89</div></div></div>
+        <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Portfolio at cost</b><span>cash + open stake at risk (not mark-to-market)</span></div><div style="text-align:right"><div class="num" style="font-size:20px" id="recordPortfolio">$213.39</div></div></div>
         <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>December bot PnL (Dec 12&ndash;16 settled)</b><span>Dec 17 pending settlement</span></div><div style="text-align:right"><div class="num" style="font-size:20px">+$7.23</div><div style="font-size:12px;color:var(--muted)">net of fees</div></div></div>
         <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Daily bot PnL</b><span>Dec 12 +$4.18 &middot; Dec 13 +$4.84 &middot; Dec 14 +$5.24 &middot; Dec 15 &minus;$1.57 &middot; Dec 16 &minus;$5.47 &middot; Dec 17 pending</span></div><div style="text-align:right"><div class="num" style="font-size:18px">5 settled days</div></div></div>
         <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>CLV by reference book</b><span>never pooled &middot; descriptive only, no edge shown yet</span></div><div style="text-align:right"><div class="num" style="font-size:18px">Pinnacle &minus;1.77pp (n=9) &middot; Circa &minus;1.09pp (n=6)</div><div style="font-size:12px;color:var(--muted)">first read n&ge;50/reference &middot; verdict n=200</div></div></div>
