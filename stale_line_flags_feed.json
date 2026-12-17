@@ -612,6 +612,37 @@
     },
     {
       "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 1.61,
+      "ev_pct": 9.01,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 3.26,
+        "novig_taker": 6.55,
+        "prophetx_taker": 6.96
+      },
+      "flagged_at": "2026-12-17T19:47:46.844474+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "d319cd0530fe7329",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1947,
+      "pinnacle_last_update": "2026-12-17T19:47:30Z",
+      "pinnacle_quote_age_secs": 16.8,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1786,
+      "soft_price_american": 460,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 1.07,
       "ev_pct": 8.27,
       "event_id": "790af233087803c297861901ffa271d7",
@@ -2312,6 +2343,66 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.1786,
       "soft_price_american": 460,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T19:30:00Z",
+      "edge_pp": 0.5,
+      "ev_pct": 3.02,
+      "event_id": "8e52a80ab735764d2b74aa0eeeac9978",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.81,
+        "novig_taker": 0.52,
+        "prophetx_taker": 0.94
+      },
+      "flagged_at": "2026-12-17T19:47:50.189386+00:00",
+      "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
+      "id": "2b9ca5c2d2c4e801",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1717,
+      "pinnacle_last_update": "2026-12-17T19:47:33Z",
+      "pinnacle_quote_age_secs": 17.2,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Cincinnati Bearcats",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T19:30:00Z",
+      "edge_pp": 0.5,
+      "ev_pct": 3.02,
+      "event_id": "8e52a80ab735764d2b74aa0eeeac9978",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.81,
+        "novig_taker": 0.52,
+        "prophetx_taker": 0.94
+      },
+      "flagged_at": "2026-12-17T19:47:50.189386+00:00",
+      "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
+      "id": "67d1dbdb2245ab0d",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1717,
+      "pinnacle_last_update": "2026-12-17T19:47:33Z",
+      "pinnacle_quote_age_secs": 17.2,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Cincinnati Bearcats",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
         "novig_taker",
@@ -5768,7 +5859,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T19:32:52.072253+00:00",
+  "generated_at": "2026-12-17T19:48:07.427879+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
