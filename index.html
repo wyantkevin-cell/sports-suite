@@ -1030,6 +1030,21 @@ html[data-theme="dark"]{--bg:#101210;--panel:#171a17;--panel2:#1e221e;--ink:#e9e
 .ss-footer{border-top:3px double var(--ink);margin-top:40px;padding:16px 0 30px;font-family:var(--mono);font-size:12px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
 .ss-footer button{background:none;border:1px solid var(--ink);color:var(--ink);font-family:var(--mono);font-size:12px;padding:6px 12px;cursor:pointer;text-transform:uppercase;letter-spacing:.08em}
 </style>
+<style id="record-mobile-fix-20261217">
+@media(max-width:640px){
+ html,body{overflow-x:hidden}
+ #panel-record,#panel-overview{max-width:100%;box-sizing:border-box}
+ #panel-record .rows{grid-template-columns:minmax(0,1fr)!important}
+ #panel-record .trow{display:flex!important;flex-direction:column;align-items:flex-start!important;gap:4px;padding:12px;min-width:0}
+ #panel-record .trow>*{max-width:100%;min-width:0;text-align:left!important;overflow-wrap:break-word}
+ #panel-record .trow .num{font-size:17px!important;white-space:normal}
+ #panel-record .who b,#panel-record .who span{display:block;overflow-wrap:break-word}
+ #panel-record .ss-big{font-size:28px;line-height:1.15;overflow-wrap:break-word}
+ #panel-record .ss-head{flex-wrap:wrap;gap:6px}
+ #panel-record h1{font-size:34px}
+ #panel-overview .trow{grid-template-columns:minmax(0,1fr) auto!important}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -1082,12 +1097,6 @@ html[data-theme="dark"]{--bg:#101210;--panel:#171a17;--panel2:#1e221e;--ink:#e9e
 
   <!-- ============ HOME ============ -->
   <section class="panel active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
-    <div class="welcome-banner" id="welcomeBanner" role="region" aria-label="Welcome" hidden>
-      <p class="onboard-mission">A dude and his agents testing what actually beats the market.</p>
-      <p>Every experiment public. Every result graded. We show what works and what doesn&rsquo;t.</p>
-      <p><a href="#docs" data-goto="docs">How it works</a></p>
-      <button type="button" class="btn" id="welcomeGotIt">Got it</button>
-    </div>
     <h1>Testing whether <em>we can beat the market.</em></h1>
     <p class="lede">Every experiment public. Every result graded. We show what works and what doesn&rsquo;t.</p>
     <div class="freshness"></div>
@@ -1170,11 +1179,10 @@ html[data-theme="dark"]{--bg:#101210;--panel:#171a17;--panel2:#1e221e;--ink:#e9e
       </div>
     </section>
 
-    <section class="block" aria-label="Where things stand">
+    <section class="block" aria-label="Record teaser">
       <h2>Where things stand</h2>
-      <p class="sub">Every live test, every killed idea, every paper card &mdash; as of <b>Dec 6, 2026</b>. Shelved and killed are decisions, not failures: when something keeps losing, we stop it and keep grading it in the background. Nothing here is a proven winner yet &mdash; the closest are Test Card 8 and the NBA totals fade, and neither has cleared the bar.</p>
-      <div class="rows"><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Test Card 8 — CFB passing unders</b><span>29 settled &middot; <span class="status live">Active</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">20–9 &middot; +$859.11</div><div style="font-size:12px;color:var(--muted)">ROI +29.6% &middot; 29 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>NBA totals UNDER fade</b><span>reached n=50 on Dec 6 &middot; <span class="status early">Not proven</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">28–22 &middot; +$345.48</div><div style="font-size:12px;color:var(--muted)">ROI +6.9% &middot; 50 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>NBA moneyline fade</b><span>n=50 around Dec 18–20 &middot; <span class="status live">Active</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">8–8 &middot; +$528.00</div><div style="font-size:12px;color:var(--muted)">ROI +33.0% &middot; 16 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>CBB rebounds UNDER (blind)</b><span>no model filter; unproven &middot; <span class="status early">Unproven</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">232–187 &middot; +$625.47</div><div style="font-size:12px;color:var(--muted)">ROI +1.5% &middot; 419 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>CBB spreads, away</b><span>decision at n=50 passed &middot; <span class="status live">Active</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">141–123 &middot; +$518.31</div><div style="font-size:12px;color:var(--muted)">ROI +2.0% &middot; 264 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>NHL moneyline fade</b><span>decision at n=50 &middot; <span class="status early">Failing</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">5–20 &middot; −$1,283.00</div><div style="font-size:12px;color:var(--muted)">ROI −51.3% &middot; 25 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>CBB assists fade</b><span>killed Dec 5 at n=64 &middot; <span class="status killed">Killed</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">73–95 &middot; −$1,102.21</div><div style="font-size:12px;color:var(--muted)">ROI −6.6% &middot; 168 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>NBA assists fade</b><span>killed Dec 1 at n=58 &middot; <span class="status killed">Killed</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">53–72 &middot; −$1,150.99</div><div style="font-size:12px;color:var(--muted)">ROI −8.8% &middot; 131 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Paper Card M (moderate edge)</b><span>paper test &middot; <span class="status soon">Paper</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">89–43 &middot; −$25.79</div><div style="font-size:12px;color:var(--muted)">ROI −0.2% &middot; 132 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Paper Card R (random check)</b><span>paper test &middot; <span class="status soon">Paper</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">68–60 &middot; −$1,118.46</div><div style="font-size:12px;color:var(--muted)">ROI −8.7% &middot; 128 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Approved picks — Kalshi feed</b><span>paper only; live trading halted &middot; <span class="status soon">Paper only</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">3–4 &middot; +$267.00</div><div style="font-size:12px;color:var(--muted)">ROI +38.1% &middot; 7 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Best Findings (What We Found)</b><span>live card; losing &middot; <span class="status killed">Losing</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">44–64 &middot; −$2,357.77</div><div style="font-size:12px;color:var(--muted)">ROI −21.8% &middot; 108 settled</div></div></div><div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Public record — frozen Nov 20</b><span>parlays 0–5, −$500 &middot; <span class="status soon">Frozen</span></span></div><div style="text-align:right"><div class="num" style="font-size:20px">30–36 &middot; −$1,190.86</div><div style="font-size:12px;color:var(--muted)">ROI −18.0% &middot; 66 settled</div></div></div></div>
-      <p class="note">Full history and the live experiment-board records are on <a href="#record" data-goto="record">Our record</a>. The NBA totals fade hit n=50 on Dec 6 at 28&ndash;22, +$345.48 &mdash; positive, but its 95% confidence interval still includes breakeven, so it keeps logging paper-only.</p>
+      <p class="sub">Live bot desk, December settled: <b>+$7.23</b> net of fees. CLV Pinnacle &minus;1.77pp (n=9) &middot; Circa &minus;1.09pp (n=6) &mdash; no edge shown yet.</p>
+      <p class="note"><a href="#record" data-goto="record">Full record, every tracking area &rarr;</a></p>
     </section>
 
   </section>
