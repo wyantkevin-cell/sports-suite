@@ -1079,7 +1079,7 @@ html[data-style="modern3d"] .mailbox90{display:inline-flex;flex-direction:column
 html[data-style="modern3d"] .mailbox90 svg{width:42px;height:32px;filter:drop-shadow(0 8px 12px rgba(2,12,27,.30))}
 html[data-style="modern3d"] a[href="https://x.com/TheSimSays"]{background:#0f172a!important;color:#fff!important}
 html[data-style="modern3d"][data-theme="dark"] a[href="https://x.com/TheSimSays"]{background:#fff!important;color:#0f172a!important}
-#styleToggle{white-space:nowrap}
+#styleToggle{white-space:nowrap;position:relative;z-index:9999;pointer-events:auto;touch-action:manipulation;cursor:pointer}
 @media(max-width:640px){html[data-style="modern3d"] .ss-masthead{padding:16px;border-radius:20px}html[data-style="modern3d"] .card,html[data-style="modern3d"] .rows,html[data-style="modern3d"] .ss-box{border-radius:18px!important;box-shadow:0 18px 36px rgba(2,12,27,.18)}html[data-style="modern3d"] .strip-right{flex-wrap:wrap;justify-content:flex-end}}
 @media(prefers-reduced-motion:reduce){html[data-style="modern3d"] *{transition:none!important;animation:none!important}}
 </style>
@@ -1101,7 +1101,7 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
 @media(prefers-reduced-motion:reduce){html[data-style="modern3d"] .ss-masthead,html[data-style="modern3d"] .ss-tape{transform:none}}
 </style>
 <script>
-(function(){var st="modern3d";try{st=localStorage.getItem("simsays-style-v2")||"modern3d";}catch(e){}if(st!=="90s")st="modern3d";document.documentElement.setAttribute("data-style",st);})();
+(function(){var st="modern3d";try{st=localStorage.getItem("simsays-style-v2")||"modern3d";}catch(e){}if(st!=="90s")st="modern3d";document.documentElement.setAttribute("data-style",st);window.__ssToggleStyle=function(){var cur=document.documentElement.getAttribute("data-style");var next=cur==="90s"?"modern3d":"90s";document.documentElement.setAttribute("data-style",next);try{localStorage.setItem("simsays-style-v2",next);}catch(e){}var b=document.getElementById("styleToggle");if(b)b.textContent=next==="90s"?"✦ Modern 3D":"★ 90s";};document.addEventListener("click",function(e){var t=e.target;while(t&&t.id!=="styleToggle")t=t.parentElement;if(t){e.preventDefault();window.__ssToggleStyle();}},true);})();
 </script>
 </head>
 <body>
@@ -7816,7 +7816,7 @@ try{var bvf=$("breakdownViewFilter");if(bvf) bvf.addEventListener("change",funct
  /* Label shows TARGET theme: modern active -> ★90s, 90s active -> ✦Modern 3D */
  function label(){if(btn)btn.textContent=document.documentElement.getAttribute("data-style")==="90s"?"✦ Modern 3D":"★ 90s";}
  label();
- if(btn)btn.addEventListener("click",function(){var cur=document.documentElement.getAttribute("data-style");var next=cur==="90s"?"modern3d":"90s";document.documentElement.setAttribute("data-style",next);try{localStorage.setItem("simsays-style-v2",next);}catch(e){}label();});
+ /* click handled by early capture delegation in <head> (togglefix20261217) */
  var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
  var mx=0,my=0,tmx=0,tmy=0;
  addEventListener("pointermove",function(e){tmx=e.clientX/innerWidth-.5;tmy=e.clientY/innerHeight-.5;document.documentElement.style.setProperty("--mx",tmx.toFixed(3));},{passive:true});
