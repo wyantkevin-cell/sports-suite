@@ -918,6 +918,36 @@
     },
     {
       "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.81,
+      "ev_pct": 4.33,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.36,
+        "novig_taker": 1.89,
+        "prophetx_taker": 2.3
+      },
+      "flagged_at": "2026-12-17T20:02:37.865837+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "fdd43707395e69dc",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1947,
+      "pinnacle_last_update": "2026-12-17T20:02:25Z",
+      "pinnacle_quote_age_secs": 12.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1866,
+      "soft_price_american": 436,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 0.74,
       "ev_pct": 4.3,
       "event_id": "790af233087803c297861901ffa271d7",
@@ -2710,6 +2740,37 @@
       "soft_book": "betmgm",
       "soft_implied_prob": 0.1143,
       "soft_price_american": 775,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T20:30:00Z",
+      "edge_pp": 0.94,
+      "ev_pct": 7.91,
+      "event_id": "72454370ae4133ce910736bd79a3035c",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 1.74,
+        "novig_taker": 5.27,
+        "prophetx_taker": 5.71
+      },
+      "flagged_at": "2026-12-17T20:02:40.999431+00:00",
+      "game": "Boise State Broncos @ Texas Longhorns",
+      "id": "9d05ce899bf07ba9",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1285,
+      "pinnacle_last_update": "2026-12-17T20:02:20Z",
+      "pinnacle_quote_age_secs": 21.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Boise State Broncos",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.119,
+      "soft_price_american": 740,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -5859,7 +5920,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T19:48:07.427879+00:00",
+  "generated_at": "2026-12-17T20:02:57.577457+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
