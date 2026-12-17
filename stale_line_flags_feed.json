@@ -4941,6 +4941,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-22T01:15:00Z",
+      "edge_pp": 0.44,
+      "ev_pct": 2.66,
+      "event_id": "b2759105c27a25289ea1938f290c50fd",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.17,
+        "novig_taker": 0.16,
+        "prophetx_taker": 0.58
+      },
+      "flagged_at": "2026-12-17T22:17:35.743154+00:00",
+      "game": "New England Patriots @ Kansas City Chiefs",
+      "id": "7665baecb1cd9587",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1711,
+      "pinnacle_last_update": "2026-12-17T22:17:29Z",
+      "pinnacle_quote_age_secs": 6.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "New England Patriots",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-22T22:00:00Z",
       "edge_pp": 5.02,
       "ev_pct": 20.58,
@@ -6162,7 +6192,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T22:03:06.231345+00:00",
+  "generated_at": "2026-12-17T22:17:56.004234+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
