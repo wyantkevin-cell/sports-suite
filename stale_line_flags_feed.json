@@ -304,6 +304,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-18T01:00:00Z",
+      "edge_pp": 0.83,
+      "ev_pct": 2.94,
+      "event_id": "c52ccafedcf0cd491e822e00775c5f08",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.09,
+        "novig_taker": 0.79,
+        "prophetx_taker": 1.14
+      },
+      "flagged_at": "2026-12-17T16:32:29.989371+00:00",
+      "game": "North Carolina A&T Aggies @ Howard Bison",
+      "id": "4a476ea4c2c659c3",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.29,
+      "pinnacle_last_update": "2026-12-17T16:32:24Z",
+      "pinnacle_quote_age_secs": 6.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "North Carolina A&T Aggies",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2817,
+      "soft_price_american": 255,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 2.36,
       "ev_pct": 20.04,
@@ -1765,6 +1795,66 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.1786,
       "soft_price_american": 460,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T17:00:00Z",
+      "edge_pp": 1.01,
+      "ev_pct": 2.82,
+      "event_id": "d94a023332980f94da087d07618884ff",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.68,
+        "novig_taker": 0.89,
+        "prophetx_taker": 1.21
+      },
+      "flagged_at": "2026-12-17T16:32:30.689999+00:00",
+      "game": "Iowa Hawkeyes @ Tennessee Volunteers",
+      "id": "1c2fc58ed1f2c239",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3672,
+      "pinnacle_last_update": "2026-12-17T16:32:22Z",
+      "pinnacle_quote_age_secs": 8.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Iowa Hawkeyes",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3571,
+      "soft_price_american": 180,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T17:00:00Z",
+      "edge_pp": 1.01,
+      "ev_pct": 2.82,
+      "event_id": "d94a023332980f94da087d07618884ff",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.68,
+        "novig_taker": 0.89,
+        "prophetx_taker": 1.21
+      },
+      "flagged_at": "2026-12-17T16:32:30.689999+00:00",
+      "game": "Iowa Hawkeyes @ Tennessee Volunteers",
+      "id": "0855bb7267df1701",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3672,
+      "pinnacle_last_update": "2026-12-17T16:32:22Z",
+      "pinnacle_quote_age_secs": 8.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Iowa Hawkeyes",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3571,
+      "soft_price_american": 180,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
         "novig_taker",
@@ -5100,7 +5190,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T16:17:46.277219+00:00",
+  "generated_at": "2026-12-17T16:32:32.366033+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
