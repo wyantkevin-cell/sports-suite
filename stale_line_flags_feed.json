@@ -336,6 +336,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-18T00:10:00Z",
+      "edge_pp": 1.12,
+      "ev_pct": 2.98,
+      "event_id": "1ff4f5e390985f6c07a0829fa5ff616e",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.38,
+        "novig_taker": 1.11,
+        "prophetx_taker": 1.42
+      },
+      "flagged_at": "2026-12-17T22:32:45.358430+00:00",
+      "game": "Detroit Red Wings @ Washington Capitals",
+      "id": "159b302a231b9edf",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3886,
+      "pinnacle_last_update": "2026-12-17T22:32:33Z",
+      "pinnacle_quote_age_secs": 12.4,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Detroit Red Wings",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.3774,
+      "soft_price_american": 165,
+      "sport": "icehockey_nhl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-18T00:30:00Z",
       "edge_pp": 1.46,
       "ev_pct": 4.16,
@@ -2652,6 +2682,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-19T01:00:00Z",
+      "edge_pp": 1.38,
+      "ev_pct": 2.69,
+      "event_id": "3a3e2a092374bb4b00bc443f3feb8abc",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.72,
+        "novig_taker": 1.23,
+        "prophetx_taker": 1.47
+      },
+      "flagged_at": "2026-12-17T22:32:46.966397+00:00",
+      "game": "Indiana Hoosiers @ BYU Cougars",
+      "id": "df842947b37fa538",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.526,
+      "pinnacle_last_update": "2026-12-17T22:32:26Z",
+      "pinnacle_quote_age_secs": 21.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Indiana Hoosiers",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.5122,
+      "soft_price_american": -105,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-19T17:00:00Z",
       "edge_pp": 1.01,
       "ev_pct": 2.82,
@@ -3075,6 +3135,36 @@
       "soft_book": "betrivers",
       "soft_implied_prob": 0.1,
       "soft_price_american": 900,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T20:30:00Z",
+      "edge_pp": 0.65,
+      "ev_pct": 5.34,
+      "event_id": "72454370ae4133ce910736bd79a3035c",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.81,
+        "novig_taker": 2.71,
+        "prophetx_taker": 3.15
+      },
+      "flagged_at": "2026-12-17T22:32:46.966397+00:00",
+      "game": "Boise State Broncos @ Texas Longhorns",
+      "id": "c2a10b6ee794ed78",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1285,
+      "pinnacle_last_update": "2026-12-17T22:32:26Z",
+      "pinnacle_quote_age_secs": 21.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Boise State Broncos",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.122,
+      "soft_price_american": 720,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
         "novig_taker",
@@ -6192,7 +6282,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T22:17:56.004234+00:00",
+  "generated_at": "2026-12-17T22:32:50.361980+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
