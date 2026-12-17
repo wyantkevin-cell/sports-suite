@@ -3575,6 +3575,36 @@
     },
     {
       "commence_time": "2026-12-20T21:05:00Z",
+      "edge_pp": 1.15,
+      "ev_pct": 3.67,
+      "event_id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.14,
+        "novig_taker": 1.61,
+        "prophetx_taker": 1.95
+      },
+      "flagged_at": "2026-12-17T14:47:31.043465+00:00",
+      "game": "New York Jets @ Arizona Cardinals",
+      "id": "fd5c6464b34b93d6",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.324,
+      "pinnacle_last_update": "2026-12-17T14:47:15Z",
+      "pinnacle_quote_age_secs": 16.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Arizona Cardinals",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.3125,
+      "soft_price_american": 220,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-20T21:05:00Z",
       "edge_pp": 1.14,
       "ev_pct": 3.55,
       "event_id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
@@ -4916,7 +4946,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T14:32:46.685378+00:00",
+  "generated_at": "2026-12-17T14:47:41.014694+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
