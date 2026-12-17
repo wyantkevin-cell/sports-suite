@@ -10,10 +10,28 @@
       "name": "NBA B2B fade \u2014 gated (desk signal)"
     },
     {
+      "description": "Our five best findings in one card: CFB totals unders, CFB passing unders, CFB rushing yards, next-man-up starter overs, and NBA underdog fades. The card we post to X each day.",
+      "id": "best",
+      "n_signals": 1,
+      "name": "What We Found"
+    },
+    {
+      "description": "The bot-facing view of the tradeable Best Findings: NMU starter overs at plus money, CFB totals UNDER fades, NBA dog fades, and gated NBA B2B fades. Each row is a copy of its source-card row (same pick_id, same price fields) with a source_component field \u2014 trade each pick_id once. CFB passing + rushing are Best Findings components but are not Kalshi-tradeable and are excluded.",
+      "id": "best_findings",
+      "n_signals": 3,
+      "name": "Best Findings (bot card)"
+    },
+    {
       "description": "Only our two best-tested pick types: college basketball moneylines and NBA assists, where our number and the book's number are close. Up to 5 a day.",
       "id": "bf",
       "n_signals": 2,
       "name": "What Tested Best"
+    },
+    {
+      "description": "Fade the NBA underdog golds: when Model A's >=3c side is the underdog, the favorite is the pick. NBA underdog golds are 3-19 \u2014 the edge is that record, not the model's number.",
+      "id": "gold_fades",
+      "n_signals": 2,
+      "name": "Test Card 7 \u2014 NBA dog fades"
     },
     {
       "description": "Picks with a moderate edge over the book \u2014 no more than 20% \u2014 ranked by how likely they are to hit. Up to 5 a day.",
@@ -35,7 +53,7 @@
     }
   ],
   "date": "2026-12-17",
-  "generated_at_pt": "2026-12-17 10:46:09 PST",
+  "generated_at_pt": "2026-12-17 12:01:10 PST",
   "halt_reason": "Kevin halted these legacy Kalshi signal strategies 2026-11-24; they stay paper-only / not bot-tradeable. This flag does NOT halt Kevin's live desk (armed Dec 11-12, Grok bot on the stale-line feed within $2/$10 guardrails) -- it only gates the old bot-API signals and the retired kalshi_favorite_buyer / kalshi_longshot_fade / kalshi_nba_prop_edge scripts. Reconciled 2026-12-14: do not lift this flag to 'fix' the desk; lifting it would re-enable dead strategies.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -49,6 +67,43 @@
   "name": "Sim Says bot API \u2014 today's signals",
   "note": "Paper signals from the Sim Says experiment board. These are our numbers vs the book's numbers \u2014 not promises, not proven winners. Check `date` before trading: an old date means a stale file. Empty `signals` means no signals today \u2014 never trade yesterday's.",
   "signals": [
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-17",
+      "description": "Dyson Daniels (ATL) over 0.5 3-pointers",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-17 10:48:03 PST",
+      "edge_pp": 7.42,
+      "family": "NBA:3-pointers",
+      "game_date": "2026-12-17",
+      "game_id": "2026-12-17-NBA-DEN-ATL",
+      "line": 0.5,
+      "line_odds": "130",
+      "market": "3-pointers",
+      "market_prob": 0.4348,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.509,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "DEN",
+      "pick_id": "20261217-NMU-ATL-dyson-daniels-3-pointers",
+      "player": "Dyson Daniels",
+      "selected_at_pt": "2026-12-17 10:48:03 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-17 18:00 PT",
+      "status": "pregame",
+      "team": "ATL",
+      "type": "prop",
+      "value_pct": null
+    },
     {
       "bot_tradeable": false,
       "card": {
@@ -492,6 +547,213 @@
       "team": "WAG",
       "type": "moneyline",
       "value_pct": 3.0
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "gold_fades",
+        "name": "Test Card 7 \u2014 NBA dog fades"
+      },
+      "date": "2026-12-17",
+      "description": "POR to win vs IND (fade)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-17 10:52:26 PST",
+      "edge_c": 3.0,
+      "edge_pp": -6.71,
+      "fade": true,
+      "faded_side": "IND",
+      "family": "ML:NBA",
+      "game_date": "2026-12-17",
+      "game_id": "2026-12-17-NBA-IND-POR",
+      "line": null,
+      "line_odds": "-141",
+      "market": "moneyline",
+      "market_prob": 0.5851,
+      "markets": {
+        "kalshi": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec17porind",
+        "novig": "https://novig.com/event-markets/01a2771e-bbe5-7d40-b6aa-e45beb0f2579",
+        "polymarket": "https://polymarket.us/event/nba-por-ind-2026-12-17"
+      },
+      "model_prob": 0.518,
+      "model_version": "ALL_IN v1.2",
+      "opponent": "IND",
+      "pick_id": "20261217-G03",
+      "player": null,
+      "selected_at_pt": "2026-12-17 10:52:26 PST",
+      "side": "away",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-17 16:00 PT",
+      "status": "pregame",
+      "team": "POR",
+      "type": "moneyline",
+      "value_pct": -11.46
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "gold_fades",
+        "name": "Test Card 7 \u2014 NBA dog fades"
+      },
+      "date": "2026-12-17",
+      "description": "PHI to win vs DAL (fade)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-17 10:52:26 PST",
+      "edge_c": 5.1,
+      "edge_pp": -9.12,
+      "fade": true,
+      "faded_side": "DAL",
+      "family": "ML:NBA",
+      "game_date": "2026-12-17",
+      "game_id": "2026-12-17-NBA-PHI-DAL",
+      "line": null,
+      "line_odds": "-353",
+      "market": "moneyline",
+      "market_prob": 0.7792,
+      "markets": {
+        "kalshi": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec17dalphi",
+        "novig": "https://novig.com/event-markets/01a2771e-bc26-7dd0-b81b-76d00628e1cf",
+        "polymarket": "https://polymarket.us/event/nba-dal-phi-2026-12-17"
+      },
+      "model_prob": 0.688,
+      "model_version": "ALL_IN v1.2",
+      "opponent": "DAL",
+      "pick_id": "20261217-G04",
+      "player": null,
+      "selected_at_pt": "2026-12-17 10:52:26 PST",
+      "side": "home",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-17 16:00 PT",
+      "status": "pregame",
+      "team": "PHI",
+      "type": "moneyline",
+      "value_pct": -11.71
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best_findings",
+        "name": "Best Findings (bot card)"
+      },
+      "date": "2026-12-17",
+      "description": "POR to win vs IND (fade)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-17 10:52:26 PST",
+      "edge_c": 3.0,
+      "edge_pp": -6.71,
+      "fade": true,
+      "faded_side": "IND",
+      "family": "ML:NBA",
+      "game_date": "2026-12-17",
+      "game_id": "2026-12-17-NBA-IND-POR",
+      "line": null,
+      "line_odds": "-141",
+      "market": "moneyline",
+      "market_prob": 0.5851,
+      "markets": {
+        "kalshi": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec17porind",
+        "novig": "https://novig.com/event-markets/01a2771e-bbe5-7d40-b6aa-e45beb0f2579",
+        "polymarket": "https://polymarket.us/event/nba-por-ind-2026-12-17"
+      },
+      "model_prob": 0.518,
+      "model_version": "ALL_IN v1.2",
+      "opponent": "IND",
+      "pick_id": "20261217-G03",
+      "player": null,
+      "selected_at_pt": "2026-12-17 10:52:26 PST",
+      "side": "away",
+      "source_component": "gold_fades",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-17 16:00 PT",
+      "status": "pregame",
+      "team": "POR",
+      "type": "moneyline",
+      "value_pct": -11.46
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best_findings",
+        "name": "Best Findings (bot card)"
+      },
+      "date": "2026-12-17",
+      "description": "PHI to win vs DAL (fade)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-17 10:52:26 PST",
+      "edge_c": 5.1,
+      "edge_pp": -9.12,
+      "fade": true,
+      "faded_side": "DAL",
+      "family": "ML:NBA",
+      "game_date": "2026-12-17",
+      "game_id": "2026-12-17-NBA-PHI-DAL",
+      "line": null,
+      "line_odds": "-353",
+      "market": "moneyline",
+      "market_prob": 0.7792,
+      "markets": {
+        "kalshi": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec17dalphi",
+        "novig": "https://novig.com/event-markets/01a2771e-bc26-7dd0-b81b-76d00628e1cf",
+        "polymarket": "https://polymarket.us/event/nba-dal-phi-2026-12-17"
+      },
+      "model_prob": 0.688,
+      "model_version": "ALL_IN v1.2",
+      "opponent": "DAL",
+      "pick_id": "20261217-G04",
+      "player": null,
+      "selected_at_pt": "2026-12-17 10:52:26 PST",
+      "side": "home",
+      "source_component": "gold_fades",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-17 16:00 PT",
+      "status": "pregame",
+      "team": "PHI",
+      "type": "moneyline",
+      "value_pct": -11.71
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best_findings",
+        "name": "Best Findings (bot card)"
+      },
+      "date": "2026-12-17",
+      "description": "Dyson Daniels (ATL) over 0.5 3-pointers \u2014 next man up (Jalen Johnson out)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-17 10:45:15 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 7.42,
+      "family": "NBA:3-pointers",
+      "game_date": "2026-12-17",
+      "game_id": "2026-12-17-NBA-DEN-ATL",
+      "line": 0.5,
+      "line_odds": "130",
+      "market": "3-pointers",
+      "market_prob": 0.4348,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.509,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 2,
+          "player": "Jalen Johnson"
+        }
+      ],
+      "opponent": "DEN",
+      "pick_id": "20261217-NMU-ATL-dyson-daniels-3-pointers",
+      "player": "Dyson Daniels",
+      "selected_at_pt": "2026-12-17 10:45:15 PST",
+      "side": "over",
+      "source_component": "nmu",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-17 18:00 PT",
+      "status": "pregame",
+      "team": "ATL",
+      "type": "prop",
+      "value_pct": 17.07
     },
     {
       "bot_tradeable": false,
