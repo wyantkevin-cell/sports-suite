@@ -1130,6 +1130,37 @@
     },
     {
       "commence_time": "2026-12-18T02:30:00Z",
+      "edge_pp": 0.62,
+      "ev_pct": 13.02,
+      "event_id": "2e39a0488f2eebbb3af4e406e50660a6",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 6.35,
+        "novig_taker": 10.16,
+        "prophetx_taker": 10.64
+      },
+      "flagged_at": "2026-12-17T15:02:33.357617+00:00",
+      "game": "Cleveland St Vikings @ Oregon St Beavers",
+      "id": "3ed4f2d266481596",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0538,
+      "pinnacle_last_update": "2026-12-17T15:01:58Z",
+      "pinnacle_quote_age_secs": 35.4,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Cleveland St Vikings",
+      "soft_book": "fanatics",
+      "soft_implied_prob": 0.0476,
+      "soft_price_american": 2000,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T02:30:00Z",
       "edge_pp": 0.38,
       "ev_pct": 7.63,
       "event_id": "2e39a0488f2eebbb3af4e406e50660a6",
@@ -4946,7 +4977,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T14:47:41.014694+00:00",
+  "generated_at": "2026-12-17T15:02:39.953674+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
