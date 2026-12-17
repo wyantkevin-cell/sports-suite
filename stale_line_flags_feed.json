@@ -826,6 +826,36 @@
     },
     {
       "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.95,
+      "ev_pct": 5.11,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.59,
+        "novig_taker": 2.67,
+        "prophetx_taker": 3.07
+      },
+      "flagged_at": "2026-12-17T18:47:37.901717+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "d8882caa35f41106",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1947,
+      "pinnacle_last_update": "2026-12-17T18:47:24Z",
+      "pinnacle_quote_age_secs": 13.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1852,
+      "soft_price_american": 440,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 0.74,
       "ev_pct": 4.3,
       "event_id": "790af233087803c297861901ffa271d7",
@@ -1028,6 +1058,36 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.1587,
       "soft_price_american": 530,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.63,
+      "ev_pct": 3.36,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.32,
+        "novig_taker": 0.92,
+        "prophetx_taker": 1.33
+      },
+      "flagged_at": "2026-12-17T18:47:37.901717+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "5e5cf38f1835fea6",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1947,
+      "pinnacle_last_update": "2026-12-17T18:47:24Z",
+      "pinnacle_quote_age_secs": 13.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1883,
+      "soft_price_american": 431,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "novig_taker",
@@ -2528,6 +2588,36 @@
       "soft_book": "betmgm",
       "soft_implied_prob": 0.1081,
       "soft_price_american": 825,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T20:30:00Z",
+      "edge_pp": 0.35,
+      "ev_pct": 2.77,
+      "event_id": "72454370ae4133ce910736bd79a3035c",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.36,
+        "novig_taker": 0.15,
+        "prophetx_taker": 0.58
+      },
+      "flagged_at": "2026-12-17T18:47:40.798598+00:00",
+      "game": "Boise State Broncos @ Texas Longhorns",
+      "id": "b8e8fb12b7e469d8",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1285,
+      "pinnacle_last_update": "2026-12-17T18:47:28Z",
+      "pinnacle_quote_age_secs": 12.8,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Boise State Broncos",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.125,
+      "soft_price_american": 700,
       "sport": "americanfootball_ncaaf",
       "taker_viable_venues": [
         "novig_taker",
@@ -5495,7 +5585,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T18:33:05.760260+00:00",
+  "generated_at": "2026-12-17T18:47:47.432528+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
