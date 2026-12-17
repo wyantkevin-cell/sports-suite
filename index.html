@@ -1103,7 +1103,14 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
 <script>
 (function(){var st="modern3d";try{st=localStorage.getItem("simsays-style-v2")||"modern3d";}catch(e){}if(st!=="90s")st="modern3d";document.documentElement.setAttribute("data-style",st);window.__ssToggleStyle=function(){var cur=document.documentElement.getAttribute("data-style");var next=cur==="90s"?"modern3d":"90s";document.documentElement.setAttribute("data-style",next);try{localStorage.setItem("simsays-style-v2",next);}catch(e){}var b=document.getElementById("styleToggle");if(b)b.textContent=next==="90s"?"✦ Modern 3D":"★ 90s";};document.addEventListener("click",function(e){var t=e.target;while(t&&t.id!=="styleToggle")t=t.parentElement;if(t){e.preventDefault();window.__ssToggleStyle();}},true);})();
 </script>
-<style id="toggle-hitfix-20261217">.strip,.strip-right,.strip .left{transform:none!important;transform-style:flat!important;perspective:none!important}.strip{position:relative;z-index:50}.strip-right{position:relative;z-index:51}#styleToggle,#editionToggle{position:relative;z-index:52;pointer-events:auto!important;transform:none!important}</style></head>
+<style id="toggle-hitfix-20261217">.strip,.strip-right,.strip .left{transform:none!important;transform-style:flat!important;perspective:none!important}.strip{position:relative;z-index:50}.strip-right{position:relative;z-index:51}#styleToggle,#editionToggle{position:relative;z-index:52;pointer-events:auto!important;transform:none!important}</style><style id="settled-trades-20261217">
+.settled-box{margin:18px 0}.settled-box details{border:1px solid var(--border,#8884);border-radius:12px;padding:10px 14px}
+.settled-box summary{cursor:pointer;font-weight:700}.settled-list{max-height:520px;overflow:auto;margin-top:10px}
+.settled-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:8px 0;border-top:1px solid var(--border,#8883)}
+.settled-row .meta{font-size:12px;color:var(--muted);display:block}.settled-pnl{font-weight:800;text-align:right;white-space:nowrap}
+.settled-pos{color:#16a34a}.settled-neg{color:#dc2626}
+</style>
+</head>
 <body>
 <div class="wrap">
   <div class="strip">
@@ -1157,7 +1164,8 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
       <div id="deskMeta" class="rows"></div>
       <p class="note" id="deskStale" hidden><b>Stale feed warning:</b> desk data is over 2 hours old. Numbers below may not be current &mdash; the bot does not trade on stale data, and neither should you trust it.</p>
       <p class="note" id="deskUpdated"></p>
-      <p class="note"><b>Guardrails:</b> $2 max/trade &middot; $10 max loss/day/account &middot; fee-adjusted vs sharp fair (Circa reference while Pinnacle is absent) &middot; kill switch anytime.</p>
+      <div class="settled-box" id="settledTradesDesk"><p class="sub">Loading settled bot trades&hellip;</p></div>
+<p class="note"><b>Guardrails:</b> $2 max/trade &middot; $10 max loss/day/account &middot; fee-adjusted vs sharp fair (Circa reference while Pinnacle is absent) &middot; kill switch anytime.</p>
     </section>
     <script>
     (function(){
@@ -1248,7 +1256,8 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
     <h1>How have <em>we done?</em></h1>
     <p class="sub">Live bot money and paper tracks, labeled separately. Bot only — manual bets excluded.</p>
     
-    <!-- ============ RECORD REBUILD (rework step 2, Dec 14 2026) ============ -->
+    <div class="settled-box" id="settledTradesRecord"><p class="sub">Loading settled bot trades&hellip;</p></div>
+<!-- ============ RECORD REBUILD (rework step 2, Dec 14 2026) ============ -->
     <div class="ss" id="ssRecordClv">
       <div class="ss-head"><span class="no">§01</span><h2>Closing-line value</h2>
       <span class="ss-infowrap"><button type="button" class="ss-info" aria-expanded="false" aria-label="About The scoreboard">i</button><span class="ss-pop"><span class="pt">The scoreboard</span>CLV measures whether our fill prices beat the sharp closing line, net of fees both ways. <b>Split by reference book, never pooled.</b> First read at n≥50 per reference; verdict at n=200. P&amp;L is secondary and always shown with n. Reference book is named; Pinnacle and Circa strata are never mixed silently.</span></span>
@@ -7884,6 +7893,42 @@ try{var bvf=$("breakdownViewFilter");if(bvf) bvf.addEventListener("change",funct
    el.addEventListener("pointermove",function(e){if(document.documentElement.getAttribute("data-style")!=="modern3d")return;var r=el.getBoundingClientRect();var rxv=((e.clientY-r.top)/r.height-.5)*-9,ryv=((e.clientX-r.left)/r.width-.5)*11;el.style.transform="perspective(850px) rotateX("+rxv+"deg) rotateY("+ryv+"deg) translateY(-4px) translateZ(12px)";});
    el.addEventListener("pointerleave",function(){el.style.transform="";});
  });}
+})();
+</script>
+
+<script>
+(function(){
+var VEN={kalshi:"Kalshi",polymarket_us:"Polymarket US",prophetx:"ProphetX",novig:"Novig",gemini:"Gemini"};
+function esc(x){return String(x==null?"":x).replace(/[&<>\"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function money(v){v=Number(v||0);return (v<0?"−$":"+$")+Math.abs(v).toFixed(2);}
+function cents(v){return v==null?"—":Math.round(Number(v)*1000)/10+"¢";}
+function sport(x){return String(x||"").replace("basketball_ncaab","NCAAB").replace("basketball_nba","NBA").replace("americanfootball_nfl","NFL").replace("americanfootball_ncaaf","NCAAF").replace(/_/g," ");}
+function label(r){
+ var game=r.game||r.event, side=r.side;
+ if(game&&side)return esc(game)+" — "+esc(side)+(r.point!=null?" "+esc(r.point):"");
+ if(game)return esc(game)+" — side not recorded";
+ return esc(sport(r.sport)||"Game")+" "+esc(r.market==="h2h"?"moneyline":(r.market||"market"))+" — game/side not recorded (early "+esc(VEN[r.venue]||r.venue||"venue")+")";
+}
+function render(d){
+ var rows=(d.settled_trades||[]).filter(function(r){return r.owner==="bot";}).slice().sort(function(a,b){return String(b.date).localeCompare(String(a.date));});
+ var total=rows.reduce(function(a,r){return a+Number(r.pnl_net_fees||0);},0);
+ var fees=rows.reduce(function(a,r){return a+Number(r.fees||0);},0);
+ var daily=(d.daily_pnl||[]).reduce(function(a,x){return a+Number((x.totals||{}).bot_pnl_usd||0);},0);
+ var dates=rows.length?rows[rows.length-1].date+" to "+rows[0].date:"";
+ var clvN=rows.filter(function(r){return r.clv_pp!=null;}).length;
+ var recon=Math.abs(daily-total)>0.005?(" Daily ledger total "+money(daily)+"; "+money(Math.abs(daily-total)).replace("+$","$")+" gap vs row sum is rounding/reconciliation in source rows — row total shown is the sum of trades below."):"";
+ var html='<details><summary>Settled bot trades — '+rows.length+' trades, '+money(total)+' net of fees</summary>'
+  +'<p class="sub">Bot only, settled/exited only. No open positions, no manual bets. '+esc(dates)+'. Fees $'+fees.toFixed(2)+'. CLV shown only where recorded ('+clvN+' of '+rows.length+').'+recon+'</p><div class="settled-list">'
+  +rows.map(function(r){
+    var pnl=Number(r.pnl_net_fees||0);
+    var clv=r.clv_pp!=null?" · CLV "+(Number(r.clv_pp)>=0?"+":"")+Number(r.clv_pp).toFixed(2)+"pp"+(r.reference_book?" ("+esc(r.reference_book)+")":""):"";
+    return '<div class="settled-row"><div><b>'+label(r)+'</b><span class="meta">'+esc(r.date)+' · '+esc(VEN[r.venue]||r.venue)+' · '+esc(r.market||"")+' · entry '+cents(r.entry_price)+' · stake $'+Number(r.stake||0).toFixed(2)+' · exit/settle '+cents(r.exit_settle_price!=null?r.exit_settle_price:r.exit_price)+' · fees $'+Number(r.fees||0).toFixed(2)+clv+'</span></div><div class="settled-pnl '+(pnl>=0?"settled-pos":"settled-neg")+'">'+money(pnl)+'</div></div>';
+  }).join("")+'</div></details>';
+ ["settledTradesDesk","settledTradesRecord"].forEach(function(id){var el=document.getElementById(id);if(el)el.innerHTML=html;});
+}
+fetch("https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json?v="+Date.now()).then(function(r){return r.json();}).then(render).catch(function(){
+ ["settledTradesDesk","settledTradesRecord"].forEach(function(id){var el=document.getElementById(id);if(el)el.innerHTML='<p class="sub">Settled trades unavailable right now.</p>';});
+});
 })();
 </script>
 </body>
