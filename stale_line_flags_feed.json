@@ -731,6 +731,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-18T02:10:00Z",
+      "edge_pp": 1.06,
+      "ev_pct": 3.06,
+      "event_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.52,
+        "novig_taker": 1.1,
+        "prophetx_taker": 1.43
+      },
+      "flagged_at": "2026-12-17T03:47:31.335676+00:00",
+      "game": "Atlanta Hawks @ Denver Nuggets",
+      "id": "98f9b717d448b7b8",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3566,
+      "pinnacle_last_update": "2026-12-17T03:47:14Z",
+      "pinnacle_quote_age_secs": 17.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Atlanta Hawks",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.346,
+      "soft_price_american": 189,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-18T02:30:00Z",
       "edge_pp": 0.17,
       "ev_pct": 3.8,
@@ -4335,7 +4365,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T03:32:38.211848+00:00",
+  "generated_at": "2026-12-17T03:47:44.814927+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
