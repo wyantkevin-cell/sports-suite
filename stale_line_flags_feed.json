@@ -826,6 +826,66 @@
     },
     {
       "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.74,
+      "ev_pct": 4.3,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.49,
+        "novig_taker": 1.82,
+        "prophetx_taker": 2.23
+      },
+      "flagged_at": "2026-12-17T18:32:51.892597+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "d5ed569f24e57885",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1798,
+      "pinnacle_last_update": "2026-12-17T18:32:45Z",
+      "pinnacle_quote_age_secs": 6.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1724,
+      "soft_price_american": 480,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.74,
+      "ev_pct": 4.3,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.49,
+        "novig_taker": 1.82,
+        "prophetx_taker": 2.23
+      },
+      "flagged_at": "2026-12-17T18:32:51.892597+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "c7219500ab341df1",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1798,
+      "pinnacle_last_update": "2026-12-17T18:32:45Z",
+      "pinnacle_quote_age_secs": 6.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1724,
+      "soft_price_american": 480,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 0.7,
       "ev_pct": 4.22,
       "event_id": "790af233087803c297861901ffa271d7",
@@ -5435,7 +5495,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T18:18:17.576142+00:00",
+  "generated_at": "2026-12-17T18:33:05.760260+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
