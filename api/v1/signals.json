@@ -26,10 +26,16 @@
       "id": "r",
       "n_signals": 5,
       "name": "Random Check"
+    },
+    {
+      "description": "NBA starter overs at plus money when a high-usage teammate is out. Backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp \u2014 the edge is the role change, not the model number. 1-contract live test from Nov 19.",
+      "id": "nmu",
+      "n_signals": 1,
+      "name": "Next-man-up starter overs"
     }
   ],
   "date": "2026-12-17",
-  "generated_at_pt": "2026-12-17 10:10:20 PST",
+  "generated_at_pt": "2026-12-17 10:46:09 PST",
   "halt_reason": "Kevin halted these legacy Kalshi signal strategies 2026-11-24; they stay paper-only / not bot-tradeable. This flag does NOT halt Kevin's live desk (armed Dec 11-12, Grok bot on the stale-line feed within $2/$10 guardrails) -- it only gates the old bot-API signals and the retired kalshi_favorite_buyer / kalshi_longshot_fade / kalshi_nba_prop_edge scripts. Reconciled 2026-12-14: do not lift this flag to 'fix' the desk; lifting it would re-enable dead strategies.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -486,6 +492,50 @@
       "team": "WAG",
       "type": "moneyline",
       "value_pct": 3.0
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "nmu",
+        "name": "Next-man-up starter overs"
+      },
+      "date": "2026-12-17",
+      "description": "Dyson Daniels (ATL) over 0.5 3-pointers \u2014 next man up (Jalen Johnson out)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-17 10:45:15 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 7.42,
+      "family": "NBA:3-pointers",
+      "game_date": "2026-12-17",
+      "game_id": "2026-12-17-NBA-DEN-ATL",
+      "line": 0.5,
+      "line_odds": "130",
+      "market": "3-pointers",
+      "market_prob": 0.4348,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.509,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 2,
+          "player": "Jalen Johnson"
+        }
+      ],
+      "opponent": "DEN",
+      "pick_id": "20261217-NMU-ATL-dyson-daniels-3-pointers",
+      "player": "Dyson Daniels",
+      "selected_at_pt": "2026-12-17 10:45:15 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-17 18:00 PT",
+      "status": "pregame",
+      "team": "ATL",
+      "type": "prop",
+      "value_pct": 17.07
     }
   ],
   "trading_halted": true,
