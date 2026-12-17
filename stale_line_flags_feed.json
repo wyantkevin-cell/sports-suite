@@ -2049,6 +2049,37 @@
     },
     {
       "commence_time": "2026-12-19T20:30:00Z",
+      "edge_pp": 1.29,
+      "ev_pct": 11.61,
+      "event_id": "72454370ae4133ce910736bd79a3035c",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 5.39,
+        "novig_taker": 8.94,
+        "prophetx_taker": 9.39
+      },
+      "flagged_at": "2026-12-17T17:02:31.770367+00:00",
+      "game": "Boise State Broncos @ Texas Longhorns",
+      "id": "18f4d15e32631cd2",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.124,
+      "pinnacle_last_update": "2026-12-17T17:02:24Z",
+      "pinnacle_quote_age_secs": 7.8,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Boise State Broncos",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1111,
+      "soft_price_american": 800,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T20:30:00Z",
       "edge_pp": 1.14,
       "ev_pct": 11.24,
       "event_id": "72454370ae4133ce910736bd79a3035c",
@@ -5221,7 +5252,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-17T16:47:32.575429+00:00",
+  "generated_at": "2026-12-17T17:02:34.934596+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
