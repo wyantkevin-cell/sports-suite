@@ -708,6 +708,37 @@
     },
     {
       "commence_time": "2026-12-19T00:10:00Z",
+      "edge_pp": 1.33,
+      "ev_pct": 6.39,
+      "event_id": "337a082604acb078e9485c194fca3c0f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.85,
+        "novig_taker": 4.01,
+        "prophetx_taker": 4.41
+      },
+      "flagged_at": "2026-12-18T03:02:35.279694+00:00",
+      "game": "Los Angeles Clippers @ Miami Heat",
+      "id": "76956e38aaec9715",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2216,
+      "pinnacle_last_update": "2026-12-18T03:02:22Z",
+      "pinnacle_quote_age_secs": 13.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Clippers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2083,
+      "soft_price_american": 380,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:10:00Z",
       "edge_pp": 0.89,
       "ev_pct": 4.17,
       "event_id": "337a082604acb078e9485c194fca3c0f",
@@ -822,6 +853,37 @@
       "soft_price_american": 360,
       "sport": "basketball_nba",
       "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:40:00Z",
+      "edge_pp": 2.48,
+      "ev_pct": 16.38,
+      "event_id": "f8d1f260b9ff6b176b16106428da0105",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 10.44,
+        "novig_taker": 13.83,
+        "prophetx_taker": 14.26
+      },
+      "flagged_at": "2026-12-18T03:02:35.279694+00:00",
+      "game": "Utah Jazz @ Boston Celtics",
+      "id": "6c0875d79eafce93",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1763,
+      "pinnacle_last_update": "2026-12-18T03:02:22Z",
+      "pinnacle_quote_age_secs": 13.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Utah Jazz",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1515,
+      "soft_price_american": 560,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -1154,6 +1216,37 @@
       "reference_book": "pinnacle",
       "side": "Chicago Bulls",
       "soft_book": "fanatics",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T01:10:00Z",
+      "edge_pp": 1.23,
+      "ev_pct": 7.38,
+      "event_id": "29e4766ce10a58ce47c86c23243d6916",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 1.55,
+        "novig_taker": 4.88,
+        "prophetx_taker": 5.3
+      },
+      "flagged_at": "2026-12-18T03:02:35.279694+00:00",
+      "game": "Chicago Bulls @ San Antonio Spurs",
+      "id": "2919d9793c77a804",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.179,
+      "pinnacle_last_update": "2026-12-18T03:02:22Z",
+      "pinnacle_quote_age_secs": 13.3,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Chicago Bulls",
+      "soft_book": "betmgm",
       "soft_implied_prob": 0.1667,
       "soft_price_american": 500,
       "sport": "basketball_nba",
@@ -5100,7 +5193,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T02:47:41.107067+00:00",
+  "generated_at": "2026-12-18T03:02:41.981367+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
