@@ -154,6 +154,36 @@
     },
     {
       "commence_time": "2026-12-18T22:30:00Z",
+      "edge_pp": 0.63,
+      "ev_pct": 2.79,
+      "event_id": "b5a3f20449e902364f7a57c85db65d2e",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.63,
+        "novig_taker": 0.47,
+        "prophetx_taker": 0.85
+      },
+      "flagged_at": "2026-12-18T20:17:36.555820+00:00",
+      "game": "Missouri Tigers @ Indiana Hoosiers",
+      "id": "6530976339b2804e",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.232,
+      "pinnacle_last_update": "2026-12-18T20:17:23Z",
+      "pinnacle_quote_age_secs": 13.6,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Missouri Tigers",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.2257,
+      "soft_price_american": 343,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T22:30:00Z",
       "edge_pp": 0.59,
       "ev_pct": 2.68,
       "event_id": "b5a3f20449e902364f7a57c85db65d2e",
@@ -629,6 +659,36 @@
       "soft_book": "betmgm",
       "soft_implied_prob": 0.1429,
       "soft_price_american": 600,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:00:00Z",
+      "edge_pp": 0.96,
+      "ev_pct": 2.53,
+      "event_id": "7c354cc49c8d3fae19d521b4e5bd4991",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.82,
+        "novig_taker": 0.67,
+        "prophetx_taker": 0.98
+      },
+      "flagged_at": "2026-12-18T20:17:36.555820+00:00",
+      "game": "Drake Bulldogs @ Davidson Wildcats",
+      "id": "2ff3213a847b2f80",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3884,
+      "pinnacle_last_update": "2026-12-18T20:17:23Z",
+      "pinnacle_quote_age_secs": 13.6,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Drake Bulldogs",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.3788,
+      "soft_price_american": 164,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -3009,6 +3069,37 @@
       "soft_book": "draftkings",
       "soft_implied_prob": 0.0476,
       "soft_price_american": 2000,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T03:00:00Z",
+      "edge_pp": 0.84,
+      "ev_pct": 17.28,
+      "event_id": "46febb90233375d1508b22fbc8ef2996",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 10.62,
+        "novig_taker": 14.43,
+        "prophetx_taker": 14.9
+      },
+      "flagged_at": "2026-12-18T20:17:36.555820+00:00",
+      "game": "Iona Gaels @ Saint Mary's Gaels",
+      "id": "adf4dc0885d84f68",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0569,
+      "pinnacle_last_update": "2026-12-18T20:17:35Z",
+      "pinnacle_quote_age_secs": 1.6,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Iona Gaels",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.0485,
+      "soft_price_american": 1960,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -7447,7 +7538,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T20:02:37.272473+00:00",
+  "generated_at": "2026-12-18T20:17:46.315013+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
