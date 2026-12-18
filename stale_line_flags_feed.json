@@ -637,6 +637,37 @@
     },
     {
       "commence_time": "2026-12-19T00:10:00Z",
+      "edge_pp": 1.85,
+      "ev_pct": 7.87,
+      "event_id": "ce2e98943ea5c6540da03670737b9fd1",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 2.52,
+        "novig_taker": 5.58,
+        "prophetx_taker": 5.96
+      },
+      "flagged_at": "2026-12-18T23:47:33.467874+00:00",
+      "game": "New York Knicks @ Washington Wizards",
+      "id": "16bf9bdf677151dc",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2538,
+      "pinnacle_last_update": "2026-12-18T23:47:25Z",
+      "pinnacle_quote_age_secs": 8.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Washington Wizards",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2353,
+      "soft_price_american": 325,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:10:00Z",
       "edge_pp": 3.47,
       "ev_pct": 7.51,
       "event_id": "3cecb31c2f804bcfeccaa6922b5fee91",
@@ -1361,6 +1392,36 @@
       "soft_implied_prob": 0.3125,
       "soft_price_american": 220,
       "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:10:00Z",
+      "edge_pp": 0.98,
+      "ev_pct": 2.59,
+      "event_id": "2e9eff2d6cc2822eb69babaccee844b7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.75,
+        "novig_taker": 0.73,
+        "prophetx_taker": 1.04
+      },
+      "flagged_at": "2026-12-18T23:47:35.096317+00:00",
+      "game": "Seattle Kraken @ Pittsburgh Penguins",
+      "id": "24e1650d5acdfdc6",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3901,
+      "pinnacle_last_update": "2026-12-18T23:47:20Z",
+      "pinnacle_quote_age_secs": 15.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Seattle Kraken",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3802,
+      "soft_price_american": 163,
+      "sport": "icehockey_nhl",
       "taker_viable_venues": [
         "novig_taker",
         "prophetx_taker"
@@ -3183,6 +3244,68 @@
       "soft_book": "hardrockbet",
       "soft_implied_prob": 0.1905,
       "soft_price_american": 425,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T01:30:00Z",
+      "edge_pp": 1.61,
+      "ev_pct": 9.63,
+      "event_id": "3fdceeb92fa970c7306e08a5f73d73a7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 3.8,
+        "novig_taker": 7.13,
+        "prophetx_taker": 7.55
+      },
+      "flagged_at": "2026-12-18T23:47:35.938351+00:00",
+      "game": "Alabama St Hornets @ Air Force Falcons",
+      "id": "3b9d8f88f4a8f991",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1827,
+      "pinnacle_last_update": "2026-12-18T23:47:36Z",
+      "pinnacle_quote_age_secs": -0.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Alabama St Hornets",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T01:30:00Z",
+      "edge_pp": 1.61,
+      "ev_pct": 9.63,
+      "event_id": "3fdceeb92fa970c7306e08a5f73d73a7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 3.8,
+        "novig_taker": 7.13,
+        "prophetx_taker": 7.55
+      },
+      "flagged_at": "2026-12-18T23:47:35.938351+00:00",
+      "game": "Alabama St Hornets @ Air Force Falcons",
+      "id": "249a95e8130aeb98",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1827,
+      "pinnacle_last_update": "2026-12-18T23:47:36Z",
+      "pinnacle_quote_age_secs": -0.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Alabama St Hornets",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -8050,7 +8173,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T23:32:54.319987+00:00",
+  "generated_at": "2026-12-18T23:47:47.759794+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
