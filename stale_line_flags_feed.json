@@ -3456,6 +3456,37 @@
     },
     {
       "commence_time": "2026-12-20T00:30:00Z",
+      "edge_pp": 1.94,
+      "ev_pct": 6.8,
+      "event_id": "caa5491e80a29e45e2c769070ec1c5eb",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 1.8,
+        "novig_taker": 4.66,
+        "prophetx_taker": 5.01
+      },
+      "flagged_at": "2026-12-18T03:47:38.526487+00:00",
+      "game": "Texas Tech Red Raiders @ Miami Hurricanes",
+      "id": "cc3cae81c411ce83",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3052,
+      "pinnacle_last_update": "2026-12-18T03:47:21Z",
+      "pinnacle_quote_age_secs": 17.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Texas Tech Red Raiders",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2857,
+      "soft_price_american": 250,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-20T00:30:00Z",
       "edge_pp": 1.64,
       "ev_pct": 6.0,
       "event_id": "caa5491e80a29e45e2c769070ec1c5eb",
@@ -5436,7 +5467,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T03:32:38.505894+00:00",
+  "generated_at": "2026-12-18T03:47:40.979210+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
