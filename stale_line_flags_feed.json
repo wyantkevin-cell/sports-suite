@@ -2136,6 +2136,37 @@
     },
     {
       "commence_time": "2026-12-19T00:40:00Z",
+      "edge_pp": 1.81,
+      "ev_pct": 11.41,
+      "event_id": "f8d1f260b9ff6b176b16106428da0105",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 5.52,
+        "novig_taker": 8.89,
+        "prophetx_taker": 9.31
+      },
+      "flagged_at": "2026-12-18T17:47:27.381859+00:00",
+      "game": "Utah Jazz @ Boston Celtics",
+      "id": "665e52400ee2fdeb",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1768,
+      "pinnacle_last_update": "2026-12-18T17:47:14Z",
+      "pinnacle_quote_age_secs": 13.4,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Utah Jazz",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1587,
+      "soft_price_american": 530,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:40:00Z",
       "edge_pp": 1.66,
       "ev_pct": 10.46,
       "event_id": "f8d1f260b9ff6b176b16106428da0105",
@@ -7755,7 +7786,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T17:32:38.638680+00:00",
+  "generated_at": "2026-12-18T17:47:34.906350+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
