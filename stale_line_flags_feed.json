@@ -1641,6 +1641,36 @@
     },
     {
       "commence_time": "2026-12-19T00:30:00Z",
+      "edge_pp": 0.48,
+      "ev_pct": 3.66,
+      "event_id": "7df5dea7ee260cbc71bcfef48b7cdec9",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.42,
+        "novig_taker": 1.05,
+        "prophetx_taker": 1.49
+      },
+      "flagged_at": "2026-12-18T21:17:34.823813+00:00",
+      "game": "Miss Valley St Delta Devils @ Tulane Green Wave",
+      "id": "4494980d863d982e",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1364,
+      "pinnacle_last_update": "2026-12-18T21:17:28Z",
+      "pinnacle_quote_age_secs": 6.8,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Miss Valley St Delta Devils",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1316,
+      "soft_price_american": 660,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:30:00Z",
       "edge_pp": 0.42,
       "ev_pct": 3.55,
       "event_id": "7df5dea7ee260cbc71bcfef48b7cdec9",
@@ -3585,6 +3615,68 @@
       "soft_price_american": 850,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T17:00:00Z",
+      "edge_pp": 3.09,
+      "ev_pct": 8.95,
+      "event_id": "d94a023332980f94da087d07618884ff",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.36,
+        "novig_taker": 6.98,
+        "prophetx_taker": 7.31
+      },
+      "flagged_at": "2026-12-18T21:17:35.503283+00:00",
+      "game": "Iowa Hawkeyes @ Tennessee Volunteers",
+      "id": "ba96be1664524477",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3757,
+      "pinnacle_last_update": "2026-12-18T21:17:36Z",
+      "pinnacle_quote_age_secs": -0.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Iowa Hawkeyes",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3448,
+      "soft_price_american": 190,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T17:00:00Z",
+      "edge_pp": 3.09,
+      "ev_pct": 8.95,
+      "event_id": "d94a023332980f94da087d07618884ff",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.36,
+        "novig_taker": 6.98,
+        "prophetx_taker": 7.31
+      },
+      "flagged_at": "2026-12-18T21:17:35.503283+00:00",
+      "game": "Iowa Hawkeyes @ Tennessee Volunteers",
+      "id": "bb1f7c3fb3f9d0f6",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3757,
+      "pinnacle_last_update": "2026-12-18T21:17:36Z",
+      "pinnacle_quote_age_secs": -0.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Iowa Hawkeyes",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3448,
+      "soft_price_american": 190,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -7839,7 +7931,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T21:02:45.414520+00:00",
+  "generated_at": "2026-12-18T21:17:57.329143+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
