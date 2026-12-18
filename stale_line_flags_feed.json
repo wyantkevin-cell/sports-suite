@@ -2322,6 +2322,36 @@
     },
     {
       "commence_time": "2026-12-19T00:40:00Z",
+      "edge_pp": 0.95,
+      "ev_pct": 5.72,
+      "event_id": "f8d1f260b9ff6b176b16106428da0105",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.11,
+        "novig_taker": 3.22,
+        "prophetx_taker": 3.64
+      },
+      "flagged_at": "2026-12-18T19:17:28.545896+00:00",
+      "game": "Utah Jazz @ Boston Celtics",
+      "id": "45c59fef338a5a5a",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1762,
+      "pinnacle_last_update": "2026-12-18T19:17:03Z",
+      "pinnacle_quote_age_secs": 25.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Utah Jazz",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1667,
+      "soft_price_american": 500,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:40:00Z",
       "edge_pp": 0.87,
       "ev_pct": 5.2,
       "event_id": "f8d1f260b9ff6b176b16106428da0105",
@@ -3106,6 +3136,36 @@
       "soft_book": "betrivers",
       "soft_implied_prob": 0.3175,
       "soft_price_american": 215,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T01:10:00Z",
+      "edge_pp": 0.85,
+      "ev_pct": 3.19,
+      "event_id": "ec59d150632cfc9bad431464a3499e16",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.94,
+        "novig_taker": 0.99,
+        "prophetx_taker": 1.36
+      },
+      "flagged_at": "2026-12-18T19:17:28.545896+00:00",
+      "game": "Sacramento Kings @ New Orleans Pelicans",
+      "id": "8723cdfc5e22202d",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2752,
+      "pinnacle_last_update": "2026-12-18T19:17:03Z",
+      "pinnacle_quote_age_secs": 25.5,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Sacramento Kings",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2667,
+      "soft_price_american": 275,
       "sport": "basketball_nba",
       "taker_viable_venues": [
         "novig_taker",
@@ -5836,6 +5896,37 @@
     },
     {
       "commence_time": "2026-12-20T00:30:00Z",
+      "edge_pp": 1.99,
+      "ev_pct": 7.16,
+      "event_id": "caa5491e80a29e45e2c769070ec1c5eb",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 2.1,
+        "novig_taker": 4.99,
+        "prophetx_taker": 5.35
+      },
+      "flagged_at": "2026-12-18T19:17:31.742078+00:00",
+      "game": "Texas Tech Red Raiders @ Miami Hurricanes",
+      "id": "cb37fc8a81a4a49f",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2977,
+      "pinnacle_last_update": "2026-12-18T19:17:15Z",
+      "pinnacle_quote_age_secs": 16.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Texas Tech Red Raiders",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2778,
+      "soft_price_american": 260,
+      "sport": "americanfootball_ncaaf",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-20T00:30:00Z",
       "edge_pp": 1.94,
       "ev_pct": 6.8,
       "event_id": "caa5491e80a29e45e2c769070ec1c5eb",
@@ -7908,7 +7999,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T19:02:35.940836+00:00",
+  "generated_at": "2026-12-18T19:17:36.622967+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
