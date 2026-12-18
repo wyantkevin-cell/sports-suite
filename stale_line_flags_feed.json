@@ -1313,6 +1313,37 @@
     },
     {
       "commence_time": "2026-12-19T00:30:00Z",
+      "edge_pp": 0.72,
+      "ev_pct": 6.26,
+      "event_id": "7df5dea7ee260cbc71bcfef48b7cdec9",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.06,
+        "novig_taker": 3.6,
+        "prophetx_taker": 4.05
+      },
+      "flagged_at": "2026-12-18T15:02:34.965325+00:00",
+      "game": "Miss Valley St Delta Devils @ Tulane Green Wave",
+      "id": "15b08b625675e920",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1221,
+      "pinnacle_last_update": "2026-12-18T15:02:17Z",
+      "pinnacle_quote_age_secs": 18.0,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Miss Valley St Delta Devils",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.1149,
+      "soft_price_american": 770,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:30:00Z",
       "edge_pp": 0.42,
       "ev_pct": 3.55,
       "event_id": "7df5dea7ee260cbc71bcfef48b7cdec9",
@@ -6656,7 +6687,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T14:47:41.054761+00:00",
+  "generated_at": "2026-12-18T15:02:49.094206+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
