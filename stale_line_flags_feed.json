@@ -433,6 +433,37 @@
     },
     {
       "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 1.95,
+      "ev_pct": 9.73,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.13,
+        "novig_taker": 7.33,
+        "prophetx_taker": 7.73
+      },
+      "flagged_at": "2026-12-18T00:47:30.136385+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "cbc73d70e89f96c1",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2195,
+      "pinnacle_last_update": "2026-12-18T00:47:08Z",
+      "pinnacle_quote_age_secs": 22.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2,
+      "soft_price_american": 400,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 1.73,
       "ev_pct": 9.69,
       "event_id": "790af233087803c297861901ffa271d7",
@@ -1196,6 +1227,36 @@
     },
     {
       "commence_time": "2026-12-18T01:15:00Z",
+      "edge_pp": 0.89,
+      "ev_pct": 4.24,
+      "event_id": "790af233087803c297861901ffa271d7",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.29,
+        "novig_taker": 1.87,
+        "prophetx_taker": 2.27
+      },
+      "flagged_at": "2026-12-18T00:47:30.136385+00:00",
+      "game": "San Francisco 49ers @ Los Angeles Chargers",
+      "id": "a7328989c8389dea",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2195,
+      "pinnacle_last_update": "2026-12-18T00:47:08Z",
+      "pinnacle_quote_age_secs": 22.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Chargers",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.2105,
+      "soft_price_american": 375,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:15:00Z",
       "edge_pp": 0.7,
       "ev_pct": 4.22,
       "event_id": "790af233087803c297861901ffa271d7",
@@ -1610,6 +1671,68 @@
       "soft_price_american": 630,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:30:00Z",
+      "edge_pp": 2.22,
+      "ev_pct": 12.23,
+      "event_id": "9b72e676273c1fcced1a1edf8cc8996f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 6.5,
+        "novig_taker": 9.78,
+        "prophetx_taker": 10.18
+      },
+      "flagged_at": "2026-12-18T00:47:31.909364+00:00",
+      "game": "Nicholls St Colonels @ Houston Christian Huskies",
+      "id": "c1a34b3b794376f9",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2041,
+      "pinnacle_last_update": "2026-12-18T00:47:19Z",
+      "pinnacle_quote_age_secs": 12.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Nicholls St Colonels",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.1818,
+      "soft_price_american": 450,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-18T01:30:00Z",
+      "edge_pp": 1.89,
+      "ev_pct": 10.19,
+      "event_id": "9b72e676273c1fcced1a1edf8cc8996f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.49,
+        "novig_taker": 7.75,
+        "prophetx_taker": 8.15
+      },
+      "flagged_at": "2026-12-18T00:47:31.909364+00:00",
+      "game": "Nicholls St Colonels @ Houston Christian Huskies",
+      "id": "d98f20534b36f710",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2041,
+      "pinnacle_last_update": "2026-12-18T00:47:19Z",
+      "pinnacle_quote_age_secs": 12.9,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Nicholls St Colonels",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.1852,
+      "soft_price_american": 440,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -6471,7 +6594,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T00:32:48.415123+00:00",
+  "generated_at": "2026-12-18T00:47:36.313675+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
