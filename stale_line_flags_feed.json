@@ -708,6 +708,36 @@
     },
     {
       "commence_time": "2026-12-19T00:10:00Z",
+      "edge_pp": 0.89,
+      "ev_pct": 4.17,
+      "event_id": "337a082604acb078e9485c194fca3c0f",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.34,
+        "novig_taker": 1.81,
+        "prophetx_taker": 2.2
+      },
+      "flagged_at": "2026-12-18T02:47:35.129293+00:00",
+      "game": "Los Angeles Clippers @ Miami Heat",
+      "id": "a2bff10520f7ba5e",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2216,
+      "pinnacle_last_update": "2026-12-18T02:47:22Z",
+      "pinnacle_quote_age_secs": 13.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Clippers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2128,
+      "soft_price_american": 370,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:10:00Z",
       "edge_pp": 0.78,
       "ev_pct": 3.59,
       "event_id": "337a082604acb078e9485c194fca3c0f",
@@ -882,6 +912,37 @@
       "soft_book": "draftkings",
       "soft_implied_prob": 0.159,
       "soft_price_american": 529,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T00:40:00Z",
+      "edge_pp": 1.6,
+      "ev_pct": 10.0,
+      "event_id": "f8d1f260b9ff6b176b16106428da0105",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.12,
+        "novig_taker": 7.48,
+        "prophetx_taker": 7.9
+      },
+      "flagged_at": "2026-12-18T02:47:35.129293+00:00",
+      "game": "Utah Jazz @ Boston Celtics",
+      "id": "3f2e588b79e59d49",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.176,
+      "pinnacle_last_update": "2026-12-18T02:47:22Z",
+      "pinnacle_quote_age_secs": 13.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Utah Jazz",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.16,
+      "soft_price_american": 525,
       "sport": "basketball_nba",
       "taker_viable_venues": [
         "kalshi_taker",
@@ -2511,6 +2572,36 @@
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T22:00:00Z",
+      "edge_pp": 1.01,
+      "ev_pct": 5.56,
+      "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.17,
+        "novig_taker": 3.11,
+        "prophetx_taker": 3.51
+      },
+      "flagged_at": "2026-12-18T02:47:35.735585+00:00",
+      "game": "Seattle Seahawks @ Philadelphia Eagles",
+      "id": "49a7796671861ca1",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1919,
+      "pinnacle_last_update": "2026-12-18T02:47:35Z",
+      "pinnacle_quote_age_secs": 0.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Philadelphia Eagles",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.1818,
+      "soft_price_american": 450,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
         "novig_taker",
         "prophetx_taker"
       ]
@@ -5009,7 +5100,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T02:32:43.501555+00:00",
+  "generated_at": "2026-12-18T02:47:41.107067+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
