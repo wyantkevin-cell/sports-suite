@@ -216,25 +216,44 @@
       "record": {
         "losses": 9,
         "n": 15,
-        "pending": 1,
+        "pending": 2,
         "profit": -222.0,
         "pushes": 0,
         "roi_pct": -14.8,
         "wins": 6
       },
       "source_card": "NMU paper tracker",
-      "today": []
+      "today": [
+        {
+          "component": "nmu",
+          "description": "Brandon Miller (CHA) over 3.5 assists",
+          "game_date": "2026-12-18",
+          "line": 3.5,
+          "line_odds": "128",
+          "market": "assists",
+          "opponent": "OKC",
+          "outcome": null,
+          "pick_id": "20261218-NMU-CHA-brandon-miller-assists",
+          "player": "Brandon Miller",
+          "profit": null,
+          "side": "over",
+          "source_card": "NMU paper tracker",
+          "sport": "NBA",
+          "start_time_pt": "16:00",
+          "team": "CHA"
+        }
+      ]
     }
   },
   "date": "2026-12-18",
-  "generated_at_pt": "2026-12-18 07:23:50 PST",
+  "generated_at_pt": "2026-12-18 10:46:23 PST",
   "name": "Best Findings Card",
   "note": "One composite card from our five best findings. Live record is cumulative from Nov 18, 2026 (first day: 1-2, -$112.28). Nov 19 brought rule changes (NHL gold dropped from the composite, next-man-up starter overs added), not a reset. Backtest numbers are evidence, not the record.",
   "paper": true,
   "record": {
     "losses": 70,
     "n": 120,
-    "pending": 8,
+    "pending": 9,
     "profit": -2381.42,
     "pushes": 0,
     "roi_pct": -19.8,
@@ -350,6 +369,24 @@
       "sport": "CFB",
       "start_time_pt": "17:00",
       "team": "IU"
+    },
+    {
+      "component": "nmu",
+      "description": "Brandon Miller (CHA) over 3.5 assists",
+      "game_date": "2026-12-18",
+      "line": 3.5,
+      "line_odds": "128",
+      "market": "assists",
+      "opponent": "OKC",
+      "outcome": null,
+      "pick_id": "20261218-NMU-CHA-brandon-miller-assists",
+      "player": "Brandon Miller",
+      "profit": null,
+      "side": "over",
+      "source_card": "NMU paper tracker",
+      "sport": "NBA",
+      "start_time_pt": "16:00",
+      "team": "CHA"
     }
   ],
   "today": {
@@ -468,9 +505,28 @@
       ],
       "cfb_totals": [],
       "nba_dog_fade": [],
-      "nmu": []
+      "nmu": [
+        {
+          "component": "nmu",
+          "description": "Brandon Miller (CHA) over 3.5 assists",
+          "game_date": "2026-12-18",
+          "line": 3.5,
+          "line_odds": "128",
+          "market": "assists",
+          "opponent": "OKC",
+          "outcome": null,
+          "pick_id": "20261218-NMU-CHA-brandon-miller-assists",
+          "player": "Brandon Miller",
+          "profit": null,
+          "side": "over",
+          "source_card": "NMU paper tracker",
+          "sport": "NBA",
+          "start_time_pt": "16:00",
+          "team": "CHA"
+        }
+      ]
     },
     "date": "2026-12-18",
-    "n": 6
+    "n": 7
   }
 }
