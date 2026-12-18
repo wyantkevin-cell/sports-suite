@@ -767,6 +767,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-18T22:30:00Z",
+      "edge_pp": 0.59,
+      "ev_pct": 2.68,
+      "event_id": "b5a3f20449e902364f7a57c85db65d2e",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.76,
+        "novig_taker": 0.35,
+        "prophetx_taker": 0.74
+      },
+      "flagged_at": "2026-12-18T17:17:38.108630+00:00",
+      "game": "Missouri Tigers @ Indiana Hoosiers",
+      "id": "53bacba107ffb3ff",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2282,
+      "pinnacle_last_update": "2026-12-18T17:17:32Z",
+      "pinnacle_quote_age_secs": 6.1,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Missouri Tigers",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.2222,
+      "soft_price_american": 350,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-18T23:00:00Z",
       "edge_pp": 0.92,
       "ev_pct": 6.22,
@@ -7695,7 +7725,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-18T17:02:39.367352+00:00",
+  "generated_at": "2026-12-18T17:17:51.204640+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
