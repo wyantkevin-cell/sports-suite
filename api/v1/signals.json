@@ -38,10 +38,16 @@
       "id": "tc8",
       "n_signals": 3,
       "name": "College Football Passing Unders"
+    },
+    {
+      "description": "NBA starter overs at plus money when a high-usage teammate is out. Backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp \u2014 the edge is the role change, not the model number. 1-contract live test from Nov 19.",
+      "id": "nmu",
+      "n_signals": 1,
+      "name": "Next-man-up starter overs"
     }
   ],
   "date": "2026-12-18",
-  "generated_at_pt": "2026-12-18 10:10:11 PST",
+  "generated_at_pt": "2026-12-18 10:45:07 PST",
   "halt_reason": "Kevin halted these legacy Kalshi signal strategies 2026-11-24; they stay paper-only / not bot-tradeable. This flag does NOT halt Kevin's live desk (armed Dec 11-12, Grok bot on the stale-line feed within $2/$10 guardrails) -- it only gates the old bot-API signals and the retired kalshi_favorite_buyer / kalshi_longshot_fade / kalshi_nba_prop_edge scripts. Reconciled 2026-12-14: do not lift this flag to 'fix' the desk; lifting it would re-enable dead strategies.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -868,6 +874,50 @@
       "team": "CIN",
       "type": "prop",
       "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "nmu",
+        "name": "Next-man-up starter overs"
+      },
+      "date": "2026-12-18",
+      "description": "Brandon Miller (CHA) over 3.5 assists \u2014 next man up (Coby White out)",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-18 10:44:45 PST",
+      "edge_basis": "Empirical: NBA starter overs at plus money when a high-usage teammate is out \u2014 backtest n=160, +28.4% ROI, 57.5% hit (Nov 6-17). The model under-projects these by ~15pp; the edge is the role change, not the model number (value_pct is negative by design).",
+      "edge_pp": 2.07,
+      "family": "NBA:assists",
+      "game_date": "2026-12-18",
+      "game_id": "2026-12-18-NBA-CHA-OKC",
+      "line": 3.5,
+      "line_odds": "128",
+      "market": "assists",
+      "market_prob": 0.4386,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.4593,
+      "model_version": "FULL_SLATE v2",
+      "nmu_out_players": [
+        {
+          "absence_no": 1,
+          "player": "Coby White"
+        }
+      ],
+      "opponent": "OKC",
+      "pick_id": "20261218-NMU-CHA-brandon-miller-assists",
+      "player": "Brandon Miller",
+      "selected_at_pt": "2026-12-18 10:44:45 PST",
+      "side": "over",
+      "sport": "NBA",
+      "start_time_pt": "2026-12-18 16:00 PT",
+      "status": "pregame",
+      "team": "CHA",
+      "type": "prop",
+      "value_pct": 4.72
     }
   ],
   "trading_halted": true,
