@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T23:46:46.294328+00:00",
+ "generated_at": "2026-12-19T23:48:40.161072+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874297",
    "name": "Boise State Broncos at Texas Longhorns",
-   "detail": "11:58 - 4th Quarter",
+   "detail": "10:44 - 4th Quarter",
    "period": 4,
-   "clock": "11:58",
+   "clock": "10:44",
    "teams": [
     {
      "name": "Texas Longhorns",
@@ -25,11 +25,16 @@
      "id": "68"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(G. Spetic KICK)",
-   "last_play_id": "-90044246",
-   "win_prob": {}
+   "possession": "Boise State Broncos",
+   "down_distance": "1st & 10 at TEX 15",
+   "last_play": "(10:54) #14 M.Cutforth pass complete short right to #19 R.Jones caught at TEXAS24, for 25 yards to the TEXAS15 (#2 D.Williams Jr.; #11 S.Matthews), 1ST DOWN",
+   "last_play_id": "401874297700",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009,
+    "secondsLeft": 644
+   }
   },
   {
    "sport": "NCAAF",
@@ -55,9 +60,9 @@
     }
    ],
    "possession": "South Dakota Coyotes",
-   "down_distance": "2nd & 10 at SDAK 31",
-   "last_play": "Shotgun #1 A.Modrzewski pass incomplete short right broken up by",
-   "last_play_id": "401935634638",
+   "down_distance": "2nd & 10 at SDAK 45",
+   "last_play": "No Huddle-Shotgun #1 A.Modrzewski pass incomplete short right to #9 T.Bryant thrown to SDSU50",
+   "last_play_id": "401935634651",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -91,7 +96,7 @@
    "possession": null,
    "down_distance": null,
    "last_play": "Gonzaga Timeout",
-   "last_play_id": "401921675123267282",
+   "last_play_id": "401921675123267604",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.652,
@@ -102,9 +107,9 @@
    "sport": "NCAAB",
    "espn_id": "401909747",
    "name": "Arkansas Razorbacks at Arizona Wildcats",
-   "detail": "12:24 - 1st Half",
+   "detail": "11:39 - 1st Half",
    "period": 1,
-   "clock": "12:24",
+   "clock": "11:39",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -116,61 +121,61 @@
     {
      "name": "Arkansas Razorbacks",
      "abbr": "ARK",
-     "score": 19,
+     "score": 21,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Caleb Ourigou Defensive Rebound.",
-   "last_play_id": "401909747123267540",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401909747123267674",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.583,
-    "awayWinPercentage": 0.41700000000000004
+    "homeWinPercentage": 0.549,
+    "awayWinPercentage": 0.45099999999999996
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910145",
    "name": "Portland Trail Blazers at Charlotte Hornets",
-   "detail": "7:54 - 2nd Quarter",
+   "detail": "7:08 - 2nd Quarter",
    "period": 2,
-   "clock": "7:54",
+   "clock": "7:08",
    "teams": [
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 28,
+     "score": 31,
      "home_away": "home",
      "id": "30"
     },
     {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "score": 31,
+     "score": 33,
      "home_away": "away",
      "id": "22"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ja Morant enters the game for Deni Avdija",
-   "last_play_id": "401910145229",
+   "last_play": "Scoot Henderson out of bounds bad pass turnover",
+   "last_play_id": "401910145237",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.32,
-    "awayWinPercentage": 0.6799999999999999
+    "homeWinPercentage": 0.346,
+    "awayWinPercentage": 0.654
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873125",
    "name": "Seattle Seahawks at Philadelphia Eagles",
-   "detail": "7:14 - 3rd Quarter",
+   "detail": "6:10 - 3rd Quarter",
    "period": 3,
-   "clock": "7:14",
+   "clock": "6:10",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -187,99 +192,19 @@
      "id": "26"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at SEA 40",
-   "last_play": "J.Elliott kicks 43 yards from PHI 35 to SEA 22, short of landing zone. PENALTY on PHI-J.Elliott, Kickoff Short of Landing Zone, placed at SEA 40.",
-   "last_play_id": "4018731252283",
+   "possession": "Seattle Seahawks",
+   "down_distance": "3rd & 6 at SEA 44",
+   "last_play": " Z.Charbonnet left guard to SEA 44 for 4 yards (J.Trotter).",
+   "last_play_id": "4018731252377",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4696,
-    "awayWinPercentage": 0.5304,
+    "homeWinPercentage": 0.4885,
+    "awayWinPercentage": 0.5115000000000001,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-19T23:42:39.243250+00:00",
-   "type": "score",
-   "game": "Boise State Broncos at Texas Longhorns",
-   "team": "Texas Longhorns",
-   "from": 34,
-   "to": 40,
-   "detail": "12:03 - 4th Quarter",
-   "last_play": "(12:06) No Huddle-Shotgun #16 A.Manning pass complete short left to #1 R.Wingo caught at BSU00, for 3 yards to the BSU00 TOUCHDOWN, clock 12:03"
-  },
-  {
-   "ts": "2026-12-19T23:42:39.243286+00:00",
-   "type": "play",
-   "game": "Boise State Broncos at Texas Longhorns",
-   "detail": "12:03 - 4th Quarter",
-   "possession": null,
-   "last_play": "(12:06) No Huddle-Shotgun #16 A.Manning pass complete short left to #1 R.Wingo caught at BSU00, for 3 yards to the BSU00 TOUCHDOWN, clock 12:03"
-  },
-  {
-   "ts": "2026-12-19T23:42:39.243296+00:00",
-   "type": "play",
-   "game": "South Dakota Coyotes at South Dakota State Jackrabbits",
-   "detail": "14:52 - 4th Quarter",
-   "possession": "South Dakota Coyotes",
-   "last_play": "#41 M.Pelham punt 41 yards to the USD00, Touchback"
-  },
-  {
-   "ts": "2026-12-19T23:42:39.243300+00:00",
-   "type": "score",
-   "game": "Gonzaga Bulldogs at Michigan State Spartans",
-   "team": "Michigan State Spartans",
-   "from": 51,
-   "to": 53,
-   "detail": "10:49 - 2nd Half",
-   "last_play": "Izan Almansa Steal."
-  },
-  {
-   "ts": "2026-12-19T23:42:39.243305+00:00",
-   "type": "play",
-   "game": "Gonzaga Bulldogs at Michigan State Spartans",
-   "detail": "10:49 - 2nd Half",
-   "possession": null,
-   "last_play": "Izan Almansa Steal."
-  },
-  {
-   "ts": "2026-12-19T23:42:39.243310+00:00",
-   "type": "score",
-   "game": "Arkansas Razorbacks at Arizona Wildcats",
-   "team": "Arkansas Razorbacks",
-   "from": 9,
-   "to": 11,
-   "detail": "15:19 - 1st Half",
-   "last_play": "Jordan Smith Jr. makes 14-foot jumper"
-  },
-  {
-   "ts": "2026-12-19T23:42:39.243314+00:00",
-   "type": "play",
-   "game": "Arkansas Razorbacks at Arizona Wildcats",
-   "detail": "15:19 - 1st Half",
-   "possession": null,
-   "last_play": "Jordan Smith Jr. makes 14-foot jumper"
-  },
-  {
-   "ts": "2026-12-19T23:42:39.243319+00:00",
-   "type": "score",
-   "game": "Seattle Seahawks at Philadelphia Eagles",
-   "team": "Philadelphia Eagles",
-   "from": 10,
-   "to": 17,
-   "detail": "7:14 - 3rd Quarter",
-   "last_play": "Official Timeout at 07:14."
-  },
-  {
-   "ts": "2026-12-19T23:42:39.243323+00:00",
-   "type": "play",
-   "game": "Seattle Seahawks at Philadelphia Eagles",
-   "detail": "7:14 - 3rd Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": "Official Timeout at 07:14."
-  },
   {
    "ts": "2026-12-19T23:44:38.333382+00:00",
    "type": "score",
@@ -431,14 +356,92 @@
    "detail": "7:14 - 3rd Quarter",
    "possession": null,
    "last_play": "J.Elliott kicks 43 yards from PHI 35 to SEA 22, short of landing zone. PENALTY on PHI-J.Elliott, Kickoff Short of Landing Zone, placed at SEA 40."
+  },
+  {
+   "ts": "2026-12-19T23:48:40.160198+00:00",
+   "type": "play",
+   "game": "Boise State Broncos at Texas Longhorns",
+   "detail": "10:44 - 4th Quarter",
+   "possession": "Boise State Broncos",
+   "last_play": "(10:54) #14 M.Cutforth pass complete short right to #19 R.Jones caught at TEXAS24, for 25 yards to the TEXAS15 (#2 D.Williams Jr.; #11 S.Matthews), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-19T23:48:40.160235+00:00",
+   "type": "play",
+   "game": "South Dakota Coyotes at South Dakota State Jackrabbits",
+   "detail": "8:09 - 4th Quarter",
+   "possession": "South Dakota Coyotes",
+   "last_play": "No Huddle-Shotgun #1 A.Modrzewski pass incomplete short right to #9 T.Bryant thrown to SDSU50"
+  },
+  {
+   "ts": "2026-12-19T23:48:40.160242+00:00",
+   "type": "play",
+   "game": "Gonzaga Bulldogs at Michigan State Spartans",
+   "detail": "9:08 - 2nd Half",
+   "possession": null,
+   "last_play": "Gonzaga Timeout"
+  },
+  {
+   "ts": "2026-12-19T23:48:40.160246+00:00",
+   "type": "score",
+   "game": "Arkansas Razorbacks at Arizona Wildcats",
+   "team": "Arkansas Razorbacks",
+   "from": 19,
+   "to": 21,
+   "detail": "11:39 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-19T23:48:40.160251+00:00",
+   "type": "play",
+   "game": "Arkansas Razorbacks at Arizona Wildcats",
+   "detail": "11:39 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-19T23:48:40.160255+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Charlotte Hornets",
+   "team": "Charlotte Hornets",
+   "from": 28,
+   "to": 31,
+   "detail": "7:08 - 2nd Quarter",
+   "last_play": "Scoot Henderson out of bounds bad pass turnover"
+  },
+  {
+   "ts": "2026-12-19T23:48:40.160259+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Charlotte Hornets",
+   "team": "Portland Trail Blazers",
+   "from": 31,
+   "to": 33,
+   "detail": "7:08 - 2nd Quarter",
+   "last_play": "Scoot Henderson out of bounds bad pass turnover"
+  },
+  {
+   "ts": "2026-12-19T23:48:40.160263+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Charlotte Hornets",
+   "detail": "7:08 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Scoot Henderson out of bounds bad pass turnover"
+  },
+  {
+   "ts": "2026-12-19T23:48:40.160267+00:00",
+   "type": "play",
+   "game": "Seattle Seahawks at Philadelphia Eagles",
+   "detail": "6:10 - 3rd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": " Z.Charbonnet left guard to SEA 44 for 4 yards (J.Trotter)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1440,
-  "NCAAB": 1025,
-  "NBA": 614,
-  "NFL": 693
+  "NCAAF": 1010,
+  "NCAAB": 1037,
+  "NBA": 1053,
+  "NFL": 1139
  }
 }
