@@ -126,6 +126,36 @@
     },
     {
       "commence_time": "2026-12-19T17:00:00Z",
+      "edge_pp": 0.86,
+      "ev_pct": 3.96,
+      "event_id": "ef90de3df4a4b3c58b51edf394ad1367",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.52,
+        "novig_taker": 1.61,
+        "prophetx_taker": 2.0
+      },
+      "flagged_at": "2026-12-19T14:47:30.716098+00:00",
+      "game": "Chicago St Cougars @ South Dakota Coyotes",
+      "id": "4a3710cedae18cde",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.226,
+      "pinnacle_last_update": "2026-12-19T14:47:26Z",
+      "pinnacle_quote_age_secs": 4.7,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Chicago St Cougars",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2174,
+      "soft_price_american": 360,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T17:00:00Z",
       "edge_pp": 1.11,
       "ev_pct": 3.81,
       "event_id": "5d3d49570f7137b366a798678e5a21f8",
@@ -1060,6 +1090,36 @@
       "soft_book": "fanduel",
       "soft_implied_prob": 0.1042,
       "soft_price_american": 860,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "commence_time": "2026-12-19T19:30:00Z",
+      "edge_pp": 0.15,
+      "ev_pct": 3.13,
+      "event_id": "fc5c5990657c670289d92787c3cab266",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -3.54,
+        "novig_taker": 0.27,
+        "prophetx_taker": 0.75
+      },
+      "flagged_at": "2026-12-19T14:47:30.716098+00:00",
+      "game": "Texas Southern Tigers @ Texas State Bobcats",
+      "id": "d5df2939bff45cc7",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.0491,
+      "pinnacle_last_update": "2026-12-19T14:47:07Z",
+      "pinnacle_quote_age_secs": 23.7,
+      "point": null,
+      "reference_book": "circasports",
+      "side": "Texas Southern Tigers",
+      "soft_book": "fanatics",
+      "soft_implied_prob": 0.0476,
+      "soft_price_american": 2000,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "novig_taker",
@@ -4946,6 +5006,36 @@
       ]
     },
     {
+      "commence_time": "2026-12-20T01:10:00Z",
+      "edge_pp": 1.42,
+      "ev_pct": 4.39,
+      "event_id": "eda6e3b9d9b1bbf5672382761b9196bf",
+      "execution_tier": "taker_viable",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -0.35,
+        "novig_taker": 2.36,
+        "prophetx_taker": 2.7
+      },
+      "flagged_at": "2026-12-19T14:47:28.370122+00:00",
+      "game": "Chicago Bulls @ Dallas Mavericks",
+      "id": "8ba072ff4a9c454c",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3367,
+      "pinnacle_last_update": "2026-12-19T14:47:22Z",
+      "pinnacle_quote_age_secs": 6.4,
+      "point": null,
+      "reference_book": "pinnacle",
+      "side": "Chicago Bulls",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.3226,
+      "soft_price_american": 210,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
       "commence_time": "2026-12-20T01:30:00Z",
       "edge_pp": 1.04,
       "ev_pct": 7.81,
@@ -7293,7 +7383,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-19T14:32:37.505436+00:00",
+  "generated_at": "2026-12-19T14:47:37.546102+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
