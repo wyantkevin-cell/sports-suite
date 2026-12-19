@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T19:10:39.548587+00:00",
+ "generated_at": "2026-12-19T19:12:40.376462+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874296",
    "name": "Iowa Hawkeyes at Tennessee Volunteers",
-   "detail": "15:00 - 3rd Quarter",
+   "detail": "14:12 - 3rd Quarter",
    "period": 3,
-   "clock": "15:00",
+   "clock": "14:12",
    "teams": [
     {
      "name": "Tennessee Volunteers",
@@ -25,24 +25,24 @@
      "id": "2294"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at TENN 25",
-   "last_play": "(15:00) #92 C.Buhr kickoff 49 yards to the TENN16 fair catch by  at TENN16",
-   "last_play_id": "401874296442",
+   "possession": "Tennessee Volunteers",
+   "down_distance": "4th & 12 at TENN 23",
+   "last_play": "(14:20) No Huddle-Shotgun #12 G.MacIntyre pass complete short left to #6 J.Gordon caught at TENN20, for 1 yard loss to the TENN23 (#36 J.Montgomery)",
+   "last_play_id": "401874296454",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3013,
-    "awayWinPercentage": 0.6987,
-    "secondsLeft": 1800
+    "homeWinPercentage": 0.2389,
+    "awayWinPercentage": 0.7611,
+    "secondsLeft": 1752
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401909793",
    "name": "Kansas Jayhawks at Ohio State Buckeyes",
-   "detail": "1:50 - 2nd Half",
+   "detail": "1:17 - 2nd Half",
    "period": 2,
-   "clock": "1:50",
+   "clock": "1:17",
    "teams": [
     {
      "name": "Ohio State Buckeyes",
@@ -61,21 +61,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ohio State Timeout",
-   "last_play_id": "401909793123204878",
+   "last_play": "Tyran Stokes misses 24-foot three point jumper",
+   "last_play_id": "401909793123205901",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.01,
-    "awayWinPercentage": 0.99
+    "homeWinPercentage": 0.012,
+    "awayWinPercentage": 0.988
    }
   }
  ],
  "events": [],
  "price_velocity": [],
  "espn_latency_ms": {
-  "NCAAF": 929,
-  "NCAAB": 820,
-  "NBA": 869,
-  "NFL": 719
+  "NCAAF": 861,
+  "NCAAB": 737,
+  "NBA": 675,
+  "NFL": 666
  }
 }
