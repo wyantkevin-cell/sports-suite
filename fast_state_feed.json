@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T19:18:39.376662+00:00",
+ "generated_at": "2026-12-19T19:20:46.370454+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874296",
    "name": "Iowa Hawkeyes at Tennessee Volunteers",
-   "detail": "9:33 - 3rd Quarter",
+   "detail": "8:57 - 3rd Quarter",
    "period": 3,
-   "clock": "9:33",
+   "clock": "8:57",
    "teams": [
     {
      "name": "Tennessee Volunteers",
@@ -25,57 +25,24 @@
      "id": "2294"
     }
    ],
-   "possession": "Iowa Hawkeyes",
-   "down_distance": "4th & 4 at TENN 15",
-   "last_play": "(09:41) Shotgun #9 H.Brown rush middle for 1 yard gain to the TENN15 (#33 J.Norman; #7 A.Carter)",
-   "last_play_id": "401874296494",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1983,
-    "awayWinPercentage": 0.8017,
-    "secondsLeft": 1473
-   }
-  },
-  {
-   "sport": "NCAAB",
-   "espn_id": "401909793",
-   "name": "Kansas Jayhawks at Ohio State Buckeyes",
-   "detail": "0:13 - 2nd Half",
-   "period": 2,
-   "clock": "0:13",
-   "teams": [
-    {
-     "name": "Ohio State Buckeyes",
-     "abbr": "OSU",
-     "score": 82,
-     "home_away": "home",
-     "id": "194"
-    },
-    {
-     "name": "Kansas Jayhawks",
-     "abbr": "KU",
-     "score": 90,
-     "home_away": "away",
-     "id": "2305"
-    }
-   ],
-   "possession": null,
+   "possession": "Tennessee Volunteers",
    "down_distance": null,
-   "last_play": "Lee Aaliya subbing in for Ohio State",
-   "last_play_id": "401909793123208084",
+   "last_play": "Timeout Iowa, clock 08:57",
+   "last_play_id": "401874296507",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.002,
-    "awayWinPercentage": 0.998
+    "homeWinPercentage": 0.2653,
+    "awayWinPercentage": 0.7347,
+    "secondsLeft": 1437
    }
   }
  ],
  "events": [],
  "price_velocity": [],
  "espn_latency_ms": {
-  "NCAAF": 1041,
-  "NCAAB": 806,
-  "NBA": 702,
-  "NFL": 808
+  "NCAAF": 931,
+  "NCAAB": 557,
+  "NBA": 839,
+  "NFL": 910
  }
 }
