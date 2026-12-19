@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-19T18:44:53.815643+00:00",
+ "generated_at": "2026-12-19T18:46:38.443600+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874296",
    "name": "Iowa Hawkeyes at Tennessee Volunteers",
-   "detail": "0:20 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0:20",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Tennessee Volunteers",
      "abbr": "TENN",
-     "score": 10,
+     "score": 7,
      "home_away": "home",
      "id": "2633"
     },
@@ -26,28 +26,28 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(00:24) #28 C.Ranvier field goal attempt from 47 yards GOOD (H: #98 J.Ross, LS: #48 B.Brady), clock 00:20",
-   "last_play_id": "401874296420",
+   "down_distance": "1st & 10 at IOWA 9",
+   "last_play": "(00:18) No Huddle-Shotgun #12 G.MacIntyre pass intercepted by #8 D.Lee at IOWA02 #8 D.Lee return 7 yards to the IOWA09 (#2 J.Baker)",
+   "last_play_id": "401874296426",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3769,
-    "awayWinPercentage": 0.6231,
-    "secondsLeft": 1820
+    "homeWinPercentage": 0.2977,
+    "awayWinPercentage": 0.7022999999999999,
+    "secondsLeft": 1810
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401909793",
    "name": "Kansas Jayhawks at Ohio State Buckeyes",
-   "detail": "10:09 - 2nd Half",
+   "detail": "9:39 - 2nd Half",
    "period": 2,
-   "clock": "10:09",
+   "clock": "9:39",
    "teams": [
     {
      "name": "Ohio State Buckeyes",
      "abbr": "OSU",
-     "score": 45,
+     "score": 47,
      "home_away": "home",
      "id": "194"
     },
@@ -61,21 +61,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Taylen Kinney makes driving layup",
-   "last_play_id": "401909793123201022",
+   "last_play": "LJ Smith makes free throw 2 of 2",
+   "last_play_id": "401909793123201242",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.004,
-    "awayWinPercentage": 0.996
+    "homeWinPercentage": 0.008,
+    "awayWinPercentage": 0.992
    }
   }
  ],
  "events": [],
  "price_velocity": [],
  "espn_latency_ms": {
-  "NCAAF": 1202,
-  "NCAAB": 748,
-  "NBA": 877,
-  "NFL": 1045
+  "NCAAF": 950,
+  "NCAAB": 892,
+  "NBA": 819,
+  "NFL": 751
  }
 }
