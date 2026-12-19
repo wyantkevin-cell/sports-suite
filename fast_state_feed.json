@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:54:40.569826+00:00",
+ "generated_at": "2026-12-19T23:56:40.165304+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -55,9 +55,9 @@
     }
    ],
    "possession": "South Dakota State Jackrabbits",
-   "down_distance": "2nd & 7 at SDST 46",
-   "last_play": "Shotgun #22 J.Johnson rush middle for 3 yards gain to the SDSU46 (#49 W.Abrams)",
-   "last_play_id": "401935634680",
+   "down_distance": "2nd & 5 at SDAK 41",
+   "last_play": "Shotgun #23 J.Basinger rush middle for 5 yards gain to the USD41 (#3 G.Hardman)",
+   "last_play_id": "401935634693",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -69,47 +69,47 @@
    "sport": "NCAAB",
    "espn_id": "401921675",
    "name": "Gonzaga Bulldogs at Michigan State Spartans",
-   "detail": "7:58 - 2nd Half",
+   "detail": "7:19 - 2nd Half",
    "period": 2,
-   "clock": "7:58",
+   "clock": "7:19",
    "teams": [
     {
      "name": "Michigan State Spartans",
      "abbr": "MSU",
-     "score": 59,
+     "score": 61,
      "home_away": "home",
      "id": "127"
     },
     {
      "name": "Gonzaga Bulldogs",
      "abbr": "GONZ",
-     "score": 56,
+     "score": 57,
      "home_away": "away",
      "id": "2250"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Davis Fogle makes free throw 2 of 2",
-   "last_play_id": "401921675123268128",
+   "last_play": "Isiah Harwell misses shot",
+   "last_play_id": "401921675123268285",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.641,
-    "awayWinPercentage": 0.359
+    "homeWinPercentage": 0.746,
+    "awayWinPercentage": 0.254
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401909747",
    "name": "Arkansas Razorbacks at Arizona Wildcats",
-   "detail": "9:23 - 1st Half",
+   "detail": "8:11 - 1st Half",
    "period": 1,
-   "clock": "9:23",
+   "clock": "8:11",
    "teams": [
     {
      "name": "Arizona Wildcats",
      "abbr": "ARIZ",
-     "score": 23,
+     "score": 27,
      "home_away": "home",
      "id": "12"
     },
@@ -123,12 +123,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jordan Smith Jr. Defensive Rebound.",
-   "last_play_id": "401909747123268125",
+   "last_play": "JJ Mandaquit makes 15-foot jumper",
+   "last_play_id": "401909747123268248",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.666,
-    "awayWinPercentage": 0.33399999999999996
+    "homeWinPercentage": 0.77,
+    "awayWinPercentage": 0.22999999999999998
    }
   },
   {
@@ -168,9 +168,9 @@
    "sport": "NFL",
    "espn_id": "401873125",
    "name": "Seattle Seahawks at Philadelphia Eagles",
-   "detail": "1:56 - 3rd Quarter",
+   "detail": "1:41 - 3rd Quarter",
    "period": 3,
-   "clock": "1:56",
+   "clock": "1:41",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -188,98 +188,18 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "2nd & 7 at PHI 15",
-   "last_play": "Official Timeout at 01:56.",
-   "last_play_id": "4018731252532",
+   "down_distance": "3rd & 7 at PHI 15",
+   "last_play": " S.Darnold pass incomplete short right to E.Saubert (J.Jones).",
+   "last_play_id": "4018731252546",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4174,
-    "awayWinPercentage": 0.5826,
+    "homeWinPercentage": 0.4448,
+    "awayWinPercentage": 0.5552,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-19T23:50:43.050662+00:00",
-   "type": "play",
-   "game": "Boise State Broncos at Texas Longhorns",
-   "detail": "9:22 - 4th Quarter",
-   "possession": "Boise State Broncos",
-   "last_play": "(09:25) Shotgun #14 M.Cutforth pass incomplete short right to #19 R.Jones"
-  },
-  {
-   "ts": "2026-12-19T23:50:43.050699+00:00",
-   "type": "play",
-   "game": "South Dakota Coyotes at South Dakota State Jackrabbits",
-   "detail": "8:09 - 4th Quarter",
-   "possession": "South Dakota Coyotes",
-   "last_play": "Shotgun #1 A.Modrzewski pass incomplete short left broken up by"
-  },
-  {
-   "ts": "2026-12-19T23:50:43.050706+00:00",
-   "type": "score",
-   "game": "Gonzaga Bulldogs at Michigan State Spartans",
-   "team": "Michigan State Spartans",
-   "from": 57,
-   "to": 59,
-   "detail": "8:06 - 2nd Half",
-   "last_play": "Massamba Diop subbing in for Gonzaga"
-  },
-  {
-   "ts": "2026-12-19T23:50:43.050711+00:00",
-   "type": "score",
-   "game": "Gonzaga Bulldogs at Michigan State Spartans",
-   "team": "Gonzaga Bulldogs",
-   "from": 54,
-   "to": 56,
-   "detail": "8:06 - 2nd Half",
-   "last_play": "Massamba Diop subbing in for Gonzaga"
-  },
-  {
-   "ts": "2026-12-19T23:50:43.050715+00:00",
-   "type": "play",
-   "game": "Gonzaga Bulldogs at Michigan State Spartans",
-   "detail": "8:06 - 2nd Half",
-   "possession": null,
-   "last_play": "Massamba Diop subbing in for Gonzaga"
-  },
-  {
-   "ts": "2026-12-19T23:50:43.050721+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Charlotte Hornets",
-   "team": "Charlotte Hornets",
-   "from": 31,
-   "to": 38,
-   "detail": "6:04 - 2nd Quarter",
-   "last_play": "Brandon Miller makes 26-foot three pointer"
-  },
-  {
-   "ts": "2026-12-19T23:50:43.050725+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Charlotte Hornets",
-   "team": "Portland Trail Blazers",
-   "from": 33,
-   "to": 37,
-   "detail": "6:04 - 2nd Quarter",
-   "last_play": "Brandon Miller makes 26-foot three pointer"
-  },
-  {
-   "ts": "2026-12-19T23:50:43.050728+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Charlotte Hornets",
-   "detail": "6:04 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Brandon Miller makes 26-foot three pointer"
-  },
-  {
-   "ts": "2026-12-19T23:50:43.050732+00:00",
-   "type": "play",
-   "game": "Seattle Seahawks at Philadelphia Eagles",
-   "detail": "4:04 - 3rd Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": " Z.Charbonnet left end to PHI 42 for -5 yards (A.Epenesa)."
-  },
   {
    "ts": "2026-12-19T23:52:39.497838+00:00",
    "type": "score",
@@ -445,14 +365,76 @@
    "detail": "1:56 - 3rd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": "Official Timeout at 01:56."
+  },
+  {
+   "ts": "2026-12-19T23:56:40.164449+00:00",
+   "type": "play",
+   "game": "South Dakota Coyotes at South Dakota State Jackrabbits",
+   "detail": "5:35 - 4th Quarter",
+   "possession": "South Dakota State Jackrabbits",
+   "last_play": "Shotgun #23 J.Basinger rush middle for 5 yards gain to the USD41 (#3 G.Hardman)"
+  },
+  {
+   "ts": "2026-12-19T23:56:40.164482+00:00",
+   "type": "score",
+   "game": "Gonzaga Bulldogs at Michigan State Spartans",
+   "team": "Michigan State Spartans",
+   "from": 59,
+   "to": 61,
+   "detail": "7:19 - 2nd Half",
+   "last_play": "Isiah Harwell misses shot"
+  },
+  {
+   "ts": "2026-12-19T23:56:40.164488+00:00",
+   "type": "score",
+   "game": "Gonzaga Bulldogs at Michigan State Spartans",
+   "team": "Gonzaga Bulldogs",
+   "from": 56,
+   "to": 57,
+   "detail": "7:19 - 2nd Half",
+   "last_play": "Isiah Harwell misses shot"
+  },
+  {
+   "ts": "2026-12-19T23:56:40.164493+00:00",
+   "type": "play",
+   "game": "Gonzaga Bulldogs at Michigan State Spartans",
+   "detail": "7:19 - 2nd Half",
+   "possession": null,
+   "last_play": "Isiah Harwell misses shot"
+  },
+  {
+   "ts": "2026-12-19T23:56:40.164498+00:00",
+   "type": "score",
+   "game": "Arkansas Razorbacks at Arizona Wildcats",
+   "team": "Arizona Wildcats",
+   "from": 23,
+   "to": 27,
+   "detail": "8:11 - 1st Half",
+   "last_play": "JJ Mandaquit makes 15-foot jumper"
+  },
+  {
+   "ts": "2026-12-19T23:56:40.164502+00:00",
+   "type": "play",
+   "game": "Arkansas Razorbacks at Arizona Wildcats",
+   "detail": "8:11 - 1st Half",
+   "possession": null,
+   "last_play": "JJ Mandaquit makes 15-foot jumper"
+  },
+  {
+   "ts": "2026-12-19T23:56:40.164508+00:00",
+   "type": "play",
+   "game": "Seattle Seahawks at Philadelphia Eagles",
+   "detail": "1:41 - 3rd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": " S.Darnold pass incomplete short right to E.Saubert (J.Jones)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1409,
-  "NCAAB": 724,
-  "NBA": 636,
-  "NFL": 816
+  "NCAAF": 1579,
+  "NCAAB": 849,
+  "NBA": 705,
+  "NFL": 995
  }
 }
