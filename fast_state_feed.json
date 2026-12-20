@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:06:41.718453+00:00",
+ "generated_at": "2026-12-20T22:08:39.516483+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -20,19 +20,19 @@
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 52,
+     "score": 53,
      "home_away": "away",
      "id": "41"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401920433123331757",
+   "last_play": "Silas Demary Jr. makes free throw 2 of 2",
+   "last_play_id": "401920433123332241",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.944,
-    "awayWinPercentage": 0.05600000000000005
+    "homeWinPercentage": 0.934,
+    "awayWinPercentage": 0.06599999999999995
    }
   },
   {
@@ -118,8 +118,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Wizards Full timeout",
-   "last_play_id": "401910149601",
+   "last_play": "AJ Dybantsa enters the game for Khris Middleton",
+   "last_play_id": "401910149605",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.744,
@@ -130,42 +130,42 @@
    "sport": "NBA",
    "espn_id": "401910150",
    "name": "Houston Rockets at Toronto Raptors",
-   "detail": "7:25 - 3rd Quarter",
+   "detail": "6:00 - 3rd Quarter",
    "period": 3,
-   "clock": "7:25",
+   "clock": "6:00",
    "teams": [
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 61,
+     "score": 66,
      "home_away": "home",
      "id": "28"
     },
     {
      "name": "Houston Rockets",
      "abbr": "HOU",
-     "score": 72,
+     "score": 74,
      "home_away": "away",
      "id": "10"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "foul",
-   "last_play_id": "401910150411",
+   "last_play": "Marcus Smart enters the game for Tari Eason",
+   "last_play_id": "401910150427",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.085,
-    "awayWinPercentage": 0.915
+    "homeWinPercentage": 0.115,
+    "awayWinPercentage": 0.885
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910151",
    "name": "Phoenix Suns at Memphis Grizzlies",
-   "detail": "13.6 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "13.6",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Memphis Grizzlies",
@@ -177,19 +177,19 @@
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 46,
+     "score": 48,
      "home_away": "away",
      "id": "21"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Isaiah Stewart makes layup (Cedric Coward assists)",
-   "last_play_id": "401910151348",
+   "last_play": "End of the 2nd Quarter",
+   "last_play_id": "401910151358",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.666,
-    "awayWinPercentage": 0.33399999999999996
+    "homeWinPercentage": 0.615,
+    "awayWinPercentage": 0.385
    }
   },
   {
@@ -215,14 +215,14 @@
      "id": "20"
     }
    ],
-   "possession": "New York Jets",
-   "down_distance": null,
-   "last_play": "Official Timeout at 06:46.",
-   "last_play_id": "4018731351453",
+   "possession": null,
+   "down_distance": "1st & 10 at ARI 28",
+   "last_play": "A.Beck kicks 58 yards from NYJ 35 to ARZ 7. M.Melton to ARZ 28 for 21 yards (T.Reeder; D.Belton).",
+   "last_play_id": "4018731351460",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0744,
-    "awayWinPercentage": 0.9256,
+    "homeWinPercentage": 0.0775,
+    "awayWinPercentage": 0.9225,
     "secondsLeft": 0
    }
   },
@@ -283,97 +283,19 @@
      "id": "6"
     }
    ],
-   "possession": null,
+   "possession": "Dallas Cowboys",
    "down_distance": null,
-   "last_play": " D.Prescott up the middle for 1 yard, TOUCHDOWN.",
-   "last_play_id": "4018731361025",
+   "last_play": "Official Timeout at 10:36.",
+   "last_play_id": "4018731361058",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4752,
-    "awayWinPercentage": 0.5247999999999999,
+    "homeWinPercentage": 0.4988,
+    "awayWinPercentage": 0.5012,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-20T22:02:51.228791+00:00",
-   "type": "score",
-   "game": "UConn Huskies at Virginia Cavaliers",
-   "team": "Virginia Cavaliers",
-   "from": 60,
-   "to": 62,
-   "detail": "4:17 - 2nd Half",
-   "last_play": "Sam Lewis makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-20T22:02:51.228840+00:00",
-   "type": "score",
-   "game": "UConn Huskies at Virginia Cavaliers",
-   "team": "UConn Huskies",
-   "from": 49,
-   "to": 50,
-   "detail": "4:17 - 2nd Half",
-   "last_play": "Sam Lewis makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-20T22:02:51.228848+00:00",
-   "type": "play",
-   "game": "UConn Huskies at Virginia Cavaliers",
-   "detail": "4:17 - 2nd Half",
-   "possession": null,
-   "last_play": "Sam Lewis makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-20T22:02:51.228862+00:00",
-   "type": "play",
-   "game": "Washington Wizards at Brooklyn Nets",
-   "detail": "10:41 - 4th Quarter",
-   "possession": null,
-   "last_play": "Wizards offensive team rebound"
-  },
-  {
-   "ts": "2026-12-20T22:02:51.228867+00:00",
-   "type": "score",
-   "game": "Houston Rockets at Toronto Raptors",
-   "team": "Houston Rockets",
-   "from": 66,
-   "to": 69,
-   "detail": "9:38 - 3rd Quarter",
-   "last_play": "Raptors Full timeout"
-  },
-  {
-   "ts": "2026-12-20T22:02:51.228871+00:00",
-   "type": "play",
-   "game": "Houston Rockets at Toronto Raptors",
-   "detail": "9:38 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Raptors Full timeout"
-  },
-  {
-   "ts": "2026-12-20T22:02:51.228879+00:00",
-   "type": "play",
-   "game": "New York Jets at Arizona Cardinals",
-   "detail": "9:01 - 2nd Quarter",
-   "possession": "New York Jets",
-   "last_play": " (Shotgun) G.Smith pass short left to G.Wilson ran ob at ARZ 15 for 15 yards (Ma.Wilson)."
-  },
-  {
-   "ts": "2026-12-20T22:02:51.228884+00:00",
-   "type": "play",
-   "game": "Denver Broncos at Las Vegas Raiders",
-   "detail": "14:11 - 2nd Quarter",
-   "possession": "Las Vegas Raiders",
-   "last_play": " F.Mendoza pass short right to B.Bowers to LV 36 for 5 yards (J.Strnad)."
-  },
-  {
-   "ts": "2026-12-20T22:02:51.228889+00:00",
-   "type": "play",
-   "game": "Dallas Cowboys at Los Angeles Rams",
-   "detail": "13:08 - 2nd Quarter",
-   "possession": "Dallas Cowboys",
-   "last_play": " (Shotgun) D.Prescott sacked at LA 25 for -4 yards (B.Fiske).\nPENALTY on LA-J.McCollough, Taunting, 13 yards, enforced at LA 25.\nPenalty on LA-Q.Lake, Illegal Contact, declined."
-  },
   {
    "ts": "2026-12-20T22:04:46.740370+00:00",
    "type": "score",
@@ -597,14 +519,102 @@
    "detail": "10:36 - 2nd Quarter",
    "possession": null,
    "last_play": " D.Prescott up the middle for 1 yard, TOUCHDOWN."
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515329+00:00",
+   "type": "score",
+   "game": "UConn Huskies at Virginia Cavaliers",
+   "team": "UConn Huskies",
+   "from": 52,
+   "to": 53,
+   "detail": "3:03 - 2nd Half",
+   "last_play": "Silas Demary Jr. makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515371+00:00",
+   "type": "play",
+   "game": "UConn Huskies at Virginia Cavaliers",
+   "detail": "3:03 - 2nd Half",
+   "possession": null,
+   "last_play": "Silas Demary Jr. makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515392+00:00",
+   "type": "play",
+   "game": "Washington Wizards at Brooklyn Nets",
+   "detail": "9:06 - 4th Quarter",
+   "possession": null,
+   "last_play": "AJ Dybantsa enters the game for Khris Middleton"
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515400+00:00",
+   "type": "score",
+   "game": "Houston Rockets at Toronto Raptors",
+   "team": "Toronto Raptors",
+   "from": 61,
+   "to": 66,
+   "detail": "6:00 - 3rd Quarter",
+   "last_play": "Marcus Smart enters the game for Tari Eason"
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515407+00:00",
+   "type": "score",
+   "game": "Houston Rockets at Toronto Raptors",
+   "team": "Houston Rockets",
+   "from": 72,
+   "to": 74,
+   "detail": "6:00 - 3rd Quarter",
+   "last_play": "Marcus Smart enters the game for Tari Eason"
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515415+00:00",
+   "type": "play",
+   "game": "Houston Rockets at Toronto Raptors",
+   "detail": "6:00 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Marcus Smart enters the game for Tari Eason"
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515423+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Memphis Grizzlies",
+   "team": "Phoenix Suns",
+   "from": 46,
+   "to": 48,
+   "detail": "Halftime",
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515430+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Memphis Grizzlies",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515438+00:00",
+   "type": "play",
+   "game": "New York Jets at Arizona Cardinals",
+   "detail": "6:46 - 2nd Quarter",
+   "possession": null,
+   "last_play": "A.Beck kicks 58 yards from NYJ 35 to ARZ 7. M.Melton to ARZ 28 for 21 yards (T.Reeder; D.Belton)."
+  },
+  {
+   "ts": "2026-12-20T22:08:39.515449+00:00",
+   "type": "play",
+   "game": "Dallas Cowboys at Los Angeles Rams",
+   "detail": "10:36 - 2nd Quarter",
+   "possession": "Dallas Cowboys",
+   "last_play": "Official Timeout at 10:36."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1340,
-  "NCAAB": 1065,
-  "NBA": 951,
-  "NFL": 1012
+  "NCAAF": 1357,
+  "NCAAB": 601,
+  "NBA": 545,
+  "NFL": 1097
  }
 }
