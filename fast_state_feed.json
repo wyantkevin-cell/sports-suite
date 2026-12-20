@@ -1,47 +1,14 @@
 {
- "generated_at": "2026-12-20T23:00:42.060516+00:00",
+ "generated_at": "2026-12-20T23:02:42.705226+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
-   "espn_id": "401919766",
-   "name": "Fairleigh Dickinson Knights at Nebraska Cornhuskers",
-   "detail": "1:00 - 2nd Half",
-   "period": 2,
-   "clock": "1:00",
-   "teams": [
-    {
-     "name": "Nebraska Cornhuskers",
-     "abbr": "NEB",
-     "score": 99,
-     "home_away": "home",
-     "id": "158"
-    },
-    {
-     "name": "Fairleigh Dickinson Knights",
-     "abbr": "FDU",
-     "score": 57,
-     "home_away": "away",
-     "id": "161"
-    }
-   ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "Nebraska Deadball Team Rebound.",
-   "last_play_id": "401919766123336985",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
-   }
-  },
-  {
-   "sport": "NCAAB",
    "espn_id": "401906858",
    "name": "Marist Red Foxes at Tennessee Volunteers",
-   "detail": "3:00 - 2nd Half",
+   "detail": "2:34 - 2nd Half",
    "period": 2,
-   "clock": "3:00",
+   "clock": "2:34",
    "teams": [
     {
      "name": "Tennessee Volunteers",
@@ -60,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Miles Rubin makes free throw 2 of 2",
-   "last_play_id": "401906858123336952",
+   "last_play": "Marist Offensive Rebound.",
+   "last_play_id": "401906858123337077",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -138,9 +105,9 @@
    "sport": "NFL",
    "espn_id": "401873135",
    "name": "New York Jets at Arizona Cardinals",
-   "detail": "11:32 - 3rd Quarter",
+   "detail": "10:04 - 3rd Quarter",
    "period": 3,
-   "clock": "11:32",
+   "clock": "10:04",
    "teams": [
     {
      "name": "Arizona Cardinals",
@@ -152,19 +119,19 @@
     {
      "name": "New York Jets",
      "abbr": "NYJ",
-     "score": 17,
+     "score": 20,
      "home_away": "away",
      "id": "20"
     }
    ],
-   "possession": "New York Jets",
-   "down_distance": "3rd & 14 at ARI 16",
-   "last_play": " (Shotgun) B.Hall left end to ARZ 16 for -9 yards (K.King).",
-   "last_play_id": "4018731352512",
+   "possession": null,
+   "down_distance": null,
+   "last_play": " J.Sanders 32 yard field goal is GOOD, Center-T.Hennessy, Holder-A.McNamara.",
+   "last_play_id": "4018731352564",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0322,
-    "awayWinPercentage": 0.9678,
+    "homeWinPercentage": 0.028,
+    "awayWinPercentage": 0.972,
     "secondsLeft": 0
    }
   },
@@ -206,9 +173,9 @@
    "sport": "NFL",
    "espn_id": "401873136",
    "name": "Dallas Cowboys at Los Angeles Rams",
-   "detail": "11:49 - 3rd Quarter",
+   "detail": "9:39 - 3rd Quarter",
    "period": 3,
-   "clock": "11:49",
+   "clock": "9:39",
    "teams": [
     {
      "name": "Los Angeles Rams",
@@ -226,128 +193,18 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "1st & 10 at DAL 13",
-   "last_play": " B.Corum up the middle to DAL 13 for 15 yards (M.Hooker).",
-   "last_play_id": "4018731361975",
+   "down_distance": "4th & 8 at DAL 11",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short left to K.Williams (D.Winters).",
+   "last_play_id": "4018731362044",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5736,
-    "awayWinPercentage": 0.4264,
+    "homeWinPercentage": 0.4879,
+    "awayWinPercentage": 0.5121,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-20T22:56:44.258288+00:00",
-   "type": "score",
-   "game": "Fairleigh Dickinson Knights at Nebraska Cornhuskers",
-   "team": "Fairleigh Dickinson Knights",
-   "from": 53,
-   "to": 55,
-   "detail": "3:21 - 2nd Half",
-   "last_play": "Vophcy Prophete makes layup"
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258323+00:00",
-   "type": "play",
-   "game": "Fairleigh Dickinson Knights at Nebraska Cornhuskers",
-   "detail": "3:21 - 2nd Half",
-   "possession": null,
-   "last_play": "Vophcy Prophete makes layup"
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258332+00:00",
-   "type": "score",
-   "game": "Marist Red Foxes at Tennessee Volunteers",
-   "team": "Tennessee Volunteers",
-   "from": 54,
-   "to": 56,
-   "detail": "3:53 - 2nd Half",
-   "last_play": "Jalen Haralson Steal."
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258337+00:00",
-   "type": "score",
-   "game": "Marist Red Foxes at Tennessee Volunteers",
-   "team": "Marist Red Foxes",
-   "from": 28,
-   "to": 30,
-   "detail": "3:53 - 2nd Half",
-   "last_play": "Jalen Haralson Steal."
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258341+00:00",
-   "type": "play",
-   "game": "Marist Red Foxes at Tennessee Volunteers",
-   "detail": "3:53 - 2nd Half",
-   "possession": null,
-   "last_play": "Jalen Haralson Steal."
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258349+00:00",
-   "type": "score",
-   "game": "Houston Rockets at Toronto Raptors",
-   "team": "Toronto Raptors",
-   "from": 100,
-   "to": 104,
-   "detail": "27.2 - 4th Quarter",
-   "last_play": "Alperen Sengun makes driving layup (Fred VanVleet assists)"
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258354+00:00",
-   "type": "score",
-   "game": "Houston Rockets at Toronto Raptors",
-   "team": "Houston Rockets",
-   "from": 101,
-   "to": 103,
-   "detail": "27.2 - 4th Quarter",
-   "last_play": "Alperen Sengun makes driving layup (Fred VanVleet assists)"
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258359+00:00",
-   "type": "play",
-   "game": "Houston Rockets at Toronto Raptors",
-   "detail": "27.2 - 4th Quarter",
-   "possession": null,
-   "last_play": "Alperen Sengun makes driving layup (Fred VanVleet assists)"
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258365+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Memphis Grizzlies",
-   "team": "Memphis Grizzlies",
-   "from": 74,
-   "to": 76,
-   "detail": "9:26 - 4th Quarter",
-   "last_play": "violation"
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258370+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Memphis Grizzlies",
-   "team": "Phoenix Suns",
-   "from": 84,
-   "to": 89,
-   "detail": "9:26 - 4th Quarter",
-   "last_play": "violation"
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258375+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Memphis Grizzlies",
-   "detail": "9:26 - 4th Quarter",
-   "possession": null,
-   "last_play": "violation"
-  },
-  {
-   "ts": "2026-12-20T22:56:44.258385+00:00",
-   "type": "play",
-   "game": "Dallas Cowboys at Los Angeles Rams",
-   "detail": "15:00 - 3rd Quarter",
-   "possession": null,
-   "last_play": "B.Aubrey kicks 65 yards from DAL 35 to LA 0. R.Rivers to LA 25 for 25 yards (D.Overshown)."
-  },
   {
    "ts": "2026-12-20T22:58:47.294121+00:00",
    "type": "score",
@@ -523,14 +380,48 @@
    "detail": "11:49 - 3rd Quarter",
    "possession": "Los Angeles Rams",
    "last_play": " B.Corum up the middle to DAL 13 for 15 yards (M.Hooker)."
+  },
+  {
+   "ts": "2026-12-20T23:02:42.704388+00:00",
+   "type": "play",
+   "game": "Marist Red Foxes at Tennessee Volunteers",
+   "detail": "2:34 - 2nd Half",
+   "possession": null,
+   "last_play": "Marist Offensive Rebound."
+  },
+  {
+   "ts": "2026-12-20T23:02:42.704445+00:00",
+   "type": "score",
+   "game": "New York Jets at Arizona Cardinals",
+   "team": "New York Jets",
+   "from": 17,
+   "to": 20,
+   "detail": "10:04 - 3rd Quarter",
+   "last_play": " J.Sanders 32 yard field goal is GOOD, Center-T.Hennessy, Holder-A.McNamara."
+  },
+  {
+   "ts": "2026-12-20T23:02:42.704452+00:00",
+   "type": "play",
+   "game": "New York Jets at Arizona Cardinals",
+   "detail": "10:04 - 3rd Quarter",
+   "possession": null,
+   "last_play": " J.Sanders 32 yard field goal is GOOD, Center-T.Hennessy, Holder-A.McNamara."
+  },
+  {
+   "ts": "2026-12-20T23:02:42.704460+00:00",
+   "type": "play",
+   "game": "Dallas Cowboys at Los Angeles Rams",
+   "detail": "9:39 - 3rd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short left to K.Williams (D.Winters)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1134,
-  "NCAAB": 814,
-  "NBA": 769,
-  "NFL": 900
+  "NCAAF": 968,
+  "NCAAB": 756,
+  "NBA": 715,
+  "NFL": 778
  }
 }
