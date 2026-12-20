@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:38:44.242170+00:00",
+ "generated_at": "2026-12-20T19:40:43.715263+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873133",
    "name": "Miami Dolphins at Green Bay Packers",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "15:00 - 3rd Quarter",
+   "period": 3,
+   "clock": "15:00",
    "teams": [
     {
      "name": "Green Bay Packers",
@@ -59,13 +59,13 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "END QUARTER 2",
-   "last_play_id": "4018731331995",
+   "down_distance": "1st & 10 at MIA 24",
+   "last_play": "T.Smack kicks 64 yards from GB 35 to MIA 1. C.Washington to MIA 24 for 23 yards (N.Niemann).",
+   "last_play_id": "4018731332015",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9079,
-    "awayWinPercentage": 0.09209999999999996,
+    "homeWinPercentage": 0.8921,
+    "awayWinPercentage": 0.1079,
     "secondsLeft": 0
    }
   },
@@ -175,9 +175,9 @@
    "sport": "NFL",
    "espn_id": "401873134",
    "name": "New Orleans Saints at Tampa Bay Buccaneers",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "14:16 - 3rd Quarter",
+   "period": 3,
+   "clock": "14:16",
    "teams": [
     {
      "name": "Tampa Bay Buccaneers",
@@ -194,14 +194,14 @@
      "id": "18"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "END QUARTER 2",
-   "last_play_id": "4018731342080",
+   "possession": "Tampa Bay Buccaneers",
+   "down_distance": "3rd & 9 at TB 32",
+   "last_play": " (Shotgun) B.Mayfield pass incomplete short left to J.McMillan (K.McKinstry).",
+   "last_play_id": "4018731342187",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8579,
-    "awayWinPercentage": 0.1421,
+    "homeWinPercentage": 0.8581,
+    "awayWinPercentage": 0.14190000000000003,
     "secondsLeft": 0
    }
   },
@@ -209,9 +209,9 @@
    "sport": "NFL",
    "espn_id": "401873127",
    "name": "Atlanta Falcons at Washington Commanders",
-   "detail": "12:21 - 3rd Quarter",
+   "detail": "11:52 - 3rd Quarter",
    "period": 3,
-   "clock": "12:21",
+   "clock": "11:52",
    "teams": [
     {
      "name": "Washington Commanders",
@@ -228,14 +228,14 @@
      "id": "1"
     }
    ],
-   "possession": "Washington Commanders",
-   "down_distance": "3rd & 7 at WSH 46",
-   "last_play": "(Shotgun) A.Ekeler up the middle to ATL 44 for 5 yards (G.Dexter). ** Injury Update: WAS-J.Daniels has returned to the game.  PENALTY on WAS-B.Coleman, Illegal Formation, 5 yards, enforced at ATL 49 - No Play.",
-   "last_play_id": "4018731272028",
+   "possession": "Atlanta Falcons",
+   "down_distance": "1st & 10 at ATL 11",
+   "last_play": "Official Timeout at 11:52.",
+   "last_play_id": "4018731272107",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.876,
-    "awayWinPercentage": 0.124,
+    "homeWinPercentage": 0.8666,
+    "awayWinPercentage": 0.13339999999999996,
     "secondsLeft": 0
    }
   },
@@ -243,9 +243,9 @@
    "sport": "NFL",
    "espn_id": "401873129",
    "name": "Cincinnati Bengals at Carolina Panthers",
-   "detail": "0:17 - 2nd Quarter",
+   "detail": "0:11 - 2nd Quarter",
    "period": 2,
-   "clock": "0:17",
+   "clock": "0:11",
    "teams": [
     {
      "name": "Carolina Panthers",
@@ -264,12 +264,12 @@
    ],
    "possession": "Carolina Panthers",
    "down_distance": "1st & Goal at CIN 5",
-   "last_play": " (Shotgun) C.Hubbard left end to CIN 5 for 32 yards (J.Battle).",
-   "last_play_id": "4018731292425",
+   "last_play": "Timeout #2 by CIN at 00:11.",
+   "last_play_id": "4018731292486",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8524,
-    "awayWinPercentage": 0.14759999999999995,
+    "homeWinPercentage": 0.8503,
+    "awayWinPercentage": 0.14970000000000006,
     "secondsLeft": 0
    }
   },
@@ -277,9 +277,9 @@
    "sport": "NFL",
    "espn_id": "401873132",
    "name": "Jacksonville Jaguars at Houston Texans",
-   "detail": "0:32 - 2nd Quarter",
+   "detail": "0:21 - 2nd Quarter",
    "period": 2,
-   "clock": "0:32",
+   "clock": "0:21",
    "teams": [
     {
      "name": "Houston Texans",
@@ -297,58 +297,18 @@
     }
    ],
    "possession": "Houston Texans",
-   "down_distance": "1st & 10 at JAX 40",
-   "last_play": "Timeout #1 by HST at 00:32.",
-   "last_play_id": "4018731322194",
+   "down_distance": "4th & 10 at JAX 40",
+   "last_play": " (Shotgun) C.Stroud pass incomplete short right to N.Collins.",
+   "last_play_id": "4018731322289",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2563,
-    "awayWinPercentage": 0.7437,
+    "homeWinPercentage": 0.2067,
+    "awayWinPercentage": 0.7933,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-20T19:34:53.581792+00:00",
-   "type": "play",
-   "game": "Houston Cougars at Florida State Seminoles",
-   "detail": "9:59 - 2nd Half",
-   "possession": null,
-   "last_play": "Alex Steen subbing in for Florida State"
-  },
-  {
-   "ts": "2026-12-20T19:34:53.581832+00:00",
-   "type": "play",
-   "game": "Indianapolis Colts at Tennessee Titans",
-   "detail": "0:57 - 2nd Quarter",
-   "possession": "Tennessee Titans",
-   "last_play": " (Shotgun) T.Pollard left tackle ran ob at TEN 38 for 10 yards (B.Boettcher)."
-  },
-  {
-   "ts": "2026-12-20T19:34:53.581856+00:00",
-   "type": "play",
-   "game": "Atlanta Falcons at Washington Commanders",
-   "detail": "13:17 - 3rd Quarter",
-   "possession": "Washington Commanders",
-   "last_play": "Official Timeout at 13:17."
-  },
-  {
-   "ts": "2026-12-20T19:34:53.581862+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Carolina Panthers",
-   "detail": "0:50 - 2nd Quarter",
-   "possession": "Carolina Panthers",
-   "last_play": " (Shotgun) C.Hubbard up the middle to CAR 42 for 6 yards (J.Allen)."
-  },
-  {
-   "ts": "2026-12-20T19:34:53.581868+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Houston Texans",
-   "detail": "1:28 - 2nd Quarter",
-   "possession": "Houston Texans",
-   "last_play": "(No Huddle, Shotgun) C.Stroud pass incomplete short left to W.Marks [J.Hines-Allen]."
-  },
   {
    "ts": "2026-12-20T19:36:49.864127+00:00",
    "type": "score",
@@ -432,14 +392,54 @@
    "detail": "0:17 - 2nd Quarter",
    "possession": "Carolina Panthers",
    "last_play": " (Shotgun) C.Hubbard left end to CIN 5 for 32 yards (J.Battle)."
+  },
+  {
+   "ts": "2026-12-20T19:40:43.714313+00:00",
+   "type": "play",
+   "game": "Miami Dolphins at Green Bay Packers",
+   "detail": "15:00 - 3rd Quarter",
+   "possession": null,
+   "last_play": "T.Smack kicks 64 yards from GB 35 to MIA 1. C.Washington to MIA 24 for 23 yards (N.Niemann)."
+  },
+  {
+   "ts": "2026-12-20T19:40:43.714357+00:00",
+   "type": "play",
+   "game": "New Orleans Saints at Tampa Bay Buccaneers",
+   "detail": "14:16 - 3rd Quarter",
+   "possession": "Tampa Bay Buccaneers",
+   "last_play": " (Shotgun) B.Mayfield pass incomplete short left to J.McMillan (K.McKinstry)."
+  },
+  {
+   "ts": "2026-12-20T19:40:43.714364+00:00",
+   "type": "play",
+   "game": "Atlanta Falcons at Washington Commanders",
+   "detail": "11:52 - 3rd Quarter",
+   "possession": "Atlanta Falcons",
+   "last_play": "Official Timeout at 11:52."
+  },
+  {
+   "ts": "2026-12-20T19:40:43.714369+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Carolina Panthers",
+   "detail": "0:11 - 2nd Quarter",
+   "possession": "Carolina Panthers",
+   "last_play": "Timeout #2 by CIN at 00:11."
+  },
+  {
+   "ts": "2026-12-20T19:40:43.714375+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Houston Texans",
+   "detail": "0:21 - 2nd Quarter",
+   "possession": "Houston Texans",
+   "last_play": " (Shotgun) C.Stroud pass incomplete short right to N.Collins."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1663,
-  "NCAAB": 1868,
-  "NBA": 1664,
-  "NFL": 748
+  "NCAAF": 1095,
+  "NCAAB": 1212,
+  "NBA": 1525,
+  "NFL": 1389
  }
 }
