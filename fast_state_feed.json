@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-20T23:20:39.623064+00:00",
+ "generated_at": "2026-12-20T23:22:42.272279+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910151",
    "name": "Phoenix Suns at Memphis Grizzlies",
-   "detail": "26.3 - 4th Quarter",
+   "detail": "End of 4th Quarter",
    "period": 4,
-   "clock": "26.3",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Memphis Grizzlies",
      "abbr": "MEM",
-     "score": 92,
+     "score": 96,
      "home_away": "home",
      "id": "29"
     },
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 104,
+     "score": 105,
      "home_away": "away",
      "id": "21"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Kris Murray personal foul",
-   "last_play_id": "401910151663",
+   "last_play": "End of Game",
+   "last_play_id": "401910151691",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.001,
-    "awayWinPercentage": 0.999
+    "homeWinPercentage": 0.0,
+    "awayWinPercentage": 1.0
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910152",
    "name": "Utah Jazz at Cleveland Cavaliers",
-   "detail": "8:37 - 1st Quarter",
+   "detail": "7:19 - 1st Quarter",
    "period": 1,
-   "clock": "8:37",
+   "clock": "7:19",
    "teams": [
     {
      "name": "Cleveland Cavaliers",
@@ -53,61 +53,61 @@
     {
      "name": "Utah Jazz",
      "abbr": "UTAH",
-     "score": 8,
+     "score": 15,
      "home_away": "away",
      "id": "26"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "James Harden turnover Jusuf Nurkic",
-   "last_play_id": "40191015247",
+   "last_play": "Sam Merrill offensive rebound",
+   "last_play_id": "40191015267",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.587,
-    "awayWinPercentage": 0.41300000000000003
+    "homeWinPercentage": 0.421,
+    "awayWinPercentage": 0.579
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910153",
    "name": "Sacramento Kings at Miami Heat",
-   "detail": "7:57 - 1st Quarter",
+   "detail": "6:45 - 1st Quarter",
    "period": 1,
-   "clock": "7:57",
+   "clock": "6:45",
    "teams": [
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 13,
+     "score": 17,
      "home_away": "home",
      "id": "14"
     },
     {
      "name": "Sacramento Kings",
      "abbr": "SAC",
-     "score": 6,
+     "score": 9,
      "home_away": "away",
      "id": "23"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Kings Full timeout",
-   "last_play_id": "40191015349",
+   "last_play": "Bam Adebayo lost ball turnover (Zach LaVine steals)",
+   "last_play_id": "40191015357",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.945,
-    "awayWinPercentage": 0.05500000000000005
+    "homeWinPercentage": 0.921,
+    "awayWinPercentage": 0.07899999999999996
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873135",
    "name": "New York Jets at Arizona Cardinals",
-   "detail": "2:36 - 3rd Quarter",
+   "detail": "2:07 - 3rd Quarter",
    "period": 3,
-   "clock": "2:36",
+   "clock": "2:07",
    "teams": [
     {
      "name": "Arizona Cardinals",
@@ -124,24 +124,29 @@
      "id": "20"
     }
    ],
-   "possession": "New York Jets",
-   "down_distance": null,
-   "last_play": "(Jason Sanders Kick)",
-   "last_play_id": "-555830",
-   "win_prob": {}
+   "possession": "Arizona Cardinals",
+   "down_distance": "3rd & 5 at ARI 35",
+   "last_play": "(No Huddle, Shotgun) C.Beck pass incomplete short left to R.Virgil.",
+   "last_play_id": "4018731353149",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.0017,
+    "awayWinPercentage": 0.9983,
+    "secondsLeft": 0
+   }
   },
   {
    "sport": "NFL",
    "espn_id": "401873137",
    "name": "Denver Broncos at Las Vegas Raiders",
-   "detail": "9:34 - 3rd Quarter",
+   "detail": "8:42 - 3rd Quarter",
    "period": 3,
-   "clock": "9:34",
+   "clock": "8:42",
    "teams": [
     {
      "name": "Las Vegas Raiders",
      "abbr": "LV",
-     "score": 20,
+     "score": 27,
      "home_away": "home",
      "id": "13"
     },
@@ -154,15 +159,10 @@
     }
    ],
    "possession": "Las Vegas Raiders",
-   "down_distance": "2nd & 10 at LV 36",
-   "last_play": " F.Mendoza pass incomplete short right.",
-   "last_play_id": "4018731372577",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1801,
-    "awayWinPercentage": 0.8199,
-    "secondsLeft": 0
-   }
+   "down_distance": null,
+   "last_play": "(Matt Gay Kick)",
+   "last_play_id": "-555881",
+   "win_prob": {}
   },
   {
    "sport": "NFL",
@@ -189,110 +189,17 @@
    ],
    "possession": "Los Angeles Rams",
    "down_distance": null,
-   "last_play": "(Brandon McManus PAT Failed)",
-   "last_play_id": "-555839",
-   "win_prob": {}
+   "last_play": "Official Timeout at 05:33.",
+   "last_play_id": "4018731362417",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.7033,
+    "awayWinPercentage": 0.29669999999999996,
+    "secondsLeft": 0
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-20T23:16:42.687264+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Memphis Grizzlies",
-   "team": "Memphis Grizzlies",
-   "from": 91,
-   "to": 92,
-   "detail": "34.5 - 4th Quarter",
-   "last_play": "Suns Full timeout"
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687298+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Memphis Grizzlies",
-   "detail": "34.5 - 4th Quarter",
-   "possession": null,
-   "last_play": "Suns Full timeout"
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687306+00:00",
-   "type": "score",
-   "game": "Utah Jazz at Cleveland Cavaliers",
-   "team": "Cleveland Cavaliers",
-   "from": 2,
-   "to": 5,
-   "detail": "9:29 - 1st Quarter",
-   "last_play": "Jarrett Allen defensive rebound"
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687312+00:00",
-   "type": "play",
-   "game": "Utah Jazz at Cleveland Cavaliers",
-   "detail": "9:29 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jarrett Allen defensive rebound"
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687316+00:00",
-   "type": "score",
-   "game": "Sacramento Kings at Miami Heat",
-   "team": "Miami Heat",
-   "from": 5,
-   "to": 10,
-   "detail": "8:31 - 1st Quarter",
-   "last_play": "Precious Achiuwa foul"
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687320+00:00",
-   "type": "score",
-   "game": "Sacramento Kings at Miami Heat",
-   "team": "Sacramento Kings",
-   "from": 4,
-   "to": 6,
-   "detail": "8:31 - 1st Quarter",
-   "last_play": "Precious Achiuwa foul"
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687324+00:00",
-   "type": "play",
-   "game": "Sacramento Kings at Miami Heat",
-   "detail": "8:31 - 1st Quarter",
-   "possession": null,
-   "last_play": "Precious Achiuwa foul"
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687328+00:00",
-   "type": "play",
-   "game": "New York Jets at Arizona Cardinals",
-   "detail": "5:08 - 3rd Quarter",
-   "possession": "New York Jets",
-   "last_play": " (Shotgun) B.Allen up the middle to ARZ 47 for 4 yards (Z.Carter)."
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687333+00:00",
-   "type": "score",
-   "game": "Denver Broncos at Las Vegas Raiders",
-   "team": "Denver Broncos",
-   "from": 17,
-   "to": 23,
-   "detail": "9:43 - 3rd Quarter",
-   "last_play": "(9:50) (Shotgun) B.Nix pass short right to J.Waddle for 1 yard, TOUCHDOWN.\nPenalty on LV-T.Johnson, Defensive Offside, declined.\nPenalty on LV-E.Stokes, Defensive Holding, declined."
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687336+00:00",
-   "type": "play",
-   "game": "Denver Broncos at Las Vegas Raiders",
-   "detail": "9:43 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(9:50) (Shotgun) B.Nix pass short right to J.Waddle for 1 yard, TOUCHDOWN.\nPenalty on LV-T.Johnson, Defensive Offside, declined.\nPenalty on LV-E.Stokes, Defensive Holding, declined."
-  },
-  {
-   "ts": "2026-12-20T23:16:42.687341+00:00",
-   "type": "play",
-   "game": "Dallas Cowboys at Los Angeles Rams",
-   "detail": "6:21 - 3rd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " (Shotgun) M.Stafford pass incomplete short middle to T.Atwell. LA-T.Atwell was injured during the play. \nPENALTY on DAL-J.Thompson, Unnecessary Roughness, 15 yards, enforced at DAL 30 - No Play."
-  },
   {
    "ts": "2026-12-20T23:18:40.619051+00:00",
    "type": "play",
@@ -462,6 +369,114 @@
    "detail": "5:33 - 3rd Quarter",
    "possession": "Los Angeles Rams",
    "last_play": "(Brandon McManus PAT Failed)"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555540+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Memphis Grizzlies",
+   "team": "Memphis Grizzlies",
+   "from": 92,
+   "to": 96,
+   "detail": "End of 4th Quarter",
+   "last_play": "End of Game"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555573+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Memphis Grizzlies",
+   "team": "Phoenix Suns",
+   "from": 104,
+   "to": 105,
+   "detail": "End of 4th Quarter",
+   "last_play": "End of Game"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555580+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Memphis Grizzlies",
+   "detail": "End of 4th Quarter",
+   "possession": null,
+   "last_play": "End of Game"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555586+00:00",
+   "type": "score",
+   "game": "Utah Jazz at Cleveland Cavaliers",
+   "team": "Utah Jazz",
+   "from": 8,
+   "to": 15,
+   "detail": "7:19 - 1st Quarter",
+   "last_play": "Sam Merrill offensive rebound"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555591+00:00",
+   "type": "play",
+   "game": "Utah Jazz at Cleveland Cavaliers",
+   "detail": "7:19 - 1st Quarter",
+   "possession": null,
+   "last_play": "Sam Merrill offensive rebound"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555596+00:00",
+   "type": "score",
+   "game": "Sacramento Kings at Miami Heat",
+   "team": "Miami Heat",
+   "from": 13,
+   "to": 17,
+   "detail": "6:45 - 1st Quarter",
+   "last_play": "Bam Adebayo lost ball turnover (Zach LaVine steals)"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555599+00:00",
+   "type": "score",
+   "game": "Sacramento Kings at Miami Heat",
+   "team": "Sacramento Kings",
+   "from": 6,
+   "to": 9,
+   "detail": "6:45 - 1st Quarter",
+   "last_play": "Bam Adebayo lost ball turnover (Zach LaVine steals)"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555603+00:00",
+   "type": "play",
+   "game": "Sacramento Kings at Miami Heat",
+   "detail": "6:45 - 1st Quarter",
+   "possession": null,
+   "last_play": "Bam Adebayo lost ball turnover (Zach LaVine steals)"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555608+00:00",
+   "type": "play",
+   "game": "New York Jets at Arizona Cardinals",
+   "detail": "2:07 - 3rd Quarter",
+   "possession": "Arizona Cardinals",
+   "last_play": "(No Huddle, Shotgun) C.Beck pass incomplete short left to R.Virgil."
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555614+00:00",
+   "type": "score",
+   "game": "Denver Broncos at Las Vegas Raiders",
+   "team": "Las Vegas Raiders",
+   "from": 20,
+   "to": 27,
+   "detail": "8:42 - 3rd Quarter",
+   "last_play": "(Matt Gay Kick)"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555620+00:00",
+   "type": "play",
+   "game": "Denver Broncos at Las Vegas Raiders",
+   "detail": "8:42 - 3rd Quarter",
+   "possession": "Las Vegas Raiders",
+   "last_play": "(Matt Gay Kick)"
+  },
+  {
+   "ts": "2026-12-20T23:22:41.555627+00:00",
+   "type": "play",
+   "game": "Dallas Cowboys at Los Angeles Rams",
+   "detail": "5:33 - 3rd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": "Official Timeout at 05:33."
   }
  ],
  "price_velocity": [],
@@ -470,31 +485,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC20KENTNEOM-NEOM",
-   "ts": "2026-12-20T23:20:38.888034+00:00",
+   "ts": "2026-12-20T23:22:41.589099+00:00",
    "best_bid": 0.18,
    "best_ask": 0.18999999999999995,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 6965.03,
-   "near_ask_usd": 171779.28,
-   "near_bid_qty": 45623.07,
-   "near_ask_qty": 218848.47,
+   "near_bid_usd": 6951.11,
+   "near_ask_usd": 179913.14,
+   "near_bid_qty": 45566.04,
+   "near_ask_qty": 229090.6,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 178744.31,
-   "bid_share": 0.039,
+   "total_near_usd": 186864.25,
+   "bid_share": 0.0372,
    "share_basis": "usd",
-   "bid_share_usd": 0.039,
-   "bid_share_qty": 0.1725,
+   "bid_share_usd": 0.0372,
+   "bid_share_qty": 0.1659,
    "dominant_side": "ask",
-   "side_share": 0.961,
+   "side_share": 0.9628,
    "one_sided": false,
-   "full_bid_share_usd": 0.0647,
-   "full_total_usd": 375190.97,
+   "full_bid_share_usd": 0.0633,
+   "full_total_usd": 383314.61,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 551,
+   "latency_ms": 682,
    "game": "Kent State Golden Flashes @ Omaha Mavericks",
    "side": "Omaha Mavericks",
    "sport": "basketball_ncaab",
@@ -503,38 +518,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.039,
+   "candidate_side_share": 0.0372,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-kentst-neom-2026-12-20",
-   "ts": "2026-12-20T23:20:38.888775+00:00",
+   "ts": "2026-12-20T23:22:41.590012+00:00",
    "best_bid": 0.81,
    "best_ask": 0.82,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 38649.59,
-   "near_ask_usd": 9008.33,
-   "near_bid_qty": 49181.69,
-   "near_ask_qty": 57649.62,
+   "near_bid_usd": 44128.38,
+   "near_ask_usd": 8979.3,
+   "near_bid_qty": 55994.82,
+   "near_ask_qty": 57440.49,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 47657.92,
-   "bid_share": 0.811,
+   "total_near_usd": 53107.68,
+   "bid_share": 0.8309,
    "share_basis": "usd",
-   "bid_share_usd": 0.811,
-   "bid_share_qty": 0.4604,
+   "bid_share_usd": 0.8309,
+   "bid_share_qty": 0.4936,
    "dominant_side": "bid",
-   "side_share": 0.811,
+   "side_share": 0.8309,
    "one_sided": false,
-   "full_bid_share_usd": 0.8627,
-   "full_total_usd": 113078.08,
+   "full_bid_share_usd": 0.8738,
+   "full_total_usd": 117650.27,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 733,
+   "latency_ms": 505,
    "game": "Kent State Golden Flashes @ Omaha Mavericks",
    "side": "Omaha Mavericks",
    "sport": "basketball_ncaab",
@@ -544,14 +559,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Golden Flashes",
    "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.189,
+   "candidate_side_share": 0.1691,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 895,
-  "NCAAB": 439,
-  "NBA": 486,
-  "NFL": 459
+  "NCAAF": 1666,
+  "NCAAB": 867,
+  "NBA": 1191,
+  "NFL": 1023
  }
 }
