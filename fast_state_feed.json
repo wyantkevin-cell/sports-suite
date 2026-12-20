@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-20T19:36:49.867918+00:00",
+ "generated_at": "2026-12-20T19:38:44.242170+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401909703",
    "name": "Houston Cougars at Florida State Seminoles",
-   "detail": "9:15 - 2nd Half",
+   "detail": "8:00 - 2nd Half",
    "period": 2,
-   "clock": "9:15",
+   "clock": "8:00",
    "teams": [
     {
      "name": "Florida State Seminoles",
@@ -20,19 +20,19 @@
     {
      "name": "Houston Cougars",
      "abbr": "HOU",
-     "score": 62,
+     "score": 64,
      "home_away": "away",
      "id": "248"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cooper Schwieger subbing in for Florida State",
-   "last_play_id": "401909703123306694",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401909703123307099",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.01,
-    "awayWinPercentage": 0.99
+    "homeWinPercentage": 0.004,
+    "awayWinPercentage": 0.996
    }
   },
   {
@@ -209,9 +209,9 @@
    "sport": "NFL",
    "espn_id": "401873127",
    "name": "Atlanta Falcons at Washington Commanders",
-   "detail": "12:53 - 3rd Quarter",
+   "detail": "12:21 - 3rd Quarter",
    "period": 3,
-   "clock": "12:53",
+   "clock": "12:21",
    "teams": [
     {
      "name": "Washington Commanders",
@@ -229,13 +229,13 @@
     }
    ],
    "possession": "Washington Commanders",
-   "down_distance": "3rd & 2 at ATL 49",
-   "last_play": "(Shotgun) M.Mariota pass incomplete deep right to T.Burks.",
-   "last_play_id": "4018731271998",
+   "down_distance": "3rd & 7 at WSH 46",
+   "last_play": "(Shotgun) A.Ekeler up the middle to ATL 44 for 5 yards (G.Dexter). ** Injury Update: WAS-J.Daniels has returned to the game.  PENALTY on WAS-B.Coleman, Illegal Formation, 5 yards, enforced at ATL 49 - No Play.",
+   "last_play_id": "4018731272028",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8897,
-    "awayWinPercentage": 0.11029999999999995,
+    "homeWinPercentage": 0.876,
+    "awayWinPercentage": 0.124,
     "secondsLeft": 0
    }
   },
@@ -243,9 +243,9 @@
    "sport": "NFL",
    "espn_id": "401873129",
    "name": "Cincinnati Bengals at Carolina Panthers",
-   "detail": "0:23 - 2nd Quarter",
+   "detail": "0:17 - 2nd Quarter",
    "period": 2,
-   "clock": "0:23",
+   "clock": "0:17",
    "teams": [
     {
      "name": "Carolina Panthers",
@@ -263,13 +263,13 @@
     }
    ],
    "possession": "Carolina Panthers",
-   "down_distance": "2nd & 6 at CIN 37",
-   "last_play": " (Shotgun) B.Young pass short left to T.Tremble ran ob at CIN 37 for 4 yards (J.Newton).",
-   "last_play_id": "4018731292395",
+   "down_distance": "1st & Goal at CIN 5",
+   "last_play": " (Shotgun) C.Hubbard left end to CIN 5 for 32 yards (J.Battle).",
+   "last_play_id": "4018731292425",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8135,
-    "awayWinPercentage": 0.1865,
+    "homeWinPercentage": 0.8524,
+    "awayWinPercentage": 0.14759999999999995,
     "secondsLeft": 0
    }
   },
@@ -309,96 +309,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-20T19:32:48.937974+00:00",
-   "type": "score",
-   "game": "Houston Cougars at Florida State Seminoles",
-   "team": "Florida State Seminoles",
-   "from": 41,
-   "to": 46,
-   "detail": "11:04 - 2nd Half",
-   "last_play": "Marcis Ponder makes layup (Martay Barnes assists)"
-  },
-  {
-   "ts": "2026-12-20T19:32:48.938009+00:00",
-   "type": "score",
-   "game": "Houston Cougars at Florida State Seminoles",
-   "team": "Houston Cougars",
-   "from": 60,
-   "to": 62,
-   "detail": "11:04 - 2nd Half",
-   "last_play": "Marcis Ponder makes layup (Martay Barnes assists)"
-  },
-  {
-   "ts": "2026-12-20T19:32:48.938015+00:00",
-   "type": "play",
-   "game": "Houston Cougars at Florida State Seminoles",
-   "detail": "11:04 - 2nd Half",
-   "possession": null,
-   "last_play": "Marcis Ponder makes layup (Martay Barnes assists)"
-  },
-  {
-   "ts": "2026-12-20T19:32:48.938026+00:00",
-   "type": "score",
-   "game": "Indianapolis Colts at Tennessee Titans",
-   "team": "Indianapolis Colts",
-   "from": 0,
-   "to": 7,
-   "detail": "1:03 - 2nd Quarter",
-   "last_play": "(Spencer Shrader Kick)"
-  },
-  {
-   "ts": "2026-12-20T19:32:48.938030+00:00",
-   "type": "play",
-   "game": "Indianapolis Colts at Tennessee Titans",
-   "detail": "1:03 - 2nd Quarter",
-   "possession": "Indianapolis Colts",
-   "last_play": "(Spencer Shrader Kick)"
-  },
-  {
-   "ts": "2026-12-20T19:32:48.938043+00:00",
-   "type": "play",
-   "game": "Atlanta Falcons at Washington Commanders",
-   "detail": "14:54 - 3rd Quarter",
-   "possession": null,
-   "last_play": "J.Moody kicks 62 yards from ATL 35 to WAS 3. R.White to WAS 26 for 23 yards (C.Blair). ** Injury Update: ATL-M.Ford has returned to the game."
-  },
-  {
-   "ts": "2026-12-20T19:32:48.938048+00:00",
-   "type": "score",
-   "game": "Cincinnati Bengals at Carolina Panthers",
-   "team": "Cincinnati Bengals",
-   "from": 10,
-   "to": 13,
-   "detail": "0:55 - 2nd Quarter",
-   "last_play": "Official Timeout at 00:55."
-  },
-  {
-   "ts": "2026-12-20T19:32:48.938051+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Carolina Panthers",
-   "detail": "0:55 - 2nd Quarter",
-   "possession": "Cincinnati Bengals",
-   "last_play": "Official Timeout at 00:55."
-  },
-  {
-   "ts": "2026-12-20T19:32:48.938055+00:00",
-   "type": "score",
-   "game": "Jacksonville Jaguars at Houston Texans",
-   "team": "Jacksonville Jaguars",
-   "from": 6,
-   "to": 13,
-   "detail": "1:55 - 2nd Quarter",
-   "last_play": "(Cam Little Kick)"
-  },
-  {
-   "ts": "2026-12-20T19:32:48.938058+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Houston Texans",
-   "detail": "1:55 - 2nd Quarter",
-   "possession": "Jacksonville Jaguars",
-   "last_play": "(Cam Little Kick)"
-  },
   {
    "ts": "2026-12-20T19:34:53.581792+00:00",
    "type": "play",
@@ -488,14 +398,48 @@
    "detail": "0:32 - 2nd Quarter",
    "possession": "Houston Texans",
    "last_play": "Timeout #1 by HST at 00:32."
+  },
+  {
+   "ts": "2026-12-20T19:38:44.239646+00:00",
+   "type": "score",
+   "game": "Houston Cougars at Florida State Seminoles",
+   "team": "Houston Cougars",
+   "from": 62,
+   "to": 64,
+   "detail": "8:00 - 2nd Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-20T19:38:44.239680+00:00",
+   "type": "play",
+   "game": "Houston Cougars at Florida State Seminoles",
+   "detail": "8:00 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-20T19:38:44.239702+00:00",
+   "type": "play",
+   "game": "Atlanta Falcons at Washington Commanders",
+   "detail": "12:21 - 3rd Quarter",
+   "possession": "Washington Commanders",
+   "last_play": "(Shotgun) A.Ekeler up the middle to ATL 44 for 5 yards (G.Dexter). ** Injury Update: WAS-J.Daniels has returned to the game.  PENALTY on WAS-B.Coleman, Illegal Formation, 5 yards, enforced at ATL 49 - No Play."
+  },
+  {
+   "ts": "2026-12-20T19:38:44.239707+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Carolina Panthers",
+   "detail": "0:17 - 2nd Quarter",
+   "possession": "Carolina Panthers",
+   "last_play": " (Shotgun) C.Hubbard left end to CIN 5 for 32 yards (J.Battle)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2555,
-  "NCAAB": 1200,
-  "NBA": 1043,
-  "NFL": 1197
+  "NCAAF": 1663,
+  "NCAAB": 1868,
+  "NBA": 1664,
+  "NFL": 748
  }
 }
