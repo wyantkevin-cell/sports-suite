@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:28:43.271968+00:00",
+ "generated_at": "2026-12-20T19:30:53.891027+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401909703123304704",
+   "last_play": "Florida State Coach's Challenge (Overturned) Florida State retains its timeout",
+   "last_play_id": "401909703123305144",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.003,
-    "awayWinPercentage": 0.997
+    "homeWinPercentage": 0.004,
+    "awayWinPercentage": 0.996
    }
   },
   {
@@ -73,9 +73,9 @@
    "sport": "NFL",
    "espn_id": "401873131",
    "name": "Indianapolis Colts at Tennessee Titans",
-   "detail": "1:59 - 2nd Quarter",
+   "detail": "1:07 - 2nd Quarter",
    "period": 2,
-   "clock": "1:59",
+   "clock": "1:07",
    "teams": [
     {
      "name": "Tennessee Titans",
@@ -93,13 +93,13 @@
     }
    ],
    "possession": "Indianapolis Colts",
-   "down_distance": "1st & Goal at TEN 5",
-   "last_play": " (Shotgun) A.Richardson pass short right to A.Dulin to TEN 5 for 7 yards (T.Burgess).",
-   "last_play_id": "4018731312190",
+   "down_distance": "3rd & Goal at TEN 2",
+   "last_play": "Timeout #3 by TEN at 01:07.",
+   "last_play_id": "4018731312259",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.863,
-    "awayWinPercentage": 0.137,
+    "homeWinPercentage": 0.8719,
+    "awayWinPercentage": 0.1281,
     "secondsLeft": 0
    }
   },
@@ -107,7 +107,7 @@
    "sport": "NFL",
    "espn_id": "401873130",
    "name": "Cleveland Browns at New York Giants",
-   "detail": "End of 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
    "clock": "0:00",
    "teams": [
@@ -126,14 +126,14 @@
      "id": "5"
     }
    ],
-   "possession": "Cleveland Browns",
-   "down_distance": "1st & 10 at CLE 21",
-   "last_play": "B.Sauls 40 yard field goal is BLOCKED (S.Williams), Center-B.Mann, Holder-J.Stout.",
-   "last_play_id": "4018731302043",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "END QUARTER 2",
+   "last_play_id": "4018731302064",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2662,
-    "awayWinPercentage": 0.7338,
+    "homeWinPercentage": 0.2644,
+    "awayWinPercentage": 0.7356,
     "secondsLeft": 0
    }
   },
@@ -141,9 +141,9 @@
    "sport": "NFL",
    "espn_id": "401873128",
    "name": "Baltimore Ravens at Pittsburgh Steelers",
-   "detail": "0:05 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0:05",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Pittsburgh Steelers",
@@ -160,11 +160,16 @@
      "id": "33"
     }
    ],
-   "possession": "Pittsburgh Steelers",
+   "possession": null,
    "down_distance": null,
-   "last_play": "(Michael Badgley Kick)",
-   "last_play_id": "-551235",
-   "win_prob": {}
+   "last_play": "END QUARTER 2",
+   "last_play_id": "4018731282109",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.7128,
+    "awayWinPercentage": 0.2872,
+    "secondsLeft": 0
+   }
   },
   {
    "sport": "NFL",
@@ -238,9 +243,9 @@
    "sport": "NFL",
    "espn_id": "401873129",
    "name": "Cincinnati Bengals at Carolina Panthers",
-   "detail": "1:15 - 2nd Quarter",
+   "detail": "1:00 - 2nd Quarter",
    "period": 2,
-   "clock": "1:15",
+   "clock": "1:00",
    "teams": [
     {
      "name": "Carolina Panthers",
@@ -258,13 +263,13 @@
     }
    ],
    "possession": "Cincinnati Bengals",
-   "down_distance": "2nd & 10 at CAR 25",
-   "last_play": " (Shotgun) J.Burrow pass incomplete deep left to J.Chase.",
-   "last_play_id": "4018731292163",
+   "down_distance": "4th & 2 at CAR 17",
+   "last_play": "Timeout #1 by CIN at 01:00.",
+   "last_play_id": "4018731292228",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7553,
-    "awayWinPercentage": 0.24470000000000003,
+    "homeWinPercentage": 0.7831,
+    "awayWinPercentage": 0.21689999999999998,
     "secondsLeft": 0
    }
   },
@@ -304,62 +309,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-20T19:24:41.764475+00:00",
-   "type": "play",
-   "game": "Houston Cougars at Florida State Seminoles",
-   "detail": "14:00 - 2nd Half",
-   "possession": null,
-   "last_play": "Joseph Tugler subbing in for Houston"
-  },
-  {
-   "ts": "2026-12-20T19:24:41.764515+00:00",
-   "type": "play",
-   "game": "Miami Dolphins at Green Bay Packers",
-   "detail": "0:13 - 2nd Quarter",
-   "possession": "Miami Dolphins",
-   "last_play": "Timeout #1 by GB at 00:13."
-  },
-  {
-   "ts": "2026-12-20T19:24:41.764523+00:00",
-   "type": "play",
-   "game": "Indianapolis Colts at Tennessee Titans",
-   "detail": "2:40 - 2nd Quarter",
-   "possession": "Indianapolis Colts",
-   "last_play": " J.Taylor left end pushed ob at TEN 14 for 4 yards (J.Johnson)."
-  },
-  {
-   "ts": "2026-12-20T19:24:41.764529+00:00",
-   "type": "play",
-   "game": "Cleveland Browns at New York Giants",
-   "detail": "0:25 - 2nd Quarter",
-   "possession": "New York Giants",
-   "last_play": "Timeout #2 by NYG at 00:25."
-  },
-  {
-   "ts": "2026-12-20T19:24:41.764535+00:00",
-   "type": "play",
-   "game": "Baltimore Ravens at Pittsburgh Steelers",
-   "detail": "0:55 - 2nd Quarter",
-   "possession": "Pittsburgh Steelers",
-   "last_play": "Timeout #2 by PIT at 00:55."
-  },
-  {
-   "ts": "2026-12-20T19:24:41.764540+00:00",
-   "type": "play",
-   "game": "New Orleans Saints at Tampa Bay Buccaneers",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
-  {
-   "ts": "2026-12-20T19:24:41.764549+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Houston Texans",
-   "detail": "4:27 - 2nd Quarter",
-   "possession": "Jacksonville Jaguars",
-   "last_play": " J.Dobbins right tackle to HST 10 for 7 yards (K.Ramsey; K.McDonald). JAX-D.Faalele was injured during the play."
-  },
   {
    "ts": "2026-12-20T19:26:50.977824+00:00",
    "type": "score",
@@ -493,14 +442,54 @@
    "detail": "2:00 - 2nd Quarter",
    "possession": "Jacksonville Jaguars",
    "last_play": "Two-Minute Warning"
+  },
+  {
+   "ts": "2026-12-20T19:30:53.890166+00:00",
+   "type": "play",
+   "game": "Houston Cougars at Florida State Seminoles",
+   "detail": "12:05 - 2nd Half",
+   "possession": null,
+   "last_play": "Florida State Coach's Challenge (Overturned) Florida State retains its timeout"
+  },
+  {
+   "ts": "2026-12-20T19:30:53.890212+00:00",
+   "type": "play",
+   "game": "Indianapolis Colts at Tennessee Titans",
+   "detail": "1:07 - 2nd Quarter",
+   "possession": "Indianapolis Colts",
+   "last_play": "Timeout #3 by TEN at 01:07."
+  },
+  {
+   "ts": "2026-12-20T19:30:53.890219+00:00",
+   "type": "play",
+   "game": "Cleveland Browns at New York Giants",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-20T19:30:53.890252+00:00",
+   "type": "play",
+   "game": "Baltimore Ravens at Pittsburgh Steelers",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-20T19:30:53.890266+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Carolina Panthers",
+   "detail": "1:00 - 2nd Quarter",
+   "possession": "Cincinnati Bengals",
+   "last_play": "Timeout #1 by CIN at 01:00."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1696,
-  "NCAAB": 744,
-  "NBA": 1101,
-  "NFL": 1283
+  "NCAAF": 2630,
+  "NCAAB": 2563,
+  "NBA": 2498,
+  "NFL": 2305
  }
 }
