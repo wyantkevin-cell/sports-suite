@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T18:54:45.252402+00:00",
+ "generated_at": "2026-12-20T18:56:47.227357+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401909703",
    "name": "Houston Cougars at Florida State Seminoles",
-   "detail": "0:00 - 1st Half",
+   "detail": "Halftime",
    "period": 1,
    "clock": "0:00",
    "teams": [
@@ -27,21 +27,17 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Braden East makes layup",
-   "last_play_id": "401909703123298858",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.023,
-    "awayWinPercentage": 0.977
-   }
+   "last_play": "End of 1st half",
+   "last_play_id": "401909703123298906",
+   "win_prob": {}
   },
   {
    "sport": "NFL",
    "espn_id": "401873133",
    "name": "Miami Dolphins at Green Bay Packers",
-   "detail": "9:24 - 2nd Quarter",
+   "detail": "9:18 - 2nd Quarter",
    "period": 2,
-   "clock": "9:24",
+   "clock": "9:18",
    "teams": [
     {
      "name": "Green Bay Packers",
@@ -58,14 +54,14 @@
      "id": "15"
     }
    ],
-   "possession": "Miami Dolphins",
-   "down_distance": null,
-   "last_play": "Official Timeout at 09:24.",
-   "last_play_id": "4018731331238",
+   "possession": "Green Bay Packers",
+   "down_distance": "1st & 10 at GB 27",
+   "last_play": "Official Timeout at 09:18.",
+   "last_play_id": "4018731331262",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8326,
-    "awayWinPercentage": 0.1674,
+    "homeWinPercentage": 0.8363,
+    "awayWinPercentage": 0.16369999999999996,
     "secondsLeft": 0
    }
   },
@@ -73,14 +69,14 @@
    "sport": "NFL",
    "espn_id": "401873131",
    "name": "Indianapolis Colts at Tennessee Titans",
-   "detail": "14:46 - 2nd Quarter",
+   "detail": "14:27 - 2nd Quarter",
    "period": 2,
-   "clock": "14:46",
+   "clock": "14:27",
    "teams": [
     {
      "name": "Tennessee Titans",
      "abbr": "TEN",
-     "score": 14,
+     "score": 17,
      "home_away": "home",
      "id": "10"
     },
@@ -93,13 +89,13 @@
     }
    ],
    "possession": "Tennessee Titans",
-   "down_distance": "3rd & 4 at IND 15",
-   "last_play": "Official Timeout at 14:46.",
-   "last_play_id": "4018731311278",
+   "down_distance": null,
+   "last_play": "Official Timeout at 14:27.",
+   "last_play_id": "4018731311334",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8707,
-    "awayWinPercentage": 0.12929999999999997,
+    "homeWinPercentage": 0.8503,
+    "awayWinPercentage": 0.14970000000000006,
     "secondsLeft": 0
    }
   },
@@ -121,19 +117,19 @@
     {
      "name": "Cleveland Browns",
      "abbr": "CLE",
-     "score": 9,
+     "score": 10,
      "home_away": "away",
      "id": "5"
     }
    ],
-   "possession": null,
+   "possession": "Cleveland Browns",
    "down_distance": null,
-   "last_play": " Z.Zinter reported in as eligible.  R.Sanders left guard for 1 yard, TOUCHDOWN.",
-   "last_play_id": "4018731301241",
+   "last_play": "Official Timeout at 08:33.",
+   "last_play_id": "4018731301284",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3265,
-    "awayWinPercentage": 0.6735,
+    "homeWinPercentage": 0.2969,
+    "awayWinPercentage": 0.7031000000000001,
     "secondsLeft": 0
    }
   },
@@ -141,9 +137,9 @@
    "sport": "NFL",
    "espn_id": "401873128",
    "name": "Baltimore Ravens at Pittsburgh Steelers",
-   "detail": "12:37 - 2nd Quarter",
+   "detail": "12:29 - 2nd Quarter",
    "period": 2,
-   "clock": "12:37",
+   "clock": "12:29",
    "teams": [
     {
      "name": "Pittsburgh Steelers",
@@ -160,14 +156,14 @@
      "id": "33"
     }
    ],
-   "possession": "Baltimore Ravens",
-   "down_distance": "4th & 1 at BAL 13",
-   "last_play": " (Shotgun) J.Brissett pass short middle to M.Andrews to BLT 13 for 11 yards (P.Queen; R.Spears-Jennings).",
-   "last_play_id": "4018731281247",
+   "possession": "Pittsburgh Steelers",
+   "down_distance": "1st & 10 at BAL 36",
+   "last_play": "Official Timeout at 12:29.",
+   "last_play_id": "4018731281288",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6942,
-    "awayWinPercentage": 0.30579999999999996,
+    "homeWinPercentage": 0.7162,
+    "awayWinPercentage": 0.28380000000000005,
     "secondsLeft": 0
    }
   },
@@ -175,9 +171,9 @@
    "sport": "NFL",
    "espn_id": "401873134",
    "name": "New Orleans Saints at Tampa Bay Buccaneers",
-   "detail": "9:28 - 2nd Quarter",
+   "detail": "8:23 - 2nd Quarter",
    "period": 2,
-   "clock": "9:28",
+   "clock": "8:23",
    "teams": [
     {
      "name": "Tampa Bay Buccaneers",
@@ -195,13 +191,13 @@
     }
    ],
    "possession": "New Orleans Saints",
-   "down_distance": "1st & 10 at TB 46",
-   "last_play": " (Shotgun) S.Rattler pass short left to J.Tyson to TB 46 for 3 yards (K.Scott).",
-   "last_play_id": "4018731341307",
+   "down_distance": "1st & 10 at TB 23",
+   "last_play": " (Shotgun) S.Rattler pass short right to J.Johnson to TB 23 for 17 yards (J.Trotter).",
+   "last_play_id": "4018731341399",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7726,
-    "awayWinPercentage": 0.22740000000000005,
+    "homeWinPercentage": 0.7359,
+    "awayWinPercentage": 0.2641,
     "secondsLeft": 0
    }
   },
@@ -243,9 +239,9 @@
    "sport": "NFL",
    "espn_id": "401873129",
    "name": "Cincinnati Bengals at Carolina Panthers",
-   "detail": "12:07 - 2nd Quarter",
+   "detail": "11:07 - 2nd Quarter",
    "period": 2,
-   "clock": "12:07",
+   "clock": "11:07",
    "teams": [
     {
      "name": "Carolina Panthers",
@@ -263,13 +259,13 @@
     }
    ],
    "possession": "Cincinnati Bengals",
-   "down_distance": "3rd & 11 at CAR 20",
-   "last_play": " (Shotgun) J.Burrow pass short left to C.Brown to CAR 20 for -1 yards (T.Dodson, B.Okereke).",
-   "last_play_id": "4018731291265",
+   "down_distance": "4th & 16 at CAR 25",
+   "last_play": " (Field Goal formation) PENALTY on CIN-A.Mims, False Start, 5 yards, enforced at CAR 20 - No Play.",
+   "last_play_id": "4018731291347",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6126,
-    "awayWinPercentage": 0.38739999999999997,
+    "homeWinPercentage": 0.64,
+    "awayWinPercentage": 0.36,
     "secondsLeft": 0
    }
   },
@@ -277,9 +273,9 @@
    "sport": "NFL",
    "espn_id": "401873132",
    "name": "Jacksonville Jaguars at Houston Texans",
-   "detail": "12:49 - 2nd Quarter",
+   "detail": "11:59 - 2nd Quarter",
    "period": 2,
-   "clock": "12:49",
+   "clock": "11:59",
    "teams": [
     {
      "name": "Houston Texans",
@@ -296,93 +292,19 @@
      "id": "30"
     }
    ],
-   "possession": "Houston Texans",
-   "down_distance": "4th & 1 at JAX 49",
-   "last_play": " (Shotgun) J.Jordan left guard to JAX 49 for 1 yard (V.Miller; R.Orhorhoro).",
-   "last_play_id": "4018731321200",
+   "possession": "Jacksonville Jaguars",
+   "down_distance": "1st & 10 at JAX 49",
+   "last_play": "Official Timeout at 11:59.",
+   "last_play_id": "4018731321234",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5419,
-    "awayWinPercentage": 0.45809999999999995,
+    "homeWinPercentage": 0.4957,
+    "awayWinPercentage": 0.5043,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-20T18:50:43.344321+00:00",
-   "type": "score",
-   "game": "Houston Cougars at Florida State Seminoles",
-   "team": "Florida State Seminoles",
-   "from": 29,
-   "to": 33,
-   "detail": "0:51 - 1st Half",
-   "last_play": "Kam Taylor makes 3-foot alley oop dunk (Alex Steen assists)"
-  },
-  {
-   "ts": "2026-12-20T18:50:43.344357+00:00",
-   "type": "play",
-   "game": "Houston Cougars at Florida State Seminoles",
-   "detail": "0:51 - 1st Half",
-   "possession": null,
-   "last_play": "Kam Taylor makes 3-foot alley oop dunk (Alex Steen assists)"
-  },
-  {
-   "ts": "2026-12-20T18:50:43.344367+00:00",
-   "type": "play",
-   "game": "Miami Dolphins at Green Bay Packers",
-   "detail": "10:14 - 2nd Quarter",
-   "possession": "Miami Dolphins",
-   "last_play": " (Shotgun) M.Willis pass deep right to C.Douglas to GB 38 for 26 yards (K.Nixon)."
-  },
-  {
-   "ts": "2026-12-20T18:50:43.344373+00:00",
-   "type": "play",
-   "game": "Indianapolis Colts at Tennessee Titans",
-   "detail": "15:00 - 2nd Quarter",
-   "possession": "Tennessee Titans",
-   "last_play": "END QUARTER 1"
-  },
-  {
-   "ts": "2026-12-20T18:50:43.344378+00:00",
-   "type": "play",
-   "game": "Cleveland Browns at New York Giants",
-   "detail": "9:32 - 2nd Quarter",
-   "possession": "Cleveland Browns",
-   "last_play": "(Shotgun) S.Sanders scrambles right end to NYG 1 for 7 yards (J.Holland; P.Adebo). NYG-J.Holland was injured during the play."
-  },
-  {
-   "ts": "2026-12-20T18:50:43.344383+00:00",
-   "type": "play",
-   "game": "Baltimore Ravens at Pittsburgh Steelers",
-   "detail": "14:51 - 2nd Quarter",
-   "possession": "Baltimore Ravens",
-   "last_play": " J.Hill left tackle to BLT 2 for -2 yards (C.Heyward)."
-  },
-  {
-   "ts": "2026-12-20T18:50:43.344388+00:00",
-   "type": "play",
-   "game": "New Orleans Saints at Tampa Bay Buccaneers",
-   "detail": "12:59 - 2nd Quarter",
-   "possession": "New Orleans Saints",
-   "last_play": " T.Etienne up the middle to NO 43 for 9 yards (A.Anzalone; T.Smith)."
-  },
-  {
-   "ts": "2026-12-20T18:50:43.344392+00:00",
-   "type": "play",
-   "game": "Atlanta Falcons at Washington Commanders",
-   "detail": "8:45 - 2nd Quarter",
-   "possession": "Washington Commanders",
-   "last_play": " (Shotgun) J.Daniels pass short right to R.White pushed ob at ATL 28 for 35 yards (Av.Terrell)."
-  },
-  {
-   "ts": "2026-12-20T18:50:43.344399+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Houston Texans",
-   "detail": "14:03 - 2nd Quarter",
-   "possession": "Houston Texans",
-   "last_play": "Official Timeout at 14:03."
-  },
   {
    "ts": "2026-12-20T18:52:46.783652+00:00",
    "type": "score",
@@ -552,6 +474,90 @@
    "detail": "12:49 - 2nd Quarter",
    "possession": "Houston Texans",
    "last_play": " (Shotgun) J.Jordan left guard to JAX 49 for 1 yard (V.Miller; R.Orhorhoro)."
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301471+00:00",
+   "type": "play",
+   "game": "Houston Cougars at Florida State Seminoles",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of 1st half"
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301505+00:00",
+   "type": "play",
+   "game": "Miami Dolphins at Green Bay Packers",
+   "detail": "9:18 - 2nd Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": "Official Timeout at 09:18."
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301512+00:00",
+   "type": "score",
+   "game": "Indianapolis Colts at Tennessee Titans",
+   "team": "Tennessee Titans",
+   "from": 14,
+   "to": 17,
+   "detail": "14:27 - 2nd Quarter",
+   "last_play": "Official Timeout at 14:27."
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301517+00:00",
+   "type": "play",
+   "game": "Indianapolis Colts at Tennessee Titans",
+   "detail": "14:27 - 2nd Quarter",
+   "possession": "Tennessee Titans",
+   "last_play": "Official Timeout at 14:27."
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301522+00:00",
+   "type": "score",
+   "game": "Cleveland Browns at New York Giants",
+   "team": "Cleveland Browns",
+   "from": 9,
+   "to": 10,
+   "detail": "8:33 - 2nd Quarter",
+   "last_play": "Official Timeout at 08:33."
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301526+00:00",
+   "type": "play",
+   "game": "Cleveland Browns at New York Giants",
+   "detail": "8:33 - 2nd Quarter",
+   "possession": "Cleveland Browns",
+   "last_play": "Official Timeout at 08:33."
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301531+00:00",
+   "type": "play",
+   "game": "Baltimore Ravens at Pittsburgh Steelers",
+   "detail": "12:29 - 2nd Quarter",
+   "possession": "Pittsburgh Steelers",
+   "last_play": "Official Timeout at 12:29."
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301535+00:00",
+   "type": "play",
+   "game": "New Orleans Saints at Tampa Bay Buccaneers",
+   "detail": "8:23 - 2nd Quarter",
+   "possession": "New Orleans Saints",
+   "last_play": " (Shotgun) S.Rattler pass short right to J.Johnson to TB 23 for 17 yards (J.Trotter)."
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301542+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Carolina Panthers",
+   "detail": "11:07 - 2nd Quarter",
+   "possession": "Cincinnati Bengals",
+   "last_play": " (Field Goal formation) PENALTY on CIN-A.Mims, False Start, 5 yards, enforced at CAR 20 - No Play."
+  },
+  {
+   "ts": "2026-12-20T18:56:46.301547+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Houston Texans",
+   "detail": "11:59 - 2nd Quarter",
+   "possession": "Jacksonville Jaguars",
+   "last_play": "Official Timeout at 11:59."
   }
  ],
  "price_velocity": [],
@@ -560,31 +566,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC20IDSTNDSU-IDST",
-   "ts": "2026-12-20T18:54:44.643417+00:00",
+   "ts": "2026-12-20T18:56:46.356720+00:00",
    "best_bid": 0.26,
    "best_ask": 0.27,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 8849.5,
-   "near_ask_usd": 165282.95,
-   "near_bid_qty": 38461.34,
-   "near_ask_qty": 234441.52,
+   "near_bid_usd": 8490.44,
+   "near_ask_usd": 152660.75,
+   "near_bid_qty": 36864.86,
+   "near_ask_qty": 216718.28,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 174132.45,
-   "bid_share": 0.0508,
+   "total_near_usd": 161151.19,
+   "bid_share": 0.0527,
    "share_basis": "usd",
-   "bid_share_usd": 0.0508,
-   "bid_share_qty": 0.1409,
+   "bid_share_usd": 0.0527,
+   "bid_share_qty": 0.1454,
    "dominant_side": "ask",
-   "side_share": 0.9492,
+   "side_share": 0.9473,
    "one_sided": false,
-   "full_bid_share_usd": 0.1176,
-   "full_total_usd": 342231.36,
+   "full_bid_share_usd": 0.1202,
+   "full_total_usd": 327747.28,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 608,
+   "latency_ms": 869,
    "game": "Idaho State Bengals @ North Dakota St Bison",
    "side": "Idaho State Bengals",
    "sport": "basketball_ncaab",
@@ -593,14 +599,14 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0508,
+   "candidate_side_share": 0.0527,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1760,
-  "NCAAB": 1502,
-  "NBA": 1650,
-  "NFL": 1753
+  "NCAAF": 2473,
+  "NCAAB": 1106,
+  "NBA": 1429,
+  "NFL": 1543
  }
 }
