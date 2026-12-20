@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-20T23:18:41.401876+00:00",
+ "generated_at": "2026-12-20T23:20:39.623064+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910151",
    "name": "Phoenix Suns at Memphis Grizzlies",
-   "detail": "34.5 - 4th Quarter",
+   "detail": "26.3 - 4th Quarter",
    "period": 4,
-   "clock": "34.5",
+   "clock": "26.3",
    "teams": [
     {
      "name": "Memphis Grizzlies",
@@ -20,15 +20,15 @@
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 103,
+     "score": 104,
      "home_away": "away",
      "id": "21"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Suns Full timeout",
-   "last_play_id": "401910151654",
+   "last_play": "Kris Murray personal foul",
+   "last_play_id": "401910151663",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.001,
@@ -39,9 +39,9 @@
    "sport": "NBA",
    "espn_id": "401910152",
    "name": "Utah Jazz at Cleveland Cavaliers",
-   "detail": "9:29 - 1st Quarter",
+   "detail": "8:37 - 1st Quarter",
    "period": 1,
-   "clock": "9:29",
+   "clock": "8:37",
    "teams": [
     {
      "name": "Cleveland Cavaliers",
@@ -60,12 +60,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jazz Full timeout",
-   "last_play_id": "40191015239",
+   "last_play": "James Harden turnover Jusuf Nurkic",
+   "last_play_id": "40191015247",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.589,
-    "awayWinPercentage": 0.41100000000000003
+    "homeWinPercentage": 0.587,
+    "awayWinPercentage": 0.41300000000000003
    }
   },
   {
@@ -105,9 +105,9 @@
    "sport": "NFL",
    "espn_id": "401873135",
    "name": "New York Jets at Arizona Cardinals",
-   "detail": "4:09 - 3rd Quarter",
+   "detail": "2:36 - 3rd Quarter",
    "period": 3,
-   "clock": "4:09",
+   "clock": "2:36",
    "teams": [
     {
      "name": "Arizona Cardinals",
@@ -119,29 +119,24 @@
     {
      "name": "New York Jets",
      "abbr": "NYJ",
-     "score": 20,
+     "score": 27,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": "New York Jets",
-   "down_distance": "4th & 1 at ARI 42",
-   "last_play": " (No Huddle, Shotgun) B.Allen right guard to ARZ 42 for 2 yards (D.Robinson).",
-   "last_play_id": "4018731353017",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0158,
-    "awayWinPercentage": 0.9842,
-    "secondsLeft": 0
-   }
+   "down_distance": null,
+   "last_play": "(Jason Sanders Kick)",
+   "last_play_id": "-555830",
+   "win_prob": {}
   },
   {
    "sport": "NFL",
    "espn_id": "401873137",
    "name": "Denver Broncos at Las Vegas Raiders",
-   "detail": "9:43 - 3rd Quarter",
+   "detail": "9:34 - 3rd Quarter",
    "period": 3,
-   "clock": "9:43",
+   "clock": "9:34",
    "teams": [
     {
      "name": "Las Vegas Raiders",
@@ -158,14 +153,14 @@
      "id": "7"
     }
    ],
-   "possession": "Denver Broncos",
-   "down_distance": null,
-   "last_play": "Official Timeout at 09:43.",
-   "last_play_id": "4018731372540",
+   "possession": "Las Vegas Raiders",
+   "down_distance": "2nd & 10 at LV 36",
+   "last_play": " F.Mendoza pass incomplete short right.",
+   "last_play_id": "4018731372577",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1793,
-    "awayWinPercentage": 0.8207,
+    "homeWinPercentage": 0.1801,
+    "awayWinPercentage": 0.8199,
     "secondsLeft": 0
    }
   },
@@ -173,14 +168,14 @@
    "sport": "NFL",
    "espn_id": "401873136",
    "name": "Dallas Cowboys at Los Angeles Rams",
-   "detail": "6:18 - 3rd Quarter",
+   "detail": "5:33 - 3rd Quarter",
    "period": 3,
-   "clock": "6:18",
+   "clock": "5:33",
    "teams": [
     {
      "name": "Los Angeles Rams",
      "abbr": "LAR",
-     "score": 10,
+     "score": 16,
      "home_away": "home",
      "id": "14"
     },
@@ -193,106 +188,13 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "1st & 10 at DAL 15",
-   "last_play": "Official Timeout at 06:18.",
-   "last_play_id": "4018731362341",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6523,
-    "awayWinPercentage": 0.3477,
-    "secondsLeft": 0
-   }
+   "down_distance": null,
+   "last_play": "(Brandon McManus PAT Failed)",
+   "last_play_id": "-555839",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-20T23:14:41.605495+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Memphis Grizzlies",
-   "team": "Memphis Grizzlies",
-   "from": 89,
-   "to": 91,
-   "detail": "58.1 - 4th Quarter",
-   "last_play": "Grizzlies Full timeout"
-  },
-  {
-   "ts": "2026-12-20T23:14:41.605531+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Memphis Grizzlies",
-   "detail": "58.1 - 4th Quarter",
-   "possession": null,
-   "last_play": "Grizzlies Full timeout"
-  },
-  {
-   "ts": "2026-12-20T23:14:41.605540+00:00",
-   "type": "score",
-   "game": "Utah Jazz at Cleveland Cavaliers",
-   "team": "Utah Jazz",
-   "from": 2,
-   "to": 8,
-   "detail": "10:15 - 1st Quarter",
-   "last_play": "Jazz defensive team rebound"
-  },
-  {
-   "ts": "2026-12-20T23:14:41.605544+00:00",
-   "type": "play",
-   "game": "Utah Jazz at Cleveland Cavaliers",
-   "detail": "10:15 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jazz defensive team rebound"
-  },
-  {
-   "ts": "2026-12-20T23:14:41.605549+00:00",
-   "type": "score",
-   "game": "Sacramento Kings at Miami Heat",
-   "team": "Miami Heat",
-   "from": 0,
-   "to": 5,
-   "detail": "9:16 - 1st Quarter",
-   "last_play": "Pelle Larsson defensive rebound"
-  },
-  {
-   "ts": "2026-12-20T23:14:41.605553+00:00",
-   "type": "score",
-   "game": "Sacramento Kings at Miami Heat",
-   "team": "Sacramento Kings",
-   "from": 2,
-   "to": 4,
-   "detail": "9:16 - 1st Quarter",
-   "last_play": "Pelle Larsson defensive rebound"
-  },
-  {
-   "ts": "2026-12-20T23:14:41.605557+00:00",
-   "type": "play",
-   "game": "Sacramento Kings at Miami Heat",
-   "detail": "9:16 - 1st Quarter",
-   "possession": null,
-   "last_play": "Pelle Larsson defensive rebound"
-  },
-  {
-   "ts": "2026-12-20T23:14:41.605561+00:00",
-   "type": "play",
-   "game": "New York Jets at Arizona Cardinals",
-   "detail": "5:27 - 3rd Quarter",
-   "possession": "New York Jets",
-   "last_play": "B.Gillikin punts 54 yards to NYJ 25, Center-C.Kreiter. I.Williams to NYJ 34 for 9 yards (E.Higgins)."
-  },
-  {
-   "ts": "2026-12-20T23:14:41.605566+00:00",
-   "type": "play",
-   "game": "Denver Broncos at Las Vegas Raiders",
-   "detail": "9:53 - 3rd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " A.Prentice up the middle to LV 1 for 6 yards (J.McCoy; Q.Walker)."
-  },
-  {
-   "ts": "2026-12-20T23:14:41.605571+00:00",
-   "type": "play",
-   "game": "Dallas Cowboys at Los Angeles Rams",
-   "detail": "7:01 - 3rd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " (Shotgun) K.Williams up the middle to DAL 30 for 5 yards (Q.Williams)."
-  },
   {
    "ts": "2026-12-20T23:16:42.687264+00:00",
    "type": "score",
@@ -490,6 +392,76 @@
    "best_ask": 0.82,
    "favors_candidate": false,
    "candidate_side_share": 0.1885
+  },
+  {
+   "ts": "2026-12-20T23:20:38.860899+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Memphis Grizzlies",
+   "team": "Phoenix Suns",
+   "from": 103,
+   "to": 104,
+   "detail": "26.3 - 4th Quarter",
+   "last_play": "Kris Murray personal foul"
+  },
+  {
+   "ts": "2026-12-20T23:20:38.860935+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Memphis Grizzlies",
+   "detail": "26.3 - 4th Quarter",
+   "possession": null,
+   "last_play": "Kris Murray personal foul"
+  },
+  {
+   "ts": "2026-12-20T23:20:38.860945+00:00",
+   "type": "play",
+   "game": "Utah Jazz at Cleveland Cavaliers",
+   "detail": "8:37 - 1st Quarter",
+   "possession": null,
+   "last_play": "James Harden turnover Jusuf Nurkic"
+  },
+  {
+   "ts": "2026-12-20T23:20:38.860953+00:00",
+   "type": "score",
+   "game": "New York Jets at Arizona Cardinals",
+   "team": "New York Jets",
+   "from": 20,
+   "to": 27,
+   "detail": "2:36 - 3rd Quarter",
+   "last_play": "(Jason Sanders Kick)"
+  },
+  {
+   "ts": "2026-12-20T23:20:38.860957+00:00",
+   "type": "play",
+   "game": "New York Jets at Arizona Cardinals",
+   "detail": "2:36 - 3rd Quarter",
+   "possession": "New York Jets",
+   "last_play": "(Jason Sanders Kick)"
+  },
+  {
+   "ts": "2026-12-20T23:20:38.860963+00:00",
+   "type": "play",
+   "game": "Denver Broncos at Las Vegas Raiders",
+   "detail": "9:34 - 3rd Quarter",
+   "possession": "Las Vegas Raiders",
+   "last_play": " F.Mendoza pass incomplete short right."
+  },
+  {
+   "ts": "2026-12-20T23:20:38.860967+00:00",
+   "type": "score",
+   "game": "Dallas Cowboys at Los Angeles Rams",
+   "team": "Los Angeles Rams",
+   "from": 10,
+   "to": 16,
+   "detail": "5:33 - 3rd Quarter",
+   "last_play": "(Brandon McManus PAT Failed)"
+  },
+  {
+   "ts": "2026-12-20T23:20:38.860971+00:00",
+   "type": "play",
+   "game": "Dallas Cowboys at Los Angeles Rams",
+   "detail": "5:33 - 3rd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": "(Brandon McManus PAT Failed)"
   }
  ],
  "price_velocity": [],
@@ -498,18 +470,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC20KENTNEOM-NEOM",
-   "ts": "2026-12-20T23:18:40.645342+00:00",
+   "ts": "2026-12-20T23:20:38.888034+00:00",
    "best_bid": 0.18,
    "best_ask": 0.18999999999999995,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 6964.53,
-   "near_ask_usd": 171783.31,
-   "near_bid_qty": 45620.41,
-   "near_ask_qty": 218853.45,
+   "near_bid_usd": 6965.03,
+   "near_ask_usd": 171779.28,
+   "near_bid_qty": 45623.07,
+   "near_ask_qty": 218848.47,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 178747.84,
+   "total_near_usd": 178744.31,
    "bid_share": 0.039,
    "share_basis": "usd",
    "bid_share_usd": 0.039,
@@ -518,11 +490,11 @@
    "side_share": 0.961,
    "one_sided": false,
    "full_bid_share_usd": 0.0647,
-   "full_total_usd": 375077.99,
+   "full_total_usd": 375190.97,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 594,
+   "latency_ms": 551,
    "game": "Kent State Golden Flashes @ Omaha Mavericks",
    "side": "Omaha Mavericks",
    "sport": "basketball_ncaab",
@@ -538,31 +510,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-kentst-neom-2026-12-20",
-   "ts": "2026-12-20T23:18:40.645937+00:00",
+   "ts": "2026-12-20T23:20:38.888775+00:00",
    "best_bid": 0.81,
    "best_ask": 0.82,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 38704.79,
-   "near_ask_usd": 8992.55,
-   "near_bid_qty": 49250.69,
-   "near_ask_qty": 57615.62,
+   "near_bid_usd": 38649.59,
+   "near_ask_usd": 9008.33,
+   "near_bid_qty": 49181.69,
+   "near_ask_qty": 57649.62,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 47697.34,
-   "bid_share": 0.8115,
+   "total_near_usd": 47657.92,
+   "bid_share": 0.811,
    "share_basis": "usd",
-   "bid_share_usd": 0.8115,
-   "bid_share_qty": 0.4609,
+   "bid_share_usd": 0.811,
+   "bid_share_qty": 0.4604,
    "dominant_side": "bid",
-   "side_share": 0.8115,
+   "side_share": 0.811,
    "one_sided": false,
-   "full_bid_share_usd": 0.8623,
-   "full_total_usd": 108845.3,
+   "full_bid_share_usd": 0.8627,
+   "full_total_usd": 113078.08,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 755,
+   "latency_ms": 733,
    "game": "Kent State Golden Flashes @ Omaha Mavericks",
    "side": "Omaha Mavericks",
    "sport": "basketball_ncaab",
@@ -572,14 +544,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Golden Flashes",
    "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.1885,
+   "candidate_side_share": 0.189,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 970,
-  "NCAAB": 788,
-  "NBA": 766,
-  "NFL": 821
+  "NCAAF": 895,
+  "NCAAB": 439,
+  "NBA": 486,
+  "NFL": 459
  }
 }
