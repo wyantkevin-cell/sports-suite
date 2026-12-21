@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T22:10:41.472877+00:00",
+ "generated_at": "2026-12-21T22:12:40.016045+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "5:13 - 3rd Quarter",
+   "detail": "4:30 - 3rd Quarter",
    "period": 3,
-   "clock": "5:13",
+   "clock": "4:30",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -25,29 +25,29 @@
      "id": "2711"
     }
    ],
-   "possession": "Texas State Bobcats",
-   "down_distance": "1st & 10 at WMU 25",
-   "last_play": "(05:18) Shotgun #13 M.Reynolds pass incomplete short left to #7 B.Brooks thrown to WMU30, TURNOVER ON DOWNS",
-   "last_play_id": "401874408569",
+   "possession": "Western Michigan Broncos",
+   "down_distance": "2nd & 10 at WMU 25",
+   "last_play": "(03:49) Shotgun #13 M.Reynolds pass incomplete short left to #7 B.Brooks",
+   "last_play_id": "401874408609",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
     "awayWinPercentage": 0.0010000000000000009,
-    "secondsLeft": 1218
+    "secondsLeft": 1127
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921829",
    "name": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "16:28 - 1st Half",
+   "detail": "15:04 - 1st Half",
    "period": 1,
-   "clock": "16:28",
+   "clock": "15:04",
    "teams": [
     {
      "name": "Vanderbilt Commodores",
      "abbr": "VAN",
-     "score": 3,
+     "score": 5,
      "home_away": "home",
      "id": "238"
     },
@@ -61,34 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Milwaukee Defensive Rebound.",
-   "last_play_id": "401921829123380291",
+   "last_play": "team  misses shot",
+   "last_play_id": "401921829123380395",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.985,
-    "awayWinPercentage": 0.015000000000000013
+    "homeWinPercentage": 0.988,
+    "awayWinPercentage": 0.01200000000000001
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T22:06:42.852009+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "team": "Western Michigan Broncos",
-   "from": 10,
-   "to": 16,
-   "detail": "6:55 - 3rd Quarter",
-   "last_play": "(07:44) Shotgun #13 M.Reynolds pass complete short middle to #88 N.Levicki caught at WMU24, for 12 yards to the WMU25 (#19 M.Patterson), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-21T22:06:42.852054+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "6:55 - 3rd Quarter",
-   "possession": "Western Michigan Broncos",
-   "last_play": "(07:44) Shotgun #13 M.Reynolds pass complete short middle to #88 N.Levicki caught at WMU24, for 12 yards to the WMU25 (#19 M.Patterson), 1ST DOWN"
-  },
   {
    "ts": "2026-12-21T22:08:41.781309+00:00",
    "type": "score",
@@ -152,14 +134,40 @@
    "detail": "16:28 - 1st Half",
    "possession": null,
    "last_play": "Milwaukee Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T22:12:40.015076+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "4:30 - 3rd Quarter",
+   "possession": "Western Michigan Broncos",
+   "last_play": "(03:49) Shotgun #13 M.Reynolds pass incomplete short left to #7 B.Brooks"
+  },
+  {
+   "ts": "2026-12-21T22:12:40.015138+00:00",
+   "type": "score",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "team": "Vanderbilt Commodores",
+   "from": 3,
+   "to": 5,
+   "detail": "15:04 - 1st Half",
+   "last_play": "team  misses shot"
+  },
+  {
+   "ts": "2026-12-21T22:12:40.015146+00:00",
+   "type": "play",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "detail": "15:04 - 1st Half",
+   "possession": null,
+   "last_play": "team  misses shot"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1738,
-  "NCAAB": 1400,
-  "NBA": 1323,
-  "NFL": 1291
+  "NCAAF": 1617,
+  "NCAAB": 1095,
+  "NBA": 1077,
+  "NFL": 817
  }
 }
