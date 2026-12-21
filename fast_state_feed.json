@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T02:50:39.506014+00:00",
+ "generated_at": "2026-12-21T02:52:38.468133+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "4:06 - 2nd Half",
+   "detail": "2:55 - 2nd Half",
    "period": 2,
-   "clock": "4:06",
+   "clock": "2:55",
    "teams": [
     {
      "name": "Missouri Tigers",
@@ -20,28 +20,28 @@
     {
      "name": "Illinois Fighting Illini",
      "abbr": "ILL",
-     "score": 91,
+     "score": 94,
      "home_away": "away",
      "id": "356"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Kennard Davis Jr..",
-   "last_play_id": "401913533123345246",
+   "last_play": "Andrej Stojakovic misses 8-foot jumper",
+   "last_play_id": "401913533123345303",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.026,
-    "awayWinPercentage": 0.974
+    "homeWinPercentage": 0.01,
+    "awayWinPercentage": 0.99
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910156",
    "name": "Detroit Pistons at Boston Celtics",
-   "detail": "34.9 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "34.9",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -60,21 +60,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jayson Tatum misses shot",
-   "last_play_id": "401910156503",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910156518",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.555,
-    "awayWinPercentage": 0.44499999999999995
+    "homeWinPercentage": 0.585,
+    "awayWinPercentage": 0.41500000000000004
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910157",
    "name": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "30.8 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "30.8",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Milwaukee Bucks",
@@ -93,12 +93,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Yaxel Lendeborg makes driving layup (Brandon Williams assists)",
-   "last_play_id": "401910157542",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910157557",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.105,
-    "awayWinPercentage": 0.895
+    "homeWinPercentage": 0.094,
+    "awayWinPercentage": 0.906
    }
   },
   {
@@ -137,50 +137,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T02:46:37.976621+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Missouri Tigers",
-   "from": 79,
-   "to": 81,
-   "detail": "5:21 - 2nd Half",
-   "last_play": "Foul on Jason Crowe Jr.."
-  },
-  {
-   "ts": "2026-12-21T02:46:37.976655+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "5:21 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Jason Crowe Jr.."
-  },
-  {
-   "ts": "2026-12-21T02:46:37.976665+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Boston Celtics",
-   "detail": "2:27 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Celtics Full timeout"
-  },
-  {
-   "ts": "2026-12-21T02:46:37.976671+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Golden State Warriors",
-   "from": 73,
-   "to": 75,
-   "detail": "2:33 - 3rd Quarter",
-   "last_play": "Brandin Podziemski enters the game for Stephen Curry"
-  },
-  {
-   "ts": "2026-12-21T02:46:37.976676+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "2:33 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Brandin Podziemski enters the game for Stephen Curry"
-  },
   {
    "ts": "2026-12-21T02:48:39.490152+00:00",
    "type": "score",
@@ -298,14 +254,48 @@
    "detail": "30.8 - 3rd Quarter",
    "possession": null,
    "last_play": "Yaxel Lendeborg makes driving layup (Brandon Williams assists)"
+  },
+  {
+   "ts": "2026-12-21T02:52:38.456741+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Illinois Fighting Illini",
+   "from": 91,
+   "to": 94,
+   "detail": "2:55 - 2nd Half",
+   "last_play": "Andrej Stojakovic misses 8-foot jumper"
+  },
+  {
+   "ts": "2026-12-21T02:52:38.456776+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "2:55 - 2nd Half",
+   "possession": null,
+   "last_play": "Andrej Stojakovic misses 8-foot jumper"
+  },
+  {
+   "ts": "2026-12-21T02:52:38.456788+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Boston Celtics",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-21T02:52:38.456797+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1136,
-  "NCAAB": 845,
-  "NBA": 1175,
-  "NFL": 1191
+  "NCAAF": 1356,
+  "NCAAB": 934,
+  "NBA": 827,
+  "NFL": 1024
  }
 }
