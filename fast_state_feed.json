@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T20:38:44.441016+00:00",
+ "generated_at": "2026-12-21T20:40:43.454804+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "10:15 - 2nd Quarter",
+   "detail": "7:50 - 2nd Quarter",
    "period": 2,
-   "clock": "10:15",
+   "clock": "7:50",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -25,19 +25,24 @@
      "id": "2711"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(J. Bonilla KICK)",
-   "last_play_id": "-90047416",
-   "win_prob": {}
+   "possession": "Western Michigan Broncos",
+   "down_distance": "2nd & 4 at WMU 43",
+   "last_play": "Shotgun #13 M.Reynolds pass complete short left to #4 C.Cabana caught at WMU39, for 6 yards to the WMU43, out of bounds at WMU43",
+   "last_play_id": "401874408263",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9717,
+    "awayWinPercentage": 0.028299999999999992,
+    "secondsLeft": 2456
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "9:42 - 2nd Half",
+   "detail": "8:52 - 2nd Half",
    "period": 2,
-   "clock": "9:42",
+   "clock": "8:52",
    "teams": [
     {
      "name": "Texas A&M Aggies",
@@ -49,59 +54,23 @@
     {
      "name": "North Florida Ospreys",
      "abbr": "UNF",
-     "score": 54,
+     "score": 59,
      "home_away": "away",
      "id": "2454"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mackenzie Mgbako makes layup",
-   "last_play_id": "401920814123373173",
+   "last_play": "Ayuba Bryant Jr. Defensive Rebound.",
+   "last_play_id": "401920814123373352",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.983,
-    "awayWinPercentage": 0.017000000000000015
+    "homeWinPercentage": 0.945,
+    "awayWinPercentage": 0.05500000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T20:34:40.656290+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "team": "Texas State Bobcats",
-   "from": 22,
-   "to": 23,
-   "detail": "11:02 - 2nd Quarter",
-   "last_play": "#20 P.Domschke kickoff 59 yards to the TXS21 #5 J.Jenkins return 20 yards to the TXS41 (#36 F.Brown)"
-  },
-  {
-   "ts": "2026-12-21T20:34:40.656325+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "11:02 - 2nd Quarter",
-   "possession": null,
-   "last_play": "#20 P.Domschke kickoff 59 yards to the TXS21 #5 J.Jenkins return 20 yards to the TXS41 (#36 F.Brown)"
-  },
-  {
-   "ts": "2026-12-21T20:34:40.656334+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 53,
-   "to": 60,
-   "detail": "10:21 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-21T20:34:40.656340+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "10:21 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-21T20:36:41.240985+00:00",
    "type": "play",
@@ -145,14 +114,40 @@
    "detail": "9:42 - 2nd Half",
    "possession": null,
    "last_play": "Mackenzie Mgbako makes layup"
+  },
+  {
+   "ts": "2026-12-21T20:40:43.453572+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "7:50 - 2nd Quarter",
+   "possession": "Western Michigan Broncos",
+   "last_play": "Shotgun #13 M.Reynolds pass complete short left to #4 C.Cabana caught at WMU39, for 6 yards to the WMU43, out of bounds at WMU43"
+  },
+  {
+   "ts": "2026-12-21T20:40:43.453651+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "North Florida Ospreys",
+   "from": 54,
+   "to": 59,
+   "detail": "8:52 - 2nd Half",
+   "last_play": "Ayuba Bryant Jr. Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T20:40:43.453678+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "8:52 - 2nd Half",
+   "possession": null,
+   "last_play": "Ayuba Bryant Jr. Defensive Rebound."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1232,
-  "NCAAB": 1924,
-  "NBA": 2225,
-  "NFL": 2209
+  "NCAAF": 2242,
+  "NCAAB": 1923,
+  "NBA": 1381,
+  "NFL": 1176
  }
 }
