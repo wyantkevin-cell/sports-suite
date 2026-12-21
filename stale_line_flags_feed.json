@@ -3,6 +3,135 @@
   "flags": [
     {
       "admission": "ev",
+      "commence_time": "2026-12-21T19:00:00Z",
+      "edge_pp": 2.59,
+      "edge_pp_shrunk": 1.3,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.2814,
+        "novig_taker": 0.6223,
+        "prophetx_taker": 0.7352
+      },
+      "ev_pct": 7.52,
+      "event_id": "5f1427cee3f77e6b6566a1774b5f2101",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "35-55",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 2.93,
+        "novig_taker": 5.55,
+        "prophetx_taker": 5.88
+      },
+      "flagged_at": "2026-12-21T17:32:32.123460+00:00",
+      "game": "Appalachian St Mountaineers @ Grambling St Tigers",
+      "gate_qualifies_pp": false,
+      "id": "5ea4f9bdf63a64a1",
+      "last_flagged_at": "2026-12-21T17:32:32.123460+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3708,
+      "pinnacle_last_update": "2026-12-21T17:32:22Z",
+      "pinnacle_quote_age_secs": 10.1,
+      "point": null,
+      "rank_score_pp": 0.7352,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Grambling St Tigers",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3448,
+      "soft_price_american": 190,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-22T01:15:00Z",
+      "edge_pp": 1.91,
+      "edge_pp_shrunk": 0.955,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": 0.0204,
+        "novig_taker": 0.5545,
+        "prophetx_taker": 0.6212
+      },
+      "ev_pct": 12.02,
+      "event_id": "b2759105c27a25289ea1938f290c50fd",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "<20",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 6.13,
+        "novig_taker": 9.5,
+        "prophetx_taker": 9.92
+      },
+      "flagged_at": "2026-12-21T16:47:35.988450+00:00",
+      "game": "New England Patriots @ Kansas City Chiefs",
+      "gate_qualifies_pp": false,
+      "id": "9553fb34ae331ad5",
+      "last_flagged_at": "2026-12-21T17:32:30.380571+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1778,
+      "pinnacle_last_update": "2026-12-21T17:32:19Z",
+      "pinnacle_quote_age_secs": 11.4,
+      "point": null,
+      "rank_score_pp": 0.6212,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "New England Patriots",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1587,
+      "soft_price_american": 530,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-21T19:00:00Z",
+      "edge_pp": 2.35,
+      "edge_pp_shrunk": 1.18,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.4066,
+        "novig_taker": 0.5,
+        "prophetx_taker": 0.6134
+      },
+      "ev_pct": 6.78,
+      "event_id": "5f1427cee3f77e6b6566a1774b5f2101",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "35-55",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 2.21,
+        "novig_taker": 4.82,
+        "prophetx_taker": 5.15
+      },
+      "flagged_at": "2026-12-21T17:32:32.123460+00:00",
+      "game": "Appalachian St Mountaineers @ Grambling St Tigers",
+      "gate_qualifies_pp": false,
+      "id": "e53f7ccb242b13be",
+      "last_flagged_at": "2026-12-21T17:32:32.123460+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3708,
+      "pinnacle_last_update": "2026-12-21T17:32:22Z",
+      "pinnacle_quote_age_secs": 10.1,
+      "point": null,
+      "rank_score_pp": 0.6134,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Grambling St Tigers",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3472,
+      "soft_price_american": 188,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
       "commence_time": "2026-12-22T00:00:00Z",
       "edge_pp": 1.19,
       "edge_pp_shrunk": 0.595,
@@ -24,11 +153,11 @@
       "game": "Bucknell Bison @ Hofstra Pride",
       "gate_qualifies_pp": false,
       "id": "fa31dc9e7225aa84",
-      "last_flagged_at": "2026-12-21T17:17:37.726008+00:00",
+      "last_flagged_at": "2026-12-21T17:32:32.123460+00:00",
       "market": "h2h",
       "pinnacle_fair_prob": 0.3018,
-      "pinnacle_last_update": "2026-12-21T17:17:23Z",
-      "pinnacle_quote_age_secs": 14.7,
+      "pinnacle_last_update": "2026-12-21T17:32:22Z",
+      "pinnacle_quote_age_secs": 10.1,
       "point": null,
       "rank_score_pp": 0.0804,
       "rank_venue": "prophetx_taker",
@@ -44,31 +173,34 @@
       ]
     }
   ],
-  "generated_at": "2026-12-21T17:17:49.456809+00:00",
+  "generated_at": "2026-12-21T17:32:36.694334+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {
-      "25-35": 1
+      "25-35": 1,
+      "35-55": 2,
+      "<20": 1
     },
     "buckets_before_cap": {
       "20-25": 1,
       "25-35": 1,
-      "<20": 13
+      "35-55": 2,
+      "<20": 12
     },
-    "dropped_lt25_fair": 14,
+    "dropped_lt25_fair": 12,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 1,
-    "flags_before_cap": 15,
+    "flags_after_cap": 4,
+    "flags_before_cap": 16,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.0,
+    "lt25_frac_after_cap": 0.25,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-21T17:17:38.492516+00:00",
+  "snapshot_generated_at": "2026-12-21T17:32:33.057917+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
