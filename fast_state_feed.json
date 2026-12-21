@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T19:22:40.592785+00:00",
+ "generated_at": "2026-12-21T19:24:53.514833+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401921726",
    "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "14:10 - 2nd Half",
+   "detail": "12:42 - 2nd Half",
    "period": 2,
-   "clock": "14:10",
+   "clock": "12:42",
    "teams": [
     {
      "name": "Miami Hurricanes",
@@ -20,15 +20,15 @@
     {
      "name": "South Carolina Upstate Spartans",
      "abbr": "UPST",
-     "score": 45,
+     "score": 48,
      "home_away": "away",
      "id": "2908"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Acaden Lewis.",
-   "last_play_id": "401921726123363557",
+   "last_play": "team  misses shot",
+   "last_play_id": "401921726123363915",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,14 +39,14 @@
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "9:43 - 1st Half",
+   "detail": "9:05 - 1st Half",
    "period": 1,
-   "clock": "9:43",
+   "clock": "9:05",
    "teams": [
     {
      "name": "Texas A&M Aggies",
      "abbr": "TA&M",
-     "score": 17,
+     "score": 18,
      "home_away": "home",
      "id": "245"
     },
@@ -60,24 +60,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cade Phillips Defensive Rebound.",
-   "last_play_id": "401920814123363580",
+   "last_play": "JR Bartelus subbing in for North Florida",
+   "last_play_id": "401920814123363965",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.979,
-    "awayWinPercentage": 0.02100000000000002
+    "homeWinPercentage": 0.978,
+    "awayWinPercentage": 0.02200000000000002
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T19:18:41.607690+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "11:53 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-21T19:20:39.477551+00:00",
    "type": "score",
@@ -179,14 +171,50 @@
    "detail": "9:43 - 1st Half",
    "possession": null,
    "last_play": "Cade Phillips Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T19:24:53.513972+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "South Carolina Upstate Spartans",
+   "from": 45,
+   "to": 48,
+   "detail": "12:42 - 2nd Half",
+   "last_play": "team  misses shot"
+  },
+  {
+   "ts": "2026-12-21T19:24:53.514003+00:00",
+   "type": "play",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "detail": "12:42 - 2nd Half",
+   "possession": null,
+   "last_play": "team  misses shot"
+  },
+  {
+   "ts": "2026-12-21T19:24:53.514012+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "Texas A&M Aggies",
+   "from": 17,
+   "to": 18,
+   "detail": "9:05 - 1st Half",
+   "last_play": "JR Bartelus subbing in for North Florida"
+  },
+  {
+   "ts": "2026-12-21T19:24:53.514017+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "9:05 - 1st Half",
+   "possession": null,
+   "last_play": "JR Bartelus subbing in for North Florida"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1009,
-  "NCAAB": 1097,
-  "NBA": 1163,
-  "NFL": 635
+  "NCAAF": 1141,
+  "NCAAB": 1155,
+  "NBA": 762,
+  "NFL": 618
  }
 }
