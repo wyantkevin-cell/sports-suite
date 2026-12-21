@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T20:46:44.204485+00:00",
+ "generated_at": "2026-12-21T20:48:41.021667+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "5:21 - 2nd Quarter",
+   "detail": "4:37 - 2nd Quarter",
    "period": 2,
-   "clock": "5:21",
+   "clock": "4:37",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -20,29 +20,29 @@
     {
      "name": "Western Michigan Broncos",
      "abbr": "WMU",
-     "score": 0,
+     "score": 6,
      "home_away": "away",
      "id": "2711"
     }
    ],
-   "possession": "Western Michigan Broncos",
-   "down_distance": "1st & 10 at TXST 14",
-   "last_play": "Shotgun #13 M.Reynolds rush middle for 4 yards gain to the TXS14 (#19 M.Patterson), 1ST DOWN",
-   "last_play_id": "401874408308",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(04:40) Shotgun #13 M.Reynolds pass complete short middle to #4 C.Cabana caught at TXS16, for 13 yards to the TXS00 TOUCHDOWN, clock 04:37, 1ST DOWN",
+   "last_play_id": "401874408317",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9555,
-    "awayWinPercentage": 0.044499999999999984,
-    "secondsLeft": 2456
+    "homeWinPercentage": 0.9513,
+    "awayWinPercentage": 0.048699999999999966,
+    "secondsLeft": 2077
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "7:03 - 2nd Half",
+   "detail": "6:02 - 2nd Half",
    "period": 2,
-   "clock": "7:03",
+   "clock": "6:02",
    "teams": [
     {
      "name": "Texas A&M Aggies",
@@ -54,49 +54,23 @@
     {
      "name": "North Florida Ospreys",
      "abbr": "UNF",
-     "score": 64,
+     "score": 67,
      "home_away": "away",
      "id": "2454"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tyshawn Archie makes driving layup",
-   "last_play_id": "401920814123374026",
+   "last_play": "Foul on JR Bartelus.",
+   "last_play_id": "401920814123374254",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.934,
-    "awayWinPercentage": 0.06599999999999995
+    "homeWinPercentage": 0.899,
+    "awayWinPercentage": 0.10099999999999998
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T20:42:42.857571+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "6:30 - 2nd Quarter",
-   "possession": "Western Michigan Broncos",
-   "last_play": "Shotgun #13 M.Reynolds pass incomplete short middle to #8 E.Nelson thrown to TXS24 broken up by #56 T.Jackson"
-  },
-  {
-   "ts": "2026-12-21T20:42:42.857607+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 63,
-   "to": 65,
-   "detail": "8:11 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-21T20:42:42.857614+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "8:11 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-21T20:44:44.499317+00:00",
    "type": "play",
@@ -150,14 +124,50 @@
    "detail": "7:03 - 2nd Half",
    "possession": null,
    "last_play": "Tyshawn Archie makes driving layup"
+  },
+  {
+   "ts": "2026-12-21T20:48:41.020879+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "team": "Western Michigan Broncos",
+   "from": 0,
+   "to": 6,
+   "detail": "4:37 - 2nd Quarter",
+   "last_play": "(04:40) Shotgun #13 M.Reynolds pass complete short middle to #4 C.Cabana caught at TXS16, for 13 yards to the TXS00 TOUCHDOWN, clock 04:37, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-21T20:48:41.020933+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "4:37 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(04:40) Shotgun #13 M.Reynolds pass complete short middle to #4 C.Cabana caught at TXS16, for 13 yards to the TXS00 TOUCHDOWN, clock 04:37, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-21T20:48:41.020942+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "North Florida Ospreys",
+   "from": 64,
+   "to": 67,
+   "detail": "6:02 - 2nd Half",
+   "last_play": "Foul on JR Bartelus."
+  },
+  {
+   "ts": "2026-12-21T20:48:41.020946+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "6:02 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on JR Bartelus."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1487,
-  "NCAAB": 783,
-  "NBA": 1047,
-  "NFL": 1071
+  "NCAAF": 1095,
+  "NCAAB": 1454,
+  "NBA": 1325,
+  "NFL": 1288
  }
 }
