@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:48:42.492794+00:00",
+ "generated_at": "2026-12-21T19:50:42.537209+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAB",
    "espn_id": "401921726",
    "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "3:41 - 2nd Half",
+   "detail": "3:08 - 2nd Half",
    "period": 2,
-   "clock": "3:41",
+   "clock": "3:08",
    "teams": [
     {
      "name": "Miami Hurricanes",
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921726123367474",
+   "last_play": "team  misses 23-foot three point jumper",
+   "last_play_id": "401921726123367784",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,7 +73,7 @@
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "0:00 - 1st Half",
+   "detail": "Halftime",
    "period": 1,
    "clock": "0:00",
    "teams": [
@@ -94,80 +94,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mackenzie Mgbako makes layup (Jalen Shelley assists)",
-   "last_play_id": "401920814123367460",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.957,
-    "awayWinPercentage": 0.04300000000000004
-   }
+   "last_play": "End of 1st half",
+   "last_play_id": "401920814123367698",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T19:44:46.377893+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "9:26 - 1st Quarter",
-   "possession": "Western Michigan Broncos",
-   "last_play": "(10:01) Shotgun #4 C.Cabana rush left for 1 yard loss to the WMU49 (#29 T.Payne; #5 D.Russell)"
-  },
-  {
-   "ts": "2026-12-21T19:44:46.377925+00:00",
-   "type": "score",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "team": "Miami Hurricanes",
-   "from": 81,
-   "to": 86,
-   "detail": "4:58 - 2nd Half",
-   "last_play": "Somto Cyril makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-21T19:44:46.377933+00:00",
-   "type": "score",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "team": "South Carolina Upstate Spartans",
-   "from": 56,
-   "to": 60,
-   "detail": "4:58 - 2nd Half",
-   "last_play": "Somto Cyril makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-21T19:44:46.377938+00:00",
-   "type": "play",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "4:58 - 2nd Half",
-   "possession": null,
-   "last_play": "Somto Cyril makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-21T19:44:46.377943+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 27,
-   "to": 29,
-   "detail": "1:28 - 1st Half",
-   "last_play": "Zach Clemence Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-21T19:44:46.377947+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "North Florida Ospreys",
-   "from": 27,
-   "to": 28,
-   "detail": "1:28 - 1st Half",
-   "last_play": "Zach Clemence Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-21T19:44:46.377950+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "1:28 - 1st Half",
-   "possession": null,
-   "last_play": "Zach Clemence Defensive Rebound."
-  },
   {
    "ts": "2026-12-21T19:46:41.694352+00:00",
    "type": "play",
@@ -249,14 +181,30 @@
    "detail": "3:41 - 2nd Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-21T19:50:42.536299+00:00",
+   "type": "play",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "detail": "3:08 - 2nd Half",
+   "possession": null,
+   "last_play": "team  misses 23-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-21T19:50:42.536331+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of 1st half"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1104,
-  "NCAAB": 1092,
-  "NBA": 941,
-  "NFL": 878
+  "NCAAF": 1100,
+  "NCAAB": 860,
+  "NBA": 633,
+  "NFL": 1091
  }
 }
