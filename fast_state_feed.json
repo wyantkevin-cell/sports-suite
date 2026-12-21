@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T22:18:42.779385+00:00",
+ "generated_at": "2026-12-21T22:20:41.910204+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "0:57 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "0:57",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -26,77 +26,51 @@
     }
    ],
    "possession": "Texas State Bobcats",
-   "down_distance": "1st & 10 at TXST 25",
-   "last_play": "(00:59) #32 D.Kelly field goal attempt from 43 yards NO GOOD (H: #25 R.Millmore, LS: #46 D.Doyle), clock 00:57, End Of Play",
-   "last_play_id": "401874408658",
+   "down_distance": "3rd & 7 at TXST 29",
+   "last_play": "End of 3rd quarter.",
+   "last_play_id": "401874408673",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
     "awayWinPercentage": 0.0010000000000000009,
-    "secondsLeft": 957
+    "secondsLeft": 900
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921829",
    "name": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "13:20 - 1st Half",
+   "detail": "12:15 - 1st Half",
    "period": 1,
-   "clock": "13:20",
+   "clock": "12:15",
    "teams": [
     {
      "name": "Vanderbilt Commodores",
      "abbr": "VAN",
-     "score": 6,
+     "score": 8,
      "home_away": "home",
      "id": "238"
     },
     {
      "name": "Milwaukee Panthers",
      "abbr": "MILW",
-     "score": 14,
+     "score": 17,
      "home_away": "away",
      "id": "270"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Vanderbilt Timeout",
-   "last_play_id": "401921829123380792",
+   "last_play": "Amare Hereford bad pass\nturnover",
+   "last_play_id": "401921829123380938",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.973,
-    "awayWinPercentage": 0.027000000000000024
+    "homeWinPercentage": 0.966,
+    "awayWinPercentage": 0.03400000000000003
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T22:14:41.208034+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "team": "Western Michigan Broncos",
-   "from": 10,
-   "to": 17,
-   "detail": "3:42 - 3rd Quarter",
-   "last_play": "(D. Kelly KICK)"
-  },
-  {
-   "ts": "2026-12-21T22:14:41.208087+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "3:42 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(D. Kelly KICK)"
-  },
-  {
-   "ts": "2026-12-21T22:14:41.208108+00:00",
-   "type": "play",
-   "game": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "15:04 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-21T22:16:42.882790+00:00",
    "type": "play",
@@ -158,14 +132,50 @@
    "detail": "13:20 - 1st Half",
    "possession": null,
    "last_play": "Vanderbilt Timeout"
+  },
+  {
+   "ts": "2026-12-21T22:20:41.909310+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "End of 3rd Quarter",
+   "possession": "Texas State Bobcats",
+   "last_play": "End of 3rd quarter."
+  },
+  {
+   "ts": "2026-12-21T22:20:41.909353+00:00",
+   "type": "score",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "team": "Vanderbilt Commodores",
+   "from": 6,
+   "to": 8,
+   "detail": "12:15 - 1st Half",
+   "last_play": "Amare Hereford bad pass\nturnover"
+  },
+  {
+   "ts": "2026-12-21T22:20:41.909359+00:00",
+   "type": "score",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "team": "Milwaukee Panthers",
+   "from": 14,
+   "to": 17,
+   "detail": "12:15 - 1st Half",
+   "last_play": "Amare Hereford bad pass\nturnover"
+  },
+  {
+   "ts": "2026-12-21T22:20:41.909363+00:00",
+   "type": "play",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "detail": "12:15 - 1st Half",
+   "possession": null,
+   "last_play": "Amare Hereford bad pass\nturnover"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1967,
-  "NCAAB": 1811,
-  "NBA": 1859,
-  "NFL": 1723
+  "NCAAF": 1253,
+  "NCAAB": 1615,
+  "NBA": 1775,
+  "NFL": 2057
  }
 }
