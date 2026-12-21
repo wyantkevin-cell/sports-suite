@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T21:58:48.812297+00:00",
+ "generated_at": "2026-12-21T22:00:44.216056+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "8:05 - 3rd Quarter",
+   "detail": "7:56 - 3rd Quarter",
    "period": 3,
-   "clock": "8:05",
+   "clock": "7:56",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -25,27 +25,19 @@
      "id": "2711"
     }
    ],
-   "possession": "Texas State Bobcats",
-   "down_distance": "4th & 4 at TXST 28",
-   "last_play": "(08:09) No Huddle-Shotgun #8 B.Jackson pass incomplete short left to #11 B.Sparks thrown to TXS34 broken up by #8 J.Sims",
-   "last_play_id": "401874408546",
+   "possession": "Western Michigan Broncos",
+   "down_distance": "1st & 10 at WMU 13",
+   "last_play": "(07:59) #92 T.Flintoff punt 64 yards to the WMU13",
+   "last_play_id": "401874408552",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.996,
-    "awayWinPercentage": 0.0040000000000000036,
-    "secondsLeft": 1385
+    "homeWinPercentage": 0.9975,
+    "awayWinPercentage": 0.0024999999999999467,
+    "secondsLeft": 1377
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T21:54:47.615652+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "10:19 - 3rd Quarter",
-   "possession": "Western Michigan Broncos",
-   "last_play": "(10:24) Shotgun #21 C.Dawkins rush middle for 6 yards gain to the WMU28 (#16 T.Cooks II; #19 M.Patterson)"
-  },
   {
    "ts": "2026-12-21T21:56:44.925869+00:00",
    "type": "play",
@@ -61,6 +53,14 @@
    "detail": "8:05 - 3rd Quarter",
    "possession": "Texas State Bobcats",
    "last_play": "(08:09) No Huddle-Shotgun #8 B.Jackson pass incomplete short left to #11 B.Sparks thrown to TXS34 broken up by #8 J.Sims"
+  },
+  {
+   "ts": "2026-12-21T22:00:43.521156+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "7:56 - 3rd Quarter",
+   "possession": "Western Michigan Broncos",
+   "last_play": "(07:59) #92 T.Flintoff punt 64 yards to the WMU13"
   }
  ],
  "price_velocity": [],
@@ -69,31 +69,9 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC21NEKC-NE",
-   "ts": "2026-12-21T21:58:48.078560+00:00",
-   "best_bid": 0.16,
-   "best_ask": 0.17000000000000004,
-   "spread": 0.01,
-   "band": 0.05,
-   "near_bid_usd": 153088.34,
-   "near_ask_usd": 8924327.16,
-   "near_bid_qty": 1030254.12,
-   "near_ask_qty": 10860487.82,
-   "near_bid_levels": 6,
-   "near_ask_levels": 6,
-   "total_near_usd": 9077415.51,
-   "bid_share": 0.0169,
-   "share_basis": "usd",
-   "bid_share_usd": 0.0169,
-   "bid_share_qty": 0.0866,
-   "dominant_side": "ask",
-   "side_share": 0.9831,
-   "one_sided": false,
-   "full_bid_share_usd": 0.0272,
-   "full_total_usd": 10235752.53,
-   "signal": true,
-   "min_notional": 50.0,
-   "threshold": 0.7,
-   "latency_ms": 732,
+   "ts": "2026-12-21T22:00:43.548674+00:00",
+   "signal": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "game": "New England Patriots @ Kansas City Chiefs",
    "side": "New England Patriots",
    "sport": "americanfootball_nfl",
@@ -101,39 +79,37 @@
    "fair": 0.1775,
    "source": "flag_feed",
    "match": "matched_both_teams+side",
-   "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0169,
-   "favors_candidate": false
+   "candidate_is_yes_or_long": true
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ne-kc-2026-12-21",
-   "ts": "2026-12-21T21:58:48.079363+00:00",
+   "ts": "2026-12-21T22:00:43.549275+00:00",
    "best_bid": 0.16,
    "best_ask": 0.1625,
    "spread": 0.0025,
    "band": 0.05,
-   "near_bid_usd": 268236.86,
-   "near_ask_usd": 1732089.66,
-   "near_bid_qty": 1759716.18,
-   "near_ask_qty": 2097037.66,
+   "near_bid_usd": 267423.12,
+   "near_ask_usd": 1731861.61,
+   "near_bid_qty": 1754517.84,
+   "near_ask_qty": 2096765.44,
    "near_bid_levels": 18,
    "near_ask_levels": 20,
-   "total_near_usd": 2000326.52,
-   "bid_share": 0.1341,
+   "total_near_usd": 1999284.73,
+   "bid_share": 0.1338,
    "share_basis": "usd",
-   "bid_share_usd": 0.1341,
-   "bid_share_qty": 0.4563,
+   "bid_share_usd": 0.1338,
+   "bid_share_qty": 0.4556,
    "dominant_side": "ask",
-   "side_share": 0.8659,
+   "side_share": 0.8662,
    "one_sided": false,
-   "full_bid_share_usd": 0.1365,
-   "full_total_usd": 2207669.51,
+   "full_bid_share_usd": 0.1363,
+   "full_total_usd": 2206872.39,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 573,
+   "latency_ms": 666,
    "game": "New England Patriots @ Kansas City Chiefs",
    "side": "New England Patriots",
    "sport": "americanfootball_nfl",
@@ -143,14 +119,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Patriots",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1341,
+   "candidate_side_share": 0.1338,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2506,
-  "NCAAB": 1962,
-  "NBA": 2529,
-  "NFL": 2333
+  "NCAAF": 2480,
+  "NCAAB": 1609,
+  "NBA": 1941,
+  "NFL": 1432
  }
 }
