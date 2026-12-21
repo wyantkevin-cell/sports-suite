@@ -3,6 +3,49 @@
   "flags": [
     {
       "admission": "ev",
+      "commence_time": "2026-12-22T01:15:00Z",
+      "edge_pp": 2.16,
+      "edge_pp_shrunk": 1.08,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": 0.1574,
+        "novig_taker": 0.6846,
+        "prophetx_taker": 0.7505
+      },
+      "ev_pct": 13.79,
+      "event_id": "b2759105c27a25289ea1938f290c50fd",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "<20",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 7.88,
+        "novig_taker": 11.26,
+        "prophetx_taker": 11.68
+      },
+      "flagged_at": "2026-12-21T18:17:33.726803+00:00",
+      "game": "New England Patriots @ Kansas City Chiefs",
+      "gate_qualifies_pp": false,
+      "id": "8a38de6c39ebe2b6",
+      "last_flagged_at": "2026-12-21T22:32:36.638141+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1778,
+      "pinnacle_last_update": "2026-12-21T22:32:26Z",
+      "pinnacle_quote_age_secs": 10.6,
+      "point": null,
+      "rank_score_pp": 0.7505,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "New England Patriots",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.1562,
+      "soft_price_american": 540,
+      "sport": "americanfootball_nfl",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
       "commence_time": "2026-12-22T01:00:00Z",
       "edge_pp": 1.88,
       "edge_pp_shrunk": 0.94,
@@ -46,72 +89,162 @@
     },
     {
       "admission": "ev",
-      "commence_time": "2026-12-22T00:00:00Z",
-      "edge_pp": 0.97,
-      "edge_pp_shrunk": 0.485,
+      "commence_time": "2026-12-22T01:00:00Z",
+      "edge_pp": 1.72,
+      "edge_pp_shrunk": 0.855,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -1.1718,
-        "novig_taker": -0.225,
-        "prophetx_taker": -0.1067
+        "kalshi_taker": -0.7264,
+        "novig_taker": 0.1773,
+        "prophetx_taker": 0.2902
       },
-      "ev_pct": 2.51,
-      "event_id": "cd54bed56ce36ac611f64ce8f19fa11e",
+      "ev_pct": 2.62,
+      "event_id": "f23c9654969395ea9821d4ac9252ed1d",
       "execution_tier": "taker_viable",
-      "fair_bucket": "35-55",
+      "fair_bucket": ">55",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -1.8,
-        "novig_taker": 0.66,
-        "prophetx_taker": 0.97
+        "kalshi_taker": 0.21,
+        "novig_taker": 1.59,
+        "prophetx_taker": 1.76
       },
-      "flagged_at": "2026-12-21T22:17:34.201007+00:00",
-      "game": "Omaha Mavericks @ Howard Bison",
+      "flagged_at": "2026-12-21T22:32:38.613340+00:00",
+      "game": "Lipscomb Bisons @ Austin Peay Governors",
       "gate_qualifies_pp": false,
-      "id": "8f9578f68b5b82ee",
-      "last_flagged_at": "2026-12-21T22:17:34.201007+00:00",
+      "id": "bb7ea331dda3d052",
+      "last_flagged_at": "2026-12-21T22:32:38.613340+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.3943,
-      "pinnacle_last_update": "2026-12-21T22:17:20Z",
-      "pinnacle_quote_age_secs": 14.2,
+      "pinnacle_fair_prob": 0.6723,
+      "pinnacle_last_update": "2026-12-21T22:32:34Z",
+      "pinnacle_quote_age_secs": 4.6,
       "point": null,
-      "rank_score_pp": -0.1067,
+      "rank_score_pp": 0.2902,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
-      "side": "Omaha Mavericks",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.3846,
-      "soft_price_american": 160,
+      "side": "Austin Peay Governors",
+      "soft_book": "betmgm",
+      "soft_implied_prob": 0.6552,
+      "soft_price_american": -190,
       "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-22T00:40:00Z",
+      "edge_pp": 0.69,
+      "edge_pp_shrunk": 0.345,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.9675,
+        "novig_taker": -0.2175,
+        "prophetx_taker": -0.1237
+      },
+      "ev_pct": 2.76,
+      "event_id": "5cfb7d965de425be6f221c01d4fd4d36",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "25-35",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.49,
+        "novig_taker": 0.51,
+        "prophetx_taker": 0.88
+      },
+      "flagged_at": "2026-12-21T22:32:35.752275+00:00",
+      "game": "Portland Trail Blazers @ Brooklyn Nets",
+      "gate_qualifies_pp": false,
+      "id": "035b513dd3dfe535",
+      "last_flagged_at": "2026-12-21T22:32:35.752275+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2569,
+      "pinnacle_last_update": "2026-12-21T22:32:32Z",
+      "pinnacle_quote_age_secs": 3.8,
+      "point": null,
+      "rank_score_pp": -0.1237,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Brooklyn Nets",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.25,
+      "soft_price_american": 300,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-22T00:40:00Z",
+      "edge_pp": 0.69,
+      "edge_pp_shrunk": 0.345,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.9675,
+        "novig_taker": -0.2175,
+        "prophetx_taker": -0.1237
+      },
+      "ev_pct": 2.76,
+      "event_id": "5cfb7d965de425be6f221c01d4fd4d36",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "25-35",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.49,
+        "novig_taker": 0.51,
+        "prophetx_taker": 0.88
+      },
+      "flagged_at": "2026-12-21T22:32:35.752275+00:00",
+      "game": "Portland Trail Blazers @ Brooklyn Nets",
+      "gate_qualifies_pp": false,
+      "id": "3732bb02dd133fc0",
+      "last_flagged_at": "2026-12-21T22:32:35.752275+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2569,
+      "pinnacle_last_update": "2026-12-21T22:32:32Z",
+      "pinnacle_quote_age_secs": 3.8,
+      "point": null,
+      "rank_score_pp": -0.1237,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Brooklyn Nets",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.25,
+      "soft_price_american": 300,
+      "sport": "basketball_nba",
       "taker_viable_venues": [
         "novig_taker",
         "prophetx_taker"
       ]
     }
   ],
-  "generated_at": "2026-12-21T22:17:37.845851+00:00",
+  "generated_at": "2026-12-21T22:32:47.288215+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {
-      "35-55": 2
+      "25-35": 2,
+      "35-55": 1,
+      "<20": 1,
+      ">55": 1
     },
     "buckets_before_cap": {
       "20-25": 3,
-      "35-55": 2,
-      "<20": 5
+      "25-35": 2,
+      "35-55": 1,
+      "<20": 5,
+      ">55": 1
     },
-    "dropped_lt25_fair": 8,
-    "favorites_gt50_kept": 1,
-    "flags_after_cap": 2,
-    "flags_before_cap": 10,
+    "dropped_lt25_fair": 7,
+    "favorites_gt50_kept": 2,
+    "flags_after_cap": 5,
+    "flags_before_cap": 12,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.0,
+    "lt25_frac_after_cap": 0.2,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-21T22:17:35.278709+00:00",
+  "snapshot_generated_at": "2026-12-21T22:32:39.415169+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
