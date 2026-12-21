@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:44:44.500045+00:00",
+ "generated_at": "2026-12-21T20:46:44.204485+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,63 +40,37 @@
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "7:40 - 2nd Half",
+   "detail": "7:03 - 2nd Half",
    "period": 2,
-   "clock": "7:40",
+   "clock": "7:03",
    "teams": [
     {
      "name": "Texas A&M Aggies",
      "abbr": "TA&M",
-     "score": 65,
+     "score": 68,
      "home_away": "home",
      "id": "245"
     },
     {
      "name": "North Florida Ospreys",
      "abbr": "UNF",
-     "score": 61,
+     "score": 64,
      "home_away": "away",
      "id": "2454"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Kent Jackson.",
-   "last_play_id": "401920814123373806",
+   "last_play": "Tyshawn Archie makes driving layup",
+   "last_play_id": "401920814123374026",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.957,
-    "awayWinPercentage": 0.04300000000000004
+    "homeWinPercentage": 0.934,
+    "awayWinPercentage": 0.06599999999999995
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T20:40:43.453572+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "7:50 - 2nd Quarter",
-   "possession": "Western Michigan Broncos",
-   "last_play": "Shotgun #13 M.Reynolds pass complete short left to #4 C.Cabana caught at WMU39, for 6 yards to the WMU43, out of bounds at WMU43"
-  },
-  {
-   "ts": "2026-12-21T20:40:43.453651+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "North Florida Ospreys",
-   "from": 54,
-   "to": 59,
-   "detail": "8:52 - 2nd Half",
-   "last_play": "Ayuba Bryant Jr. Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-21T20:40:43.453678+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "8:52 - 2nd Half",
-   "possession": null,
-   "last_play": "Ayuba Bryant Jr. Defensive Rebound."
-  },
   {
    "ts": "2026-12-21T20:42:42.857571+00:00",
    "type": "play",
@@ -148,14 +122,42 @@
    "detail": "7:40 - 2nd Half",
    "possession": null,
    "last_play": "Foul on Kent Jackson."
+  },
+  {
+   "ts": "2026-12-21T20:46:44.203554+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "Texas A&M Aggies",
+   "from": 65,
+   "to": 68,
+   "detail": "7:03 - 2nd Half",
+   "last_play": "Tyshawn Archie makes driving layup"
+  },
+  {
+   "ts": "2026-12-21T20:46:44.203591+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "North Florida Ospreys",
+   "from": 61,
+   "to": 64,
+   "detail": "7:03 - 2nd Half",
+   "last_play": "Tyshawn Archie makes driving layup"
+  },
+  {
+   "ts": "2026-12-21T20:46:44.203597+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "7:03 - 2nd Half",
+   "possession": null,
+   "last_play": "Tyshawn Archie makes driving layup"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1642,
-  "NCAAB": 2122,
-  "NBA": 2955,
-  "NFL": 2637
+  "NCAAF": 1487,
+  "NCAAB": 783,
+  "NBA": 1047,
+  "NFL": 1071
  }
 }
