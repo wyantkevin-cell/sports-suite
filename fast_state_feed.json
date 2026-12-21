@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:58:47.227525+00:00",
+ "generated_at": "2026-12-21T21:00:42.017250+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "Texas State Bobcats",
      "abbr": "TXST",
-     "score": 29,
+     "score": 30,
      "home_away": "home",
      "id": "326"
     },
@@ -27,27 +27,22 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(02:00) Shotgun #8 B.Jackson pass complete short right to #9 A.Battle Jr caught at WMU02, for 2 yards to the WMU00 TOUCHDOWN, clock 01:56",
-   "last_play_id": "401874408362",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9832,
-    "awayWinPercentage": 0.016800000000000037,
-    "secondsLeft": 1916
-   }
+   "last_play": "(J. Bonilla KICK)",
+   "last_play_id": "-90047542",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "3:27 - 2nd Half",
+   "detail": "2:31 - 2nd Half",
    "period": 2,
-   "clock": "3:27",
+   "clock": "2:31",
    "teams": [
     {
      "name": "Texas A&M Aggies",
      "abbr": "TA&M",
-     "score": 83,
+     "score": 86,
      "home_away": "home",
      "id": "245"
     },
@@ -61,8 +56,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "JR Bartelus subbing in for North Florida",
-   "last_play_id": "401920814123374689",
+   "last_play": "Cade Phillips Defensive Rebound.",
+   "last_play_id": "401920814123374986",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -71,32 +66,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T20:54:45.749692+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "2:00 - 2nd Quarter",
-   "possession": "Texas State Bobcats",
-   "last_play": "(02:08) No Huddle-Shotgun #8 B.Jackson rush left for 2 yards gain to the WMU02 (#12 D.Moore), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-21T20:54:45.749735+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 75,
-   "to": 80,
-   "detail": "3:48 - 2nd Half",
-   "last_play": "Rylan Griffen makes 23-foot three point jumper (Jordan Pope assists)"
-  },
-  {
-   "ts": "2026-12-21T20:54:45.749743+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "3:48 - 2nd Half",
-   "possession": null,
-   "last_play": "Rylan Griffen makes 23-foot three point jumper (Jordan Pope assists)"
-  },
   {
    "ts": "2026-12-21T20:56:40.847562+00:00",
    "type": "score",
@@ -140,6 +109,42 @@
    "detail": "3:27 - 2nd Half",
    "possession": null,
    "last_play": "JR Bartelus subbing in for North Florida"
+  },
+  {
+   "ts": "2026-12-21T21:00:41.008364+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "team": "Texas State Bobcats",
+   "from": 29,
+   "to": 30,
+   "detail": "1:56 - 2nd Quarter",
+   "last_play": "(J. Bonilla KICK)"
+  },
+  {
+   "ts": "2026-12-21T21:00:41.008415+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "1:56 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(J. Bonilla KICK)"
+  },
+  {
+   "ts": "2026-12-21T21:00:41.008426+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "Texas A&M Aggies",
+   "from": 83,
+   "to": 86,
+   "detail": "2:31 - 2nd Half",
+   "last_play": "Cade Phillips Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T21:00:41.008434+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "2:31 - 2nd Half",
+   "possession": null,
+   "last_play": "Cade Phillips Defensive Rebound."
   }
  ],
  "price_velocity": [],
@@ -148,31 +153,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC21NEKC-NE",
-   "ts": "2026-12-21T20:58:46.362792+00:00",
+   "ts": "2026-12-21T21:00:41.028034+00:00",
    "best_bid": 0.16,
    "best_ask": 0.17000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 154546.68,
-   "near_ask_usd": 9284147.41,
-   "near_bid_qty": 1039118.46,
-   "near_ask_qty": 11296655.83,
+   "near_bid_usd": 155535.09,
+   "near_ask_usd": 9238881.3,
+   "near_bid_qty": 1046691.85,
+   "near_ask_qty": 11240571.31,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 9438694.09,
-   "bid_share": 0.0164,
+   "total_near_usd": 9394416.39,
+   "bid_share": 0.0166,
    "share_basis": "usd",
-   "bid_share_usd": 0.0164,
-   "bid_share_qty": 0.0842,
+   "bid_share_usd": 0.0166,
+   "bid_share_qty": 0.0852,
    "dominant_side": "ask",
-   "side_share": 0.9836,
+   "side_share": 0.9834,
    "one_sided": false,
    "full_bid_share_usd": 0.0265,
-   "full_total_usd": 10569122.1,
+   "full_total_usd": 10561578.23,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 864,
+   "latency_ms": 988,
    "game": "New England Patriots @ Kansas City Chiefs",
    "side": "New England Patriots",
    "sport": "americanfootball_nfl",
@@ -181,38 +186,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0164,
+   "candidate_side_share": 0.0166,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ne-kc-2026-12-21",
-   "ts": "2026-12-21T20:58:46.363513+00:00",
+   "ts": "2026-12-21T21:00:41.028755+00:00",
    "best_bid": 0.16,
    "best_ask": 0.1625,
    "spread": 0.0025,
    "band": 0.05,
-   "near_bid_usd": 270047.11,
-   "near_ask_usd": 1765455.79,
-   "near_bid_qty": 1769038.43,
-   "near_ask_qty": 2137519.89,
-   "near_bid_levels": 18,
+   "near_bid_usd": 269016.66,
+   "near_ask_usd": 1764095.29,
+   "near_bid_qty": 1760859.44,
+   "near_ask_qty": 2135895.02,
+   "near_bid_levels": 17,
    "near_ask_levels": 19,
-   "total_near_usd": 2035502.9,
-   "bid_share": 0.1327,
+   "total_near_usd": 2033111.95,
+   "bid_share": 0.1323,
    "share_basis": "usd",
-   "bid_share_usd": 0.1327,
-   "bid_share_qty": 0.4528,
+   "bid_share_usd": 0.1323,
+   "bid_share_qty": 0.4519,
    "dominant_side": "ask",
-   "side_share": 0.8673,
+   "side_share": 0.8677,
    "one_sided": false,
-   "full_bid_share_usd": 0.1354,
-   "full_total_usd": 2229181.86,
+   "full_bid_share_usd": 0.1358,
+   "full_total_usd": 2228602.03,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 402,
+   "latency_ms": 748,
    "game": "New England Patriots @ Kansas City Chiefs",
    "side": "New England Patriots",
    "sport": "americanfootball_nfl",
@@ -222,14 +227,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Patriots",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1327,
+   "candidate_side_share": 0.1323,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1269,
-  "NCAAB": 949,
-  "NBA": 601,
-  "NFL": 1243
+  "NCAAF": 1465,
+  "NCAAB": 1243,
+  "NBA": 1188,
+  "NFL": 1229
  }
 }
