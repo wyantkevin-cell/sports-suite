@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T20:12:39.476768+00:00",
+ "generated_at": "2026-12-21T20:14:41.214154+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "1:06 - 1st Quarter",
+   "detail": "0:54 - 1st Quarter",
    "period": 1,
-   "clock": "1:06",
+   "clock": "0:54",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -26,23 +26,28 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(J. Bonilla KICK)",
-   "last_play_id": "-90047300",
-   "win_prob": {}
+   "down_distance": "1st & 10 at WMU 19",
+   "last_play": "(01:06) #43 M.James kickoff 59 yards to the WMU06 #22 D.Triplett return 13 yards to the WMU19 (#27 J.Smith)",
+   "last_play_id": "401874408163",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9096,
+    "awayWinPercentage": 0.09040000000000004,
+    "secondsLeft": 2761
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "15:40 - 2nd Half",
+   "detail": "15:28 - 2nd Half",
    "period": 2,
-   "clock": "15:40",
+   "clock": "15:28",
    "teams": [
     {
      "name": "Texas A&M Aggies",
      "abbr": "TA&M",
-     "score": 38,
+     "score": 40,
      "home_away": "home",
      "id": "245"
     },
@@ -56,52 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Eddie Placer makes free throw 2 of 2",
-   "last_play_id": "401920814123369821",
+   "last_play": "JR Bartelus subbing in for North Florida",
+   "last_play_id": "401920814123370167",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.878,
-    "awayWinPercentage": 0.122
+    "homeWinPercentage": 0.901,
+    "awayWinPercentage": 0.09899999999999998
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T20:08:45.133228+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "2:28 - 1st Quarter",
-   "possession": "Texas State Bobcats",
-   "last_play": "(02:32) Shotgun #13 M.Reynolds pass incomplete short middle to #80 H.Hughes thrown to TXS40 broken up by #23 D.Davis QB hurried by #5 D.Russell, TURNOVER ON DOWNS"
-  },
-  {
-   "ts": "2026-12-21T20:08:45.133265+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 36,
-   "to": 38,
-   "detail": "16:42 - 2nd Half",
-   "last_play": "team  misses 29-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-21T20:08:45.133273+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "North Florida Ospreys",
-   "from": 40,
-   "to": 42,
-   "detail": "16:42 - 2nd Half",
-   "last_play": "team  misses 29-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-21T20:08:45.133278+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "16:42 - 2nd Half",
-   "possession": null,
-   "last_play": "team  misses 29-foot three point jumper"
-  },
   {
    "ts": "2026-12-21T20:10:39.005716+00:00",
    "type": "play",
@@ -153,14 +122,40 @@
    "detail": "15:40 - 2nd Half",
    "possession": null,
    "last_play": "Eddie Placer makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-21T20:14:41.212740+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "0:54 - 1st Quarter",
+   "possession": null,
+   "last_play": "(01:06) #43 M.James kickoff 59 yards to the WMU06 #22 D.Triplett return 13 yards to the WMU19 (#27 J.Smith)"
+  },
+  {
+   "ts": "2026-12-21T20:14:41.212779+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "Texas A&M Aggies",
+   "from": 38,
+   "to": 40,
+   "detail": "15:28 - 2nd Half",
+   "last_play": "JR Bartelus subbing in for North Florida"
+  },
+  {
+   "ts": "2026-12-21T20:14:41.212788+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "15:28 - 2nd Half",
+   "possession": null,
+   "last_play": "JR Bartelus subbing in for North Florida"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1232,
-  "NCAAB": 1209,
-  "NBA": 815,
-  "NFL": 929
+  "NCAAF": 1277,
+  "NCAAB": 892,
+  "NBA": 1150,
+  "NFL": 1003
  }
 }
