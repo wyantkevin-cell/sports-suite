@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-21T02:30:38.075997+00:00",
+ "generated_at": "2026-12-21T02:32:43.584966+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "9:26 - 2nd Half",
+   "detail": "8:25 - 2nd Half",
    "period": 2,
-   "clock": "9:26",
+   "clock": "8:25",
    "teams": [
     {
      "name": "Missouri Tigers",
      "abbr": "MIZ",
-     "score": 72,
+     "score": 74,
      "home_away": "home",
      "id": "142"
     },
     {
      "name": "Illinois Fighting Illini",
      "abbr": "ILL",
-     "score": 78,
+     "score": 80,
      "home_away": "away",
      "id": "356"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Lincoln Williams Defensive Rebound.",
-   "last_play_id": "401913533123344724",
+   "last_play": "Toni Bryant subbing in for Missouri",
+   "last_play_id": "401913533123344767",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.054,
-    "awayWinPercentage": 0.946
+    "homeWinPercentage": 0.068,
+    "awayWinPercentage": 0.9319999999999999
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910156",
    "name": "Detroit Pistons at Boston Celtics",
-   "detail": "8:48 - 3rd Quarter",
+   "detail": "8:06 - 3rd Quarter",
    "period": 3,
-   "clock": "8:48",
+   "clock": "8:06",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -53,28 +53,28 @@
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 74,
+     "score": 78,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "John Collins loose ball foul",
-   "last_play_id": "401910156384",
+   "last_play": "Pistons Full timeout",
+   "last_play_id": "401910156395",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.76,
-    "awayWinPercentage": 0.24
+    "homeWinPercentage": 0.697,
+    "awayWinPercentage": 0.30300000000000005
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910157",
    "name": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "7:57 - 3rd Quarter",
+   "detail": "7:30 - 3rd Quarter",
    "period": 3,
-   "clock": "7:57",
+   "clock": "7:30",
    "teams": [
     {
      "name": "Milwaukee Bucks",
@@ -86,28 +86,28 @@
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 60,
+     "score": 63,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "foul",
-   "last_play_id": "401910157432",
+   "last_play": "Bucks Full timeout",
+   "last_play_id": "401910157441",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3,
-    "awayWinPercentage": 0.7
+    "homeWinPercentage": 0.177,
+    "awayWinPercentage": 0.823
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873138",
    "name": "Detroit Lions at Minnesota Vikings",
-   "detail": "2:25 - 2nd Quarter",
+   "detail": "2:00 - 2nd Quarter",
    "period": 2,
-   "clock": "2:25",
+   "clock": "2:00",
    "teams": [
     {
      "name": "Minnesota Vikings",
@@ -125,126 +125,18 @@
     }
    ],
    "possession": "Minnesota Vikings",
-   "down_distance": "2nd & 5 at MIN 26",
-   "last_play": " (No Huddle) K.Cousins pass short right to J.Addison to MIN 26 for 5 yards (R.McCreary).",
-   "last_play_id": "4018731381705",
+   "down_distance": "3rd & 4 at MIN 27",
+   "last_play": "Two-Minute Warning",
+   "last_play_id": "4018731381741",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4259,
-    "awayWinPercentage": 0.5741,
+    "homeWinPercentage": 0.4155,
+    "awayWinPercentage": 0.5845,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T02:26:39.672645+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Illinois Fighting Illini",
-   "from": 76,
-   "to": 78,
-   "detail": "9:52 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672680+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "9:52 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672689+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 108,
-   "to": 110,
-   "detail": "5.1 - 4th Quarter",
-   "last_play": "Kingston Flemings makes driving layup"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672694+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "team": "Oklahoma City Thunder",
-   "from": 116,
-   "to": 120,
-   "detail": "5.1 - 4th Quarter",
-   "last_play": "Kingston Flemings makes driving layup"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672699+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "detail": "5.1 - 4th Quarter",
-   "possession": null,
-   "last_play": "Kingston Flemings makes driving layup"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672704+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "team": "San Antonio Spurs",
-   "from": 107,
-   "to": 109,
-   "detail": "23.9 - 4th Quarter",
-   "last_play": "Dylan Harper makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672708+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "detail": "23.9 - 4th Quarter",
-   "possession": null,
-   "last_play": "Dylan Harper makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672713+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 65,
-   "to": 68,
-   "detail": "11:19 - 3rd Quarter",
-   "last_play": "Daniss Jenkins out of bounds bad pass turnover"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672717+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Boston Celtics",
-   "detail": "11:19 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Daniss Jenkins out of bounds bad pass turnover"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672722+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Golden State Warriors",
-   "from": 52,
-   "to": 58,
-   "detail": "8:50 - 3rd Quarter",
-   "last_play": "AJ Green defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672725+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "8:50 - 3rd Quarter",
-   "possession": null,
-   "last_play": "AJ Green defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:26:39.672730+00:00",
-   "type": "play",
-   "game": "Detroit Lions at Minnesota Vikings",
-   "detail": "5:03 - 2nd Quarter",
-   "possession": "Detroit Lions",
-   "last_play": " J.Gibbs up the middle to DET 40 for no gain (D.Turner)."
-  },
   {
    "ts": "2026-12-21T02:28:39.169949+00:00",
    "type": "score",
@@ -380,14 +272,86 @@
    "detail": "2:25 - 2nd Quarter",
    "possession": "Minnesota Vikings",
    "last_play": " (No Huddle) K.Cousins pass short right to J.Addison to MIN 26 for 5 yards (R.McCreary)."
+  },
+  {
+   "ts": "2026-12-21T02:32:43.584001+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Missouri Tigers",
+   "from": 72,
+   "to": 74,
+   "detail": "8:25 - 2nd Half",
+   "last_play": "Toni Bryant subbing in for Missouri"
+  },
+  {
+   "ts": "2026-12-21T02:32:43.584033+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Illinois Fighting Illini",
+   "from": 78,
+   "to": 80,
+   "detail": "8:25 - 2nd Half",
+   "last_play": "Toni Bryant subbing in for Missouri"
+  },
+  {
+   "ts": "2026-12-21T02:32:43.584040+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "8:25 - 2nd Half",
+   "possession": null,
+   "last_play": "Toni Bryant subbing in for Missouri"
+  },
+  {
+   "ts": "2026-12-21T02:32:43.584047+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Boston Celtics",
+   "team": "Detroit Pistons",
+   "from": 74,
+   "to": 78,
+   "detail": "8:06 - 3rd Quarter",
+   "last_play": "Pistons Full timeout"
+  },
+  {
+   "ts": "2026-12-21T02:32:43.584052+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Boston Celtics",
+   "detail": "8:06 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Pistons Full timeout"
+  },
+  {
+   "ts": "2026-12-21T02:32:43.584057+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Golden State Warriors",
+   "from": 60,
+   "to": 63,
+   "detail": "7:30 - 3rd Quarter",
+   "last_play": "Bucks Full timeout"
+  },
+  {
+   "ts": "2026-12-21T02:32:43.584060+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "detail": "7:30 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Bucks Full timeout"
+  },
+  {
+   "ts": "2026-12-21T02:32:43.584065+00:00",
+   "type": "play",
+   "game": "Detroit Lions at Minnesota Vikings",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "Minnesota Vikings",
+   "last_play": "Two-Minute Warning"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1164,
-  "NCAAB": 715,
-  "NBA": 648,
-  "NFL": 730
+  "NCAAF": 4292,
+  "NCAAB": 958,
+  "NBA": 1170,
+  "NFL": 1562
  }
 }
