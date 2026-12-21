@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-21T02:28:39.174279+00:00",
+ "generated_at": "2026-12-21T02:30:38.075997+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "9:52 - 2nd Half",
+   "detail": "9:26 - 2nd Half",
    "period": 2,
-   "clock": "9:52",
+   "clock": "9:26",
    "teams": [
     {
      "name": "Missouri Tigers",
      "abbr": "MIZ",
-     "score": 71,
+     "score": 72,
      "home_away": "home",
      "id": "142"
     },
@@ -27,87 +27,87 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401913533123344677",
+   "last_play": "Lincoln Williams Defensive Rebound.",
+   "last_play_id": "401913533123344724",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.05,
-    "awayWinPercentage": 0.95
+    "homeWinPercentage": 0.054,
+    "awayWinPercentage": 0.946
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910156",
    "name": "Detroit Pistons at Boston Celtics",
-   "detail": "10:15 - 3rd Quarter",
+   "detail": "8:48 - 3rd Quarter",
    "period": 3,
-   "clock": "10:15",
+   "clock": "8:48",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 74,
+     "score": 80,
      "home_away": "home",
      "id": "2"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 70,
+     "score": 74,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Luka Garza foul",
-   "last_play_id": "401910156370",
+   "last_play": "John Collins loose ball foul",
+   "last_play_id": "401910156384",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.759,
-    "awayWinPercentage": 0.241
+    "homeWinPercentage": 0.76,
+    "awayWinPercentage": 0.24
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910157",
    "name": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "8:44 - 3rd Quarter",
+   "detail": "7:57 - 3rd Quarter",
    "period": 3,
-   "clock": "8:44",
+   "clock": "7:57",
    "teams": [
     {
      "name": "Milwaukee Bucks",
      "abbr": "MIL",
-     "score": 59,
+     "score": 60,
      "home_away": "home",
      "id": "15"
     },
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 58,
+     "score": 60,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bucks offensive team rebound",
-   "last_play_id": "401910157416",
+   "last_play": "foul",
+   "last_play_id": "401910157432",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.332,
-    "awayWinPercentage": 0.6679999999999999
+    "homeWinPercentage": 0.3,
+    "awayWinPercentage": 0.7
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873138",
    "name": "Detroit Lions at Minnesota Vikings",
-   "detail": "4:15 - 2nd Quarter",
+   "detail": "2:25 - 2nd Quarter",
    "period": 2,
-   "clock": "4:15",
+   "clock": "2:25",
    "teams": [
     {
      "name": "Minnesota Vikings",
@@ -125,118 +125,18 @@
     }
    ],
    "possession": "Minnesota Vikings",
-   "down_distance": "1st & 10 at MIN 6",
-   "last_play": "J.Fox punts 46 yards to MIN 6, Center-H.Hatten, fair catch by M.Price.",
-   "last_play_id": "4018731381638",
+   "down_distance": "2nd & 5 at MIN 26",
+   "last_play": " (No Huddle) K.Cousins pass short right to J.Addison to MIN 26 for 5 yards (R.McCreary).",
+   "last_play_id": "4018731381705",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4024,
-    "awayWinPercentage": 0.5976,
+    "homeWinPercentage": 0.4259,
+    "awayWinPercentage": 0.5741,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T02:24:37.053164+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Missouri Tigers",
-   "from": 68,
-   "to": 71,
-   "detail": "10:29 - 2nd Half",
-   "last_play": "team  misses 27-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053196+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Illinois Fighting Illini",
-   "from": 74,
-   "to": 76,
-   "detail": "10:29 - 2nd Half",
-   "last_play": "team  misses 27-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053203+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "10:29 - 2nd Half",
-   "possession": null,
-   "last_play": "team  misses 27-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053211+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "detail": "44.1 - 4th Quarter",
-   "possession": null,
-   "last_play": "Isaiah Hartenstein defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053217+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "team": "New Orleans Pelicans",
-   "from": 89,
-   "to": 96,
-   "detail": "1:04 - 4th Quarter",
-   "last_play": "Jalen Green defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053221+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "team": "San Antonio Spurs",
-   "from": 105,
-   "to": 107,
-   "detail": "1:04 - 4th Quarter",
-   "last_play": "Jalen Green defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053224+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "detail": "1:04 - 4th Quarter",
-   "possession": null,
-   "last_play": "Jalen Green defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053230+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Milwaukee Bucks",
-   "from": 56,
-   "to": 58,
-   "detail": "9:54 - 3rd Quarter",
-   "last_play": "Brayden Burries personal foul"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053234+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Golden State Warriors",
-   "from": 50,
-   "to": 52,
-   "detail": "9:54 - 3rd Quarter",
-   "last_play": "Brayden Burries personal foul"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053237+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "9:54 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Brayden Burries personal foul"
-  },
-  {
-   "ts": "2026-12-21T02:24:37.053242+00:00",
-   "type": "play",
-   "game": "Detroit Lions at Minnesota Vikings",
-   "detail": "5:48 - 2nd Quarter",
-   "possession": "Detroit Lions",
-   "last_play": "Official Timeout at 05:48."
-  },
   {
    "ts": "2026-12-21T02:26:39.672645+00:00",
    "type": "score",
@@ -398,14 +298,96 @@
    "detail": "4:15 - 2nd Quarter",
    "possession": "Minnesota Vikings",
    "last_play": "J.Fox punts 46 yards to MIN 6, Center-H.Hatten, fair catch by M.Price."
+  },
+  {
+   "ts": "2026-12-21T02:30:38.071990+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Missouri Tigers",
+   "from": 71,
+   "to": 72,
+   "detail": "9:26 - 2nd Half",
+   "last_play": "Lincoln Williams Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T02:30:38.072027+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "9:26 - 2nd Half",
+   "possession": null,
+   "last_play": "Lincoln Williams Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T02:30:38.072036+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 74,
+   "to": 80,
+   "detail": "8:48 - 3rd Quarter",
+   "last_play": "John Collins loose ball foul"
+  },
+  {
+   "ts": "2026-12-21T02:30:38.072040+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Boston Celtics",
+   "team": "Detroit Pistons",
+   "from": 70,
+   "to": 74,
+   "detail": "8:48 - 3rd Quarter",
+   "last_play": "John Collins loose ball foul"
+  },
+  {
+   "ts": "2026-12-21T02:30:38.072044+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Boston Celtics",
+   "detail": "8:48 - 3rd Quarter",
+   "possession": null,
+   "last_play": "John Collins loose ball foul"
+  },
+  {
+   "ts": "2026-12-21T02:30:38.072049+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Milwaukee Bucks",
+   "from": 59,
+   "to": 60,
+   "detail": "7:57 - 3rd Quarter",
+   "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-21T02:30:38.072052+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Golden State Warriors",
+   "from": 58,
+   "to": 60,
+   "detail": "7:57 - 3rd Quarter",
+   "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-21T02:30:38.072056+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "detail": "7:57 - 3rd Quarter",
+   "possession": null,
+   "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-21T02:30:38.072060+00:00",
+   "type": "play",
+   "game": "Detroit Lions at Minnesota Vikings",
+   "detail": "2:25 - 2nd Quarter",
+   "possession": "Minnesota Vikings",
+   "last_play": " (No Huddle) K.Cousins pass short right to J.Addison to MIN 26 for 5 yards (R.McCreary)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1542,
-  "NCAAB": 663,
-  "NBA": 618,
-  "NFL": 640
+  "NCAAF": 1164,
+  "NCAAB": 715,
+  "NBA": 648,
+  "NFL": 730
  }
 }
