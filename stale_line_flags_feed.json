@@ -3,41 +3,84 @@
   "flags": [
     {
       "admission": "ev",
-      "commence_time": "2026-12-22T00:40:00Z",
-      "edge_pp": 1.61,
-      "edge_pp_shrunk": 0.8,
+      "commence_time": "2026-12-21T21:00:00Z",
+      "edge_pp": 2.1,
+      "edge_pp_shrunk": 1.05,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.5236,
-        "novig_taker": 0.2327,
-        "prophetx_taker": 0.3273
+        "kalshi_taker": -0.5948,
+        "novig_taker": 0.3451,
+        "prophetx_taker": 0.4626
       },
-      "ev_pct": 6.35,
-      "event_id": "5cfb7d965de425be6f221c01d4fd4d36",
+      "ev_pct": 5.57,
+      "event_id": "d0b5a707047e2ef7bcce00dced8fc3cc",
       "execution_tier": "taker_viable",
-      "fair_bucket": "25-35",
+      "fair_bucket": "35-55",
       "fee_adj_ev_pct": {
-        "kalshi_taker": 1.12,
-        "novig_taker": 4.11,
-        "prophetx_taker": 4.48
+        "kalshi_taker": 1.21,
+        "novig_taker": 3.7,
+        "prophetx_taker": 4.01
       },
-      "flagged_at": "2026-12-21T18:32:45.969586+00:00",
-      "game": "Portland Trail Blazers @ Brooklyn Nets",
+      "flagged_at": "2026-12-21T19:02:32.598875+00:00",
+      "game": "Tulsa Golden Hurricane @ San Francisco Dons",
       "gate_qualifies_pp": false,
-      "id": "7c4390bb3a807b42",
-      "last_flagged_at": "2026-12-21T18:47:33.116659+00:00",
+      "id": "954fc14614570bb4",
+      "last_flagged_at": "2026-12-21T19:02:32.598875+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.2692,
-      "pinnacle_last_update": "2026-12-21T18:47:20Z",
-      "pinnacle_quote_age_secs": 13.1,
+      "pinnacle_fair_prob": 0.3984,
+      "pinnacle_last_update": "2026-12-21T19:02:22Z",
+      "pinnacle_quote_age_secs": 10.6,
       "point": null,
-      "rank_score_pp": 0.3273,
+      "rank_score_pp": 0.4626,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
-      "side": "Brooklyn Nets",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.2532,
-      "soft_price_american": 295,
-      "sport": "basketball_nba",
+      "side": "San Francisco Dons",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3774,
+      "soft_price_american": 165,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-21T21:00:00Z",
+      "edge_pp": 1.81,
+      "edge_pp_shrunk": 0.91,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.7395,
+        "novig_taker": 0.2031,
+        "prophetx_taker": 0.3209
+      },
+      "ev_pct": 4.77,
+      "event_id": "d0b5a707047e2ef7bcce00dced8fc3cc",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "35-55",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.43,
+        "novig_taker": 2.91,
+        "prophetx_taker": 3.22
+      },
+      "flagged_at": "2026-12-21T19:02:32.598875+00:00",
+      "game": "Tulsa Golden Hurricane @ San Francisco Dons",
+      "gate_qualifies_pp": false,
+      "id": "e9ce8c94b9cf84f7",
+      "last_flagged_at": "2026-12-21T19:02:32.598875+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3984,
+      "pinnacle_last_update": "2026-12-21T19:02:22Z",
+      "pinnacle_quote_age_secs": 10.6,
+      "point": null,
+      "rank_score_pp": 0.3209,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "San Francisco Dons",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3802,
+      "soft_price_american": 163,
+      "sport": "basketball_ncaab",
       "taker_viable_venues": [
         "kalshi_taker",
         "novig_taker",
@@ -45,22 +88,22 @@
       ]
     }
   ],
-  "generated_at": "2026-12-21T18:47:42.044074+00:00",
+  "generated_at": "2026-12-21T19:02:38.394654+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {
-      "25-35": 1
+      "35-55": 2
     },
     "buckets_before_cap": {
       "20-25": 2,
-      "25-35": 1,
-      "<20": 11
+      "35-55": 2,
+      "<20": 15
     },
-    "dropped_lt25_fair": 13,
+    "dropped_lt25_fair": 17,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 1,
-    "flags_before_cap": 14,
+    "flags_after_cap": 2,
+    "flags_before_cap": 19,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": 0.0,
@@ -69,7 +112,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-21T18:47:37.138053+00:00",
+  "snapshot_generated_at": "2026-12-21T19:02:33.635821+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
