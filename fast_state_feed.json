@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T20:36:41.241982+00:00",
+ "generated_at": "2026-12-21T20:38:44.441016+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "11:02 - 2nd Quarter",
+   "detail": "10:15 - 2nd Quarter",
    "period": 2,
-   "clock": "11:02",
+   "clock": "10:15",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -25,98 +25,47 @@
      "id": "2711"
     }
    ],
-   "possession": "Texas State Bobcats",
-   "down_distance": "3rd & 1 at WMU 6",
-   "last_play": "No Huddle-Shotgun #8 B.Jackson pass incomplete short right to #18 T.Stamey thrown to WMU00",
-   "last_play_id": "401874408244",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9666,
-    "awayWinPercentage": 0.033399999999999985,
-    "secondsLeft": 2607
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(J. Bonilla KICK)",
+   "last_play_id": "-90047416",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "10:21 - 2nd Half",
+   "detail": "9:42 - 2nd Half",
    "period": 2,
-   "clock": "10:21",
+   "clock": "9:42",
    "teams": [
     {
      "name": "Texas A&M Aggies",
      "abbr": "TA&M",
-     "score": 60,
+     "score": 63,
      "home_away": "home",
      "id": "245"
     },
     {
      "name": "North Florida Ospreys",
      "abbr": "UNF",
-     "score": 50,
+     "score": 54,
      "home_away": "away",
      "id": "2454"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401920814123372697",
+   "last_play": "Mackenzie Mgbako makes layup",
+   "last_play_id": "401920814123373173",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.987,
-    "awayWinPercentage": 0.013000000000000012
+    "homeWinPercentage": 0.983,
+    "awayWinPercentage": 0.017000000000000015
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T20:32:43.458013+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "team": "Texas State Bobcats",
-   "from": 16,
-   "to": 22,
-   "detail": "11:02 - 2nd Quarter",
-   "last_play": "Shotgun #8 B.Jackson pass incomplete short left to #16 B.Smith"
-  },
-  {
-   "ts": "2026-12-21T20:32:43.458047+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "11:02 - 2nd Quarter",
-   "possession": "Texas State Bobcats",
-   "last_play": "Shotgun #8 B.Jackson pass incomplete short left to #16 B.Smith"
-  },
-  {
-   "ts": "2026-12-21T20:32:43.458055+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 50,
-   "to": 53,
-   "detail": "11:34 - 2nd Half",
-   "last_play": "JR Bartelus makes 0-foot tip in dunk"
-  },
-  {
-   "ts": "2026-12-21T20:32:43.458060+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "North Florida Ospreys",
-   "from": 48,
-   "to": 50,
-   "detail": "11:34 - 2nd Half",
-   "last_play": "JR Bartelus makes 0-foot tip in dunk"
-  },
-  {
-   "ts": "2026-12-21T20:32:43.458065+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "11:34 - 2nd Half",
-   "possession": null,
-   "last_play": "JR Bartelus makes 0-foot tip in dunk"
-  },
   {
    "ts": "2026-12-21T20:34:40.656290+00:00",
    "type": "score",
@@ -160,14 +109,50 @@
    "detail": "11:02 - 2nd Quarter",
    "possession": "Texas State Bobcats",
    "last_play": "No Huddle-Shotgun #8 B.Jackson pass incomplete short right to #18 T.Stamey thrown to WMU00"
+  },
+  {
+   "ts": "2026-12-21T20:38:44.440235+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "10:15 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(J. Bonilla KICK)"
+  },
+  {
+   "ts": "2026-12-21T20:38:44.440273+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "Texas A&M Aggies",
+   "from": 60,
+   "to": 63,
+   "detail": "9:42 - 2nd Half",
+   "last_play": "Mackenzie Mgbako makes layup"
+  },
+  {
+   "ts": "2026-12-21T20:38:44.440279+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "North Florida Ospreys",
+   "from": 50,
+   "to": 54,
+   "detail": "9:42 - 2nd Half",
+   "last_play": "Mackenzie Mgbako makes layup"
+  },
+  {
+   "ts": "2026-12-21T20:38:44.440284+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "9:42 - 2nd Half",
+   "possession": null,
+   "last_play": "Mackenzie Mgbako makes layup"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1038,
-  "NCAAB": 1008,
-  "NBA": 696,
-  "NFL": 1042
+  "NCAAF": 1232,
+  "NCAAB": 1924,
+  "NBA": 2225,
+  "NFL": 2209
  }
 }
