@@ -10,6 +10,12 @@
       "name": "NBA B2B fade \u2014 gated (desk signal)"
     },
     {
+      "description": "Our five best findings in one card: CFB totals unders, CFB passing unders, CFB rushing yards, next-man-up starter overs, and NBA underdog fades. The card we post to X each day.",
+      "id": "best",
+      "n_signals": 5,
+      "name": "What We Found"
+    },
+    {
       "description": "The bot-facing view of the tradeable Best Findings: NMU starter overs at plus money, CFB totals UNDER fades, NBA dog fades, and gated NBA B2B fades. Each row is a copy of its source-card row (same pick_id, same price fields) with a source_component field \u2014 trade each pick_id once. CFB passing + rushing are Best Findings components but are not Kalshi-tradeable and are excluded.",
       "id": "best_findings",
       "n_signals": 1,
@@ -47,7 +53,7 @@
     }
   ],
   "date": "2026-12-21",
-  "generated_at_pt": "2026-12-21 07:24:39 PST",
+  "generated_at_pt": "2026-12-21 07:25:15 PST",
   "halt_reason": "Kevin halted these legacy Kalshi signal strategies 2026-11-24; they stay paper-only / not bot-tradeable. This flag does NOT halt Kevin's live desk (armed Dec 11-12, Grok bot on the stale-line feed within $2/$10 guardrails) -- it only gates the old bot-API signals and the retired kalshi_favorite_buyer / kalshi_longshot_fade / kalshi_nba_prop_edge scripts. Reconciled 2026-12-14: do not lift this flag to 'fix' the desk; lifting it would re-enable dead strategies.",
   "halt_since": "2026-11-24",
   "holds": {
@@ -61,6 +67,191 @@
   "name": "Sim Says bot API \u2014 today's signals",
   "note": "Paper signals from the Sim Says experiment board. These are our numbers vs the book's numbers \u2014 not promises, not proven winners. Check `date` before trading: an old date means a stale file. Empty `signals` means no signals today \u2014 never trade yesterday's.",
   "signals": [
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-21",
+      "description": "Under 50.5 total points \u2014 fade the model's over lean",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-21 07:24:56 PST",
+      "edge_pp": 0.4,
+      "family": "TOT:CFB",
+      "game_date": "2026-12-21",
+      "game_id": "2026-12-21-NCAAF-MTSU-APP",
+      "line": 50.5,
+      "line_odds": "-110",
+      "market": "total",
+      "market_prob": 0.5,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.504,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "MTSU",
+      "pick_id": "2026-12-21-CTF01",
+      "player": null,
+      "selected_at_pt": "2026-12-21 07:24:56 PST",
+      "side": "under",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-21 08:00 PT",
+      "status": "pregame",
+      "team": "APP",
+      "type": "total",
+      "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-21",
+      "description": "Malachi Singleton (APP) under 223.5 passing yards",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-21 07:24:56 PST",
+      "edge_pp": null,
+      "family": "CFB:PASS",
+      "game_date": "2026-12-21",
+      "game_id": "2026-12-21-NCAAF-MTSU-APP",
+      "line": 223.5,
+      "line_odds": "-112",
+      "market": "passing yards",
+      "market_prob": 0.5283,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": null,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "MTSU",
+      "pick_id": "20261221-TC801",
+      "player": "Malachi Singleton",
+      "selected_at_pt": "2026-12-21 07:24:56 PST",
+      "side": "under",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-21 08:00 PT",
+      "status": "pregame",
+      "team": "APP",
+      "type": "prop",
+      "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-21",
+      "description": "Brad Jackson (TXST) under 222.5 passing yards",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-21 07:24:56 PST",
+      "edge_pp": null,
+      "family": "CFB:PASS",
+      "game_date": "2026-12-21",
+      "game_id": "2026-12-21-NCAAF-TXST-WMU",
+      "line": 222.5,
+      "line_odds": "-114",
+      "market": "passing yards",
+      "market_prob": 0.5327,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": null,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "WMU",
+      "pick_id": "20261221-TC802",
+      "player": "Brad Jackson",
+      "selected_at_pt": "2026-12-21 07:24:56 PST",
+      "side": "under",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-21 11:30 PT",
+      "status": "pregame",
+      "team": "TXST",
+      "type": "prop",
+      "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-21",
+      "description": "Torrance Burgess Jr (TXST) under 101.5 rushing yards",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-21 07:24:56 PST",
+      "edge_pp": -1.65,
+      "family": "CFB:rushing yards",
+      "game_date": "2026-12-21",
+      "game_id": "2026-12-21-NCAAF-TXST-WMU",
+      "line": 101.5,
+      "line_odds": "-114",
+      "market": "rushing yards",
+      "market_prob": 0.5327,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.5162,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "WMU",
+      "pick_id": "prop|2026-12-21|CFB|torrance burgess jr|TXST|rushing yards|101.5|under",
+      "player": "Torrance Burgess Jr",
+      "selected_at_pt": "2026-12-21 07:24:56 PST",
+      "side": "under",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-21 11:30 PT",
+      "status": "pregame",
+      "team": "TXST",
+      "type": "prop",
+      "value_pct": null
+    },
+    {
+      "bot_tradeable": false,
+      "card": {
+        "id": "best",
+        "name": "What We Found"
+      },
+      "date": "2026-12-21",
+      "description": "Jaquari Lewis (APP) under 88.5 rushing yards",
+      "early_flag": true,
+      "early_logged_at_pt": "2026-12-21 07:24:56 PST",
+      "edge_pp": -0.37,
+      "family": "CFB:rushing yards",
+      "game_date": "2026-12-21",
+      "game_id": "2026-12-21-NCAAF-MTSU-APP",
+      "line": 88.5,
+      "line_odds": "-112",
+      "market": "rushing yards",
+      "market_prob": 0.5283,
+      "markets": {
+        "kalshi": null,
+        "novig": null,
+        "polymarket": null
+      },
+      "model_prob": 0.5246,
+      "model_version": "FULL_SLATE v2",
+      "opponent": "MTSU",
+      "pick_id": "prop|2026-12-21|CFB|jaquari lewis|APP|rushing yards|88.5|under",
+      "player": "Jaquari Lewis",
+      "selected_at_pt": "2026-12-21 07:24:56 PST",
+      "side": "under",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-21 08:00 PT",
+      "status": "pregame",
+      "team": "APP",
+      "type": "prop",
+      "value_pct": null
+    },
     {
       "bot_tradeable": false,
       "card": {
