@@ -3,48 +3,49 @@
   "flags": [
     {
       "admission": "ev",
-      "commence_time": "2026-12-22T00:30:00Z",
-      "edge_pp": 1.16,
-      "edge_pp_shrunk": 0.58,
+      "commence_time": "2026-12-22T01:00:00Z",
+      "edge_pp": 1.88,
+      "edge_pp_shrunk": 0.94,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -1.1592,
-        "novig_taker": -0.1654,
-        "prophetx_taker": -0.0412
+        "kalshi_taker": -0.81,
+        "novig_taker": 0.19,
+        "prophetx_taker": 0.315
       },
-      "ev_pct": 2.51,
-      "event_id": "99573523e1ac8946e9c9d04c403fd737",
+      "ev_pct": 3.77,
+      "event_id": "0470c3ebf82eda785761a3d43ebc6fc3",
       "execution_tier": "taker_viable",
       "fair_bucket": "35-55",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -1.26,
-        "novig_taker": 0.89,
-        "prophetx_taker": 1.16
+        "kalshi_taker": 0.27,
+        "novig_taker": 2.27,
+        "prophetx_taker": 2.52
       },
-      "flagged_at": "2026-12-21T19:17:47.769139+00:00",
-      "game": "Lamar Cardinals @ UT Rio Grande Valley Vaqueros",
+      "flagged_at": "2026-12-21T20:02:40.309219+00:00",
+      "game": "New Mexico Lobos @ Oregon St Beavers",
       "gate_qualifies_pp": false,
-      "id": "eb6e30915b60b8c1",
-      "last_flagged_at": "2026-12-21T19:47:34.208935+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.4724,
-      "pinnacle_last_update": "2026-12-21T19:47:27Z",
-      "pinnacle_quote_age_secs": 7.2,
-      "point": null,
-      "rank_score_pp": -0.0412,
+      "id": "7d40dcbb1b77258d",
+      "last_flagged_at": "2026-12-21T20:02:40.309219+00:00",
+      "market": "spreads",
+      "pinnacle_fair_prob": 0.5188,
+      "pinnacle_last_update": "2026-12-21T20:02:26Z",
+      "pinnacle_quote_age_secs": 14.3,
+      "point": -1.5,
+      "rank_score_pp": 0.315,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
-      "side": "Lamar Cardinals",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.4608,
-      "soft_price_american": 117,
+      "side": "New Mexico Lobos",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.5,
+      "soft_price_american": 100,
       "sport": "basketball_ncaab",
       "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
     }
   ],
-  "generated_at": "2026-12-21T19:47:40.785474+00:00",
+  "generated_at": "2026-12-21T20:02:50.757353+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -54,12 +55,12 @@
     "buckets_before_cap": {
       "20-25": 4,
       "35-55": 1,
-      "<20": 10
+      "<20": 5
     },
-    "dropped_lt25_fair": 14,
-    "favorites_gt50_kept": 0,
+    "dropped_lt25_fair": 9,
+    "favorites_gt50_kept": 1,
     "flags_after_cap": 1,
-    "flags_before_cap": 15,
+    "flags_before_cap": 10,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": 0.0,
@@ -68,7 +69,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-21T19:47:35.216501+00:00",
+  "snapshot_generated_at": "2026-12-21T20:02:41.356829+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
