@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T19:34:41.058270+00:00",
+ "generated_at": "2026-12-21T19:36:40.637220+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "14:31 - 1st Quarter",
+   "detail": "12:50 - 1st Quarter",
    "period": 1,
-   "clock": "14:31",
+   "clock": "12:50",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -35,14 +35,14 @@
    "sport": "NCAAB",
    "espn_id": "401921726",
    "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "9:13 - 2nd Half",
+   "detail": "8:04 - 2nd Half",
    "period": 2,
-   "clock": "9:13",
+   "clock": "8:04",
    "teams": [
     {
      "name": "Miami Hurricanes",
      "abbr": "MIA",
-     "score": 75,
+     "score": 80,
      "home_away": "home",
      "id": "2390"
     },
@@ -56,8 +56,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Somto Cyril bad pass\nturnover",
-   "last_play_id": "401921726123365558",
+   "last_play": "Shelton Henderson makes layup",
+   "last_play_id": "401921726123365902",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -68,14 +68,14 @@
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "5:52 - 1st Half",
+   "detail": "5:31 - 1st Half",
    "period": 1,
-   "clock": "5:52",
+   "clock": "5:31",
    "teams": [
     {
      "name": "Texas A&M Aggies",
      "abbr": "TA&M",
-     "score": 23,
+     "score": 25,
      "home_away": "home",
      "id": "245"
     },
@@ -89,42 +89,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Isaiah Brown subbing in for North Florida",
-   "last_play_id": "401920814123365637",
+   "last_play": "Foul on Jalen Shelley.",
+   "last_play_id": "401920814123365943",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.973,
-    "awayWinPercentage": 0.027000000000000024
+    "homeWinPercentage": 0.979,
+    "awayWinPercentage": 0.02100000000000002
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T19:30:40.243529+00:00",
-   "type": "score",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "team": "South Carolina Upstate Spartans",
-   "from": 48,
-   "to": 49,
-   "detail": "11:12 - 2nd Half",
-   "last_play": "Dante Allen misses 10-foot floating jump shot"
-  },
-  {
-   "ts": "2026-12-21T19:30:40.243558+00:00",
-   "type": "play",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "11:12 - 2nd Half",
-   "possession": null,
-   "last_play": "Dante Allen misses 10-foot floating jump shot"
-  },
-  {
-   "ts": "2026-12-21T19:30:40.243568+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "7:20 - 1st Half",
-   "possession": null,
-   "last_play": "Mackenzie Mgbako subbing out for Texas A&M"
-  },
   {
    "ts": "2026-12-21T19:32:42.690986+00:00",
    "type": "score",
@@ -196,14 +170,50 @@
    "detail": "5:52 - 1st Half",
    "possession": null,
    "last_play": "Isaiah Brown subbing in for North Florida"
+  },
+  {
+   "ts": "2026-12-21T19:36:40.636435+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "Miami Hurricanes",
+   "from": 75,
+   "to": 80,
+   "detail": "8:04 - 2nd Half",
+   "last_play": "Shelton Henderson makes layup"
+  },
+  {
+   "ts": "2026-12-21T19:36:40.636466+00:00",
+   "type": "play",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "detail": "8:04 - 2nd Half",
+   "possession": null,
+   "last_play": "Shelton Henderson makes layup"
+  },
+  {
+   "ts": "2026-12-21T19:36:40.636474+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "Texas A&M Aggies",
+   "from": 23,
+   "to": 25,
+   "detail": "5:31 - 1st Half",
+   "last_play": "Foul on Jalen Shelley."
+  },
+  {
+   "ts": "2026-12-21T19:36:40.636480+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "5:31 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Jalen Shelley."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1380,
-  "NCAAB": 869,
-  "NBA": 1162,
-  "NFL": 719
+  "NCAAF": 886,
+  "NCAAB": 891,
+  "NBA": 945,
+  "NFL": 661
  }
 }
