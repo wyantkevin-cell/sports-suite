@@ -1,113 +1,113 @@
 {
- "generated_at": "2026-12-21T02:36:38.089338+00:00",
+ "generated_at": "2026-12-21T02:38:38.521867+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "7:56 - 2nd Half",
+   "detail": "7:37 - 2nd Half",
    "period": 2,
-   "clock": "7:56",
+   "clock": "7:37",
    "teams": [
     {
      "name": "Missouri Tigers",
      "abbr": "MIZ",
-     "score": 74,
+     "score": 76,
      "home_away": "home",
      "id": "142"
     },
     {
      "name": "Illinois Fighting Illini",
      "abbr": "ILL",
-     "score": 80,
+     "score": 81,
      "home_away": "away",
      "id": "356"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401913533123344805",
+   "last_play": "Foul on David Mirkovic.",
+   "last_play_id": "401913533123344889",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.051,
-    "awayWinPercentage": 0.949
+    "homeWinPercentage": 0.088,
+    "awayWinPercentage": 0.912
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910156",
    "name": "Detroit Pistons at Boston Celtics",
-   "detail": "7:22 - 3rd Quarter",
+   "detail": "6:19 - 3rd Quarter",
    "period": 3,
-   "clock": "7:22",
+   "clock": "6:19",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 80,
+     "score": 86,
      "home_away": "home",
      "id": "2"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 80,
+     "score": 82,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "John Collins defensive rebound",
-   "last_play_id": "401910156411",
+   "last_play": "Payton Pritchard makes 26-foot three pointer",
+   "last_play_id": "401910156433",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.625,
-    "awayWinPercentage": 0.375
+    "homeWinPercentage": 0.758,
+    "awayWinPercentage": 0.242
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910157",
    "name": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "6:50 - 3rd Quarter",
+   "detail": "4:58 - 3rd Quarter",
    "period": 3,
-   "clock": "6:50",
+   "clock": "4:58",
    "teams": [
     {
      "name": "Milwaukee Bucks",
      "abbr": "MIL",
-     "score": 60,
+     "score": 63,
      "home_away": "home",
      "id": "15"
     },
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 66,
+     "score": 69,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Yaxel Lendeborg makes free throw 2 of 2",
-   "last_play_id": "401910157459",
+   "last_play": "Gary Trent Jr. makes 24-foot three point jumper (Ryan Rollins assists)",
+   "last_play_id": "401910157471",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.164,
-    "awayWinPercentage": 0.836
+    "homeWinPercentage": 0.139,
+    "awayWinPercentage": 0.861
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873138",
    "name": "Detroit Lions at Minnesota Vikings",
-   "detail": "1:05 - 2nd Quarter",
+   "detail": "0:30 - 2nd Quarter",
    "period": 2,
-   "clock": "1:05",
+   "clock": "0:30",
    "teams": [
     {
      "name": "Minnesota Vikings",
@@ -125,90 +125,18 @@
     }
    ],
    "possession": "Minnesota Vikings",
-   "down_distance": "2nd & 9 at MIN 44",
-   "last_play": "Timeout #1 by MIN at 01:05.",
-   "last_play_id": "4018731381863",
+   "down_distance": "2nd & 19 at MIN 46",
+   "last_play": "Timeout #3 by MIN at 00:30.",
+   "last_play_id": "4018731381946",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4365,
-    "awayWinPercentage": 0.5635,
+    "homeWinPercentage": 0.4085,
+    "awayWinPercentage": 0.5915,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T02:32:43.584001+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Missouri Tigers",
-   "from": 72,
-   "to": 74,
-   "detail": "8:25 - 2nd Half",
-   "last_play": "Toni Bryant subbing in for Missouri"
-  },
-  {
-   "ts": "2026-12-21T02:32:43.584033+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Illinois Fighting Illini",
-   "from": 78,
-   "to": 80,
-   "detail": "8:25 - 2nd Half",
-   "last_play": "Toni Bryant subbing in for Missouri"
-  },
-  {
-   "ts": "2026-12-21T02:32:43.584040+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "8:25 - 2nd Half",
-   "possession": null,
-   "last_play": "Toni Bryant subbing in for Missouri"
-  },
-  {
-   "ts": "2026-12-21T02:32:43.584047+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Boston Celtics",
-   "team": "Detroit Pistons",
-   "from": 74,
-   "to": 78,
-   "detail": "8:06 - 3rd Quarter",
-   "last_play": "Pistons Full timeout"
-  },
-  {
-   "ts": "2026-12-21T02:32:43.584052+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Boston Celtics",
-   "detail": "8:06 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Pistons Full timeout"
-  },
-  {
-   "ts": "2026-12-21T02:32:43.584057+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Golden State Warriors",
-   "from": 60,
-   "to": 63,
-   "detail": "7:30 - 3rd Quarter",
-   "last_play": "Bucks Full timeout"
-  },
-  {
-   "ts": "2026-12-21T02:32:43.584060+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "7:30 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Bucks Full timeout"
-  },
-  {
-   "ts": "2026-12-21T02:32:43.584065+00:00",
-   "type": "play",
-   "game": "Detroit Lions at Minnesota Vikings",
-   "detail": "2:00 - 2nd Quarter",
-   "possession": "Minnesota Vikings",
-   "last_play": "Two-Minute Warning"
-  },
   {
    "ts": "2026-12-21T02:34:40.038617+00:00",
    "type": "play",
@@ -276,14 +204,106 @@
    "detail": "1:05 - 2nd Quarter",
    "possession": "Minnesota Vikings",
    "last_play": "Timeout #1 by MIN at 01:05."
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521054+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Missouri Tigers",
+   "from": 74,
+   "to": 76,
+   "detail": "7:37 - 2nd Half",
+   "last_play": "Foul on David Mirkovic."
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521084+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Illinois Fighting Illini",
+   "from": 80,
+   "to": 81,
+   "detail": "7:37 - 2nd Half",
+   "last_play": "Foul on David Mirkovic."
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521090+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "7:37 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on David Mirkovic."
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521097+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 80,
+   "to": 86,
+   "detail": "6:19 - 3rd Quarter",
+   "last_play": "Payton Pritchard makes 26-foot three pointer"
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521101+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Boston Celtics",
+   "team": "Detroit Pistons",
+   "from": 80,
+   "to": 82,
+   "detail": "6:19 - 3rd Quarter",
+   "last_play": "Payton Pritchard makes 26-foot three pointer"
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521106+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Boston Celtics",
+   "detail": "6:19 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Payton Pritchard makes 26-foot three pointer"
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521110+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Milwaukee Bucks",
+   "from": 60,
+   "to": 63,
+   "detail": "4:58 - 3rd Quarter",
+   "last_play": "Gary Trent Jr. makes 24-foot three point jumper (Ryan Rollins assists)"
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521114+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Golden State Warriors",
+   "from": 66,
+   "to": 69,
+   "detail": "4:58 - 3rd Quarter",
+   "last_play": "Gary Trent Jr. makes 24-foot three point jumper (Ryan Rollins assists)"
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521117+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "detail": "4:58 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Gary Trent Jr. makes 24-foot three point jumper (Ryan Rollins assists)"
+  },
+  {
+   "ts": "2026-12-21T02:38:38.521121+00:00",
+   "type": "play",
+   "game": "Detroit Lions at Minnesota Vikings",
+   "detail": "0:30 - 2nd Quarter",
+   "possession": "Minnesota Vikings",
+   "last_play": "Timeout #3 by MIN at 00:30."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1056,
-  "NCAAB": 994,
-  "NBA": 563,
-  "NFL": 671
+  "NCAAF": 1279,
+  "NCAAB": 477,
+  "NBA": 1191,
+  "NFL": 744
  }
 }
