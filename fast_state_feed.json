@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-21T02:48:39.491177+00:00",
+ "generated_at": "2026-12-21T02:50:39.506014+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "4:39 - 2nd Half",
+   "detail": "4:06 - 2nd Half",
    "period": 2,
-   "clock": "4:39",
+   "clock": "4:06",
    "teams": [
     {
      "name": "Missouri Tigers",
      "abbr": "MIZ",
-     "score": 81,
+     "score": 83,
      "home_away": "home",
      "id": "142"
     },
@@ -27,54 +27,54 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ethan Brown subbing in for Illinois",
-   "last_play_id": "401913533123345191",
+   "last_play": "Foul on Kennard Davis Jr..",
+   "last_play_id": "401913533123345246",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.016,
-    "awayWinPercentage": 0.984
+    "homeWinPercentage": 0.026,
+    "awayWinPercentage": 0.974
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910156",
    "name": "Detroit Pistons at Boston Celtics",
-   "detail": "2:03 - 3rd Quarter",
+   "detail": "34.9 - 3rd Quarter",
    "period": 3,
-   "clock": "2:03",
+   "clock": "34.9",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 90,
+     "score": 91,
      "home_away": "home",
      "id": "2"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 87,
+     "score": 92,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Pistons defensive team rebound",
-   "last_play_id": "401910156490",
+   "last_play": "Jayson Tatum misses shot",
+   "last_play_id": "401910156503",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.726,
-    "awayWinPercentage": 0.274
+    "homeWinPercentage": 0.555,
+    "awayWinPercentage": 0.44499999999999995
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910157",
    "name": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "1:21 - 3rd Quarter",
+   "detail": "30.8 - 3rd Quarter",
    "period": 3,
-   "clock": "1:21",
+   "clock": "30.8",
    "teams": [
     {
      "name": "Milwaukee Bucks",
@@ -86,19 +86,19 @@
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 80,
+     "score": 83,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Kasparas Jakucionis personal foul",
-   "last_play_id": "401910157535",
+   "last_play": "Yaxel Lendeborg makes driving layup (Brandon Williams assists)",
+   "last_play_id": "401910157542",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.142,
-    "awayWinPercentage": 0.858
+    "homeWinPercentage": 0.105,
+    "awayWinPercentage": 0.895
    }
   },
   {
@@ -137,88 +137,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T02:44:37.707368+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Illinois Fighting Illini",
-   "from": 85,
-   "to": 86,
-   "detail": "6:04 - 2nd Half",
-   "last_play": "team  misses shot"
-  },
-  {
-   "ts": "2026-12-21T02:44:37.707400+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "6:04 - 2nd Half",
-   "possession": null,
-   "last_play": "team  misses shot"
-  },
-  {
-   "ts": "2026-12-21T02:44:37.707409+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 88,
-   "to": 90,
-   "detail": "2:42 - 3rd Quarter",
-   "last_play": "Hugo Gonzalez defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:44:37.707415+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Boston Celtics",
-   "detail": "2:42 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Hugo Gonzalez defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:44:37.707419+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Milwaukee Bucks",
-   "from": 66,
-   "to": 72,
-   "detail": "3:01 - 3rd Quarter",
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-21T02:44:37.707423+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Golden State Warriors",
-   "from": 71,
-   "to": 73,
-   "detail": "3:01 - 3rd Quarter",
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-21T02:44:37.707426+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "3:01 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-21T02:44:37.707430+00:00",
-   "type": "score",
-   "game": "Detroit Lions at Minnesota Vikings",
-   "team": "Minnesota Vikings",
-   "from": 7,
-   "to": 10,
-   "detail": "Halftime",
-   "last_play": "END QUARTER 2"
-  },
-  {
-   "ts": "2026-12-21T02:44:37.707433+00:00",
-   "type": "play",
-   "game": "Detroit Lions at Minnesota Vikings",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
   {
    "ts": "2026-12-21T02:46:37.976621+00:00",
    "type": "score",
@@ -316,14 +234,78 @@
    "detail": "1:21 - 3rd Quarter",
    "possession": null,
    "last_play": "Kasparas Jakucionis personal foul"
+  },
+  {
+   "ts": "2026-12-21T02:50:39.493567+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Missouri Tigers",
+   "from": 81,
+   "to": 83,
+   "detail": "4:06 - 2nd Half",
+   "last_play": "Foul on Kennard Davis Jr.."
+  },
+  {
+   "ts": "2026-12-21T02:50:39.493598+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "4:06 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on Kennard Davis Jr.."
+  },
+  {
+   "ts": "2026-12-21T02:50:39.493606+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 90,
+   "to": 91,
+   "detail": "34.9 - 3rd Quarter",
+   "last_play": "Jayson Tatum misses shot"
+  },
+  {
+   "ts": "2026-12-21T02:50:39.493610+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Boston Celtics",
+   "team": "Detroit Pistons",
+   "from": 87,
+   "to": 92,
+   "detail": "34.9 - 3rd Quarter",
+   "last_play": "Jayson Tatum misses shot"
+  },
+  {
+   "ts": "2026-12-21T02:50:39.493615+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Boston Celtics",
+   "detail": "34.9 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Jayson Tatum misses shot"
+  },
+  {
+   "ts": "2026-12-21T02:50:39.493621+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Golden State Warriors",
+   "from": 80,
+   "to": 83,
+   "detail": "30.8 - 3rd Quarter",
+   "last_play": "Yaxel Lendeborg makes driving layup (Brandon Williams assists)"
+  },
+  {
+   "ts": "2026-12-21T02:50:39.493625+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "detail": "30.8 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Yaxel Lendeborg makes driving layup (Brandon Williams assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1456,
-  "NCAAB": 860,
-  "NBA": 955,
-  "NFL": 1027
+  "NCAAF": 1136,
+  "NCAAB": 845,
+  "NBA": 1175,
+  "NFL": 1191
  }
 }
