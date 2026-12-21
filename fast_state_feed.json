@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T19:44:46.378809+00:00",
+ "generated_at": "2026-12-21T19:46:41.695426+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "9:26 - 1st Quarter",
+   "detail": "9:16 - 1st Quarter",
    "period": 1,
-   "clock": "9:26",
+   "clock": "9:16",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -25,44 +25,44 @@
      "id": "2711"
     }
    ],
-   "possession": "Western Michigan Broncos",
-   "down_distance": "4th & 4 at WMU 49",
-   "last_play": "(10:01) Shotgun #4 C.Cabana rush left for 1 yard loss to the WMU49 (#29 T.Payne; #5 D.Russell)",
-   "last_play_id": "40187440854",
+   "possession": "Texas State Bobcats",
+   "down_distance": "1st & 10 at TXST 29",
+   "last_play": "(09:26) #25 R.Millmore punt 39 yards to the TXS12 #3 Z.Sample return 17 yards to the TXS27 fumbled by #3 Z.Sample at TXS27 forced by #45 A.Baker recovered by TXS #27 J.Smith at TXS29, End Of Play",
+   "last_play_id": "40187440859",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6979,
-    "awayWinPercentage": 0.30210000000000004,
-    "secondsLeft": 3299
+    "homeWinPercentage": 0.7107,
+    "awayWinPercentage": 0.2893,
+    "secondsLeft": 3256
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921726",
    "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "4:58 - 2nd Half",
+   "detail": "4:09 - 2nd Half",
    "period": 2,
-   "clock": "4:58",
+   "clock": "4:09",
    "teams": [
     {
      "name": "Miami Hurricanes",
      "abbr": "MIA",
-     "score": 86,
+     "score": 90,
      "home_away": "home",
      "id": "2390"
     },
     {
      "name": "South Carolina Upstate Spartans",
      "abbr": "UPST",
-     "score": 60,
+     "score": 63,
      "home_away": "away",
      "id": "2908"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Somto Cyril makes free throw 1 of 2",
-   "last_play_id": "401921726123367259",
+   "last_play": "Acaden Lewis turnover",
+   "last_play_id": "401921726123367464",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,63 +73,37 @@
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "1:28 - 1st Half",
+   "detail": "0:00 - 1st Half",
    "period": 1,
-   "clock": "1:28",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Texas A&M Aggies",
      "abbr": "TA&M",
-     "score": 29,
+     "score": 33,
      "home_away": "home",
      "id": "245"
     },
     {
      "name": "North Florida Ospreys",
      "abbr": "UNF",
-     "score": 28,
+     "score": 33,
      "home_away": "away",
      "id": "2454"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zach Clemence Defensive Rebound.",
-   "last_play_id": "401920814123367250",
+   "last_play": "Mackenzie Mgbako makes layup (Jalen Shelley assists)",
+   "last_play_id": "401920814123367460",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.968,
-    "awayWinPercentage": 0.03200000000000003
+    "homeWinPercentage": 0.957,
+    "awayWinPercentage": 0.04300000000000004
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T19:40:39.430954+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "12:11 - 1st Quarter",
-   "possession": "Western Michigan Broncos",
-   "last_play": "Timeout Western Michigan, clock 12:11"
-  },
-  {
-   "ts": "2026-12-21T19:40:39.430990+00:00",
-   "type": "score",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "team": "South Carolina Upstate Spartans",
-   "from": 54,
-   "to": 56,
-   "detail": "7:01 - 2nd Half",
-   "last_play": "David Tubek makes 10-foot turnaround jump shot"
-  },
-  {
-   "ts": "2026-12-21T19:40:39.430998+00:00",
-   "type": "play",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "7:01 - 2nd Half",
-   "possession": null,
-   "last_play": "David Tubek makes 10-foot turnaround jump shot"
-  },
   {
    "ts": "2026-12-21T19:42:43.780210+00:00",
    "type": "play",
@@ -227,14 +201,78 @@
    "detail": "1:28 - 1st Half",
    "possession": null,
    "last_play": "Zach Clemence Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T19:46:41.694352+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "9:16 - 1st Quarter",
+   "possession": "Texas State Bobcats",
+   "last_play": "(09:26) #25 R.Millmore punt 39 yards to the TXS12 #3 Z.Sample return 17 yards to the TXS27 fumbled by #3 Z.Sample at TXS27 forced by #45 A.Baker recovered by TXS #27 J.Smith at TXS29, End Of Play"
+  },
+  {
+   "ts": "2026-12-21T19:46:41.694386+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "Miami Hurricanes",
+   "from": 86,
+   "to": 90,
+   "detail": "4:09 - 2nd Half",
+   "last_play": "Acaden Lewis turnover"
+  },
+  {
+   "ts": "2026-12-21T19:46:41.694393+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "South Carolina Upstate Spartans",
+   "from": 60,
+   "to": 63,
+   "detail": "4:09 - 2nd Half",
+   "last_play": "Acaden Lewis turnover"
+  },
+  {
+   "ts": "2026-12-21T19:46:41.694399+00:00",
+   "type": "play",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "detail": "4:09 - 2nd Half",
+   "possession": null,
+   "last_play": "Acaden Lewis turnover"
+  },
+  {
+   "ts": "2026-12-21T19:46:41.694404+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "Texas A&M Aggies",
+   "from": 29,
+   "to": 33,
+   "detail": "0:00 - 1st Half",
+   "last_play": "Mackenzie Mgbako makes layup (Jalen Shelley assists)"
+  },
+  {
+   "ts": "2026-12-21T19:46:41.694408+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "North Florida Ospreys",
+   "from": 28,
+   "to": 33,
+   "detail": "0:00 - 1st Half",
+   "last_play": "Mackenzie Mgbako makes layup (Jalen Shelley assists)"
+  },
+  {
+   "ts": "2026-12-21T19:46:41.694412+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "0:00 - 1st Half",
+   "possession": null,
+   "last_play": "Mackenzie Mgbako makes layup (Jalen Shelley assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1162,
-  "NCAAB": 737,
-  "NBA": 759,
-  "NFL": 827
+  "NCAAF": 1339,
+  "NCAAB": 905,
+  "NBA": 1134,
+  "NFL": 1081
  }
 }
