@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T22:16:42.883697+00:00",
+ "generated_at": "2026-12-21T22:18:42.779385+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "2:56 - 3rd Quarter",
+   "detail": "0:57 - 3rd Quarter",
    "period": 3,
-   "clock": "2:56",
+   "clock": "0:57",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -25,78 +25,52 @@
      "id": "2711"
     }
    ],
-   "possession": "Western Michigan Broncos",
-   "down_distance": "2nd & 15 at TXST 23",
-   "last_play": "(02:59) Shotgun #13 M.Reynolds sacked for loss of 5 yards to the TXS23 (#11 T.Burkhalter)",
-   "last_play_id": "401874408644",
+   "possession": "Texas State Bobcats",
+   "down_distance": "1st & 10 at TXST 25",
+   "last_play": "(00:59) #32 D.Kelly field goal attempt from 43 yards NO GOOD (H: #25 R.Millmore, LS: #46 D.Doyle), clock 00:57, End Of Play",
+   "last_play_id": "401874408658",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9965,
-    "awayWinPercentage": 0.0034999999999999476,
-    "secondsLeft": 1076
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009,
+    "secondsLeft": 957
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921829",
    "name": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "14:22 - 1st Half",
+   "detail": "13:20 - 1st Half",
    "period": 1,
-   "clock": "14:22",
+   "clock": "13:20",
    "teams": [
     {
      "name": "Vanderbilt Commodores",
      "abbr": "VAN",
-     "score": 5,
+     "score": 6,
      "home_away": "home",
      "id": "238"
     },
     {
      "name": "Milwaukee Panthers",
      "abbr": "MILW",
-     "score": 9,
+     "score": 14,
      "home_away": "away",
      "id": "270"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Chandler Jackson.",
-   "last_play_id": "401921829123380701",
+   "last_play": "Vanderbilt Timeout",
+   "last_play_id": "401921829123380792",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.985,
-    "awayWinPercentage": 0.015000000000000013
+    "homeWinPercentage": 0.973,
+    "awayWinPercentage": 0.027000000000000024
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T22:12:40.015076+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "4:30 - 3rd Quarter",
-   "possession": "Western Michigan Broncos",
-   "last_play": "(03:49) Shotgun #13 M.Reynolds pass incomplete short left to #7 B.Brooks"
-  },
-  {
-   "ts": "2026-12-21T22:12:40.015138+00:00",
-   "type": "score",
-   "game": "Milwaukee Panthers at Vanderbilt Commodores",
-   "team": "Vanderbilt Commodores",
-   "from": 3,
-   "to": 5,
-   "detail": "15:04 - 1st Half",
-   "last_play": "team  misses shot"
-  },
-  {
-   "ts": "2026-12-21T22:12:40.015146+00:00",
-   "type": "play",
-   "game": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "15:04 - 1st Half",
-   "possession": null,
-   "last_play": "team  misses shot"
-  },
   {
    "ts": "2026-12-21T22:14:41.208034+00:00",
    "type": "score",
@@ -148,14 +122,50 @@
    "detail": "14:22 - 1st Half",
    "possession": null,
    "last_play": "Foul on Chandler Jackson."
+  },
+  {
+   "ts": "2026-12-21T22:18:42.776677+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "0:57 - 3rd Quarter",
+   "possession": "Texas State Bobcats",
+   "last_play": "(00:59) #32 D.Kelly field goal attempt from 43 yards NO GOOD (H: #25 R.Millmore, LS: #46 D.Doyle), clock 00:57, End Of Play"
+  },
+  {
+   "ts": "2026-12-21T22:18:42.776717+00:00",
+   "type": "score",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "team": "Vanderbilt Commodores",
+   "from": 5,
+   "to": 6,
+   "detail": "13:20 - 1st Half",
+   "last_play": "Vanderbilt Timeout"
+  },
+  {
+   "ts": "2026-12-21T22:18:42.776723+00:00",
+   "type": "score",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "team": "Milwaukee Panthers",
+   "from": 9,
+   "to": 14,
+   "detail": "13:20 - 1st Half",
+   "last_play": "Vanderbilt Timeout"
+  },
+  {
+   "ts": "2026-12-21T22:18:42.776728+00:00",
+   "type": "play",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "detail": "13:20 - 1st Half",
+   "possession": null,
+   "last_play": "Vanderbilt Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2572,
-  "NCAAB": 2195,
-  "NBA": 1517,
-  "NFL": 1693
+  "NCAAF": 1967,
+  "NCAAB": 1811,
+  "NBA": 1859,
+  "NFL": 1723
  }
 }
