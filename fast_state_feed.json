@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:38:59.645650+00:00",
+ "generated_at": "2026-12-21T19:40:39.432008+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -25,19 +25,24 @@
      "id": "2711"
     }
    ],
-   "possession": null,
+   "possession": "Western Michigan Broncos",
    "down_distance": null,
-   "last_play": null,
-   "last_play_id": null,
-   "win_prob": {}
+   "last_play": "Timeout Western Michigan, clock 12:11",
+   "last_play_id": "40187440841",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.6934,
+    "awayWinPercentage": 0.3066,
+    "secondsLeft": 3431
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921726",
    "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "7:25 - 2nd Half",
+   "detail": "7:01 - 2nd Half",
    "period": 2,
-   "clock": "7:25",
+   "clock": "7:01",
    "teams": [
     {
      "name": "Miami Hurricanes",
@@ -49,15 +54,15 @@
     {
      "name": "South Carolina Upstate Spartans",
      "abbr": "UPST",
-     "score": 54,
+     "score": 56,
      "home_away": "away",
      "id": "2908"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921726123366037",
+   "last_play": "David Tubek makes 10-foot turnaround jump shot",
+   "last_play_id": "401921726123366611",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -99,42 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T19:34:41.057444+00:00",
-   "type": "score",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "team": "South Carolina Upstate Spartans",
-   "from": 51,
-   "to": 54,
-   "detail": "9:13 - 2nd Half",
-   "last_play": "Somto Cyril bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-21T19:34:41.057477+00:00",
-   "type": "play",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "9:13 - 2nd Half",
-   "possession": null,
-   "last_play": "Somto Cyril bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-21T19:34:41.057509+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 19,
-   "to": 23,
-   "detail": "5:52 - 1st Half",
-   "last_play": "Isaiah Brown subbing in for North Florida"
-  },
-  {
-   "ts": "2026-12-21T19:34:41.057516+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "5:52 - 1st Half",
-   "possession": null,
-   "last_play": "Isaiah Brown subbing in for North Florida"
-  },
   {
    "ts": "2026-12-21T19:36:40.636435+00:00",
    "type": "score",
@@ -206,14 +175,40 @@
    "detail": "3:29 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-21T19:40:39.430954+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "12:11 - 1st Quarter",
+   "possession": "Western Michigan Broncos",
+   "last_play": "Timeout Western Michigan, clock 12:11"
+  },
+  {
+   "ts": "2026-12-21T19:40:39.430990+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "South Carolina Upstate Spartans",
+   "from": 54,
+   "to": 56,
+   "detail": "7:01 - 2nd Half",
+   "last_play": "David Tubek makes 10-foot turnaround jump shot"
+  },
+  {
+   "ts": "2026-12-21T19:40:39.430998+00:00",
+   "type": "play",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "detail": "7:01 - 2nd Half",
+   "possession": null,
+   "last_play": "David Tubek makes 10-foot turnaround jump shot"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1122,
-  "NCAAB": 1246,
-  "NBA": 1075,
-  "NFL": 829
+  "NCAAF": 1096,
+  "NCAAB": 880,
+  "NBA": 1122,
+  "NFL": 881
  }
 }
