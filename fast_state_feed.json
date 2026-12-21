@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-21T02:40:42.071977+00:00",
+ "generated_at": "2026-12-21T02:42:37.033124+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "7:05 - 2nd Half",
+   "detail": "6:30 - 2nd Half",
    "period": 2,
-   "clock": "7:05",
+   "clock": "6:30",
    "teams": [
     {
      "name": "Missouri Tigers",
      "abbr": "MIZ",
-     "score": 77,
+     "score": 79,
      "home_away": "home",
      "id": "142"
     },
     {
      "name": "Illinois Fighting Illini",
      "abbr": "ILL",
-     "score": 83,
+     "score": 85,
      "home_away": "away",
      "id": "356"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Stefan Vaaks makes free throw 1 of 2",
-   "last_play_id": "401913533123344956",
+   "last_play": "Foul on Toni Bryant.",
+   "last_play_id": "401913533123345007",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.046,
-    "awayWinPercentage": 0.954
+    "homeWinPercentage": 0.053,
+    "awayWinPercentage": 0.947
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910156",
    "name": "Detroit Pistons at Boston Celtics",
-   "detail": "4:45 - 3rd Quarter",
+   "detail": "3:48 - 3rd Quarter",
    "period": 3,
-   "clock": "4:45",
+   "clock": "3:48",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -53,33 +53,33 @@
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 85,
+     "score": 87,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jayson Tatum defensive rebound",
-   "last_play_id": "401910156450",
+   "last_play": "Celtics offensive team rebound",
+   "last_play_id": "401910156460",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.759,
-    "awayWinPercentage": 0.241
+    "homeWinPercentage": 0.691,
+    "awayWinPercentage": 0.30900000000000005
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910157",
    "name": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "4:58 - 3rd Quarter",
+   "detail": "4:22 - 3rd Quarter",
    "period": 3,
-   "clock": "4:58",
+   "clock": "4:22",
    "teams": [
     {
      "name": "Milwaukee Bucks",
      "abbr": "MIL",
-     "score": 63,
+     "score": 66,
      "home_away": "home",
      "id": "15"
     },
@@ -93,21 +93,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bucks Full timeout",
-   "last_play_id": "401910157474",
+   "last_play": "Brandon Williams lost ball turnover (Cormac Ryan steals)",
+   "last_play_id": "401910157495",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.117,
-    "awayWinPercentage": 0.883
+    "homeWinPercentage": 0.189,
+    "awayWinPercentage": 0.8109999999999999
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873138",
    "name": "Detroit Lions at Minnesota Vikings",
-   "detail": "0:25 - 2nd Quarter",
+   "detail": "0:01 - 2nd Quarter",
    "period": 2,
-   "clock": "0:25",
+   "clock": "0:01",
    "teams": [
     {
      "name": "Minnesota Vikings",
@@ -125,62 +125,18 @@
     }
    ],
    "possession": "Minnesota Vikings",
-   "down_distance": "1st & 10 at DET 48",
-   "last_play": " (Shotgun) K.Cousins pass incomplete deep right to M.Price.\nPENALTY on DET-R.McCreary, Illegal Contact, 5 yards, enforced at MIN 47 - No Play.",
-   "last_play_id": "4018731381989",
+   "down_distance": "2nd & 10 at DET 31",
+   "last_play": " K.Cousins spiked the ball to stop the clock.",
+   "last_play_id": "4018731382078",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4438,
-    "awayWinPercentage": 0.5562,
+    "homeWinPercentage": 0.4767,
+    "awayWinPercentage": 0.5233,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T02:36:38.088489+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Boston Celtics",
-   "team": "Detroit Pistons",
-   "from": 78,
-   "to": 80,
-   "detail": "7:22 - 3rd Quarter",
-   "last_play": "John Collins defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:36:38.088520+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Boston Celtics",
-   "detail": "7:22 - 3rd Quarter",
-   "possession": null,
-   "last_play": "John Collins defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T02:36:38.088528+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Golden State Warriors",
-   "from": 63,
-   "to": 66,
-   "detail": "6:50 - 3rd Quarter",
-   "last_play": "Yaxel Lendeborg makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-21T02:36:38.088532+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "6:50 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Yaxel Lendeborg makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-21T02:36:38.088537+00:00",
-   "type": "play",
-   "game": "Detroit Lions at Minnesota Vikings",
-   "detail": "1:05 - 2nd Quarter",
-   "possession": "Minnesota Vikings",
-   "last_play": "Timeout #1 by MIN at 01:05."
-  },
   {
    "ts": "2026-12-21T02:38:38.521054+00:00",
    "type": "score",
@@ -354,14 +310,86 @@
    "detail": "0:25 - 2nd Quarter",
    "possession": "Minnesota Vikings",
    "last_play": " (Shotgun) K.Cousins pass incomplete deep right to M.Price.\nPENALTY on DET-R.McCreary, Illegal Contact, 5 yards, enforced at MIN 47 - No Play."
+  },
+  {
+   "ts": "2026-12-21T02:42:37.032137+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Missouri Tigers",
+   "from": 77,
+   "to": 79,
+   "detail": "6:30 - 2nd Half",
+   "last_play": "Foul on Toni Bryant."
+  },
+  {
+   "ts": "2026-12-21T02:42:37.032169+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Illinois Fighting Illini",
+   "from": 83,
+   "to": 85,
+   "detail": "6:30 - 2nd Half",
+   "last_play": "Foul on Toni Bryant."
+  },
+  {
+   "ts": "2026-12-21T02:42:37.032176+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "6:30 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on Toni Bryant."
+  },
+  {
+   "ts": "2026-12-21T02:42:37.032183+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Boston Celtics",
+   "team": "Detroit Pistons",
+   "from": 85,
+   "to": 87,
+   "detail": "3:48 - 3rd Quarter",
+   "last_play": "Celtics offensive team rebound"
+  },
+  {
+   "ts": "2026-12-21T02:42:37.032188+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Boston Celtics",
+   "detail": "3:48 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Celtics offensive team rebound"
+  },
+  {
+   "ts": "2026-12-21T02:42:37.032193+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Milwaukee Bucks",
+   "from": 63,
+   "to": 66,
+   "detail": "4:22 - 3rd Quarter",
+   "last_play": "Brandon Williams lost ball turnover (Cormac Ryan steals)"
+  },
+  {
+   "ts": "2026-12-21T02:42:37.032197+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "detail": "4:22 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Brandon Williams lost ball turnover (Cormac Ryan steals)"
+  },
+  {
+   "ts": "2026-12-21T02:42:37.032202+00:00",
+   "type": "play",
+   "game": "Detroit Lions at Minnesota Vikings",
+   "detail": "0:01 - 2nd Quarter",
+   "possession": "Minnesota Vikings",
+   "last_play": " K.Cousins spiked the ball to stop the clock."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 901,
-  "NCAAB": 907,
-  "NBA": 796,
-  "NFL": 778
+  "NCAAF": 1210,
+  "NCAAB": 677,
+  "NBA": 978,
+  "NFL": 818
  }
 }
