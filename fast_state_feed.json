@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T02:46:37.977549+00:00",
+ "generated_at": "2026-12-21T02:48:39.491177+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "5:21 - 2nd Half",
+   "detail": "4:39 - 2nd Half",
    "period": 2,
-   "clock": "5:21",
+   "clock": "4:39",
    "teams": [
     {
      "name": "Missouri Tigers",
@@ -20,28 +20,28 @@
     {
      "name": "Illinois Fighting Illini",
      "abbr": "ILL",
-     "score": 86,
+     "score": 91,
      "home_away": "away",
      "id": "356"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Jason Crowe Jr..",
-   "last_play_id": "401913533123345118",
+   "last_play": "Ethan Brown subbing in for Illinois",
+   "last_play_id": "401913533123345191",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.065,
-    "awayWinPercentage": 0.935
+    "homeWinPercentage": 0.016,
+    "awayWinPercentage": 0.984
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910156",
    "name": "Detroit Pistons at Boston Celtics",
-   "detail": "2:27 - 3rd Quarter",
+   "detail": "2:03 - 3rd Quarter",
    "period": 3,
-   "clock": "2:27",
+   "clock": "2:03",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -60,45 +60,45 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Celtics Full timeout",
-   "last_play_id": "401910156488",
+   "last_play": "Pistons defensive team rebound",
+   "last_play_id": "401910156490",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.761,
-    "awayWinPercentage": 0.239
+    "homeWinPercentage": 0.726,
+    "awayWinPercentage": 0.274
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910157",
    "name": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "2:33 - 3rd Quarter",
+   "detail": "1:21 - 3rd Quarter",
    "period": 3,
-   "clock": "2:33",
+   "clock": "1:21",
    "teams": [
     {
      "name": "Milwaukee Bucks",
      "abbr": "MIL",
-     "score": 72,
+     "score": 75,
      "home_away": "home",
      "id": "15"
     },
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 75,
+     "score": 80,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Brandin Podziemski enters the game for Stephen Curry",
-   "last_play_id": "401910157521",
+   "last_play": "Kasparas Jakucionis personal foul",
+   "last_play_id": "401910157535",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.281,
-    "awayWinPercentage": 0.719
+    "homeWinPercentage": 0.142,
+    "awayWinPercentage": 0.858
    }
   },
   {
@@ -137,78 +137,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T02:42:37.032137+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Missouri Tigers",
-   "from": 77,
-   "to": 79,
-   "detail": "6:30 - 2nd Half",
-   "last_play": "Foul on Toni Bryant."
-  },
-  {
-   "ts": "2026-12-21T02:42:37.032169+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Illinois Fighting Illini",
-   "from": 83,
-   "to": 85,
-   "detail": "6:30 - 2nd Half",
-   "last_play": "Foul on Toni Bryant."
-  },
-  {
-   "ts": "2026-12-21T02:42:37.032176+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "6:30 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Toni Bryant."
-  },
-  {
-   "ts": "2026-12-21T02:42:37.032183+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Boston Celtics",
-   "team": "Detroit Pistons",
-   "from": 85,
-   "to": 87,
-   "detail": "3:48 - 3rd Quarter",
-   "last_play": "Celtics offensive team rebound"
-  },
-  {
-   "ts": "2026-12-21T02:42:37.032188+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Boston Celtics",
-   "detail": "3:48 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Celtics offensive team rebound"
-  },
-  {
-   "ts": "2026-12-21T02:42:37.032193+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Milwaukee Bucks",
-   "from": 63,
-   "to": 66,
-   "detail": "4:22 - 3rd Quarter",
-   "last_play": "Brandon Williams lost ball turnover (Cormac Ryan steals)"
-  },
-  {
-   "ts": "2026-12-21T02:42:37.032197+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "4:22 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Brandon Williams lost ball turnover (Cormac Ryan steals)"
-  },
-  {
-   "ts": "2026-12-21T02:42:37.032202+00:00",
-   "type": "play",
-   "game": "Detroit Lions at Minnesota Vikings",
-   "detail": "0:01 - 2nd Quarter",
-   "possession": "Minnesota Vikings",
-   "last_play": " K.Cousins spiked the ball to stop the clock."
-  },
   {
    "ts": "2026-12-21T02:44:37.707368+00:00",
    "type": "score",
@@ -334,14 +262,68 @@
    "detail": "2:33 - 3rd Quarter",
    "possession": null,
    "last_play": "Brandin Podziemski enters the game for Stephen Curry"
+  },
+  {
+   "ts": "2026-12-21T02:48:39.490152+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Illinois Fighting Illini",
+   "from": 86,
+   "to": 91,
+   "detail": "4:39 - 2nd Half",
+   "last_play": "Ethan Brown subbing in for Illinois"
+  },
+  {
+   "ts": "2026-12-21T02:48:39.490185+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "4:39 - 2nd Half",
+   "possession": null,
+   "last_play": "Ethan Brown subbing in for Illinois"
+  },
+  {
+   "ts": "2026-12-21T02:48:39.490195+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Boston Celtics",
+   "detail": "2:03 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Pistons defensive team rebound"
+  },
+  {
+   "ts": "2026-12-21T02:48:39.490201+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Milwaukee Bucks",
+   "from": 72,
+   "to": 75,
+   "detail": "1:21 - 3rd Quarter",
+   "last_play": "Kasparas Jakucionis personal foul"
+  },
+  {
+   "ts": "2026-12-21T02:48:39.490205+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Golden State Warriors",
+   "from": 75,
+   "to": 80,
+   "detail": "1:21 - 3rd Quarter",
+   "last_play": "Kasparas Jakucionis personal foul"
+  },
+  {
+   "ts": "2026-12-21T02:48:39.490209+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "detail": "1:21 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Kasparas Jakucionis personal foul"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 943,
-  "NCAAB": 827,
-  "NBA": 573,
-  "NFL": 686
+  "NCAAF": 1456,
+  "NCAAB": 860,
+  "NBA": 955,
+  "NFL": 1027
  }
 }
