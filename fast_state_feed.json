@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T21:04:43.393441+00:00",
+ "generated_at": "2026-12-21T21:06:46.061967+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "0:49 - 2nd Quarter",
+   "detail": "0:29 - 2nd Quarter",
    "period": 2,
-   "clock": "0:49",
+   "clock": "0:29",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Texas State Bobcats",
-   "down_distance": "1st & 10 at WMU 19",
-   "last_play": "(00:53) No Huddle-Shotgun #8 B.Jackson rush left for 14 yards gain to the WMU09, out of bounds at WMU09, 1ST DOWN, PENALTY TXS Holding (#75 R.Jackson) 10 yards from WMU09 to WMU19",
-   "last_play_id": "401874408398",
+   "down_distance": null,
+   "last_play": "Timeout Texas State, clock 00:38",
+   "last_play_id": "401874408410",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9916,
-    "awayWinPercentage": 0.008399999999999963,
-    "secondsLeft": 1849
+    "homeWinPercentage": 0.99,
+    "awayWinPercentage": 0.010000000000000009,
+    "secondsLeft": 1837
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "0:33 - 2nd Half",
+   "detail": "0:00 - 2nd Half",
    "period": 2,
-   "clock": "0:33",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Texas A&M Aggies",
@@ -54,15 +54,15 @@
     {
      "name": "North Florida Ospreys",
      "abbr": "UNF",
-     "score": 71,
+     "score": 73,
      "home_away": "away",
      "id": "2454"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Lukas Walls.",
-   "last_play_id": "401920814123375348",
+   "last_play": "Lukas Walls Offensive Rebound.",
+   "last_play_id": "401920814123375487",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -71,42 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T21:00:41.008364+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "team": "Texas State Bobcats",
-   "from": 29,
-   "to": 30,
-   "detail": "1:56 - 2nd Quarter",
-   "last_play": "(J. Bonilla KICK)"
-  },
-  {
-   "ts": "2026-12-21T21:00:41.008415+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "1:56 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(J. Bonilla KICK)"
-  },
-  {
-   "ts": "2026-12-21T21:00:41.008426+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 83,
-   "to": 86,
-   "detail": "2:31 - 2nd Half",
-   "last_play": "Cade Phillips Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-21T21:00:41.008434+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "2:31 - 2nd Half",
-   "possession": null,
-   "last_play": "Cade Phillips Defensive Rebound."
-  },
   {
    "ts": "2026-12-21T21:02:41.598705+00:00",
    "type": "play",
@@ -178,6 +142,32 @@
    "detail": "0:33 - 2nd Half",
    "possession": null,
    "last_play": "Foul on Lukas Walls."
+  },
+  {
+   "ts": "2026-12-21T21:06:45.323344+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "0:29 - 2nd Quarter",
+   "possession": "Texas State Bobcats",
+   "last_play": "Timeout Texas State, clock 00:38"
+  },
+  {
+   "ts": "2026-12-21T21:06:45.323386+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "North Florida Ospreys",
+   "from": 71,
+   "to": 73,
+   "detail": "0:00 - 2nd Half",
+   "last_play": "Lukas Walls Offensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T21:06:45.323394+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "0:00 - 2nd Half",
+   "possession": null,
+   "last_play": "Lukas Walls Offensive Rebound."
   }
  ],
  "price_velocity": [],
@@ -186,31 +176,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC21NEKC-NE",
-   "ts": "2026-12-21T21:04:42.669673+00:00",
+   "ts": "2026-12-21T21:06:45.340257+00:00",
    "best_bid": 0.16,
    "best_ask": 0.17000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 153816.17,
-   "near_ask_usd": 9576534.48,
-   "near_bid_qty": 1034525.56,
-   "near_ask_qty": 11652496.82,
+   "near_bid_usd": 153795.7,
+   "near_ask_usd": 9307335.97,
+   "near_bid_qty": 1034392.06,
+   "near_ask_qty": 11324859.3,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 9730350.65,
-   "bid_share": 0.0158,
+   "total_near_usd": 9461131.66,
+   "bid_share": 0.0163,
    "share_basis": "usd",
-   "bid_share_usd": 0.0158,
-   "bid_share_qty": 0.0815,
+   "bid_share_usd": 0.0163,
+   "bid_share_qty": 0.0837,
    "dominant_side": "ask",
-   "side_share": 0.9842,
+   "side_share": 0.9837,
    "one_sided": false,
-   "full_bid_share_usd": 0.0257,
-   "full_total_usd": 10860860.8,
+   "full_bid_share_usd": 0.0264,
+   "full_total_usd": 10591429.04,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 722,
+   "latency_ms": 667,
    "game": "New England Patriots @ Kansas City Chiefs",
    "side": "New England Patriots",
    "sport": "americanfootball_nfl",
@@ -219,38 +209,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0158,
+   "candidate_side_share": 0.0163,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ne-kc-2026-12-21",
-   "ts": "2026-12-21T21:04:42.670394+00:00",
+   "ts": "2026-12-21T21:06:45.340844+00:00",
    "best_bid": 0.16,
    "best_ask": 0.1625,
    "spread": 0.0025,
    "band": 0.05,
-   "near_bid_usd": 267121.99,
-   "near_ask_usd": 1729469.6,
-   "near_bid_qty": 1748018.27,
-   "near_ask_qty": 2093672.83,
+   "near_bid_usd": 266314.31,
+   "near_ask_usd": 1728271.31,
+   "near_bid_qty": 1742809.77,
+   "near_ask_qty": 2092416.78,
    "near_bid_levels": 17,
    "near_ask_levels": 19,
-   "total_near_usd": 1996591.59,
-   "bid_share": 0.1338,
+   "total_near_usd": 1994585.62,
+   "bid_share": 0.1335,
    "share_basis": "usd",
-   "bid_share_usd": 0.1338,
-   "bid_share_qty": 0.455,
+   "bid_share_usd": 0.1335,
+   "bid_share_qty": 0.4544,
    "dominant_side": "ask",
-   "side_share": 0.8662,
+   "side_share": 0.8665,
    "one_sided": false,
-   "full_bid_share_usd": 0.1372,
-   "full_total_usd": 2192538.4,
+   "full_bid_share_usd": 0.1368,
+   "full_total_usd": 2190042.7,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 397,
+   "latency_ms": 720,
    "game": "New England Patriots @ Kansas City Chiefs",
    "side": "New England Patriots",
    "sport": "americanfootball_nfl",
@@ -260,14 +250,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Patriots",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1338,
+   "candidate_side_share": 0.1335,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1073,
-  "NCAAB": 1411,
-  "NBA": 1524,
-  "NFL": 1099
+  "NCAAF": 1663,
+  "NCAAB": 1286,
+  "NBA": 1180,
+  "NFL": 1432
  }
 }
