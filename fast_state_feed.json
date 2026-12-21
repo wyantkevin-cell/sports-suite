@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:20:41.910204+00:00",
+ "generated_at": "2026-12-21T22:22:41.695138+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAB",
    "espn_id": "401921829",
    "name": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "12:15 - 1st Half",
+   "detail": "11:58 - 1st Half",
    "period": 1,
-   "clock": "12:15",
+   "clock": "11:58",
    "teams": [
     {
      "name": "Vanderbilt Commodores",
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Amare Hereford bad pass\nturnover",
-   "last_play_id": "401921829123380938",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401921829123380999",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.966,
@@ -71,32 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T22:16:42.882790+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "2:56 - 3rd Quarter",
-   "possession": "Western Michigan Broncos",
-   "last_play": "(02:59) Shotgun #13 M.Reynolds sacked for loss of 5 yards to the TXS23 (#11 T.Burkhalter)"
-  },
-  {
-   "ts": "2026-12-21T22:16:42.882836+00:00",
-   "type": "score",
-   "game": "Milwaukee Panthers at Vanderbilt Commodores",
-   "team": "Milwaukee Panthers",
-   "from": 7,
-   "to": 9,
-   "detail": "14:22 - 1st Half",
-   "last_play": "Foul on Chandler Jackson."
-  },
-  {
-   "ts": "2026-12-21T22:16:42.882843+00:00",
-   "type": "play",
-   "game": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "14:22 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Chandler Jackson."
-  },
   {
    "ts": "2026-12-21T22:18:42.776677+00:00",
    "type": "play",
@@ -168,14 +142,22 @@
    "detail": "12:15 - 1st Half",
    "possession": null,
    "last_play": "Amare Hereford bad pass\nturnover"
+  },
+  {
+   "ts": "2026-12-21T22:22:41.688014+00:00",
+   "type": "play",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "detail": "11:58 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1253,
-  "NCAAB": 1615,
-  "NBA": 1775,
-  "NFL": 2057
+  "NCAAF": 2557,
+  "NCAAB": 1391,
+  "NBA": 1409,
+  "NFL": 1435
  }
 }
