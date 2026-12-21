@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-21T22:24:40.906947+00:00",
+ "generated_at": "2026-12-21T22:26:43.319904+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "14:33 - 4th Quarter",
+   "detail": "8:08 - 4th Quarter",
    "period": 4,
-   "clock": "14:33",
+   "clock": "8:08",
    "teams": [
     {
      "name": "Texas State Bobcats",
      "abbr": "TXST",
-     "score": 44,
+     "score": 50,
      "home_away": "home",
      "id": "326"
     },
@@ -25,29 +25,24 @@
      "id": "2711"
     }
    ],
-   "possession": "Texas State Bobcats",
-   "down_distance": "1st & 10 at TXST 48",
-   "last_play": "(14:58) Shotgun #8 B.Jackson pass complete short left to #11 B.Sparks caught at TXS48, for 19 yards to the TXS48 (#17 C.Barber), out of bounds, 1ST DOWN",
-   "last_play_id": "401874408677",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009,
-    "secondsLeft": 894
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(J. Bonilla KICK)",
+   "last_play_id": "-90047845",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921829",
    "name": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "11:40 - 1st Half",
+   "detail": "10:52 - 1st Half",
    "period": 1,
-   "clock": "11:40",
+   "clock": "10:52",
    "teams": [
     {
      "name": "Vanderbilt Commodores",
      "abbr": "VAN",
-     "score": 10,
+     "score": 15,
      "home_away": "home",
      "id": "238"
     },
@@ -61,52 +56,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ant Brown Jr. makes free throw 2 of 2",
-   "last_play_id": "401921829123381153",
+   "last_play": "Chandler Jackson turnover",
+   "last_play_id": "401921829123381313",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.97,
-    "awayWinPercentage": 0.030000000000000027
+    "homeWinPercentage": 0.984,
+    "awayWinPercentage": 0.016000000000000014
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T22:20:41.909310+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "End of 3rd Quarter",
-   "possession": "Texas State Bobcats",
-   "last_play": "End of 3rd quarter."
-  },
-  {
-   "ts": "2026-12-21T22:20:41.909353+00:00",
-   "type": "score",
-   "game": "Milwaukee Panthers at Vanderbilt Commodores",
-   "team": "Vanderbilt Commodores",
-   "from": 6,
-   "to": 8,
-   "detail": "12:15 - 1st Half",
-   "last_play": "Amare Hereford bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-21T22:20:41.909359+00:00",
-   "type": "score",
-   "game": "Milwaukee Panthers at Vanderbilt Commodores",
-   "team": "Milwaukee Panthers",
-   "from": 14,
-   "to": 17,
-   "detail": "12:15 - 1st Half",
-   "last_play": "Amare Hereford bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-21T22:20:41.909363+00:00",
-   "type": "play",
-   "game": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "12:15 - 1st Half",
-   "possession": null,
-   "last_play": "Amare Hereford bad pass\nturnover"
-  },
   {
    "ts": "2026-12-21T22:22:41.688014+00:00",
    "type": "play",
@@ -140,14 +99,50 @@
    "detail": "11:40 - 1st Half",
    "possession": null,
    "last_play": "Ant Brown Jr. makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-21T22:26:43.312815+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "team": "Texas State Bobcats",
+   "from": 44,
+   "to": 50,
+   "detail": "8:08 - 4th Quarter",
+   "last_play": "(J. Bonilla KICK)"
+  },
+  {
+   "ts": "2026-12-21T22:26:43.312855+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "8:08 - 4th Quarter",
+   "possession": null,
+   "last_play": "(J. Bonilla KICK)"
+  },
+  {
+   "ts": "2026-12-21T22:26:43.312864+00:00",
+   "type": "score",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "team": "Vanderbilt Commodores",
+   "from": 10,
+   "to": 15,
+   "detail": "10:52 - 1st Half",
+   "last_play": "Chandler Jackson turnover"
+  },
+  {
+   "ts": "2026-12-21T22:26:43.312870+00:00",
+   "type": "play",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "detail": "10:52 - 1st Half",
+   "possession": null,
+   "last_play": "Chandler Jackson turnover"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1653,
-  "NCAAB": 890,
-  "NBA": 996,
-  "NFL": 1184
+  "NCAAF": 1252,
+  "NCAAB": 1310,
+  "NBA": 950,
+  "NFL": 1268
  }
 }
