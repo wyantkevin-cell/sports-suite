@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:44:39.661587+00:00",
+ "generated_at": "2026-12-21T01:46:39.044362+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,14 +35,14 @@
    "sport": "NBA",
    "espn_id": "401910154",
    "name": "Oklahoma City Thunder at Atlanta Hawks",
-   "detail": "2:57 - 3rd Quarter",
+   "detail": "2:22 - 3rd Quarter",
    "period": 3,
-   "clock": "2:57",
+   "clock": "2:22",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 76,
+     "score": 81,
      "home_away": "home",
      "id": "1"
     },
@@ -56,26 +56,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Hawks Full timeout",
-   "last_play_id": "401910154481",
+   "last_play": "Corey Kispert defensive rebound",
+   "last_play_id": "401910154485",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.383,
-    "awayWinPercentage": 0.617
+    "homeWinPercentage": 0.469,
+    "awayWinPercentage": 0.531
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910155",
    "name": "San Antonio Spurs at New Orleans Pelicans",
-   "detail": "4:13 - 3rd Quarter",
+   "detail": "3:38 - 3rd Quarter",
    "period": 3,
-   "clock": "4:13",
+   "clock": "3:38",
    "teams": [
     {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "score": 55,
+     "score": 58,
      "home_away": "home",
      "id": "3"
     },
@@ -89,12 +89,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bryce McGowens makes free throw 2 of 2",
-   "last_play_id": "401910155477",
+   "last_play": "Bryce McGowens makes free throw 1 of 1",
+   "last_play_id": "401910155490",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.003,
-    "awayWinPercentage": 0.997
+    "homeWinPercentage": 0.007,
+    "awayWinPercentage": 0.993
    }
   },
   {
@@ -134,33 +134,33 @@
    "sport": "NBA",
    "espn_id": "401910157",
    "name": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "7:45 - 2nd Quarter",
+   "detail": "7:25 - 2nd Quarter",
    "period": 2,
-   "clock": "7:45",
+   "clock": "7:25",
    "teams": [
     {
      "name": "Milwaukee Bucks",
      "abbr": "MIL",
-     "score": 32,
+     "score": 34,
      "home_away": "home",
      "id": "15"
     },
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 29,
+     "score": 31,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(07:45) [Warriors] COACH'S CHALLENGE (CALL OVERTURNED) [Warriors] retain their timeout",
-   "last_play_id": "401910157241",
+   "last_play": "Kel'el Ware makes 4-foot dunk (Kyle Kuzma assists)",
+   "last_play_id": "401910157252",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.355,
-    "awayWinPercentage": 0.645
+    "homeWinPercentage": 0.342,
+    "awayWinPercentage": 0.6579999999999999
    }
   },
   {
@@ -186,127 +186,19 @@
      "id": "8"
     }
    ],
-   "possession": "Minnesota Vikings",
-   "down_distance": null,
-   "last_play": "Official Timeout at 03:27.",
-   "last_play_id": "401873138633",
+   "possession": null,
+   "down_distance": "1st & 10 at DET 30",
+   "last_play": "W.Reichard kicks 62 yards from MIN 35 to DET 3. J.Small to DET 30 for 27 yards (E.Williams).",
+   "last_play_id": "401873138640",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6017,
-    "awayWinPercentage": 0.3983,
+    "homeWinPercentage": 0.591,
+    "awayWinPercentage": 0.40900000000000003,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T01:40:37.130555+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Missouri Tigers",
-   "from": 43,
-   "to": 45,
-   "detail": "0:22 - 1st Half",
-   "last_play": "Cord Stansberry makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130590+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "0:22 - 1st Half",
-   "possession": null,
-   "last_play": "Cord Stansberry makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130599+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "team": "Oklahoma City Thunder",
-   "from": 74,
-   "to": 76,
-   "detail": "3:30 - 3rd Quarter",
-   "last_play": "Shai Gilgeous-Alexander defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130604+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "detail": "3:30 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Shai Gilgeous-Alexander defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130610+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "detail": "5:44 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Derik Queen defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130614+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 23,
-   "to": 25,
-   "detail": "1:18 - 1st Quarter",
-   "last_play": "Jayson Tatum turnover"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130617+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Boston Celtics",
-   "team": "Detroit Pistons",
-   "from": 33,
-   "to": 35,
-   "detail": "1:18 - 1st Quarter",
-   "last_play": "Jayson Tatum turnover"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130620+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Boston Celtics",
-   "detail": "1:18 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jayson Tatum turnover"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130624+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Milwaukee Bucks",
-   "from": 30,
-   "to": 32,
-   "detail": "8:27 - 2nd Quarter",
-   "last_play": "Will Richard defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130627+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Golden State Warriors",
-   "from": 26,
-   "to": 28,
-   "detail": "8:27 - 2nd Quarter",
-   "last_play": "Will Richard defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130630+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "8:27 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Will Richard defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T01:40:37.130635+00:00",
-   "type": "play",
-   "game": "Detroit Lions at Minnesota Vikings",
-   "detail": "5:29 - 1st Quarter",
-   "possession": "Minnesota Vikings",
-   "last_play": " J.Mason left end to DET 43 for 2 yards (D.White)."
-  },
   {
    "ts": "2026-12-21T01:42:42.555703+00:00",
    "type": "play",
@@ -496,6 +388,78 @@
    "detail": "3:27 - 1st Quarter",
    "possession": "Minnesota Vikings",
    "last_play": "Official Timeout at 03:27."
+  },
+  {
+   "ts": "2026-12-21T01:46:38.260296+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 76,
+   "to": 81,
+   "detail": "2:22 - 3rd Quarter",
+   "last_play": "Corey Kispert defensive rebound"
+  },
+  {
+   "ts": "2026-12-21T01:46:38.260331+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Atlanta Hawks",
+   "detail": "2:22 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Corey Kispert defensive rebound"
+  },
+  {
+   "ts": "2026-12-21T01:46:38.260338+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New Orleans Pelicans",
+   "team": "New Orleans Pelicans",
+   "from": 55,
+   "to": 58,
+   "detail": "3:38 - 3rd Quarter",
+   "last_play": "Bryce McGowens makes free throw 1 of 1"
+  },
+  {
+   "ts": "2026-12-21T01:46:38.260344+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New Orleans Pelicans",
+   "detail": "3:38 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Bryce McGowens makes free throw 1 of 1"
+  },
+  {
+   "ts": "2026-12-21T01:46:38.260350+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Milwaukee Bucks",
+   "from": 32,
+   "to": 34,
+   "detail": "7:25 - 2nd Quarter",
+   "last_play": "Kel'el Ware makes 4-foot dunk (Kyle Kuzma assists)"
+  },
+  {
+   "ts": "2026-12-21T01:46:38.260354+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "team": "Golden State Warriors",
+   "from": 29,
+   "to": 31,
+   "detail": "7:25 - 2nd Quarter",
+   "last_play": "Kel'el Ware makes 4-foot dunk (Kyle Kuzma assists)"
+  },
+  {
+   "ts": "2026-12-21T01:46:38.260357+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "detail": "7:25 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Kel'el Ware makes 4-foot dunk (Kyle Kuzma assists)"
+  },
+  {
+   "ts": "2026-12-21T01:46:38.260362+00:00",
+   "type": "play",
+   "game": "Detroit Lions at Minnesota Vikings",
+   "detail": "3:27 - 1st Quarter",
+   "possession": null,
+   "last_play": "W.Reichard kicks 62 yards from MIN 35 to DET 3. J.Small to DET 30 for 27 yards (E.Williams)."
   }
  ],
  "price_velocity": [],
@@ -504,31 +468,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC20HOWUTEP-HOW",
-   "ts": "2026-12-21T01:44:38.889837+00:00",
+   "ts": "2026-12-21T01:46:38.283519+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 11663.17,
-   "near_ask_usd": 146416.74,
-   "near_bid_qty": 46038.46,
-   "near_ask_qty": 213989.1,
+   "near_bid_usd": 11668.21,
+   "near_ask_usd": 145704.43,
+   "near_bid_qty": 46084.52,
+   "near_ask_qty": 212929.98,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 158079.91,
-   "bid_share": 0.0738,
+   "total_near_usd": 157372.64,
+   "bid_share": 0.0741,
    "share_basis": "usd",
-   "bid_share_usd": 0.0738,
-   "bid_share_qty": 0.1771,
+   "bid_share_usd": 0.0741,
+   "bid_share_qty": 0.1779,
    "dominant_side": "ask",
-   "side_share": 0.9262,
+   "side_share": 0.9259,
    "one_sided": false,
-   "full_bid_share_usd": 0.121,
-   "full_total_usd": 369723.38,
+   "full_bid_share_usd": 0.1207,
+   "full_total_usd": 372285.45,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 472,
+   "latency_ms": 520,
    "game": "Howard Bison @ UTEP Miners",
    "side": "Howard Bison",
    "sport": "basketball_ncaab",
@@ -537,38 +501,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0738,
+   "candidate_side_share": 0.0741,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-howrd-utep-2026-12-20",
-   "ts": "2026-12-21T01:44:38.890635+00:00",
+   "ts": "2026-12-21T01:46:38.284410+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7202.77,
-   "near_ask_usd": 10832.76,
-   "near_bid_qty": 27929.27,
-   "near_ask_qty": 15719.72,
+   "near_bid_usd": 6764.5,
+   "near_ask_usd": 12135.69,
+   "near_bid_qty": 26288.27,
+   "near_ask_qty": 17570.33,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 18035.53,
-   "bid_share": 0.3994,
+   "total_near_usd": 18900.19,
+   "bid_share": 0.3579,
    "share_basis": "usd",
-   "bid_share_usd": 0.3994,
-   "bid_share_qty": 0.6399,
+   "bid_share_usd": 0.3579,
+   "bid_share_qty": 0.5994,
    "dominant_side": "ask",
-   "side_share": 0.6006,
+   "side_share": 0.6421,
    "one_sided": false,
-   "full_bid_share_usd": 0.2914,
-   "full_total_usd": 82315.25,
+   "full_bid_share_usd": 0.2862,
+   "full_total_usd": 83506.38,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 770,
+   "latency_ms": 759,
    "game": "Howard Bison @ UTEP Miners",
    "side": "Howard Bison",
    "sport": "basketball_ncaab",
@@ -578,14 +542,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bison",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3994,
+   "candidate_side_share": 0.3579,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1022,
-  "NCAAB": 625,
-  "NBA": 692,
-  "NFL": 719
+  "NCAAF": 1301,
+  "NCAAB": 854,
+  "NBA": 1034,
+  "NFL": 799
  }
 }
