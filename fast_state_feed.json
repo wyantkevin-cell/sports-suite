@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T18:48:53.861254+00:00",
+ "generated_at": "2026-12-21T18:50:49.087967+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874407",
    "name": "App State Mountaineers at Middle Tennessee Blue Raiders",
-   "detail": "10:42 - 4th Quarter",
+   "detail": "9:09 - 4th Quarter",
    "period": 4,
-   "clock": "10:42",
+   "clock": "9:09",
    "teams": [
     {
      "name": "Middle Tennessee Blue Raiders",
@@ -26,43 +26,43 @@
     }
    ],
    "possession": "App State Mountaineers",
-   "down_distance": null,
-   "last_play": "Timeout App State, clock 10:46",
-   "last_play_id": "401874407650",
+   "down_distance": "4th & 6 at MTSU 43",
+   "last_play": "(09:49) No Huddle-Shotgun #26 M.Guest rush middle for 5 yards gain to the MTSU43 (#99 A.Roseman V)",
+   "last_play_id": "401874407656",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.001,
     "awayWinPercentage": 0.999,
-    "secondsLeft": 646
+    "secondsLeft": 582
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921726",
    "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "1:41 - 1st Half",
+   "detail": "0:40 - 1st Half",
    "period": 1,
-   "clock": "1:41",
+   "clock": "0:40",
    "teams": [
     {
      "name": "Miami Hurricanes",
      "abbr": "MIA",
-     "score": 51,
+     "score": 54,
      "home_away": "home",
      "id": "2390"
     },
     {
      "name": "South Carolina Upstate Spartans",
      "abbr": "UPST",
-     "score": 32,
+     "score": 34,
      "home_away": "away",
      "id": "2908"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Miles Webb subbing in for South Carolina Upstate",
-   "last_play_id": "401921726123359707",
+   "last_play": "Ries Naugle Defensive Rebound.",
+   "last_play_id": "401921726123359833",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -71,22 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T18:44:44.117995+00:00",
-   "type": "play",
-   "game": "App State Mountaineers at Middle Tennessee Blue Raiders",
-   "detail": "11:25 - 4th Quarter",
-   "possession": "App State Mountaineers",
-   "last_play": "(12:10) No Huddle-Shotgun #2 K.Roberts rush middle for 1 yard loss to the APP38 (#13 A.Taylor; #93 A.Butts)"
-  },
-  {
-   "ts": "2026-12-21T18:44:44.118032+00:00",
-   "type": "play",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "3:56 - 1st Half",
-   "possession": null,
-   "last_play": "team  5 sec inbound turnover"
-  },
   {
    "ts": "2026-12-21T18:46:47.672657+00:00",
    "type": "play",
@@ -150,39 +134,131 @@
    "detail": "1:41 - 1st Half",
    "possession": null,
    "last_play": "Miles Webb subbing in for South Carolina Upstate"
+  },
+  {
+   "ts": "2026-12-21T18:50:46.523582+00:00",
+   "type": "play",
+   "game": "App State Mountaineers at Middle Tennessee Blue Raiders",
+   "detail": "9:09 - 4th Quarter",
+   "possession": "App State Mountaineers",
+   "last_play": "(09:49) No Huddle-Shotgun #26 M.Guest rush middle for 5 yards gain to the MTSU43 (#99 A.Roseman V)"
+  },
+  {
+   "ts": "2026-12-21T18:50:46.523617+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "Miami Hurricanes",
+   "from": 51,
+   "to": 54,
+   "detail": "0:40 - 1st Half",
+   "last_play": "Ries Naugle Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T18:50:46.523625+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "South Carolina Upstate Spartans",
+   "from": 32,
+   "to": 34,
+   "detail": "0:40 - 1st Half",
+   "last_play": "Ries Naugle Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T18:50:46.523629+00:00",
+   "type": "play",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "detail": "0:40 - 1st Half",
+   "possession": null,
+   "last_play": "Ries Naugle Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T18:50:49.087938+00:00",
+   "type": "orderbook_imbalance",
+   "venue": "kalshi",
+   "market_id": "KXNBAGAME-26DEC21PORBKN-BKN",
+   "game": "Portland Trail Blazers @ Brooklyn Nets",
+   "side": "Brooklyn Nets",
+   "dominant_side": "ask",
+   "side_share": 0.9338,
+   "bid_share": 0.0662,
+   "total_near_usd": 251453.03,
+   "best_bid": 0.25,
+   "best_ask": 0.26,
+   "favors_candidate": false,
+   "candidate_side_share": 0.0662
   }
  ],
  "price_velocity": [],
  "book_signals": [
   {
    "type": "orderbook_imbalance",
+   "venue": "kalshi",
+   "market_id": "KXNBAGAME-26DEC21PORBKN-BKN",
+   "ts": "2026-12-21T18:50:48.168959+00:00",
+   "best_bid": 0.25,
+   "best_ask": 0.26,
+   "spread": 0.01,
+   "band": 0.05,
+   "near_bid_usd": 16639.36,
+   "near_ask_usd": 234813.68,
+   "near_bid_qty": 75537.5,
+   "near_ask_qty": 323143.68,
+   "near_bid_levels": 6,
+   "near_ask_levels": 6,
+   "total_near_usd": 251453.03,
+   "bid_share": 0.0662,
+   "share_basis": "usd",
+   "bid_share_usd": 0.0662,
+   "bid_share_qty": 0.1895,
+   "dominant_side": "ask",
+   "side_share": 0.9338,
+   "one_sided": false,
+   "full_bid_share_usd": 0.1516,
+   "full_total_usd": 528101.93,
+   "signal": true,
+   "min_notional": 50.0,
+   "threshold": 0.7,
+   "latency_ms": 917,
+   "game": "Portland Trail Blazers @ Brooklyn Nets",
+   "side": "Brooklyn Nets",
+   "sport": "basketball_nba",
+   "commence_time": "2026-12-22T00:40:00Z",
+   "fair": 0.2692,
+   "source": "flag_feed",
+   "match": "matched_both_teams+side",
+   "candidate_is_yes_or_long": true,
+   "candidate_side_share": 0.0662,
+   "favors_candidate": false
+  },
+  {
+   "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-por-bkn-2026-12-21",
-   "ts": "2026-12-21T18:48:53.351241+00:00",
+   "ts": "2026-12-21T18:50:48.170037+00:00",
    "best_bid": 0.74,
    "best_ask": 0.75,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 167134.72,
-   "near_ask_usd": 49920.21,
-   "near_bid_qty": 231811.21,
-   "near_ask_qty": 209475.58,
+   "near_bid_usd": 168796.28,
+   "near_ask_usd": 46388.4,
+   "near_bid_qty": 234924.16,
+   "near_ask_qty": 191886.58,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 217054.93,
-   "bid_share": 0.77,
+   "total_near_usd": 215184.67,
+   "bid_share": 0.7844,
    "share_basis": "usd",
-   "bid_share_usd": 0.77,
-   "bid_share_qty": 0.5253,
+   "bid_share_usd": 0.7844,
+   "bid_share_qty": 0.5504,
    "dominant_side": "bid",
-   "side_share": 0.77,
+   "side_share": 0.7844,
    "one_sided": false,
-   "full_bid_share_usd": 0.7839,
-   "full_total_usd": 272634.29,
+   "full_bid_share_usd": 0.7821,
+   "full_total_usd": 262487.87,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 509,
+   "latency_ms": 521,
    "game": "Portland Trail Blazers @ Brooklyn Nets",
    "side": "Brooklyn Nets",
    "sport": "basketball_nba",
@@ -192,14 +268,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Trail Blazers",
    "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.23,
+   "candidate_side_share": 0.2156,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1724,
-  "NCAAB": 1399,
-  "NBA": 1455,
-  "NFL": 1601
+  "NCAAF": 1418,
+  "NCAAB": 823,
+  "NBA": 1050,
+  "NFL": 852
  }
 }
