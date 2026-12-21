@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T20:04:38.932579+00:00",
+ "generated_at": "2026-12-21T20:06:41.102398+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "4:50 - 1st Quarter",
+   "detail": "3:52 - 1st Quarter",
    "period": 1,
-   "clock": "4:50",
+   "clock": "3:52",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -26,47 +26,47 @@
     }
    ],
    "possession": "Western Michigan Broncos",
-   "down_distance": "1st & 10 at WMU 49",
-   "last_play": "(05:00) No Huddle-Shotgun #13 M.Reynolds pass complete short right to #8 E.Nelson caught at WMU48, for 6 yards to the WMU49 (#16 T.Cooks II; #26 C.Davis), 1ST DOWN",
-   "last_play_id": "401874408112",
+   "down_distance": "2nd & 4 at TXST 45",
+   "last_play": "(04:22) Shotgun #23 A.Green rush left for 6 yards gain to the TXS45 (#7 R.Nolan)",
+   "last_play_id": "401874408117",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7865,
-    "awayWinPercentage": 0.21350000000000002,
-    "secondsLeft": 2990
+    "homeWinPercentage": 0.7833,
+    "awayWinPercentage": 0.2167,
+    "secondsLeft": 2955
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "18:51 - 2nd Half",
+   "detail": "17:43 - 2nd Half",
    "period": 2,
-   "clock": "18:51",
+   "clock": "17:43",
    "teams": [
     {
      "name": "Texas A&M Aggies",
      "abbr": "TA&M",
-     "score": 35,
+     "score": 36,
      "home_away": "home",
      "id": "245"
     },
     {
      "name": "North Florida Ospreys",
      "abbr": "UNF",
-     "score": 37,
+     "score": 40,
      "home_away": "away",
      "id": "2454"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Eddie Placer makes 7-foot floating jump shot",
-   "last_play_id": "401920814123368790",
+   "last_play": "Josh Irving misses free throw 2 of 2",
+   "last_play_id": "401920814123369121",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.938,
-    "awayWinPercentage": 0.062000000000000055
+    "homeWinPercentage": 0.902,
+    "awayWinPercentage": 0.09799999999999998
    }
   }
  ],
@@ -132,14 +132,50 @@
    "detail": "18:51 - 2nd Half",
    "possession": null,
    "last_play": "Eddie Placer makes 7-foot floating jump shot"
+  },
+  {
+   "ts": "2026-12-21T20:06:41.101444+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "3:52 - 1st Quarter",
+   "possession": "Western Michigan Broncos",
+   "last_play": "(04:22) Shotgun #23 A.Green rush left for 6 yards gain to the TXS45 (#7 R.Nolan)"
+  },
+  {
+   "ts": "2026-12-21T20:06:41.101484+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "Texas A&M Aggies",
+   "from": 35,
+   "to": 36,
+   "detail": "17:43 - 2nd Half",
+   "last_play": "Josh Irving misses free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-21T20:06:41.101498+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "North Florida Ospreys",
+   "from": 37,
+   "to": 40,
+   "detail": "17:43 - 2nd Half",
+   "last_play": "Josh Irving misses free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-21T20:06:41.101505+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "17:43 - 2nd Half",
+   "possession": null,
+   "last_play": "Josh Irving misses free throw 2 of 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 976,
-  "NCAAB": 593,
-  "NBA": 674,
-  "NFL": 802
+  "NCAAF": 1044,
+  "NCAAB": 724,
+  "NBA": 682,
+  "NFL": 693
  }
 }
