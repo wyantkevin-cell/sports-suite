@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T18:20:45.575681+00:00",
+ "generated_at": "2026-12-21T18:22:42.812379+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874407",
    "name": "App State Mountaineers at Middle Tennessee Blue Raiders",
-   "detail": "2:22 - 3rd Quarter",
+   "detail": "1:46 - 3rd Quarter",
    "period": 3,
-   "clock": "2:22",
+   "clock": "1:46",
    "teams": [
     {
      "name": "Middle Tennessee Blue Raiders",
@@ -20,65 +20,57 @@
     {
      "name": "App State Mountaineers",
      "abbr": "APP",
-     "score": 44,
+     "score": 38,
      "home_away": "away",
      "id": "2026"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(02:32) No Huddle-Shotgun #15 R.Williams sacked for loss of 7 yards to the MTSU37 (#97 X.Joseph), fumble by #15 R.Williams recovered by APP #95 K.Harvey at MTSU37 TOUCHDOWN, clock 02:22",
-   "last_play_id": "401874407548",
+   "possession": "App State Mountaineers",
+   "down_distance": "2nd & 9 at MTSU 32",
+   "last_play": "(02:10) No Huddle-Shotgun #3 M.Singleton rush left for 1 yard gain to the MTSU32 (#95 Z.Simpson-Smith), out of bounds",
+   "last_play_id": "401874407556",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0012,
-    "awayWinPercentage": 0.9988,
-    "secondsLeft": 1042
+    "homeWinPercentage": 0.001,
+    "awayWinPercentage": 0.999,
+    "secondsLeft": 1022
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921726",
    "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "12:02 - 1st Half",
+   "detail": "10:39 - 1st Half",
    "period": 1,
-   "clock": "12:02",
+   "clock": "10:39",
    "teams": [
     {
      "name": "Miami Hurricanes",
      "abbr": "MIA",
-     "score": 22,
+     "score": 25,
      "home_away": "home",
      "id": "2390"
     },
     {
      "name": "South Carolina Upstate Spartans",
      "abbr": "UPST",
-     "score": 13,
+     "score": 16,
      "home_away": "away",
      "id": "2908"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Miami Defensive Rebound.",
-   "last_play_id": "401921726123356420",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401921726123356680",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
+    "homeWinPercentage": 0.998,
+    "awayWinPercentage": 0.0020000000000000018
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T18:16:47.894066+00:00",
-   "type": "play",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "14:33 - 1st Half",
-   "possession": null,
-   "last_play": "Acaden Lewis Defensive Rebound."
-  },
   {
    "ts": "2026-12-21T18:18:50.918225+00:00",
    "type": "play",
@@ -150,6 +142,68 @@
    "detail": "12:02 - 1st Half",
    "possession": null,
    "last_play": "Miami Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-21T18:22:42.260057+00:00",
+   "type": "score",
+   "game": "App State Mountaineers at Middle Tennessee Blue Raiders",
+   "team": "App State Mountaineers",
+   "from": 44,
+   "to": 38,
+   "detail": "1:46 - 3rd Quarter",
+   "last_play": "(02:10) No Huddle-Shotgun #3 M.Singleton rush left for 1 yard gain to the MTSU32 (#95 Z.Simpson-Smith), out of bounds"
+  },
+  {
+   "ts": "2026-12-21T18:22:42.260090+00:00",
+   "type": "play",
+   "game": "App State Mountaineers at Middle Tennessee Blue Raiders",
+   "detail": "1:46 - 3rd Quarter",
+   "possession": "App State Mountaineers",
+   "last_play": "(02:10) No Huddle-Shotgun #3 M.Singleton rush left for 1 yard gain to the MTSU32 (#95 Z.Simpson-Smith), out of bounds"
+  },
+  {
+   "ts": "2026-12-21T18:22:42.260098+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "Miami Hurricanes",
+   "from": 22,
+   "to": 25,
+   "detail": "10:39 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-21T18:22:42.260103+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "South Carolina Upstate Spartans",
+   "from": 13,
+   "to": 16,
+   "detail": "10:39 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-21T18:22:42.260107+00:00",
+   "type": "play",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "detail": "10:39 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-21T18:22:42.812356+00:00",
+   "type": "orderbook_imbalance",
+   "venue": "polymarket_us",
+   "market_id": "aec-nba-por-bkn-2026-12-21",
+   "game": "Portland Trail Blazers @ Brooklyn Nets",
+   "side": "Brooklyn Nets",
+   "dominant_side": "bid",
+   "side_share": 0.7705,
+   "bid_share": 0.7705,
+   "total_near_usd": 123595.11,
+   "best_bid": 0.73,
+   "best_ask": 0.74,
+   "favors_candidate": false,
+   "candidate_side_share": 0.2295
   }
  ],
  "price_velocity": [],
@@ -158,31 +212,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ne-kc-2026-12-21",
-   "ts": "2026-12-21T18:20:44.745094+00:00",
+   "ts": "2026-12-21T18:22:42.303287+00:00",
    "best_bid": 0.16,
    "best_ask": 0.1625,
    "spread": 0.0025,
    "band": 0.05,
-   "near_bid_usd": 356148.51,
-   "near_ask_usd": 1812546.4,
-   "near_bid_qty": 2336556.43,
-   "near_ask_qty": 2193039.87,
-   "near_bid_levels": 20,
+   "near_bid_usd": 356838.71,
+   "near_ask_usd": 1804859.27,
+   "near_bid_qty": 2339660.48,
+   "near_ask_qty": 2184037.3,
+   "near_bid_levels": 21,
    "near_ask_levels": 19,
-   "total_near_usd": 2168694.91,
-   "bid_share": 0.1642,
+   "total_near_usd": 2161697.98,
+   "bid_share": 0.1651,
    "share_basis": "usd",
-   "bid_share_usd": 0.1642,
-   "bid_share_qty": 0.5158,
+   "bid_share_usd": 0.1651,
+   "bid_share_qty": 0.5172,
    "dominant_side": "ask",
-   "side_share": 0.8358,
+   "side_share": 0.8349,
    "one_sided": false,
-   "full_bid_share_usd": 0.163,
-   "full_total_usd": 2357914.66,
+   "full_bid_share_usd": 0.1634,
+   "full_total_usd": 2349952.76,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 522,
+   "latency_ms": 508,
    "game": "New England Patriots @ Kansas City Chiefs",
    "side": "New England Patriots",
    "sport": "americanfootball_nfl",
@@ -192,38 +246,38 @@
    "match": "matched_search+moneyline",
    "long_team": "Patriots",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1642,
+   "candidate_side_share": 0.1651,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-por-bkn-2026-12-21",
-   "ts": "2026-12-21T18:20:44.745762+00:00",
+   "ts": "2026-12-21T18:22:42.304133+00:00",
    "best_bid": 0.73,
    "best_ask": 0.74,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 36307.07,
-   "near_ask_usd": 28100.78,
-   "near_bid_qty": 51349.0,
-   "near_ask_qty": 112489.92,
+   "near_bid_usd": 95226.71,
+   "near_ask_usd": 28368.4,
+   "near_bid_qty": 132452.67,
+   "near_ask_qty": 113596.14,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 64407.85,
-   "bid_share": 0.5637,
+   "total_near_usd": 123595.11,
+   "bid_share": 0.7705,
    "share_basis": "usd",
-   "bid_share_usd": 0.5637,
-   "bid_share_qty": 0.3134,
+   "bid_share_usd": 0.7705,
+   "bid_share_qty": 0.5383,
    "dominant_side": "bid",
-   "side_share": 0.5637,
+   "side_share": 0.7705,
    "one_sided": false,
-   "full_bid_share_usd": 0.6619,
-   "full_total_usd": 110108.17,
-   "signal": false,
+   "full_bid_share_usd": 0.8087,
+   "full_total_usd": 196142.94,
+   "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 829,
+   "latency_ms": 504,
    "game": "Portland Trail Blazers @ Brooklyn Nets",
    "side": "Brooklyn Nets",
    "sport": "basketball_nba",
@@ -233,14 +287,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Trail Blazers",
    "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.4363,
+   "candidate_side_share": 0.2295,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2494,
-  "NCAAB": 1181,
-  "NBA": 1196,
-  "NFL": 1187
+  "NCAAF": 1459,
+  "NCAAB": 1431,
+  "NBA": 1277,
+  "NFL": 1333
  }
 }
