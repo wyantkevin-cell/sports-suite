@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:46:41.695426+00:00",
+ "generated_at": "2026-12-21T19:48:42.492794+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAB",
    "espn_id": "401921726",
    "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "4:09 - 2nd Half",
+   "detail": "3:41 - 2nd Half",
    "period": 2,
-   "clock": "4:09",
+   "clock": "3:41",
    "teams": [
     {
      "name": "Miami Hurricanes",
@@ -54,15 +54,15 @@
     {
      "name": "South Carolina Upstate Spartans",
      "abbr": "UPST",
-     "score": 63,
+     "score": 65,
      "home_away": "away",
      "id": "2908"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Acaden Lewis turnover",
-   "last_play_id": "401921726123367464",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401921726123367474",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -104,40 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T19:42:43.780210+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "12:11 - 1st Quarter",
-   "possession": "Western Michigan Broncos",
-   "last_play": "(11:21) Shotgun #4 C.Cabana rush middle for 2 yards loss to the WMU41 (#90 C.Owens; #44 P.Bradford)"
-  },
-  {
-   "ts": "2026-12-21T19:42:43.780243+00:00",
-   "type": "score",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "team": "Miami Hurricanes",
-   "from": 80,
-   "to": 81,
-   "detail": "6:27 - 2nd Half",
-   "last_play": "Brent Bland Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-21T19:42:43.780251+00:00",
-   "type": "play",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "6:27 - 2nd Half",
-   "possession": null,
-   "last_play": "Brent Bland Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-21T19:42:43.780258+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "2:30 - 1st Half",
-   "possession": null,
-   "last_play": "Mason Lee Defensive Rebound."
-  },
   {
    "ts": "2026-12-21T19:44:46.377893+00:00",
    "type": "play",
@@ -265,14 +231,32 @@
    "detail": "0:00 - 1st Half",
    "possession": null,
    "last_play": "Mackenzie Mgbako makes layup (Jalen Shelley assists)"
+  },
+  {
+   "ts": "2026-12-21T19:48:42.491840+00:00",
+   "type": "score",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "team": "South Carolina Upstate Spartans",
+   "from": 63,
+   "to": 65,
+   "detail": "3:41 - 2nd Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-21T19:48:42.491873+00:00",
+   "type": "play",
+   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
+   "detail": "3:41 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1339,
-  "NCAAB": 905,
-  "NBA": 1134,
-  "NFL": 1081
+  "NCAAF": 1104,
+  "NCAAB": 1092,
+  "NBA": 941,
+  "NFL": 878
  }
 }
