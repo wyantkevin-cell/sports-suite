@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T20:42:42.858328+00:00",
+ "generated_at": "2026-12-21T20:44:44.500045+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "6:30 - 2nd Quarter",
+   "detail": "5:21 - 2nd Quarter",
    "period": 2,
-   "clock": "6:30",
+   "clock": "5:21",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "Western Michigan Broncos",
-   "down_distance": "2nd & 10 at TXST 24",
-   "last_play": "Shotgun #13 M.Reynolds pass incomplete short middle to #8 E.Nelson thrown to TXS24 broken up by #56 T.Jackson",
-   "last_play_id": "401874408293",
+   "down_distance": "1st & 10 at TXST 14",
+   "last_play": "Shotgun #13 M.Reynolds rush middle for 4 yards gain to the TXS14 (#19 M.Patterson), 1ST DOWN",
+   "last_play_id": "401874408308",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9611,
-    "awayWinPercentage": 0.038900000000000046,
+    "homeWinPercentage": 0.9555,
+    "awayWinPercentage": 0.044499999999999984,
     "secondsLeft": 2456
    }
   },
@@ -40,9 +40,9 @@
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "8:11 - 2nd Half",
+   "detail": "7:40 - 2nd Half",
    "period": 2,
-   "clock": "8:11",
+   "clock": "7:40",
    "teams": [
     {
      "name": "Texas A&M Aggies",
@@ -54,59 +54,23 @@
     {
      "name": "North Florida Ospreys",
      "abbr": "UNF",
-     "score": 59,
+     "score": 61,
      "home_away": "away",
      "id": "2454"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401920814123373466",
+   "last_play": "Foul on Kent Jackson.",
+   "last_play_id": "401920814123373806",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.962,
-    "awayWinPercentage": 0.038000000000000034
+    "homeWinPercentage": 0.957,
+    "awayWinPercentage": 0.04300000000000004
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T20:38:44.440235+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "10:15 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(J. Bonilla KICK)"
-  },
-  {
-   "ts": "2026-12-21T20:38:44.440273+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 60,
-   "to": 63,
-   "detail": "9:42 - 2nd Half",
-   "last_play": "Mackenzie Mgbako makes layup"
-  },
-  {
-   "ts": "2026-12-21T20:38:44.440279+00:00",
-   "type": "score",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "team": "North Florida Ospreys",
-   "from": 50,
-   "to": 54,
-   "detail": "9:42 - 2nd Half",
-   "last_play": "Mackenzie Mgbako makes layup"
-  },
-  {
-   "ts": "2026-12-21T20:38:44.440284+00:00",
-   "type": "play",
-   "game": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "9:42 - 2nd Half",
-   "possession": null,
-   "last_play": "Mackenzie Mgbako makes layup"
-  },
   {
    "ts": "2026-12-21T20:40:43.453572+00:00",
    "type": "play",
@@ -158,14 +122,40 @@
    "detail": "8:11 - 2nd Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-21T20:44:44.499317+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "5:21 - 2nd Quarter",
+   "possession": "Western Michigan Broncos",
+   "last_play": "Shotgun #13 M.Reynolds rush middle for 4 yards gain to the TXS14 (#19 M.Patterson), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-21T20:44:44.499354+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "North Florida Ospreys",
+   "from": 59,
+   "to": 61,
+   "detail": "7:40 - 2nd Half",
+   "last_play": "Foul on Kent Jackson."
+  },
+  {
+   "ts": "2026-12-21T20:44:44.499361+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "7:40 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on Kent Jackson."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1735,
-  "NCAAB": 1332,
-  "NBA": 1415,
-  "NFL": 1443
+  "NCAAF": 1642,
+  "NCAAB": 2122,
+  "NBA": 2955,
+  "NFL": 2637
  }
 }
