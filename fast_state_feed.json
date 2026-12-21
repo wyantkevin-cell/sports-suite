@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-21T00:50:43.539867+00:00",
+ "generated_at": "2026-12-21T00:52:38.178166+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "12:58 - 1st Half",
+   "detail": "12:04 - 1st Half",
    "period": 1,
-   "clock": "12:58",
+   "clock": "12:04",
    "teams": [
     {
      "name": "Missouri Tigers",
      "abbr": "MIZ",
-     "score": 10,
+     "score": 13,
      "home_away": "home",
      "id": "142"
     },
     {
      "name": "Illinois Fighting Illini",
      "abbr": "ILL",
-     "score": 21,
+     "score": 24,
      "home_away": "away",
      "id": "356"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ethan Brown makes 27-foot three point jumper (Lincoln Williams assists)",
-   "last_play_id": "401913533123341987",
+   "last_play": "Jason Crowe Jr. subbing in for Missouri",
+   "last_play_id": "401913533123342046",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.02,
@@ -39,14 +39,14 @@
    "sport": "NBA",
    "espn_id": "401910152",
    "name": "Utah Jazz at Cleveland Cavaliers",
-   "detail": "8.9 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "8.9",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Cleveland Cavaliers",
      "abbr": "CLE",
-     "score": 86,
+     "score": 88,
      "home_away": "home",
      "id": "5"
     },
@@ -60,12 +60,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Craig Porter Jr. bad pass\nturnover (Brice Sensabaugh steals)",
-   "last_play_id": "401910152516",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910152526",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.371,
-    "awayWinPercentage": 0.629
+    "homeWinPercentage": 0.475,
+    "awayWinPercentage": 0.525
    }
   },
   {
@@ -126,8 +126,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Hawks Full timeout",
-   "last_play_id": "401910154267",
+   "last_play": "Onyeka Okongwu enters the game for Corey Kispert",
+   "last_play_id": "401910154271",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.382,
@@ -138,14 +138,14 @@
    "sport": "NBA",
    "espn_id": "401910155",
    "name": "San Antonio Spurs at New Orleans Pelicans",
-   "detail": "8:39 - 2nd Quarter",
+   "detail": "7:31 - 2nd Quarter",
    "period": 2,
-   "clock": "8:39",
+   "clock": "7:31",
    "teams": [
     {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "score": 32,
+     "score": 34,
      "home_away": "home",
      "id": "3"
     },
@@ -159,136 +159,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Carter Bryant enters the game for Victor Wembanyama",
-   "last_play_id": "401910155257",
+   "last_play": "Michael Porter Jr. makes 19-foot step back jumpshot (Yves Missi assists)",
+   "last_play_id": "401910155266",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.085,
-    "awayWinPercentage": 0.915
+    "homeWinPercentage": 0.097,
+    "awayWinPercentage": 0.903
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T00:46:38.672731+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Illinois Fighting Illini",
-   "from": 12,
-   "to": 14,
-   "detail": "14:43 - 1st Half",
-   "last_play": "Bryson Tiller bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672785+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "14:43 - 1st Half",
-   "possession": null,
-   "last_play": "Bryson Tiller bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672794+00:00",
-   "type": "score",
-   "game": "Utah Jazz at Cleveland Cavaliers",
-   "team": "Utah Jazz",
-   "from": 85,
-   "to": 88,
-   "detail": "2:24 - 3rd Quarter",
-   "last_play": "Lauri Markkanen defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672800+00:00",
-   "type": "play",
-   "game": "Utah Jazz at Cleveland Cavaliers",
-   "detail": "2:24 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Lauri Markkanen defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672804+00:00",
-   "type": "score",
-   "game": "Sacramento Kings at Miami Heat",
-   "team": "Miami Heat",
-   "from": 89,
-   "to": 92,
-   "detail": "1:41 - 3rd Quarter",
-   "last_play": "Gabe Vincent makes 24-foot shot"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672808+00:00",
-   "type": "score",
-   "game": "Sacramento Kings at Miami Heat",
-   "team": "Sacramento Kings",
-   "from": 75,
-   "to": 78,
-   "detail": "1:41 - 3rd Quarter",
-   "last_play": "Gabe Vincent makes 24-foot shot"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672811+00:00",
-   "type": "play",
-   "game": "Sacramento Kings at Miami Heat",
-   "detail": "1:41 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Gabe Vincent makes 24-foot shot"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672816+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 31,
-   "to": 33,
-   "detail": "7:41 - 2nd Quarter",
-   "last_play": "Kingston Flemings misses shot"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672819+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "team": "Oklahoma City Thunder",
-   "from": 34,
-   "to": 35,
-   "detail": "7:41 - 2nd Quarter",
-   "last_play": "Kingston Flemings misses shot"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672822+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "detail": "7:41 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Kingston Flemings misses shot"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672825+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "team": "New Orleans Pelicans",
-   "from": 30,
-   "to": 32,
-   "detail": "8:51 - 2nd Quarter",
-   "last_play": "Harrison Barnes offensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672829+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "team": "San Antonio Spurs",
-   "from": 35,
-   "to": 38,
-   "detail": "8:51 - 2nd Quarter",
-   "last_play": "Harrison Barnes offensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:46:38.672832+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "detail": "8:51 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Harrison Barnes offensive rebound"
-  },
   {
    "ts": "2026-12-21T00:48:38.388807+00:00",
    "type": "score",
@@ -488,6 +368,78 @@
    "detail": "8:39 - 2nd Quarter",
    "possession": null,
    "last_play": "Carter Bryant enters the game for Victor Wembanyama"
+  },
+  {
+   "ts": "2026-12-21T00:52:37.501749+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Missouri Tigers",
+   "from": 10,
+   "to": 13,
+   "detail": "12:04 - 1st Half",
+   "last_play": "Jason Crowe Jr. subbing in for Missouri"
+  },
+  {
+   "ts": "2026-12-21T00:52:37.501809+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Illinois Fighting Illini",
+   "from": 21,
+   "to": 24,
+   "detail": "12:04 - 1st Half",
+   "last_play": "Jason Crowe Jr. subbing in for Missouri"
+  },
+  {
+   "ts": "2026-12-21T00:52:37.501817+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "12:04 - 1st Half",
+   "possession": null,
+   "last_play": "Jason Crowe Jr. subbing in for Missouri"
+  },
+  {
+   "ts": "2026-12-21T00:52:37.501823+00:00",
+   "type": "score",
+   "game": "Utah Jazz at Cleveland Cavaliers",
+   "team": "Cleveland Cavaliers",
+   "from": 86,
+   "to": 88,
+   "detail": "End of 3rd Quarter",
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-21T00:52:37.501829+00:00",
+   "type": "play",
+   "game": "Utah Jazz at Cleveland Cavaliers",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-21T00:52:37.501837+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Atlanta Hawks",
+   "detail": "6:10 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Onyeka Okongwu enters the game for Corey Kispert"
+  },
+  {
+   "ts": "2026-12-21T00:52:37.501841+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New Orleans Pelicans",
+   "team": "New Orleans Pelicans",
+   "from": 32,
+   "to": 34,
+   "detail": "7:31 - 2nd Quarter",
+   "last_play": "Michael Porter Jr. makes 19-foot step back jumpshot (Yves Missi assists)"
+  },
+  {
+   "ts": "2026-12-21T00:52:37.501845+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New Orleans Pelicans",
+   "detail": "7:31 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Michael Porter Jr. makes 19-foot step back jumpshot (Yves Missi assists)"
   }
  ],
  "price_velocity": [],
@@ -496,31 +448,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC20HOWUTEP-HOW",
-   "ts": "2026-12-21T00:50:42.532335+00:00",
+   "ts": "2026-12-21T00:52:37.532981+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 12626.73,
-   "near_ask_usd": 45563.0,
-   "near_bid_qty": 50358.08,
-   "near_ask_qty": 65878.06,
+   "near_bid_usd": 12558.98,
+   "near_ask_usd": 45525.29,
+   "near_bid_qty": 50086.06,
+   "near_ask_qty": 65819.06,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 58189.73,
-   "bid_share": 0.217,
+   "total_near_usd": 58084.27,
+   "bid_share": 0.2162,
    "share_basis": "usd",
-   "bid_share_usd": 0.217,
-   "bid_share_qty": 0.4332,
+   "bid_share_usd": 0.2162,
+   "bid_share_qty": 0.4321,
    "dominant_side": "ask",
-   "side_share": 0.783,
+   "side_share": 0.7838,
    "one_sided": false,
-   "full_bid_share_usd": 0.1504,
-   "full_total_usd": 258991.41,
+   "full_bid_share_usd": 0.1526,
+   "full_total_usd": 259619.76,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 1006,
+   "latency_ms": 572,
    "game": "Howard Bison @ UTEP Miners",
    "side": "Howard Bison",
    "sport": "basketball_ncaab",
@@ -529,38 +481,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.217,
+   "candidate_side_share": 0.2162,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-howrd-utep-2026-12-20",
-   "ts": "2026-12-21T00:50:42.533006+00:00",
+   "ts": "2026-12-21T00:52:37.534265+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7132.73,
-   "near_ask_usd": 25736.55,
-   "near_bid_qty": 28080.62,
-   "near_ask_qty": 37932.59,
+   "near_bid_usd": 7182.73,
+   "near_ask_usd": 26072.55,
+   "near_bid_qty": 28280.62,
+   "near_ask_qty": 38432.59,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 32869.28,
-   "bid_share": 0.217,
+   "total_near_usd": 33255.28,
+   "bid_share": 0.216,
    "share_basis": "usd",
-   "bid_share_usd": 0.217,
-   "bid_share_qty": 0.4254,
+   "bid_share_usd": 0.216,
+   "bid_share_qty": 0.4239,
    "dominant_side": "ask",
-   "side_share": 0.783,
+   "side_share": 0.784,
    "one_sided": false,
-   "full_bid_share_usd": 0.2356,
-   "full_total_usd": 92177.62,
+   "full_bid_share_usd": 0.2383,
+   "full_total_usd": 93154.72,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 674,
+   "latency_ms": 643,
    "game": "Howard Bison @ UTEP Miners",
    "side": "Howard Bison",
    "sport": "basketball_ncaab",
@@ -570,14 +522,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bison",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.217,
+   "candidate_side_share": 0.216,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1603,
-  "NCAAB": 2828,
-  "NBA": 650,
-  "NFL": 533
+  "NCAAF": 1452,
+  "NCAAB": 590,
+  "NBA": 819,
+  "NFL": 628
  }
 }
