@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T22:14:41.208786+00:00",
+ "generated_at": "2026-12-21T22:16:42.883697+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "3:42 - 3rd Quarter",
+   "detail": "2:56 - 3rd Quarter",
    "period": 3,
-   "clock": "3:42",
+   "clock": "2:56",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -25,19 +25,24 @@
      "id": "2711"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(D. Kelly KICK)",
-   "last_play_id": "-90047772",
-   "win_prob": {}
+   "possession": "Western Michigan Broncos",
+   "down_distance": "2nd & 15 at TXST 23",
+   "last_play": "(02:59) Shotgun #13 M.Reynolds sacked for loss of 5 yards to the TXS23 (#11 T.Burkhalter)",
+   "last_play_id": "401874408644",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9965,
+    "awayWinPercentage": 0.0034999999999999476,
+    "secondsLeft": 1076
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921829",
    "name": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "15:04 - 1st Half",
+   "detail": "14:22 - 1st Half",
    "period": 1,
-   "clock": "15:04",
+   "clock": "14:22",
    "teams": [
     {
      "name": "Vanderbilt Commodores",
@@ -49,49 +54,23 @@
     {
      "name": "Milwaukee Panthers",
      "abbr": "MILW",
-     "score": 7,
+     "score": 9,
      "home_away": "away",
      "id": "270"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921829123380399",
+   "last_play": "Foul on Chandler Jackson.",
+   "last_play_id": "401921829123380701",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.987,
-    "awayWinPercentage": 0.013000000000000012
+    "homeWinPercentage": 0.985,
+    "awayWinPercentage": 0.015000000000000013
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T22:10:41.471943+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "team": "Texas State Bobcats",
-   "from": 37,
-   "to": 44,
-   "detail": "5:13 - 3rd Quarter",
-   "last_play": "(05:18) Shotgun #13 M.Reynolds pass incomplete short left to #7 B.Brooks thrown to WMU30, TURNOVER ON DOWNS"
-  },
-  {
-   "ts": "2026-12-21T22:10:41.471984+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "5:13 - 3rd Quarter",
-   "possession": "Texas State Bobcats",
-   "last_play": "(05:18) Shotgun #13 M.Reynolds pass incomplete short left to #7 B.Brooks thrown to WMU30, TURNOVER ON DOWNS"
-  },
-  {
-   "ts": "2026-12-21T22:10:41.471994+00:00",
-   "type": "play",
-   "game": "Milwaukee Panthers at Vanderbilt Commodores",
-   "detail": "16:28 - 1st Half",
-   "possession": null,
-   "last_play": "Milwaukee Defensive Rebound."
-  },
   {
    "ts": "2026-12-21T22:12:40.015076+00:00",
    "type": "play",
@@ -143,14 +122,40 @@
    "detail": "15:04 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-21T22:16:42.882790+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "2:56 - 3rd Quarter",
+   "possession": "Western Michigan Broncos",
+   "last_play": "(02:59) Shotgun #13 M.Reynolds sacked for loss of 5 yards to the TXS23 (#11 T.Burkhalter)"
+  },
+  {
+   "ts": "2026-12-21T22:16:42.882836+00:00",
+   "type": "score",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "team": "Milwaukee Panthers",
+   "from": 7,
+   "to": 9,
+   "detail": "14:22 - 1st Half",
+   "last_play": "Foul on Chandler Jackson."
+  },
+  {
+   "ts": "2026-12-21T22:16:42.882843+00:00",
+   "type": "play",
+   "game": "Milwaukee Panthers at Vanderbilt Commodores",
+   "detail": "14:22 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Chandler Jackson."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1912,
-  "NCAAB": 1594,
-  "NBA": 1407,
-  "NFL": 1276
+  "NCAAF": 2572,
+  "NCAAB": 2195,
+  "NBA": 1517,
+  "NFL": 1693
  }
 }
