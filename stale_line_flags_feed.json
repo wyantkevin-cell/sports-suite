@@ -3,49 +3,6 @@
   "flags": [
     {
       "admission": "ev",
-      "commence_time": "2026-12-22T01:15:00Z",
-      "edge_pp": 2.16,
-      "edge_pp_shrunk": 1.08,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": 0.1574,
-        "novig_taker": 0.6846,
-        "prophetx_taker": 0.7505
-      },
-      "ev_pct": 13.79,
-      "event_id": "b2759105c27a25289ea1938f290c50fd",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "<20",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": 7.88,
-        "novig_taker": 11.26,
-        "prophetx_taker": 11.68
-      },
-      "flagged_at": "2026-12-21T18:17:33.726803+00:00",
-      "game": "New England Patriots @ Kansas City Chiefs",
-      "gate_qualifies_pp": false,
-      "id": "8a38de6c39ebe2b6",
-      "last_flagged_at": "2026-12-21T20:17:33.443685+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.1778,
-      "pinnacle_last_update": "2026-12-21T20:17:25Z",
-      "pinnacle_quote_age_secs": 8.4,
-      "point": null,
-      "rank_score_pp": 0.7505,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "New England Patriots",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.1562,
-      "soft_price_american": 540,
-      "sport": "americanfootball_nfl",
-      "taker_viable_venues": [
-        "kalshi_taker",
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "admission": "ev",
       "commence_time": "2026-12-22T01:00:00Z",
       "edge_pp": 1.88,
       "edge_pp_shrunk": 0.94,
@@ -86,118 +43,33 @@
         "novig_taker",
         "prophetx_taker"
       ]
-    },
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-21T21:00:00Z",
-      "edge_pp": 1.39,
-      "edge_pp_shrunk": 0.695,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9498,
-        "novig_taker": -0.0099,
-        "prophetx_taker": 0.1076
-      },
-      "ev_pct": 3.69,
-      "event_id": "d0b5a707047e2ef7bcce00dced8fc3cc",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "35-55",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -0.67,
-        "novig_taker": 1.82,
-        "prophetx_taker": 2.13
-      },
-      "flagged_at": "2026-12-21T19:02:32.598875+00:00",
-      "game": "Tulsa Golden Hurricane @ San Francisco Dons",
-      "gate_qualifies_pp": false,
-      "id": "6c5b2d888fdaaec4",
-      "last_flagged_at": "2026-12-21T20:17:35.091543+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.3913,
-      "pinnacle_last_update": "2026-12-21T20:17:18Z",
-      "pinnacle_quote_age_secs": 17.1,
-      "point": null,
-      "rank_score_pp": 0.1076,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "San Francisco Dons",
-      "soft_book": "hardrockbet",
-      "soft_implied_prob": 0.3774,
-      "soft_price_american": 165,
-      "sport": "basketball_ncaab",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-21T21:00:00Z",
-      "edge_pp": 1.11,
-      "edge_pp_shrunk": 0.555,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -1.0945,
-        "novig_taker": -0.1519,
-        "prophetx_taker": -0.0341
-      },
-      "ev_pct": 2.91,
-      "event_id": "d0b5a707047e2ef7bcce00dced8fc3cc",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "35-55",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.43,
-        "novig_taker": 1.05,
-        "prophetx_taker": 1.36
-      },
-      "flagged_at": "2026-12-21T19:02:32.598875+00:00",
-      "game": "Tulsa Golden Hurricane @ San Francisco Dons",
-      "gate_qualifies_pp": false,
-      "id": "73cb7a8f541a4470",
-      "last_flagged_at": "2026-12-21T20:17:35.091543+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.3913,
-      "pinnacle_last_update": "2026-12-21T20:17:18Z",
-      "pinnacle_quote_age_secs": 17.1,
-      "point": null,
-      "rank_score_pp": -0.0341,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "San Francisco Dons",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.3802,
-      "soft_price_american": 163,
-      "sport": "basketball_ncaab",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
     }
   ],
-  "generated_at": "2026-12-21T20:17:41.277864+00:00",
+  "generated_at": "2026-12-21T20:33:10.547232+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {
-      "35-55": 3,
-      "<20": 1
+      "35-55": 1
     },
     "buckets_before_cap": {
-      "20-25": 7,
-      "35-55": 3,
-      "<20": 10
+      "20-25": 5,
+      "35-55": 1,
+      "<20": 9
     },
-    "dropped_lt25_fair": 16,
+    "dropped_lt25_fair": 14,
     "favorites_gt50_kept": 1,
-    "flags_after_cap": 4,
-    "flags_before_cap": 20,
+    "flags_after_cap": 1,
+    "flags_before_cap": 15,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.25,
+    "lt25_frac_after_cap": 0.0,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-21T20:17:35.799835+00:00",
+  "snapshot_generated_at": "2026-12-21T20:32:45.991789+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
