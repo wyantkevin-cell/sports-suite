@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T02:32:43.584966+00:00",
+ "generated_at": "2026-12-21T02:34:40.039343+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "8:25 - 2nd Half",
+   "detail": "7:56 - 2nd Half",
    "period": 2,
-   "clock": "8:25",
+   "clock": "7:56",
    "teams": [
     {
      "name": "Missouri Tigers",
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Toni Bryant subbing in for Missouri",
-   "last_play_id": "401913533123344767",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401913533123344805",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.068,
-    "awayWinPercentage": 0.9319999999999999
+    "homeWinPercentage": 0.051,
+    "awayWinPercentage": 0.949
    }
   },
   {
@@ -93,8 +93,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bucks Full timeout",
-   "last_play_id": "401910157441",
+   "last_play": "Gary Trent Jr. enters the game for Brayden Burries",
+   "last_play_id": "401910157443",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.177,
@@ -125,72 +125,18 @@
     }
    ],
    "possession": "Minnesota Vikings",
-   "down_distance": "3rd & 4 at MIN 27",
-   "last_play": "Two-Minute Warning",
-   "last_play_id": "4018731381741",
+   "down_distance": "1st & 10 at MIN 32",
+   "last_play": "(2:00) (Shotgun) K.Cousins pass short left to J.Jefferson pushed ob at MIN 32 for 5 yards (R.Ya-Sin).\nPenalty on DET-R.Ya-Sin, Defensive Holding, declined.",
+   "last_play_id": "4018731381752",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4155,
-    "awayWinPercentage": 0.5845,
+    "homeWinPercentage": 0.4371,
+    "awayWinPercentage": 0.5629,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T02:28:39.169949+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 68,
-   "to": 74,
-   "detail": "10:15 - 3rd Quarter",
-   "last_play": "Luka Garza foul"
-  },
-  {
-   "ts": "2026-12-21T02:28:39.169981+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Boston Celtics",
-   "team": "Detroit Pistons",
-   "from": 63,
-   "to": 70,
-   "detail": "10:15 - 3rd Quarter",
-   "last_play": "Luka Garza foul"
-  },
-  {
-   "ts": "2026-12-21T02:28:39.169988+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Boston Celtics",
-   "detail": "10:15 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Luka Garza foul"
-  },
-  {
-   "ts": "2026-12-21T02:28:39.169994+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "team": "Milwaukee Bucks",
-   "from": 58,
-   "to": 59,
-   "detail": "8:44 - 3rd Quarter",
-   "last_play": "Bucks offensive team rebound"
-  },
-  {
-   "ts": "2026-12-21T02:28:39.169998+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Milwaukee Bucks",
-   "detail": "8:44 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Bucks offensive team rebound"
-  },
-  {
-   "ts": "2026-12-21T02:28:39.170004+00:00",
-   "type": "play",
-   "game": "Detroit Lions at Minnesota Vikings",
-   "detail": "4:15 - 2nd Quarter",
-   "possession": "Minnesota Vikings",
-   "last_play": "J.Fox punts 46 yards to MIN 6, Center-H.Hatten, fair catch by M.Price."
-  },
   {
    "ts": "2026-12-21T02:30:38.071990+00:00",
    "type": "score",
@@ -344,14 +290,38 @@
    "detail": "2:00 - 2nd Quarter",
    "possession": "Minnesota Vikings",
    "last_play": "Two-Minute Warning"
+  },
+  {
+   "ts": "2026-12-21T02:34:40.038617+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "7:56 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-21T02:34:40.038654+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Milwaukee Bucks",
+   "detail": "7:30 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Gary Trent Jr. enters the game for Brayden Burries"
+  },
+  {
+   "ts": "2026-12-21T02:34:40.038661+00:00",
+   "type": "play",
+   "game": "Detroit Lions at Minnesota Vikings",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "Minnesota Vikings",
+   "last_play": "(2:00) (Shotgun) K.Cousins pass short left to J.Jefferson pushed ob at MIN 32 for 5 yards (R.Ya-Sin).\nPenalty on DET-R.Ya-Sin, Defensive Holding, declined."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 4292,
-  "NCAAB": 958,
-  "NBA": 1170,
-  "NFL": 1562
+  "NCAAF": 1252,
+  "NCAAB": 2013,
+  "NBA": 1007,
+  "NFL": 1198
  }
 }
