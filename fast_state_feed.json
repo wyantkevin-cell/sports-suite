@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-21T19:56:46.908448+00:00",
+ "generated_at": "2026-12-21T19:58:45.496199+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "7:54 - 1st Quarter",
+   "detail": "7:21 - 1st Quarter",
    "period": 1,
-   "clock": "7:54",
+   "clock": "7:21",
    "teams": [
     {
      "name": "Texas State Bobcats",
      "abbr": "TXST",
-     "score": 0,
+     "score": 7,
      "home_away": "home",
      "id": "326"
     },
@@ -25,49 +25,11 @@
      "id": "2711"
     }
    ],
-   "possession": "Texas State Bobcats",
-   "down_distance": "2nd & 8 at WMU 19",
-   "last_play": "(07:57) No Huddle-Shotgun #4 T.Burgess Jr. rush middle for 2 yards gain to the WMU19 (#26 K.Crump; #12 D.Moore)",
-   "last_play_id": "40187440882",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7639,
-    "awayWinPercentage": 0.23609999999999998,
-    "secondsLeft": 3174
-   }
-  },
-  {
-   "sport": "NCAAB",
-   "espn_id": "401921726",
-   "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "0:17 - 2nd Half",
-   "period": 2,
-   "clock": "0:17",
-   "teams": [
-    {
-     "name": "Miami Hurricanes",
-     "abbr": "MIA",
-     "score": 97,
-     "home_away": "home",
-     "id": "2390"
-    },
-    {
-     "name": "South Carolina Upstate Spartans",
-     "abbr": "UPST",
-     "score": 69,
-     "home_away": "away",
-     "id": "2908"
-    }
-   ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Dante Allen makes 24-foot three point jumper (Caleb Gaskins assists)",
-   "last_play_id": "401921726123368201",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
-   }
+   "last_play": "(J. Bonilla KICK)",
+   "last_play_id": "-90047234",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
@@ -100,34 +62,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T19:52:40.063116+00:00",
-   "type": "score",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "team": "Miami Hurricanes",
-   "from": 90,
-   "to": 92,
-   "detail": "1:58 - 2nd Half",
-   "last_play": "Foul on Caleb Gaskins."
-  },
-  {
-   "ts": "2026-12-21T19:52:40.063148+00:00",
-   "type": "score",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "team": "South Carolina Upstate Spartans",
-   "from": 65,
-   "to": 66,
-   "detail": "1:58 - 2nd Half",
-   "last_play": "Foul on Caleb Gaskins."
-  },
-  {
-   "ts": "2026-12-21T19:52:40.063155+00:00",
-   "type": "play",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "1:58 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Caleb Gaskins."
-  },
   {
    "ts": "2026-12-21T19:54:44.696275+00:00",
    "type": "score",
@@ -171,14 +105,32 @@
    "detail": "0:17 - 2nd Half",
    "possession": null,
    "last_play": "Dante Allen makes 24-foot three point jumper (Caleb Gaskins assists)"
+  },
+  {
+   "ts": "2026-12-21T19:58:45.495231+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "team": "Texas State Bobcats",
+   "from": 0,
+   "to": 7,
+   "detail": "7:21 - 1st Quarter",
+   "last_play": "(J. Bonilla KICK)"
+  },
+  {
+   "ts": "2026-12-21T19:58:45.495266+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "7:21 - 1st Quarter",
+   "possession": null,
+   "last_play": "(J. Bonilla KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1263,
-  "NCAAB": 618,
-  "NBA": 751,
-  "NFL": 874
+  "NCAAF": 1425,
+  "NCAAB": 881,
+  "NBA": 1027,
+  "NFL": 953
  }
 }
