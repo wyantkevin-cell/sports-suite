@@ -11,14 +11,51 @@
       "record": {
         "losses": 12,
         "n": 37,
-        "pending": 0,
+        "pending": 2,
         "profit": 999.28,
         "pushes": 0,
         "roi_pct": 27.0,
         "wins": 25
       },
       "source_card": "CFB Passing Card",
-      "today": []
+      "today": [
+        {
+          "component": "cfb_passing",
+          "description": "Malachi Singleton (APP) under 223.5 passing yards",
+          "game_date": "2026-12-21",
+          "line": 223.5,
+          "line_odds": "-112",
+          "market": "passing yards",
+          "opponent": "MTSU",
+          "outcome": null,
+          "pick_id": "20261221-TC801",
+          "player": "Malachi Singleton",
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB Passing Card",
+          "sport": "CFB",
+          "start_time_pt": "08:00",
+          "team": "APP"
+        },
+        {
+          "component": "cfb_passing",
+          "description": "Brad Jackson (TXST) under 222.5 passing yards",
+          "game_date": "2026-12-21",
+          "line": 222.5,
+          "line_odds": "-114",
+          "market": "passing yards",
+          "opponent": "WMU",
+          "outcome": null,
+          "pick_id": "20261221-TC802",
+          "player": "Brad Jackson",
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB Passing Card",
+          "sport": "CFB",
+          "start_time_pt": "11:30",
+          "team": "TXST"
+        }
+      ]
     },
     "cfb_rushing": {
       "backtest": {
@@ -40,14 +77,51 @@
       "record": {
         "losses": 16,
         "n": 26,
-        "pending": 2,
+        "pending": 4,
         "profit": -719.66,
         "pushes": 0,
         "roi_pct": -27.7,
         "wins": 10
       },
       "source_card": "Model B board",
-      "today": []
+      "today": [
+        {
+          "component": "cfb_rushing",
+          "description": "Torrance Burgess Jr (TXST) under 101.5 rushing yards",
+          "game_date": "2026-12-21",
+          "line": 101.5,
+          "line_odds": "-114",
+          "market": "rushing yards",
+          "opponent": "WMU",
+          "outcome": null,
+          "pick_id": "prop|2026-12-21|CFB|torrance burgess jr|TXST|rushing yards|101.5|under",
+          "player": "Torrance Burgess Jr",
+          "profit": null,
+          "side": "under",
+          "source_card": "Model B board",
+          "sport": "CFB",
+          "start_time_pt": "11:30",
+          "team": "TXST"
+        },
+        {
+          "component": "cfb_rushing",
+          "description": "Jaquari Lewis (APP) under 88.5 rushing yards",
+          "game_date": "2026-12-21",
+          "line": 88.5,
+          "line_odds": "-112",
+          "market": "rushing yards",
+          "opponent": "MTSU",
+          "outcome": null,
+          "pick_id": "prop|2026-12-21|CFB|jaquari lewis|APP|rushing yards|88.5|under",
+          "player": "Jaquari Lewis",
+          "profit": null,
+          "side": "under",
+          "source_card": "Model B board",
+          "sport": "CFB",
+          "start_time_pt": "08:00",
+          "team": "APP"
+        }
+      ]
     },
     "cfb_totals": {
       "backtest": {
@@ -61,14 +135,33 @@
       "record": {
         "losses": 33,
         "n": 52,
-        "pending": 0,
+        "pending": 1,
         "profit": -1557.13,
         "pushes": 0,
         "roi_pct": -29.9,
         "wins": 19
       },
       "source_card": "CFB totals fade (desk signal)",
-      "today": []
+      "today": [
+        {
+          "component": "cfb_totals",
+          "description": "Under 50.5 total points \u2014 fade the model's over lean",
+          "game_date": "2026-12-21",
+          "line": 50.5,
+          "line_odds": "-110",
+          "market": "total",
+          "opponent": "MTSU",
+          "outcome": null,
+          "pick_id": "2026-12-21-CTF01",
+          "player": null,
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB totals fade (desk signal)",
+          "sport": "CFB",
+          "start_time_pt": "2026-12-21 08:00 PT",
+          "team": "APP"
+        }
+      ]
     },
     "nba_dog_fade": {
       "backtest": {
@@ -117,14 +210,14 @@
     }
   },
   "date": "2026-12-21",
-  "generated_at_pt": "2026-12-21 06:59:17 PST",
+  "generated_at_pt": "2026-12-21 07:24:56 PST",
   "name": "Best Findings Card",
   "note": "One composite card from our five best findings. Live record is cumulative from Nov 18, 2026 (first day: 1-2, -$112.28). Nov 19 brought rule changes (NHL gold dropped from the composite, next-man-up starter overs added), not a reset. Backtest numbers are evidence, not the record.",
   "paper": true,
   "record": {
     "losses": 74,
     "n": 135,
-    "pending": 2,
+    "pending": 7,
     "profit": -1771.51,
     "pushes": 0,
     "roi_pct": -13.1,
@@ -132,16 +225,200 @@
   },
   "record_start": "2026-11-12",
   "stake": 100,
-  "straights": [],
+  "straights": [
+    {
+      "component": "cfb_totals",
+      "description": "Under 50.5 total points \u2014 fade the model's over lean",
+      "game_date": "2026-12-21",
+      "line": 50.5,
+      "line_odds": "-110",
+      "market": "total",
+      "opponent": "MTSU",
+      "outcome": null,
+      "pick_id": "2026-12-21-CTF01",
+      "player": null,
+      "profit": null,
+      "side": "under",
+      "source_card": "CFB totals fade (desk signal)",
+      "sport": "CFB",
+      "start_time_pt": "2026-12-21 08:00 PT",
+      "team": "APP"
+    },
+    {
+      "component": "cfb_passing",
+      "description": "Malachi Singleton (APP) under 223.5 passing yards",
+      "game_date": "2026-12-21",
+      "line": 223.5,
+      "line_odds": "-112",
+      "market": "passing yards",
+      "opponent": "MTSU",
+      "outcome": null,
+      "pick_id": "20261221-TC801",
+      "player": "Malachi Singleton",
+      "profit": null,
+      "side": "under",
+      "source_card": "CFB Passing Card",
+      "sport": "CFB",
+      "start_time_pt": "08:00",
+      "team": "APP"
+    },
+    {
+      "component": "cfb_passing",
+      "description": "Brad Jackson (TXST) under 222.5 passing yards",
+      "game_date": "2026-12-21",
+      "line": 222.5,
+      "line_odds": "-114",
+      "market": "passing yards",
+      "opponent": "WMU",
+      "outcome": null,
+      "pick_id": "20261221-TC802",
+      "player": "Brad Jackson",
+      "profit": null,
+      "side": "under",
+      "source_card": "CFB Passing Card",
+      "sport": "CFB",
+      "start_time_pt": "11:30",
+      "team": "TXST"
+    },
+    {
+      "component": "cfb_rushing",
+      "description": "Torrance Burgess Jr (TXST) under 101.5 rushing yards",
+      "game_date": "2026-12-21",
+      "line": 101.5,
+      "line_odds": "-114",
+      "market": "rushing yards",
+      "opponent": "WMU",
+      "outcome": null,
+      "pick_id": "prop|2026-12-21|CFB|torrance burgess jr|TXST|rushing yards|101.5|under",
+      "player": "Torrance Burgess Jr",
+      "profit": null,
+      "side": "under",
+      "source_card": "Model B board",
+      "sport": "CFB",
+      "start_time_pt": "11:30",
+      "team": "TXST"
+    },
+    {
+      "component": "cfb_rushing",
+      "description": "Jaquari Lewis (APP) under 88.5 rushing yards",
+      "game_date": "2026-12-21",
+      "line": 88.5,
+      "line_odds": "-112",
+      "market": "rushing yards",
+      "opponent": "MTSU",
+      "outcome": null,
+      "pick_id": "prop|2026-12-21|CFB|jaquari lewis|APP|rushing yards|88.5|under",
+      "player": "Jaquari Lewis",
+      "profit": null,
+      "side": "under",
+      "source_card": "Model B board",
+      "sport": "CFB",
+      "start_time_pt": "08:00",
+      "team": "APP"
+    }
+  ],
   "today": {
     "by_component": {
-      "cfb_passing": [],
-      "cfb_rushing": [],
-      "cfb_totals": [],
+      "cfb_passing": [
+        {
+          "component": "cfb_passing",
+          "description": "Malachi Singleton (APP) under 223.5 passing yards",
+          "game_date": "2026-12-21",
+          "line": 223.5,
+          "line_odds": "-112",
+          "market": "passing yards",
+          "opponent": "MTSU",
+          "outcome": null,
+          "pick_id": "20261221-TC801",
+          "player": "Malachi Singleton",
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB Passing Card",
+          "sport": "CFB",
+          "start_time_pt": "08:00",
+          "team": "APP"
+        },
+        {
+          "component": "cfb_passing",
+          "description": "Brad Jackson (TXST) under 222.5 passing yards",
+          "game_date": "2026-12-21",
+          "line": 222.5,
+          "line_odds": "-114",
+          "market": "passing yards",
+          "opponent": "WMU",
+          "outcome": null,
+          "pick_id": "20261221-TC802",
+          "player": "Brad Jackson",
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB Passing Card",
+          "sport": "CFB",
+          "start_time_pt": "11:30",
+          "team": "TXST"
+        }
+      ],
+      "cfb_rushing": [
+        {
+          "component": "cfb_rushing",
+          "description": "Torrance Burgess Jr (TXST) under 101.5 rushing yards",
+          "game_date": "2026-12-21",
+          "line": 101.5,
+          "line_odds": "-114",
+          "market": "rushing yards",
+          "opponent": "WMU",
+          "outcome": null,
+          "pick_id": "prop|2026-12-21|CFB|torrance burgess jr|TXST|rushing yards|101.5|under",
+          "player": "Torrance Burgess Jr",
+          "profit": null,
+          "side": "under",
+          "source_card": "Model B board",
+          "sport": "CFB",
+          "start_time_pt": "11:30",
+          "team": "TXST"
+        },
+        {
+          "component": "cfb_rushing",
+          "description": "Jaquari Lewis (APP) under 88.5 rushing yards",
+          "game_date": "2026-12-21",
+          "line": 88.5,
+          "line_odds": "-112",
+          "market": "rushing yards",
+          "opponent": "MTSU",
+          "outcome": null,
+          "pick_id": "prop|2026-12-21|CFB|jaquari lewis|APP|rushing yards|88.5|under",
+          "player": "Jaquari Lewis",
+          "profit": null,
+          "side": "under",
+          "source_card": "Model B board",
+          "sport": "CFB",
+          "start_time_pt": "08:00",
+          "team": "APP"
+        }
+      ],
+      "cfb_totals": [
+        {
+          "component": "cfb_totals",
+          "description": "Under 50.5 total points \u2014 fade the model's over lean",
+          "game_date": "2026-12-21",
+          "line": 50.5,
+          "line_odds": "-110",
+          "market": "total",
+          "opponent": "MTSU",
+          "outcome": null,
+          "pick_id": "2026-12-21-CTF01",
+          "player": null,
+          "profit": null,
+          "side": "under",
+          "source_card": "CFB totals fade (desk signal)",
+          "sport": "CFB",
+          "start_time_pt": "2026-12-21 08:00 PT",
+          "team": "APP"
+        }
+      ],
       "nba_dog_fade": [],
       "nmu": []
     },
     "date": "2026-12-21",
-    "n": 0
+    "n": 5
   }
 }
