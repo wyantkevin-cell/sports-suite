@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T20:00:42.189812+00:00",
+ "generated_at": "2026-12-21T20:02:49.922354+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874408",
    "name": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "7:21 - 1st Quarter",
+   "detail": "6:41 - 1st Quarter",
    "period": 1,
-   "clock": "7:21",
+   "clock": "6:41",
    "teams": [
     {
      "name": "Texas State Bobcats",
@@ -25,19 +25,24 @@
      "id": "2711"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(J. Bonilla KICK)",
-   "last_play_id": "-90047234",
-   "win_prob": {}
+   "possession": "Western Michigan Broncos",
+   "down_distance": "1st & 10 at WMU 37",
+   "last_play": "(06:44) Shotgun #22 D.Triplett rush left for 7 yards gain to the WMU37 (#19 M.Patterson), 1ST DOWN",
+   "last_play_id": "401874408100",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.7977,
+    "awayWinPercentage": 0.20230000000000004,
+    "secondsLeft": 3101
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920814",
    "name": "North Florida Ospreys at Texas A&M Aggies",
-   "detail": "Halftime",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "19:50 - 2nd Half",
+   "period": 2,
+   "clock": "19:50",
    "teams": [
     {
      "name": "Texas A&M Aggies",
@@ -49,45 +54,23 @@
     {
      "name": "North Florida Ospreys",
      "abbr": "UNF",
-     "score": 33,
+     "score": 35,
      "home_away": "away",
      "id": "2454"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of 1st half",
-   "last_play_id": "401920814123367698",
-   "win_prob": {}
+   "last_play": "Mason Lee makes layup (Ayuba Bryant Jr. assists)",
+   "last_play_id": "401920814123368615",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.942,
+    "awayWinPercentage": 0.05800000000000005
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T19:56:46.907539+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at Texas State Bobcats",
-   "detail": "7:54 - 1st Quarter",
-   "possession": "Texas State Bobcats",
-   "last_play": "(07:57) No Huddle-Shotgun #4 T.Burgess Jr. rush middle for 2 yards gain to the WMU19 (#26 K.Crump; #12 D.Moore)"
-  },
-  {
-   "ts": "2026-12-21T19:56:46.907574+00:00",
-   "type": "score",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "team": "Miami Hurricanes",
-   "from": 92,
-   "to": 97,
-   "detail": "0:17 - 2nd Half",
-   "last_play": "Dante Allen makes 24-foot three point jumper (Caleb Gaskins assists)"
-  },
-  {
-   "ts": "2026-12-21T19:56:46.907582+00:00",
-   "type": "play",
-   "game": "South Carolina Upstate Spartans at Miami Hurricanes",
-   "detail": "0:17 - 2nd Half",
-   "possession": null,
-   "last_play": "Dante Allen makes 24-foot three point jumper (Caleb Gaskins assists)"
-  },
   {
    "ts": "2026-12-21T19:58:45.495231+00:00",
    "type": "score",
@@ -105,14 +88,40 @@
    "detail": "7:21 - 1st Quarter",
    "possession": null,
    "last_play": "(J. Bonilla KICK)"
+  },
+  {
+   "ts": "2026-12-21T20:02:49.880432+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at Texas State Bobcats",
+   "detail": "6:41 - 1st Quarter",
+   "possession": "Western Michigan Broncos",
+   "last_play": "(06:44) Shotgun #22 D.Triplett rush left for 7 yards gain to the WMU37 (#19 M.Patterson), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-21T20:02:49.905449+00:00",
+   "type": "score",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "team": "North Florida Ospreys",
+   "from": 33,
+   "to": 35,
+   "detail": "19:50 - 2nd Half",
+   "last_play": "Mason Lee makes layup (Ayuba Bryant Jr. assists)"
+  },
+  {
+   "ts": "2026-12-21T20:02:49.905495+00:00",
+   "type": "play",
+   "game": "North Florida Ospreys at Texas A&M Aggies",
+   "detail": "19:50 - 2nd Half",
+   "possession": null,
+   "last_play": "Mason Lee makes layup (Ayuba Bryant Jr. assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1121,
-  "NCAAB": 935,
-  "NBA": 907,
-  "NFL": 900
+  "NCAAF": 1445,
+  "NCAAB": 785,
+  "NBA": 949,
+  "NFL": 906
  }
 }
