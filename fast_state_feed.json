@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-21T01:02:38.408797+00:00",
+ "generated_at": "2026-12-21T01:04:37.875123+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401913533",
    "name": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "8:59 - 1st Half",
+   "detail": "8:26 - 1st Half",
    "period": 1,
-   "clock": "8:59",
+   "clock": "8:26",
    "teams": [
     {
      "name": "Missouri Tigers",
      "abbr": "MIZ",
-     "score": 23,
+     "score": 25,
      "home_away": "home",
      "id": "142"
     },
     {
      "name": "Illinois Fighting Illini",
      "abbr": "ILL",
-     "score": 36,
+     "score": 38,
      "home_away": "away",
      "id": "356"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cord Stansberry makes 27-foot three point jumper (Aaron Rowe assists)",
-   "last_play_id": "401913533123342358",
+   "last_play": "Jamier Jones makes 8-foot floating jump shot",
+   "last_play_id": "401913533123342397",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.014,
@@ -39,9 +39,9 @@
    "sport": "NBA",
    "espn_id": "401910152",
    "name": "Utah Jazz at Cleveland Cavaliers",
-   "detail": "9:28 - 4th Quarter",
+   "detail": "8:26 - 4th Quarter",
    "period": 4,
-   "clock": "9:28",
+   "clock": "8:26",
    "teams": [
     {
      "name": "Cleveland Cavaliers",
@@ -53,61 +53,61 @@
     {
      "name": "Utah Jazz",
      "abbr": "UTAH",
-     "score": 95,
+     "score": 97,
      "home_away": "away",
      "id": "26"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jaren Jackson Jr. personal foul",
-   "last_play_id": "401910152577",
+   "last_play": "Donovan Mitchell defensive rebound",
+   "last_play_id": "401910152593",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.567,
-    "awayWinPercentage": 0.43300000000000005
+    "homeWinPercentage": 0.425,
+    "awayWinPercentage": 0.575
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910153",
    "name": "Sacramento Kings at Miami Heat",
-   "detail": "7:56 - 4th Quarter",
+   "detail": "7:16 - 4th Quarter",
    "period": 4,
-   "clock": "7:56",
+   "clock": "7:16",
    "teams": [
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 106,
+     "score": 109,
      "home_away": "home",
      "id": "14"
     },
     {
      "name": "Sacramento Kings",
      "abbr": "SAC",
-     "score": 90,
+     "score": 92,
      "home_away": "away",
      "id": "23"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bam Adebayo makes alley oop layup (Nikola Jovic assists)",
-   "last_play_id": "401910153571",
+   "last_play": "Kings Full timeout",
+   "last_play_id": "401910153583",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.995,
-    "awayWinPercentage": 0.0050000000000000044
+    "homeWinPercentage": 0.997,
+    "awayWinPercentage": 0.0030000000000000027
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910154",
    "name": "Oklahoma City Thunder at Atlanta Hawks",
-   "detail": "23.9 - 2nd Quarter",
+   "detail": "2.7 - 2nd Quarter",
    "period": 2,
-   "clock": "23.9",
+   "clock": "2.7",
    "teams": [
     {
      "name": "Atlanta Hawks",
@@ -126,26 +126,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Onyeka Okongwu defensive rebound",
-   "last_play_id": "401910154337",
+   "last_play": "Hawks Full timeout",
+   "last_play_id": "401910154347",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.461,
-    "awayWinPercentage": 0.5389999999999999
+    "homeWinPercentage": 0.495,
+    "awayWinPercentage": 0.505
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910155",
    "name": "San Antonio Spurs at New Orleans Pelicans",
-   "detail": "3:53 - 2nd Quarter",
+   "detail": "2:59 - 2nd Quarter",
    "period": 2,
-   "clock": "3:53",
+   "clock": "2:59",
    "teams": [
     {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "score": 36,
+     "score": 41,
      "home_away": "home",
      "id": "3"
     },
@@ -159,116 +159,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zion Williamson misses free throw 1 of 2",
-   "last_play_id": "401910155310",
+   "last_play": "Carter Bryant out of bounds bad pass turnover",
+   "last_play_id": "401910155325",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.027,
-    "awayWinPercentage": 0.973
+    "homeWinPercentage": 0.033,
+    "awayWinPercentage": 0.967
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-21T00:58:39.299660+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "team": "Illinois Fighting Illini",
-   "from": 26,
-   "to": 31,
-   "detail": "10:27 - 1st Half",
-   "last_play": "David Mirkovic Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299693+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at Missouri Tigers",
-   "detail": "10:27 - 1st Half",
-   "possession": null,
-   "last_play": "David Mirkovic Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299702+00:00",
-   "type": "score",
-   "game": "Utah Jazz at Cleveland Cavaliers",
-   "team": "Cleveland Cavaliers",
-   "from": 88,
-   "to": 91,
-   "detail": "10:47 - 4th Quarter",
-   "last_play": "Josh Okogie offensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299706+00:00",
-   "type": "score",
-   "game": "Utah Jazz at Cleveland Cavaliers",
-   "team": "Utah Jazz",
-   "from": 90,
-   "to": 92,
-   "detail": "10:47 - 4th Quarter",
-   "last_play": "Josh Okogie offensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299710+00:00",
-   "type": "play",
-   "game": "Utah Jazz at Cleveland Cavaliers",
-   "detail": "10:47 - 4th Quarter",
-   "possession": null,
-   "last_play": "Josh Okogie offensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299715+00:00",
-   "type": "score",
-   "game": "Sacramento Kings at Miami Heat",
-   "team": "Miami Heat",
-   "from": 99,
-   "to": 101,
-   "detail": "9:36 - 4th Quarter",
-   "last_play": "Kings Full timeout"
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299720+00:00",
-   "type": "play",
-   "game": "Sacramento Kings at Miami Heat",
-   "detail": "9:36 - 4th Quarter",
-   "possession": null,
-   "last_play": "Kings Full timeout"
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299724+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 36,
-   "to": 42,
-   "detail": "2:36 - 2nd Quarter",
-   "last_play": "Onyeka Okongwu defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299727+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "team": "Oklahoma City Thunder",
-   "from": 45,
-   "to": 49,
-   "detail": "2:36 - 2nd Quarter",
-   "last_play": "Onyeka Okongwu defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299731+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Atlanta Hawks",
-   "detail": "2:36 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Onyeka Okongwu defensive rebound"
-  },
-  {
-   "ts": "2026-12-21T00:58:39.299736+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New Orleans Pelicans",
-   "detail": "5:46 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Carter Bryant loose ball foul"
-  },
   {
    "ts": "2026-12-21T01:00:38.479927+00:00",
    "type": "score",
@@ -524,6 +424,106 @@
    "detail": "3:53 - 2nd Quarter",
    "possession": null,
    "last_play": "Zion Williamson misses free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.304972+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Missouri Tigers",
+   "from": 23,
+   "to": 25,
+   "detail": "8:26 - 1st Half",
+   "last_play": "Jamier Jones makes 8-foot floating jump shot"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305006+00:00",
+   "type": "score",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "team": "Illinois Fighting Illini",
+   "from": 36,
+   "to": 38,
+   "detail": "8:26 - 1st Half",
+   "last_play": "Jamier Jones makes 8-foot floating jump shot"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305013+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at Missouri Tigers",
+   "detail": "8:26 - 1st Half",
+   "possession": null,
+   "last_play": "Jamier Jones makes 8-foot floating jump shot"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305021+00:00",
+   "type": "score",
+   "game": "Utah Jazz at Cleveland Cavaliers",
+   "team": "Utah Jazz",
+   "from": 95,
+   "to": 97,
+   "detail": "8:26 - 4th Quarter",
+   "last_play": "Donovan Mitchell defensive rebound"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305026+00:00",
+   "type": "play",
+   "game": "Utah Jazz at Cleveland Cavaliers",
+   "detail": "8:26 - 4th Quarter",
+   "possession": null,
+   "last_play": "Donovan Mitchell defensive rebound"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305031+00:00",
+   "type": "score",
+   "game": "Sacramento Kings at Miami Heat",
+   "team": "Miami Heat",
+   "from": 106,
+   "to": 109,
+   "detail": "7:16 - 4th Quarter",
+   "last_play": "Kings Full timeout"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305035+00:00",
+   "type": "score",
+   "game": "Sacramento Kings at Miami Heat",
+   "team": "Sacramento Kings",
+   "from": 90,
+   "to": 92,
+   "detail": "7:16 - 4th Quarter",
+   "last_play": "Kings Full timeout"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305038+00:00",
+   "type": "play",
+   "game": "Sacramento Kings at Miami Heat",
+   "detail": "7:16 - 4th Quarter",
+   "possession": null,
+   "last_play": "Kings Full timeout"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305043+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Atlanta Hawks",
+   "detail": "2.7 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Hawks Full timeout"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305048+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New Orleans Pelicans",
+   "team": "New Orleans Pelicans",
+   "from": 36,
+   "to": 41,
+   "detail": "2:59 - 2nd Quarter",
+   "last_play": "Carter Bryant out of bounds bad pass turnover"
+  },
+  {
+   "ts": "2026-12-21T01:04:37.305052+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New Orleans Pelicans",
+   "detail": "2:59 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Carter Bryant out of bounds bad pass turnover"
   }
  ],
  "price_velocity": [],
@@ -532,31 +532,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC20HOWUTEP-HOW",
-   "ts": "2026-12-21T01:02:37.692019+00:00",
+   "ts": "2026-12-21T01:04:37.329587+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 12965.82,
-   "near_ask_usd": 139642.22,
-   "near_bid_qty": 52015.52,
-   "near_ask_qty": 204187.98,
+   "near_bid_usd": 13721.1,
+   "near_ask_usd": 144498.49,
+   "near_bid_qty": 55036.72,
+   "near_ask_qty": 211186.98,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 152608.04,
-   "bid_share": 0.085,
+   "total_near_usd": 158219.59,
+   "bid_share": 0.0867,
    "share_basis": "usd",
-   "bid_share_usd": 0.085,
-   "bid_share_qty": 0.203,
+   "bid_share_usd": 0.0867,
+   "bid_share_qty": 0.2067,
    "dominant_side": "ask",
-   "side_share": 0.915,
+   "side_share": 0.9133,
    "one_sided": false,
-   "full_bid_share_usd": 0.1264,
-   "full_total_usd": 362053.23,
+   "full_bid_share_usd": 0.1265,
+   "full_total_usd": 367666.8,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 446,
+   "latency_ms": 477,
    "game": "Howard Bison @ UTEP Miners",
    "side": "Howard Bison",
    "sport": "basketball_ncaab",
@@ -565,38 +565,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.085,
+   "candidate_side_share": 0.0867,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-howrd-utep-2026-12-20",
-   "ts": "2026-12-21T01:02:37.692717+00:00",
+   "ts": "2026-12-21T01:04:37.330347+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 8440.44,
-   "near_ask_usd": 26683.59,
-   "near_bid_qty": 33488.74,
-   "near_ask_qty": 39307.38,
+   "near_bid_usd": 6205.59,
+   "near_ask_usd": 26634.57,
+   "near_bid_qty": 24507.74,
+   "near_ask_qty": 39228.38,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 35124.04,
-   "bid_share": 0.2403,
+   "total_near_usd": 32840.17,
+   "bid_share": 0.189,
    "share_basis": "usd",
-   "bid_share_usd": 0.2403,
-   "bid_share_qty": 0.46,
+   "bid_share_usd": 0.189,
+   "bid_share_qty": 0.3845,
    "dominant_side": "ask",
-   "side_share": 0.7597,
+   "side_share": 0.811,
    "one_sided": false,
-   "full_bid_share_usd": 0.2334,
-   "full_total_usd": 106197.52,
+   "full_bid_share_usd": 0.2191,
+   "full_total_usd": 104358.38,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 715,
+   "latency_ms": 544,
    "game": "Howard Bison @ UTEP Miners",
    "side": "Howard Bison",
    "sport": "basketball_ncaab",
@@ -606,14 +606,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bison",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2403,
+   "candidate_side_share": 0.189,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1172,
-  "NCAAB": 773,
-  "NBA": 580,
-  "NFL": 653
+  "NCAAF": 1098,
+  "NCAAB": 651,
+  "NBA": 1147,
+  "NFL": 870
  }
 }
