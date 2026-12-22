@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T19:40:45.931551+00:00",
+ "generated_at": "2026-12-22T19:42:45.980976+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "5:15 - 2nd Quarter",
+   "detail": "5:14 - 2nd Quarter",
    "period": 2,
-   "clock": "5:15",
+   "clock": "5:14",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,43 +26,43 @@
     }
    ],
    "possession": "Delaware Blue Hens",
-   "down_distance": null,
-   "last_play": "Timeout Miami (OH), clock 05:16",
-   "last_play_id": "401874409286",
+   "down_distance": "1st & 10 at DEL 32",
+   "last_play": "(05:25) No Huddle-Shotgun #11 D.Bellisari rush left for 4 yards gain to the DEL32 (#52 D.Brogna), TURNOVER ON DOWNS",
+   "last_play_id": "401874409279",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4217,
-    "awayWinPercentage": 0.5783,
-    "secondsLeft": 2116
+    "homeWinPercentage": 0.4227,
+    "awayWinPercentage": 0.5772999999999999,
+    "secondsLeft": 2115
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "8:22 - 2nd Half",
+   "detail": "7:12 - 2nd Half",
    "period": 2,
-   "clock": "8:22",
+   "clock": "7:12",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 65,
+     "score": 69,
      "home_away": "home",
      "id": "96"
     },
     {
      "name": "Sacred Heart Pioneers",
      "abbr": "SHU",
-     "score": 54,
+     "score": 59,
      "home_away": "away",
      "id": "2529"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ousmane N'Diaye makes 25-foot three point jumper (Mason Williams assists)",
-   "last_play_id": "401921807123433110",
+   "last_play": "team  makes 23-foot three point jumper",
+   "last_play_id": "401921807123433344",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.989,
@@ -71,32 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T19:36:41.795224+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "5:30 - 2nd Quarter",
-   "possession": "Miami (OH) RedHawks",
-   "last_play": "(06:05) No Huddle-Shotgun #0 R.Nelson rush middle for 7 yards gain to the DEL31 (#10 B.Matthews; #27 A.Graham)"
-  },
-  {
-   "ts": "2026-12-22T19:36:41.795250+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Sacred Heart Pioneers",
-   "from": 52,
-   "to": 54,
-   "detail": "10:04 - 2nd Half",
-   "last_play": "Foul on Samson Reilly."
-  },
-  {
-   "ts": "2026-12-22T19:36:41.795255+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "10:04 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Samson Reilly."
-  },
   {
    "ts": "2026-12-22T19:38:45.330171+00:00",
    "type": "play",
@@ -148,6 +122,42 @@
    "detail": "8:22 - 2nd Half",
    "possession": null,
    "last_play": "Ousmane N'Diaye makes 25-foot three point jumper (Mason Williams assists)"
+  },
+  {
+   "ts": "2026-12-22T19:42:45.381971+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "5:14 - 2nd Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "(05:25) No Huddle-Shotgun #11 D.Bellisari rush left for 4 yards gain to the DEL32 (#52 D.Brogna), TURNOVER ON DOWNS"
+  },
+  {
+   "ts": "2026-12-22T19:42:45.382006+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 65,
+   "to": 69,
+   "detail": "7:12 - 2nd Half",
+   "last_play": "team  makes 23-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-22T19:42:45.382010+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Sacred Heart Pioneers",
+   "from": 54,
+   "to": 59,
+   "detail": "7:12 - 2nd Half",
+   "last_play": "team  makes 23-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-22T19:42:45.382014+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "7:12 - 2nd Half",
+   "possession": null,
+   "last_play": "team  makes 23-foot three point jumper"
   }
  ],
  "price_velocity": [],
@@ -156,31 +166,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-toledo-gas-2026-12-22",
-   "ts": "2026-12-22T19:40:45.347313+00:00",
+   "ts": "2026-12-22T19:42:45.404178+00:00",
    "best_bid": 0.2,
    "best_ask": 0.205,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 185123.39,
-   "near_ask_usd": 791126.68,
-   "near_bid_qty": 955954.81,
-   "near_ask_qty": 1003549.35,
+   "near_bid_usd": 185251.66,
+   "near_ask_usd": 791804.5,
+   "near_bid_qty": 956667.58,
+   "near_ask_qty": 1004407.35,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 976250.08,
+   "total_near_usd": 977056.17,
    "bid_share": 0.1896,
    "share_basis": "usd",
    "bid_share_usd": 0.1896,
-   "bid_share_qty": 0.4879,
+   "bid_share_qty": 0.4878,
    "dominant_side": "ask",
    "side_share": 0.8104,
    "one_sided": false,
    "full_bid_share_usd": 0.1951,
-   "full_total_usd": 1086369.86,
+   "full_total_usd": 1087173.4,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 583,
+   "latency_ms": 576,
    "game": "Toledo Rockets @ Georgia Southern Eagles",
    "side": "Toledo Rockets",
    "sport": "americanfootball_ncaaf",
@@ -195,9 +205,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 3075,
-  "NCAAB": 1370,
-  "NBA": 1028,
-  "NFL": 1396
+  "NCAAF": 1680,
+  "NCAAB": 2466,
+  "NBA": 2093,
+  "NFL": 1447
  }
 }
