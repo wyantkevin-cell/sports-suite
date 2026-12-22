@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:02:56.215560+00:00",
+ "generated_at": "2026-12-22T22:04:41.318243+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -61,64 +61,13 @@
    "win_prob": {}
   }
  ],
- "events": [
-  {
-   "ts": "2026-12-22T21:58:44.518866+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "End of 4th Quarter",
-   "possession": "Miami (OH) RedHawks",
-   "last_play": "End of 4th quarter."
-  }
- ],
+ "events": [],
  "price_velocity": [],
- "book_signals": [
-  {
-   "type": "orderbook_imbalance",
-   "venue": "polymarket_us",
-   "market_id": "aec-cbb-merc-tentch-2026-12-22",
-   "ts": "2026-12-22T22:02:55.336064+00:00",
-   "best_bid": 0.11,
-   "best_ask": 0.12,
-   "spread": 0.01,
-   "band": 0.05,
-   "near_bid_usd": 7549.38,
-   "near_ask_usd": 60221.79,
-   "near_bid_qty": 90616.13,
-   "near_ask_qty": 70393.77,
-   "near_bid_levels": 6,
-   "near_ask_levels": 6,
-   "total_near_usd": 67771.17,
-   "bid_share": 0.1114,
-   "share_basis": "usd",
-   "bid_share_usd": 0.1114,
-   "bid_share_qty": 0.5628,
-   "dominant_side": "ask",
-   "side_share": 0.8886,
-   "one_sided": false,
-   "full_bid_share_usd": 0.1063,
-   "full_total_usd": 99817.6,
-   "signal": true,
-   "min_notional": 50.0,
-   "threshold": 0.7,
-   "latency_ms": 879,
-   "game": "Mercer Bears @ Tennessee Tech Golden Eagles",
-   "side": "Mercer Bears",
-   "sport": "basketball_ncaab",
-   "commence_time": "2026-12-23T00:30:00Z",
-   "fair": 0.1351,
-   "source": "flag_feed",
-   "match": "matched_search+moneyline",
-   "long_team": "Bears",
-   "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1114,
-   "favors_candidate": false
-  }
- ],
+ "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1444,
-  "NCAAB": 1006,
-  "NBA": 673,
-  "NFL": 935
+  "NCAAF": 901,
+  "NCAAB": 796,
+  "NBA": 488,
+  "NFL": 649
  }
 }
