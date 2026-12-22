@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T19:10:39.744012+00:00",
+ "generated_at": "2026-12-22T19:12:41.877310+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "End of 1st Quarter",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "14:01 - 2nd Quarter",
+   "period": 2,
+   "clock": "14:01",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Delaware Blue Hens",
-   "down_distance": "2nd & Goal at M-OH 1",
-   "last_play": "End of 1st quarter.",
-   "last_play_id": "401874409158",
+   "down_distance": "4th & Goal at M-OH 2",
+   "last_play": "(14:11) No Huddle-Shotgun #4 N.Minicucci pass incomplete short left to #0 B.Graves thrown to MIA00",
+   "last_play_id": "401874409168",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3915,
-    "awayWinPercentage": 0.6085,
-    "secondsLeft": 2700
+    "homeWinPercentage": 0.4745,
+    "awayWinPercentage": 0.5255000000000001,
+    "secondsLeft": 2648
    }
   },
   {
@@ -61,20 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of 1st half",
-   "last_play_id": "401921807123427035",
-   "win_prob": {}
+   "last_play": "Abdou Yadd subbing in for Sacred Heart",
+   "last_play_id": "401921807123429011",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.842,
+    "awayWinPercentage": 0.15800000000000003
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T19:06:38.099046+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "End of 1st Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "(00:55) No Huddle-Shotgun #4 N.Minicucci rush middle for 3 yards gain to the MIA01 (#1 D.Tatum; #52 M.Moore Jr), 1ST DOWN"
-  },
   {
    "ts": "2026-12-22T19:08:40.996033+00:00",
    "type": "play",
@@ -82,14 +78,30 @@
    "detail": "End of 1st Quarter",
    "possession": "Delaware Blue Hens",
    "last_play": "End of 1st quarter."
+  },
+  {
+   "ts": "2026-12-22T19:12:41.868428+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "14:01 - 2nd Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "(14:11) No Huddle-Shotgun #4 N.Minicucci pass incomplete short left to #0 B.Graves thrown to MIA00"
+  },
+  {
+   "ts": "2026-12-22T19:12:41.868466+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "Abdou Yadd subbing in for Sacred Heart"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1269,
-  "NCAAB": 762,
-  "NBA": 966,
-  "NFL": 782
+  "NCAAF": 1293,
+  "NCAAB": 1265,
+  "NBA": 635,
+  "NFL": 1177
  }
 }
