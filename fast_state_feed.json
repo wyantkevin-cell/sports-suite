@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T21:14:41.192790+00:00",
+ "generated_at": "2026-12-22T21:16:40.863279+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "7:05 - 4th Quarter",
+   "detail": "11:56 - 4th Quarter",
    "period": 4,
-   "clock": "7:05",
+   "clock": "11:56",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,23 +26,28 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(B. Stidham KICK)",
-   "last_play_id": "-90048632",
-   "win_prob": {}
+   "down_distance": "1st & 10 at DEL 25",
+   "last_play": "(11:57) #38 K.McLaughlin kickoff 65 yards to the DEL00, Touchback",
+   "last_play_id": "401874409581",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9929,
+    "awayWinPercentage": 0.007099999999999995,
+    "secondsLeft": 717
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "14:15 - 1st Half",
+   "detail": "13:27 - 1st Half",
    "period": 1,
-   "clock": "14:15",
+   "clock": "13:27",
    "teams": [
     {
      "name": "UCLA Bruins",
      "abbr": "UCLA",
-     "score": 12,
+     "score": 14,
      "home_away": "home",
      "id": "26"
     },
@@ -56,21 +61,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tony Duckett subbing in for UC Riverside",
-   "last_play_id": "401926139123441160",
+   "last_play": "UC Riverside Timeout",
+   "last_play_id": "401926139123441427",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.993,
-    "awayWinPercentage": 0.007000000000000006
+    "homeWinPercentage": 0.995,
+    "awayWinPercentage": 0.0050000000000000044
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "14:23 - 1st Half",
+   "detail": "14:11 - 1st Half",
    "period": 1,
-   "clock": "14:23",
+   "clock": "14:11",
    "teams": [
     {
      "name": "Ole Miss Rebels",
@@ -89,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Southern Miss Defensive Rebound.",
-   "last_play_id": "401929376123441178",
+   "last_play": "Dorion Bowen subbing in for Southern Miss",
+   "last_play_id": "401929376123441395",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.991,
@@ -99,60 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T21:10:42.235782+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "13:16 - 4th Quarter",
-   "possession": "Miami (OH) RedHawks",
-   "last_play": "(13:26) No Huddle-Shotgun #11 D.Bellisari pass complete short right to #8 D.Witten caught at MIA44, for 24 yards to the DEL39 (#29 G.Mullins), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-22T21:10:42.235810+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UCLA Bruins",
-   "from": 8,
-   "to": 10,
-   "detail": "15:06 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-22T21:10:42.235815+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UC Riverside Highlanders",
-   "from": 4,
-   "to": 6,
-   "detail": "15:06 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-22T21:10:42.235818+00:00",
-   "type": "play",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "15:06 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-22T21:10:42.235821+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 6,
-   "to": 8,
-   "detail": "15:56 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-22T21:10:42.235824+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "15:56 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-22T21:12:41.807786+00:00",
    "type": "score",
@@ -242,6 +193,40 @@
    "detail": "14:23 - 1st Half",
    "possession": null,
    "last_play": "Southern Miss Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T21:16:40.348323+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "11:56 - 4th Quarter",
+   "possession": null,
+   "last_play": "(11:57) #38 K.McLaughlin kickoff 65 yards to the DEL00, Touchback"
+  },
+  {
+   "ts": "2026-12-22T21:16:40.348348+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UCLA Bruins",
+   "from": 12,
+   "to": 14,
+   "detail": "13:27 - 1st Half",
+   "last_play": "UC Riverside Timeout"
+  },
+  {
+   "ts": "2026-12-22T21:16:40.348352+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "13:27 - 1st Half",
+   "possession": null,
+   "last_play": "UC Riverside Timeout"
+  },
+  {
+   "ts": "2026-12-22T21:16:40.348357+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "14:11 - 1st Half",
+   "possession": null,
+   "last_play": "Dorion Bowen subbing in for Southern Miss"
   }
  ],
  "price_velocity": [],
@@ -250,31 +235,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-toledo-gas-2026-12-22",
-   "ts": "2026-12-22T21:14:40.669798+00:00",
-   "best_bid": 0.195,
-   "best_ask": 0.2,
+   "ts": "2026-12-22T21:16:40.363812+00:00",
+   "best_bid": 0.19,
+   "best_ask": 0.195,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 211611.32,
-   "near_ask_usd": 792461.99,
-   "near_bid_qty": 1134845.65,
-   "near_ask_qty": 998563.57,
+   "near_bid_usd": 206234.46,
+   "near_ask_usd": 849817.17,
+   "near_bid_qty": 1114816.13,
+   "near_ask_qty": 1066735.44,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 1004073.31,
-   "bid_share": 0.2108,
+   "total_near_usd": 1056051.63,
+   "bid_share": 0.1953,
    "share_basis": "usd",
-   "bid_share_usd": 0.2108,
-   "bid_share_qty": 0.5319,
+   "bid_share_usd": 0.1953,
+   "bid_share_qty": 0.511,
    "dominant_side": "ask",
-   "side_share": 0.7892,
+   "side_share": 0.8047,
    "one_sided": false,
-   "full_bid_share_usd": 0.2113,
-   "full_total_usd": 1134982.63,
+   "full_bid_share_usd": 0.1971,
+   "full_total_usd": 1186562.21,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 522,
+   "latency_ms": 499,
    "game": "Toledo Rockets @ Georgia Southern Eagles",
    "side": "Toledo Rockets",
    "sport": "americanfootball_ncaaf",
@@ -284,14 +269,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Toledo",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2108,
+   "candidate_side_share": 0.1953,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1837,
-  "NCAAB": 1579,
-  "NBA": 1149,
-  "NFL": 1428
+  "NCAAF": 1902,
+  "NCAAB": 1313,
+  "NBA": 933,
+  "NFL": 919
  }
 }
