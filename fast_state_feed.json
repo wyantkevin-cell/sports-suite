@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T22:10:40.438398+00:00",
+ "generated_at": "2026-12-22T22:12:39.459582+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "12:35 - 1st Quarter",
+   "detail": "11:03 - 1st Quarter",
    "period": 1,
-   "clock": "12:35",
+   "clock": "11:03",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,43 +26,43 @@
     }
    ],
    "possession": "Georgia Southern Eagles",
-   "down_distance": "2nd & 1 at GASO 37",
-   "last_play": "(13:08) No Huddle-Shotgun #7 M.Johnson pass complete short right to #19 J.Dallas caught at GS 31, for 9 yards to the GS 37 (#10 J.Fox; #96 N.Chandler)",
-   "last_play_id": "40187441036",
+   "down_distance": "3rd & 8 at TOL 41",
+   "last_play": "(11:09) No Huddle-Shotgun #6 D.Mbadinga rush middle for 1 yard gain to the TOL41 (#19 I.Prince)",
+   "last_play_id": "40187441055",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7143,
-    "awayWinPercentage": 0.28569999999999995,
-    "secondsLeft": 3472
+    "homeWinPercentage": 0.7133,
+    "awayWinPercentage": 0.28669999999999995,
+    "secondsLeft": 3363
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "19:43 - 2nd Half",
+   "detail": "18:02 - 2nd Half",
    "period": 2,
-   "clock": "19:43",
+   "clock": "18:02",
    "teams": [
     {
      "name": "UCLA Bruins",
      "abbr": "UCLA",
-     "score": 37,
+     "score": 40,
      "home_away": "home",
      "id": "26"
     },
     {
      "name": "UC Riverside Highlanders",
      "abbr": "UCR",
-     "score": 16,
+     "score": 15,
      "home_away": "away",
      "id": "27"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Joe Philon III subbing in for UCLA",
-   "last_play_id": "401926139123445886",
+   "last_play": "Dallas Washington misses 17-foot jumper",
+   "last_play_id": "401926139123445973",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,14 +73,14 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "19:47 - 2nd Half",
+   "detail": "19:19 - 2nd Half",
    "period": 2,
-   "clock": "19:47",
+   "clock": "19:19",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 45,
+     "score": 46,
      "home_away": "home",
      "id": "145"
     },
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Anthony Igiede.",
-   "last_play_id": "401929376123445888",
+   "last_play": "Ole Miss Defensive Rebound.",
+   "last_play_id": "401929376123445968",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -153,14 +153,68 @@
    "detail": "19:47 - 2nd Half",
    "possession": null,
    "last_play": "Foul on Anthony Igiede."
+  },
+  {
+   "ts": "2026-12-22T22:12:39.458161+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "11:03 - 1st Quarter",
+   "possession": "Georgia Southern Eagles",
+   "last_play": "(11:09) No Huddle-Shotgun #6 D.Mbadinga rush middle for 1 yard gain to the TOL41 (#19 I.Prince)"
+  },
+  {
+   "ts": "2026-12-22T22:12:39.458188+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UCLA Bruins",
+   "from": 37,
+   "to": 40,
+   "detail": "18:02 - 2nd Half",
+   "last_play": "Dallas Washington misses 17-foot jumper"
+  },
+  {
+   "ts": "2026-12-22T22:12:39.458192+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UC Riverside Highlanders",
+   "from": 16,
+   "to": 15,
+   "detail": "18:02 - 2nd Half",
+   "last_play": "Dallas Washington misses 17-foot jumper"
+  },
+  {
+   "ts": "2026-12-22T22:12:39.458196+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "18:02 - 2nd Half",
+   "possession": null,
+   "last_play": "Dallas Washington misses 17-foot jumper"
+  },
+  {
+   "ts": "2026-12-22T22:12:39.458199+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 45,
+   "to": 46,
+   "detail": "19:19 - 2nd Half",
+   "last_play": "Ole Miss Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T22:12:39.458202+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "19:19 - 2nd Half",
+   "possession": null,
+   "last_play": "Ole Miss Defensive Rebound."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1148,
-  "NCAAB": 592,
-  "NBA": 630,
-  "NFL": 634
+  "NCAAF": 1042,
+  "NCAAB": 874,
+  "NBA": 696,
+  "NFL": 722
  }
 }
