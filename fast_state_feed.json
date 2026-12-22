@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:50:42.544153+00:00",
+ "generated_at": "2026-12-22T23:52:39.827285+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "1:51 - 1st Half",
+   "detail": "1:48 - 1st Half",
    "period": 1,
-   "clock": "1:51",
+   "clock": "1:48",
    "teams": [
     {
      "name": "LSU Tigers",
@@ -61,26 +61,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mo Dioubate makes free throw 1 of 1",
-   "last_play_id": "401921813123453961",
+   "last_play": "Todd Jones Jr. subbing in for Louisiana",
+   "last_play_id": "401921813123454058",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.923,
-    "awayWinPercentage": 0.07699999999999996
+    "homeWinPercentage": 0.912,
+    "awayWinPercentage": 0.08799999999999997
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401925759",
    "name": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "1:43 - 1st Half",
+   "detail": "0:26 - 1st Half",
    "period": 1,
-   "clock": "1:43",
+   "clock": "0:26",
    "teams": [
     {
      "name": "Michigan State Spartans",
      "abbr": "MSU",
-     "score": 48,
+     "score": 51,
      "home_away": "home",
      "id": "127"
     },
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jeremy Fears Jr. bad pass\nturnover",
-   "last_play_id": "401925759123453988",
+   "last_play": "Foul on Kaleb Glenn.",
+   "last_play_id": "401925759123454081",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -133,52 +133,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T23:46:52.295520+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "LSU Tigers",
-   "from": 23,
-   "to": 29,
-   "detail": "2:19 - 1st Half",
-   "last_play": "Mo Dioubate makes layup"
-  },
-  {
-   "ts": "2026-12-22T23:46:52.295550+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "Louisiana Ragin' Cajuns",
-   "from": 27,
-   "to": 32,
-   "detail": "2:19 - 1st Half",
-   "last_play": "Mo Dioubate makes layup"
-  },
-  {
-   "ts": "2026-12-22T23:46:52.295554+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "2:19 - 1st Half",
-   "possession": null,
-   "last_play": "Mo Dioubate makes layup"
-  },
-  {
-   "ts": "2026-12-22T23:46:52.295559+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Kansas Jayhawks",
-   "from": 44,
-   "to": 46,
-   "detail": "0:31 - 1st Half",
-   "last_play": "Chance Puryear Offensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:46:52.295562+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "0:31 - 1st Half",
-   "possession": null,
-   "last_play": "Chance Puryear Offensive Rebound."
-  },
   {
    "ts": "2026-12-22T23:48:39.752767+00:00",
    "type": "play",
@@ -248,6 +202,32 @@
    "detail": "1:43 - 1st Half",
    "possession": null,
    "last_play": "Jeremy Fears Jr. bad pass\nturnover"
+  },
+  {
+   "ts": "2026-12-22T23:52:39.082317+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "1:48 - 1st Half",
+   "possession": null,
+   "last_play": "Todd Jones Jr. subbing in for Louisiana"
+  },
+  {
+   "ts": "2026-12-22T23:52:39.082356+00:00",
+   "type": "score",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "team": "Michigan State Spartans",
+   "from": 48,
+   "to": 51,
+   "detail": "0:26 - 1st Half",
+   "last_play": "Foul on Kaleb Glenn."
+  },
+  {
+   "ts": "2026-12-22T23:52:39.082361+00:00",
+   "type": "play",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "detail": "0:26 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Kaleb Glenn."
   }
  ],
  "price_velocity": [],
@@ -256,31 +236,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC22UCSBFRES-FRES",
-   "ts": "2026-12-22T23:50:41.728207+00:00",
+   "ts": "2026-12-22T23:52:39.092516+00:00",
    "best_bid": 0.33,
    "best_ask": 0.33999999999999997,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 18799.07,
-   "near_ask_usd": 183091.11,
-   "near_bid_qty": 63065.18,
-   "near_ask_qty": 287221.21,
+   "near_bid_usd": 19303.9,
+   "near_ask_usd": 172079.31,
+   "near_bid_qty": 64609.14,
+   "near_ask_qty": 270314.02,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 201890.18,
-   "bid_share": 0.0931,
+   "total_near_usd": 191383.21,
+   "bid_share": 0.1009,
    "share_basis": "usd",
-   "bid_share_usd": 0.0931,
-   "bid_share_qty": 0.18,
+   "bid_share_usd": 0.1009,
+   "bid_share_qty": 0.1929,
    "dominant_side": "ask",
-   "side_share": 0.9069,
+   "side_share": 0.8991,
    "one_sided": false,
-   "full_bid_share_usd": 0.1603,
-   "full_total_usd": 302848.13,
+   "full_bid_share_usd": 0.1685,
+   "full_total_usd": 292534.83,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 815,
+   "latency_ms": 734,
    "game": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
    "side": "Fresno St Bulldogs",
    "sport": "basketball_ncaab",
@@ -289,38 +269,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0931,
+   "candidate_side_share": 0.1009,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-uscb-frest-2026-12-22",
-   "ts": "2026-12-22T23:50:41.728696+00:00",
+   "ts": "2026-12-22T23:52:39.092959+00:00",
    "best_bid": 0.66,
    "best_ask": 0.67,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 63011.42,
-   "near_ask_usd": 23314.09,
-   "near_bid_qty": 98394.17,
-   "near_ask_qty": 77485.22,
+   "near_bid_usd": 59913.41,
+   "near_ask_usd": 24531.06,
+   "near_bid_qty": 93829.0,
+   "near_ask_qty": 79834.01,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 86325.51,
-   "bid_share": 0.7299,
+   "total_near_usd": 84444.47,
+   "bid_share": 0.7095,
    "share_basis": "usd",
-   "bid_share_usd": 0.7299,
-   "bid_share_qty": 0.5594,
+   "bid_share_usd": 0.7095,
+   "bid_share_qty": 0.5403,
    "dominant_side": "bid",
-   "side_share": 0.7299,
+   "side_share": 0.7095,
    "one_sided": false,
-   "full_bid_share_usd": 0.7176,
-   "full_total_usd": 153509.13,
+   "full_bid_share_usd": 0.7118,
+   "full_total_usd": 151918.35,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 636,
+   "latency_ms": 459,
    "game": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
    "side": "Fresno St Bulldogs",
    "sport": "basketball_ncaab",
@@ -330,14 +310,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Gauchos",
    "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.2701,
+   "candidate_side_share": 0.2905,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1156,
-  "NCAAB": 725,
-  "NBA": 723,
-  "NFL": 1004
+  "NCAAF": 1178,
+  "NCAAB": 660,
+  "NBA": 901,
+  "NFL": 897
  }
 }
