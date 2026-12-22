@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T04:24:44.981132+00:00",
+ "generated_at": "2026-12-22T04:26:47.774388+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910167",
    "name": "Indiana Pacers at Los Angeles Lakers",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0.1",
+   "detail": "11:53 - 3rd Quarter",
+   "period": 3,
+   "clock": "11:53",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -27,85 +27,49 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 2nd Quarter",
-   "last_play_id": "401910167340",
+   "last_play": "Walker Kessler defensive rebound",
+   "last_play_id": "401910167345",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.719,
-    "awayWinPercentage": 0.281
+    "homeWinPercentage": 0.734,
+    "awayWinPercentage": 0.266
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910168",
    "name": "Denver Nuggets at LA Clippers",
-   "detail": "4:26 - 2nd Quarter",
+   "detail": "3:29 - 2nd Quarter",
    "period": 2,
-   "clock": "4:26",
+   "clock": "3:29",
    "teams": [
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 35,
+     "score": 40,
      "home_away": "home",
      "id": "12"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 47,
+     "score": 50,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jamal Murray lost ball turnover (Brook Lopez steals)",
-   "last_play_id": "401910168270",
+   "last_play": "Brook Lopez makes 23-foot three point jumper (Kobe Sanders assists)",
+   "last_play_id": "401910168282",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.091,
-    "awayWinPercentage": 0.909
+    "homeWinPercentage": 0.101,
+    "awayWinPercentage": 0.899
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T04:20:44.553015+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at LA Clippers",
-   "team": "LA Clippers",
-   "from": 28,
-   "to": 29,
-   "detail": "6:11 - 2nd Quarter",
-   "last_play": "Clippers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-22T04:20:44.553055+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at LA Clippers",
-   "detail": "6:11 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Clippers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-22T04:20:44.553068+00:00",
-   "type": "score",
-   "game": "New England Patriots at Kansas City Chiefs",
-   "team": "New England Patriots",
-   "from": 22,
-   "to": 23,
-   "detail": "0:08 - 4th Quarter",
-   "last_play": "A.Borregales kicks 65 yards from NE 35 to end zone, Touchback to the KC 35."
-  },
-  {
-   "ts": "2026-12-22T04:20:44.553077+00:00",
-   "type": "play",
-   "game": "New England Patriots at Kansas City Chiefs",
-   "detail": "0:08 - 4th Quarter",
-   "possession": null,
-   "last_play": "A.Borregales kicks 65 yards from NE 35 to end zone, Touchback to the KC 35."
-  },
   {
    "ts": "2026-12-22T04:22:43.756734+00:00",
    "type": "score",
@@ -139,6 +103,42 @@
    "detail": "4:26 - 2nd Quarter",
    "possession": null,
    "last_play": "Jamal Murray lost ball turnover (Brook Lopez steals)"
+  },
+  {
+   "ts": "2026-12-22T04:26:46.807803+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Los Angeles Lakers",
+   "detail": "11:53 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Walker Kessler defensive rebound"
+  },
+  {
+   "ts": "2026-12-22T04:26:46.807930+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at LA Clippers",
+   "team": "LA Clippers",
+   "from": 35,
+   "to": 40,
+   "detail": "3:29 - 2nd Quarter",
+   "last_play": "Brook Lopez makes 23-foot three point jumper (Kobe Sanders assists)"
+  },
+  {
+   "ts": "2026-12-22T04:26:46.807942+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at LA Clippers",
+   "team": "Denver Nuggets",
+   "from": 47,
+   "to": 50,
+   "detail": "3:29 - 2nd Quarter",
+   "last_play": "Brook Lopez makes 23-foot three point jumper (Kobe Sanders assists)"
+  },
+  {
+   "ts": "2026-12-22T04:26:46.807951+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at LA Clippers",
+   "detail": "3:29 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Brook Lopez makes 23-foot three point jumper (Kobe Sanders assists)"
   }
  ],
  "price_velocity": [],
@@ -147,31 +147,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNHLGAME-26DEC22STLTB-STL",
-   "ts": "2026-12-22T04:24:44.241191+00:00",
+   "ts": "2026-12-22T04:26:46.829072+00:00",
    "best_bid": 0.32,
    "best_ask": 0.32999999999999996,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 8693.45,
-   "near_ask_usd": 22822.14,
-   "near_bid_qty": 29146.71,
-   "near_ask_qty": 35108.65,
+   "near_bid_usd": 8647.9,
+   "near_ask_usd": 22804.08,
+   "near_bid_qty": 28993.71,
+   "near_ask_qty": 35080.65,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 31515.59,
-   "bid_share": 0.2758,
+   "total_near_usd": 31451.98,
+   "bid_share": 0.275,
    "share_basis": "usd",
-   "bid_share_usd": 0.2758,
-   "bid_share_qty": 0.4536,
+   "bid_share_usd": 0.275,
+   "bid_share_qty": 0.4525,
    "dominant_side": "ask",
-   "side_share": 0.7242,
+   "side_share": 0.725,
    "one_sided": false,
-   "full_bid_share_usd": 0.2186,
-   "full_total_usd": 69174.57,
+   "full_bid_share_usd": 0.2187,
+   "full_total_usd": 68925.5,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 738,
+   "latency_ms": 944,
    "game": "St Louis Blues @ Tampa Bay Lightning",
    "side": "St Louis Blues",
    "sport": "icehockey_nhl",
@@ -180,38 +180,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2758,
+   "candidate_side_share": 0.275,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-stl-tb-2026-12-22",
-   "ts": "2026-12-22T04:24:44.242162+00:00",
+   "ts": "2026-12-22T04:26:46.829946+00:00",
    "best_bid": 0.32,
    "best_ask": 0.33,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 12071.01,
+   "near_bid_usd": 12066.15,
    "near_ask_usd": 24434.55,
-   "near_bid_qty": 39562.38,
+   "near_bid_qty": 39547.18,
    "near_ask_qty": 37928.2,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 36505.57,
-   "bid_share": 0.3307,
+   "total_near_usd": 36500.7,
+   "bid_share": 0.3306,
    "share_basis": "usd",
-   "bid_share_usd": 0.3307,
-   "bid_share_qty": 0.5105,
+   "bid_share_usd": 0.3306,
+   "bid_share_qty": 0.5104,
    "dominant_side": "ask",
-   "side_share": 0.6693,
+   "side_share": 0.6694,
    "one_sided": false,
    "full_bid_share_usd": 0.3326,
-   "full_total_usd": 52459.07,
+   "full_total_usd": 52455.91,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 690,
+   "latency_ms": 805,
    "game": "St Louis Blues @ Tampa Bay Lightning",
    "side": "St Louis Blues",
    "sport": "icehockey_nhl",
@@ -221,14 +221,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Blues",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3307,
+   "candidate_side_share": 0.3306,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2472,
-  "NCAAB": 1089,
-  "NBA": 1327,
-  "NFL": 1232
+  "NCAAF": 1850,
+  "NCAAB": 2547,
+  "NBA": 2518,
+  "NFL": 2610
  }
 }
