@@ -4,6 +4,92 @@
     {
       "admission": "ev",
       "commence_time": "2026-12-23T00:00:00Z",
+      "edge_pp": 3.12,
+      "edge_pp_shrunk": 1.56,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.0598,
+        "novig_taker": 0.8658,
+        "prophetx_taker": 0.9815
+      },
+      "ev_pct": 8.57,
+      "event_id": "54240e03bbca6c4f0995fecdb18b7f25",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "35-55",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 4.12,
+        "novig_taker": 6.66,
+        "prophetx_taker": 6.98
+      },
+      "flagged_at": "2026-12-22T23:32:32.447512+00:00",
+      "game": "Samford Bulldogs @ Chattanooga Mocs",
+      "gate_qualifies_pp": false,
+      "id": "2ea820bdb7738fc1",
+      "last_flagged_at": "2026-12-22T23:32:32.447512+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3948,
+      "pinnacle_last_update": "2026-12-22T23:32:29Z",
+      "pinnacle_quote_age_secs": 3.4,
+      "point": null,
+      "rank_score_pp": 0.9815,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Samford Bulldogs",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3636,
+      "soft_price_american": 175,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-23T00:30:00Z",
+      "edge_pp": 1.44,
+      "edge_pp_shrunk": 0.72,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.0298,
+        "novig_taker": 0.3987,
+        "prophetx_taker": 0.4522
+      },
+      "ev_pct": 11.85,
+      "event_id": "89dc45115c108bf6665bc612db697760",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "<20",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 5.7,
+        "novig_taker": 9.22,
+        "prophetx_taker": 9.65
+      },
+      "flagged_at": "2026-12-22T21:47:34.800147+00:00",
+      "game": "Mercer Bears @ Tennessee Tech Golden Eagles",
+      "gate_qualifies_pp": false,
+      "id": "adc38578d8480aac",
+      "last_flagged_at": "2026-12-22T23:32:32.447512+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.1364,
+      "pinnacle_last_update": "2026-12-22T23:32:29Z",
+      "pinnacle_quote_age_secs": 3.4,
+      "point": null,
+      "rank_score_pp": 0.4522,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Mercer Bears",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.122,
+      "soft_price_american": 720,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-23T00:00:00Z",
       "edge_pp": 1.44,
       "edge_pp_shrunk": 0.72,
       "edge_pp_shrunk_net_fees": {
@@ -24,11 +110,11 @@
       "game": "Elon Phoenix @ Radford Highlanders",
       "gate_qualifies_pp": false,
       "id": "56a007bb15ef7214",
-      "last_flagged_at": "2026-12-22T23:17:36.013761+00:00",
+      "last_flagged_at": "2026-12-22T23:32:32.447512+00:00",
       "market": "h2h",
       "pinnacle_fair_prob": 0.5022,
-      "pinnacle_last_update": "2026-12-22T23:17:29Z",
-      "pinnacle_quote_age_secs": 7.0,
+      "pinnacle_last_update": "2026-12-22T23:32:29Z",
+      "pinnacle_quote_age_secs": 3.4,
       "point": null,
       "rank_score_pp": 0.0954,
       "rank_venue": "prophetx_taker",
@@ -84,32 +170,77 @@
         "novig_taker",
         "prophetx_taker"
       ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-23T00:00:00Z",
+      "edge_pp": 0.85,
+      "edge_pp_shrunk": 0.425,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -1.1047,
+        "novig_taker": -0.2306,
+        "prophetx_taker": -0.1213
+      },
+      "ev_pct": 2.65,
+      "event_id": "461d43721f356331d88f41379277f80d",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "25-35",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.09,
+        "novig_taker": 0.62,
+        "prophetx_taker": 0.96
+      },
+      "flagged_at": "2026-12-22T23:32:32.447512+00:00",
+      "game": "UC Santa Barbara Gauchos @ Fresno St Bulldogs",
+      "gate_qualifies_pp": false,
+      "id": "4fa7f9ff1540161c",
+      "last_flagged_at": "2026-12-22T23:32:32.447512+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3311,
+      "pinnacle_last_update": "2026-12-22T23:32:29Z",
+      "pinnacle_quote_age_secs": 3.4,
+      "point": null,
+      "rank_score_pp": -0.1213,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Fresno St Bulldogs",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.3226,
+      "soft_price_american": 210,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
     }
   ],
-  "generated_at": "2026-12-22T23:17:39.990058+00:00",
+  "generated_at": "2026-12-22T23:32:40.031753+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {
-      "35-55": 2
+      "25-35": 1,
+      "35-55": 3,
+      "<20": 1
     },
     "buckets_before_cap": {
-      "35-55": 2,
-      "<20": 10
+      "25-35": 1,
+      "35-55": 3,
+      "<20": 11
     },
     "dropped_lt25_fair": 10,
     "favorites_gt50_kept": 2,
-    "flags_after_cap": 2,
-    "flags_before_cap": 12,
+    "flags_after_cap": 5,
+    "flags_before_cap": 15,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.0,
+    "lt25_frac_after_cap": 0.2,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-22T23:17:36.772040+00:00",
+  "snapshot_generated_at": "2026-12-22T23:32:33.011662+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
