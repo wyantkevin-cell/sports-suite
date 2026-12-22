@@ -1249,7 +1249,7 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
 
 
   <!-- ============ OUR RECORD ============ -->
-  <!-- Our Bets removed rework step 5 Dec 14 2026: Best Plays/More Plays/paper cards archived, feeds keep logging silently -->
+  <!-- Our Bets removed Dec 14 2026; Best Plays/More Plays retired Dec 21, stale feeds cleared + loader disabled Dec 22 2026 (Kevin) -->
 
 
   <section class="panel" id="panel-record" role="tabpanel" aria-labelledby="tab-record" tabindex="0" hidden>
@@ -5450,6 +5450,9 @@ function renderMorePlays(){
   if(meta) meta.textContent=MORE_PLAYS&&MORE_PLAYS.generated_pt?("Updated "+MORE_PLAYS.generated_pt+"."):"";
 }
 function loadMorePlays(){
+  /* Retired Dec 22, 2026 (Kevin): Best Plays/More Plays/Our Bets retired
+     Dec 21. No fetch — a stale retired feed must never render as a card. */
+  return;
   try{
     if(typeof fetch!=="function") return;
     fetch("more_plays.json?v=" + Date.now()).then(function(res){
