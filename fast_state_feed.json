@@ -1,70 +1,76 @@
 {
- "generated_at": "2026-12-22T18:32:43.531753+00:00",
+ "generated_at": "2026-12-22T18:34:43.029412+00:00",
  "source": "fast_state_espn",
  "live_games": [
+  {
+   "sport": "NCAAF",
+   "espn_id": "401874409",
+   "name": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "14:59 - 1st Quarter",
+   "period": 1,
+   "clock": "14:59",
+   "teams": [
+    {
+     "name": "Miami (OH) RedHawks",
+     "abbr": "M-OH",
+     "score": 0,
+     "home_away": "home",
+     "id": "193"
+    },
+    {
+     "name": "Delaware Blue Hens",
+     "abbr": "DEL",
+     "score": 0,
+     "home_away": "away",
+     "id": "48"
+    }
+   ],
+   "possession": null,
+   "down_distance": "1st & 10 at DEL 25",
+   "last_play": "(15:00)  kickoff 65 yards to the DEL00, Touchback",
+   "last_play_id": "4018744093",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.5341,
+    "awayWinPercentage": 0.4659,
+    "secondsLeft": 3600
+   }
+  },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "8:00 - 1st Half",
+   "detail": "7:02 - 1st Half",
    "period": 1,
-   "clock": "8:00",
+   "clock": "7:02",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 15,
+     "score": 17,
      "home_away": "home",
      "id": "96"
     },
     {
      "name": "Sacred Heart Pioneers",
      "abbr": "SHU",
-     "score": 21,
+     "score": 24,
      "home_away": "away",
      "id": "2529"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jaden Slaughter Defensive Rebound.",
-   "last_play_id": "401921807123424266",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401921807123424533",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.939,
-    "awayWinPercentage": 0.061000000000000054
+    "homeWinPercentage": 0.932,
+    "awayWinPercentage": 0.06799999999999995
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T18:28:43.349648+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 10,
-   "to": 12,
-   "detail": "9:13 - 1st Half",
-   "last_play": "Abdou Yadd bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-22T18:28:43.349696+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Sacred Heart Pioneers",
-   "from": 19,
-   "to": 21,
-   "detail": "9:13 - 1st Half",
-   "last_play": "Abdou Yadd bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-22T18:28:43.349713+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "9:13 - 1st Half",
-   "possession": null,
-   "last_play": "Abdou Yadd bad pass\nturnover"
-  },
   {
    "ts": "2026-12-22T18:30:41.496155+00:00",
    "type": "score",
@@ -90,14 +96,42 @@
    "detail": "8:00 - 1st Half",
    "possession": null,
    "last_play": "Jaden Slaughter Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T18:34:43.021974+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 15,
+   "to": 17,
+   "detail": "7:02 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T18:34:43.022003+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Sacred Heart Pioneers",
+   "from": 21,
+   "to": 24,
+   "detail": "7:02 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T18:34:43.022010+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "7:02 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 895,
-  "NCAAB": 1190,
-  "NBA": 475,
-  "NFL": 856
+  "NCAAF": 1543,
+  "NCAAB": 760,
+  "NBA": 766,
+  "NFL": 597
  }
 }
