@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T18:30:41.497047+00:00",
+ "generated_at": "2026-12-22T18:32:43.531753+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "8:52 - 1st Half",
+   "detail": "8:00 - 1st Half",
    "period": 1,
-   "clock": "8:52",
+   "clock": "8:00",
    "teams": [
     {
      "name": "Kentucky Wildcats",
@@ -27,24 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Malachi Moreno makes 2-foot dunk (Zoom Diallo assists)",
-   "last_play_id": "401921807123423896",
+   "last_play": "Jaden Slaughter Defensive Rebound.",
+   "last_play_id": "401921807123424266",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.943,
-    "awayWinPercentage": 0.05700000000000005
+    "homeWinPercentage": 0.939,
+    "awayWinPercentage": 0.061000000000000054
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T18:26:51.736938+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "10:07 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Kam Williams."
-  },
   {
    "ts": "2026-12-22T18:28:43.349648+00:00",
    "type": "score",
@@ -90,14 +82,22 @@
    "detail": "8:52 - 1st Half",
    "possession": null,
    "last_play": "Malachi Moreno makes 2-foot dunk (Zoom Diallo assists)"
+  },
+  {
+   "ts": "2026-12-22T18:32:43.525341+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "8:00 - 1st Half",
+   "possession": null,
+   "last_play": "Jaden Slaughter Defensive Rebound."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1190,
-  "NCAAB": 966,
-  "NBA": 992,
-  "NFL": 898
+  "NCAAF": 895,
+  "NCAAB": 1190,
+  "NBA": 475,
+  "NFL": 856
  }
 }
