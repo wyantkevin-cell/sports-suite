@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T20:48:42.210078+00:00",
+ "generated_at": "2026-12-22T20:50:43.252872+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "6:01 - 3rd Quarter",
+   "detail": "5:35 - 3rd Quarter",
    "period": 3,
-   "clock": "6:01",
+   "clock": "5:35",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Delaware Blue Hens",
-   "down_distance": null,
-   "last_play": "Timeout Miami (OH), clock 06:14",
-   "last_play_id": "401874409472",
+   "down_distance": "3rd & 17 at DEL 20",
+   "last_play": "(05:53) No Huddle-Shotgun #7 T.Bell pass incomplete short right to #18 S.Wilson thrown to DEL30",
+   "last_play_id": "401874409479",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6602,
-    "awayWinPercentage": 0.3398,
-    "secondsLeft": 1274
+    "homeWinPercentage": 0.7298,
+    "awayWinPercentage": 0.2702,
+    "secondsLeft": 1250
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T20:44:43.022183+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "6:12 - 3rd Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "(06:19) #34 P.Stainton punt 35 yards to the DEL27"
-  },
   {
    "ts": "2026-12-22T20:46:43.771607+00:00",
    "type": "play",
@@ -53,6 +45,14 @@
    "detail": "6:12 - 3rd Quarter",
    "possession": "Delaware Blue Hens",
    "last_play": "Timeout Miami (OH), clock 06:14"
+  },
+  {
+   "ts": "2026-12-22T20:50:42.586583+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "5:35 - 3rd Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "(05:53) No Huddle-Shotgun #7 T.Bell pass incomplete short right to #18 S.Wilson thrown to DEL30"
   }
  ],
  "price_velocity": [],
@@ -61,48 +61,48 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-toledo-gas-2026-12-22",
-   "ts": "2026-12-22T20:48:41.550393+00:00",
+   "ts": "2026-12-22T20:50:42.628345+00:00",
    "best_bid": 0.2,
    "best_ask": 0.205,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 182316.24,
-   "near_ask_usd": 754379.66,
-   "near_bid_qty": 937111.92,
-   "near_ask_qty": 956232.95,
+   "near_bid_usd": 183057.21,
+   "near_ask_usd": 756108.99,
+   "near_bid_qty": 941009.22,
+   "near_ask_qty": 958407.67,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 936695.9,
-   "bid_share": 0.1946,
+   "total_near_usd": 939166.2,
+   "bid_share": 0.1949,
    "share_basis": "usd",
-   "bid_share_usd": 0.1946,
-   "bid_share_qty": 0.495,
+   "bid_share_usd": 0.1949,
+   "bid_share_qty": 0.4954,
    "dominant_side": "ask",
-   "side_share": 0.8054,
+   "side_share": 0.8051,
    "one_sided": false,
-   "full_bid_share_usd": 0.1998,
-   "full_total_usd": 1048298.81,
+   "full_bid_share_usd": 0.2001,
+   "full_total_usd": 1050769.11,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 659,
+   "latency_ms": 624,
    "game": "Toledo Rockets @ Georgia Southern Eagles",
    "side": "Toledo Rockets",
    "sport": "americanfootball_ncaaf",
    "commence_time": "2026-12-22T22:00:00Z",
-   "fair": 0.2146,
+   "fair": 0.2141,
    "source": "flag_feed",
    "match": "matched_search+moneyline",
    "long_team": "Toledo",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1946,
+   "candidate_side_share": 0.1949,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2588,
-  "NCAAB": 973,
-  "NBA": 740,
-  "NFL": 826
+  "NCAAF": 1951,
+  "NCAAB": 1661,
+  "NBA": 1571,
+  "NFL": 2045
  }
 }
