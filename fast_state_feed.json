@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:14:39.765341+00:00",
+ "generated_at": "2026-12-22T22:16:42.170572+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,14 +40,14 @@
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "16:41 - 2nd Half",
+   "detail": "15:57 - 2nd Half",
    "period": 2,
-   "clock": "16:41",
+   "clock": "15:57",
    "teams": [
     {
      "name": "UCLA Bruins",
      "abbr": "UCLA",
-     "score": 46,
+     "score": 48,
      "home_away": "home",
      "id": "26"
     },
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Dallas Washington makes layup",
-   "last_play_id": "401926139123446198",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401926139123446296",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,29 +73,29 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "18:28 - 2nd Half",
+   "detail": "17:50 - 2nd Half",
    "period": 2,
-   "clock": "18:28",
+   "clock": "17:50",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 51,
+     "score": 53,
      "home_away": "home",
      "id": "145"
     },
     {
      "name": "Southern Miss Golden Eagles",
      "abbr": "USM",
-     "score": 25,
+     "score": 27,
      "home_away": "away",
      "id": "2572"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Corey Stephenson makes 23-foot three point jumper (Adam Clark assists)",
-   "last_play_id": "401929376123446186",
+   "last_play": "Corey Stephenson makes free throw 2 of 2",
+   "last_play_id": "401929376123446375",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -104,40 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T22:10:40.437609+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "12:35 - 1st Quarter",
-   "possession": "Georgia Southern Eagles",
-   "last_play": "(13:08) No Huddle-Shotgun #7 M.Johnson pass complete short right to #19 J.Dallas caught at GS 31, for 9 yards to the GS 37 (#10 J.Fox; #96 N.Chandler)"
-  },
-  {
-   "ts": "2026-12-22T22:10:40.437636+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UC Riverside Highlanders",
-   "from": 15,
-   "to": 16,
-   "detail": "19:43 - 2nd Half",
-   "last_play": "Joe Philon III subbing in for UCLA"
-  },
-  {
-   "ts": "2026-12-22T22:10:40.437641+00:00",
-   "type": "play",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "19:43 - 2nd Half",
-   "possession": null,
-   "last_play": "Joe Philon III subbing in for UCLA"
-  },
-  {
-   "ts": "2026-12-22T22:10:40.437645+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "19:47 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Anthony Igiede."
-  },
   {
    "ts": "2026-12-22T22:12:39.458161+00:00",
    "type": "play",
@@ -245,14 +211,60 @@
    "detail": "18:28 - 2nd Half",
    "possession": null,
    "last_play": "Corey Stephenson makes 23-foot three point jumper (Adam Clark assists)"
+  },
+  {
+   "ts": "2026-12-22T22:16:42.169866+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UCLA Bruins",
+   "from": 46,
+   "to": 48,
+   "detail": "15:57 - 2nd Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T22:16:42.169906+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "15:57 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T22:16:42.169911+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 51,
+   "to": 53,
+   "detail": "17:50 - 2nd Half",
+   "last_play": "Corey Stephenson makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T22:16:42.169914+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Southern Miss Golden Eagles",
+   "from": 25,
+   "to": 27,
+   "detail": "17:50 - 2nd Half",
+   "last_play": "Corey Stephenson makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T22:16:42.169917+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "17:50 - 2nd Half",
+   "possession": null,
+   "last_play": "Corey Stephenson makes free throw 2 of 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1048,
-  "NCAAB": 618,
-  "NBA": 648,
-  "NFL": 698
+  "NCAAF": 1557,
+  "NCAAB": 899,
+  "NBA": 774,
+  "NFL": 1067
  }
 }
