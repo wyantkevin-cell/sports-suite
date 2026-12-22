@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T23:28:49.279444+00:00",
+ "generated_at": "2026-12-22T23:30:37.662826+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "2:27 - 2nd Quarter",
+   "detail": "2:00 - 2nd Quarter",
    "period": 2,
-   "clock": "2:27",
+   "clock": "2:00",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Toledo Rockets",
-   "down_distance": "2nd & 10 at GASO 29",
-   "last_play": "(02:30) No Huddle-Shotgun #7 K.Robinson rush right for 0 yards to the GS 29 (#7 N.Mangham), out of bounds",
-   "last_play_id": "401874410372",
+   "down_distance": null,
+   "last_play": "Timeout Toledo, clock 02:00",
+   "last_play_id": "401874410381",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8413,
-    "awayWinPercentage": 0.15869999999999995,
-    "secondsLeft": 1947
+    "homeWinPercentage": 0.8582,
+    "awayWinPercentage": 0.14180000000000004,
+    "secondsLeft": 1920
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "10:00 - 1st Half",
+   "detail": "9:43 - 1st Half",
    "period": 1,
-   "clock": "10:00",
+   "clock": "9:43",
    "teams": [
     {
      "name": "LSU Tigers",
@@ -54,33 +54,33 @@
     {
      "name": "Louisiana Ragin' Cajuns",
      "abbr": "UL",
-     "score": 21,
+     "score": 23,
      "home_away": "away",
      "id": "309"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Abdi Bashir Jr. makes free throw 1 of 2",
-   "last_play_id": "401921813123452006",
+   "last_play": "Foul on De'Vion Lavergne.",
+   "last_play_id": "401921813123452251",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.909,
-    "awayWinPercentage": 0.09099999999999997
+    "homeWinPercentage": 0.899,
+    "awayWinPercentage": 0.10099999999999998
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401925759",
    "name": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "9:59 - 1st Half",
+   "detail": "8:52 - 1st Half",
    "period": 1,
-   "clock": "9:59",
+   "clock": "8:52",
    "teams": [
     {
      "name": "Michigan State Spartans",
      "abbr": "MSU",
-     "score": 22,
+     "score": 26,
      "home_away": "home",
      "id": "127"
     },
@@ -94,12 +94,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "team  5 sec inbound turnover",
-   "last_play_id": "401925759123452061",
+   "last_play": "Foul on Camden Thompson.",
+   "last_play_id": "401925759123452268",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.995,
-    "awayWinPercentage": 0.0050000000000000044
+    "homeWinPercentage": 0.997,
+    "awayWinPercentage": 0.0030000000000000027
    }
   },
   {
@@ -137,68 +137,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T23:24:40.904619+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "5:06 - 2nd Quarter",
-   "possession": "Toledo Rockets",
-   "last_play": "(05:15) No Huddle-Shotgun #7 K.Robinson pass complete short right to #81 E.Malafa caught at GS 44, for 8 yards to the GS 40 (#1 B.Tyson), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-22T23:24:40.904657+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "LSU Tigers",
-   "from": 11,
-   "to": 13,
-   "detail": "11:49 - 1st Half",
-   "last_play": "Saliou Niang makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-22T23:24:40.904662+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "11:49 - 1st Half",
-   "possession": null,
-   "last_play": "Saliou Niang makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-22T23:24:40.904667+00:00",
-   "type": "play",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "11:05 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-22T23:24:40.904670+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Kansas Jayhawks",
-   "from": 24,
-   "to": 27,
-   "detail": "10:13 - 1st Half",
-   "last_play": "Alessio Calamita makes layup (Meechie White assists)"
-  },
-  {
-   "ts": "2026-12-22T23:24:40.904672+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Indiana State Sycamores",
-   "from": 14,
-   "to": 19,
-   "detail": "10:13 - 1st Half",
-   "last_play": "Alessio Calamita makes layup (Meechie White assists)"
-  },
-  {
-   "ts": "2026-12-22T23:24:40.904674+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "10:13 - 1st Half",
-   "possession": null,
-   "last_play": "Alessio Calamita makes layup (Meechie White assists)"
-  },
   {
    "ts": "2026-12-22T23:26:40.912605+00:00",
    "type": "play",
@@ -314,14 +252,58 @@
    "detail": "8:05 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T23:30:37.660158+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "Timeout Toledo, clock 02:00"
+  },
+  {
+   "ts": "2026-12-22T23:30:37.660195+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "Louisiana Ragin' Cajuns",
+   "from": 21,
+   "to": 23,
+   "detail": "9:43 - 1st Half",
+   "last_play": "Foul on De'Vion Lavergne."
+  },
+  {
+   "ts": "2026-12-22T23:30:37.660200+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "9:43 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on De'Vion Lavergne."
+  },
+  {
+   "ts": "2026-12-22T23:30:37.660204+00:00",
+   "type": "score",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "team": "Michigan State Spartans",
+   "from": 22,
+   "to": 26,
+   "detail": "8:52 - 1st Half",
+   "last_play": "Foul on Camden Thompson."
+  },
+  {
+   "ts": "2026-12-22T23:30:37.660207+00:00",
+   "type": "play",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "detail": "8:52 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Camden Thompson."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1007,
-  "NCAAB": 930,
-  "NBA": 648,
-  "NFL": 844
+  "NCAAF": 946,
+  "NCAAB": 634,
+  "NBA": 437,
+  "NFL": 776
  }
 }
