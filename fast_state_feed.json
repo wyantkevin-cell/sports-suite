@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-22T00:06:47.810411+00:00",
+ "generated_at": "2026-12-22T00:08:46.927074+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401909692",
    "name": "Duke Blue Devils at Texas Tech Red Raiders",
-   "detail": "17:51 - 1st Half",
+   "detail": "16:58 - 1st Half",
    "period": 1,
-   "clock": "17:51",
+   "clock": "16:58",
    "teams": [
     {
      "name": "Texas Tech Red Raiders",
      "abbr": "TTU",
-     "score": 0,
+     "score": 2,
      "home_away": "home",
      "id": "2641"
     },
     {
      "name": "Duke Blue Devils",
      "abbr": "DUKE",
-     "score": 3,
+     "score": 4,
      "home_away": "away",
      "id": "150"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Jamichael Stillwell.",
-   "last_play_id": "401909692123387041",
+   "last_play": "Dame Sarr Defensive Rebound.",
+   "last_play_id": "401909692123387385",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.294,
-    "awayWinPercentage": 0.706
+    "homeWinPercentage": 0.32,
+    "awayWinPercentage": 0.6799999999999999
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401906777",
    "name": "Florida A&M Rattlers at Florida Gators",
-   "detail": "16:39 - 1st Half",
+   "detail": "15:58 - 1st Half",
    "period": 1,
-   "clock": "16:39",
+   "clock": "15:58",
    "teams": [
     {
      "name": "Florida Gators",
      "abbr": "FLA",
-     "score": 14,
+     "score": 15,
      "home_away": "home",
      "id": "57"
     },
@@ -60,8 +60,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ralph Martino Jr. misses shot",
-   "last_play_id": "401906777123387038",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401906777123387220",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -72,9 +72,9 @@
    "sport": "NCAAB",
    "espn_id": "401911216",
    "name": "George Washington Revolutionaries at Utah State Aggies",
-   "detail": "4:01 - 1st Half",
+   "detail": "3:38 - 1st Half",
    "period": 1,
-   "clock": "4:01",
+   "clock": "3:38",
    "teams": [
     {
      "name": "Utah State Aggies",
@@ -93,26 +93,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mason Falslev makes 23-foot three point jumper (Kingston Tosi assists)",
-   "last_play_id": "401911216123387043",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401911216123387132",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.492,
-    "awayWinPercentage": 0.508
+    "homeWinPercentage": 0.523,
+    "awayWinPercentage": 0.477
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921771",
    "name": "South Carolina State Bulldogs at West Virginia Mountaineers",
-   "detail": "17:31 - 1st Half",
+   "detail": "16:25 - 1st Half",
    "period": 1,
-   "clock": "17:31",
+   "clock": "16:25",
    "teams": [
     {
      "name": "West Virginia Mountaineers",
      "abbr": "WVU",
-     "score": 2,
+     "score": 7,
      "home_away": "home",
      "id": "277"
     },
@@ -126,12 +126,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Treven Raymon makes 8-foot jumper (Bryce Adams assists)",
-   "last_play_id": "401921771123386942",
+   "last_play": "Teon Tindal subbing in for South Carolina State",
+   "last_play_id": "401921771123387406",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.991,
-    "awayWinPercentage": 0.009000000000000008
+    "homeWinPercentage": 0.994,
+    "awayWinPercentage": 0.006000000000000005
    }
   }
  ],
@@ -215,6 +215,78 @@
    "detail": "17:31 - 1st Half",
    "possession": null,
    "last_play": "Treven Raymon makes 8-foot jumper (Bryce Adams assists)"
+  },
+  {
+   "ts": "2026-12-22T00:08:45.962987+00:00",
+   "type": "score",
+   "game": "Duke Blue Devils at Texas Tech Red Raiders",
+   "team": "Texas Tech Red Raiders",
+   "from": 0,
+   "to": 2,
+   "detail": "16:58 - 1st Half",
+   "last_play": "Dame Sarr Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T00:08:45.963020+00:00",
+   "type": "score",
+   "game": "Duke Blue Devils at Texas Tech Red Raiders",
+   "team": "Duke Blue Devils",
+   "from": 3,
+   "to": 4,
+   "detail": "16:58 - 1st Half",
+   "last_play": "Dame Sarr Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T00:08:45.963027+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Texas Tech Red Raiders",
+   "detail": "16:58 - 1st Half",
+   "possession": null,
+   "last_play": "Dame Sarr Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T00:08:45.963033+00:00",
+   "type": "score",
+   "game": "Florida A&M Rattlers at Florida Gators",
+   "team": "Florida Gators",
+   "from": 14,
+   "to": 15,
+   "detail": "15:58 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T00:08:45.963038+00:00",
+   "type": "play",
+   "game": "Florida A&M Rattlers at Florida Gators",
+   "detail": "15:58 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T00:08:45.963044+00:00",
+   "type": "play",
+   "game": "George Washington Revolutionaries at Utah State Aggies",
+   "detail": "3:38 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T00:08:45.963048+00:00",
+   "type": "score",
+   "game": "South Carolina State Bulldogs at West Virginia Mountaineers",
+   "team": "West Virginia Mountaineers",
+   "from": 2,
+   "to": 7,
+   "detail": "16:25 - 1st Half",
+   "last_play": "Teon Tindal subbing in for South Carolina State"
+  },
+  {
+   "ts": "2026-12-22T00:08:45.963051+00:00",
+   "type": "play",
+   "game": "South Carolina State Bulldogs at West Virginia Mountaineers",
+   "detail": "16:25 - 1st Half",
+   "possession": null,
+   "last_play": "Teon Tindal subbing in for South Carolina State"
   }
  ],
  "price_velocity": [],
@@ -223,31 +295,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC21BELILST-BEL",
-   "ts": "2026-12-22T00:06:26.212591+00:00",
+   "ts": "2026-12-22T00:08:45.987193+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 9061.08,
-   "near_ask_usd": 70812.91,
-   "near_bid_qty": 42217.25,
-   "near_ask_qty": 97165.74,
+   "near_bid_usd": 9070.17,
+   "near_ask_usd": 72609.74,
+   "near_bid_qty": 42160.16,
+   "near_ask_qty": 99593.74,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 79873.98,
-   "bid_share": 0.1134,
+   "total_near_usd": 81679.91,
+   "bid_share": 0.111,
    "share_basis": "usd",
-   "bid_share_usd": 0.1134,
-   "bid_share_qty": 0.3029,
+   "bid_share_usd": 0.111,
+   "bid_share_qty": 0.2974,
    "dominant_side": "ask",
-   "side_share": 0.8866,
+   "side_share": 0.889,
    "one_sided": false,
-   "full_bid_share_usd": 0.1384,
-   "full_total_usd": 252612.65,
+   "full_bid_share_usd": 0.1374,
+   "full_total_usd": 254418.8,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 453,
+   "latency_ms": 509,
    "game": "Belmont Bruins @ Illinois St Redbirds",
    "side": "Belmont Bruins",
    "sport": "basketball_ncaab",
@@ -256,38 +328,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1134,
+   "candidate_side_share": 0.111,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-belm-illst-2026-12-21",
-   "ts": "2026-12-22T00:06:26.213320+00:00",
+   "ts": "2026-12-22T00:08:45.988057+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7568.1,
-   "near_ask_usd": 29231.85,
-   "near_bid_qty": 35292.86,
-   "near_ask_qty": 40258.09,
+   "near_bid_usd": 7798.71,
+   "near_ask_usd": 33216.08,
+   "near_bid_qty": 36333.86,
+   "near_ask_qty": 45669.09,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 36799.95,
-   "bid_share": 0.2057,
+   "total_near_usd": 41014.79,
+   "bid_share": 0.1901,
    "share_basis": "usd",
-   "bid_share_usd": 0.2057,
-   "bid_share_qty": 0.4671,
+   "bid_share_usd": 0.1901,
+   "bid_share_qty": 0.4431,
    "dominant_side": "ask",
-   "side_share": 0.7943,
+   "side_share": 0.8099,
    "one_sided": false,
-   "full_bid_share_usd": 0.2007,
-   "full_total_usd": 78418.51,
+   "full_bid_share_usd": 0.1928,
+   "full_total_usd": 82826.55,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 543,
+   "latency_ms": 938,
    "game": "Belmont Bruins @ Illinois St Redbirds",
    "side": "Belmont Bruins",
    "sport": "basketball_ncaab",
@@ -297,14 +369,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bruins",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2057,
+   "candidate_side_share": 0.1901,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1085,
-  "NCAAB": 1102,
-  "NBA": 758,
-  "NFL": 685
+  "NCAAF": 1466,
+  "NCAAB": 816,
+  "NBA": 1134,
+  "NFL": 702
  }
 }
