@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-22T18:12:49.036580+00:00",
+ "generated_at": "2026-12-22T18:14:39.869441+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "14:20 - 1st Half",
+   "detail": "14:04 - 1st Half",
    "period": 1,
-   "clock": "14:20",
+   "clock": "14:04",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 3,
+     "score": 4,
      "home_away": "home",
      "id": "96"
     },
@@ -27,24 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jaden Slaughter Defensive Rebound.",
-   "last_play_id": "401921807123420819",
+   "last_play": "Foul on Franck Kepnang.",
+   "last_play_id": "401921807123421120",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.936,
-    "awayWinPercentage": 0.06399999999999995
+    "homeWinPercentage": 0.942,
+    "awayWinPercentage": 0.05800000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T18:08:42.333945+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "16:00 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-22T18:12:49.025238+00:00",
    "type": "score",
@@ -62,14 +54,32 @@
    "detail": "14:20 - 1st Half",
    "possession": null,
    "last_play": "Jaden Slaughter Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T18:14:39.862350+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 3,
+   "to": 4,
+   "detail": "14:04 - 1st Half",
+   "last_play": "Foul on Franck Kepnang."
+  },
+  {
+   "ts": "2026-12-22T18:14:39.862379+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "14:04 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Franck Kepnang."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1495,
-  "NCAAB": 880,
-  "NBA": 784,
-  "NFL": 1249
+  "NCAAF": 1362,
+  "NCAAB": 446,
+  "NBA": 848,
+  "NFL": 627
  }
 }
