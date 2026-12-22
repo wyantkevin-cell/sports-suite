@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:24:41.440867+00:00",
+ "generated_at": "2026-12-22T21:26:41.571366+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,9 +35,9 @@
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "10:46 - 1st Half",
+   "detail": "10:09 - 1st Half",
    "period": 1,
-   "clock": "10:46",
+   "clock": "10:09",
    "teams": [
     {
      "name": "UCLA Bruins",
@@ -56,8 +56,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401926139123442059",
+   "last_play": "Ben Waller Defensive Rebound.",
+   "last_play_id": "401926139123442604",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.995,
@@ -68,14 +68,14 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "11:10 - 1st Half",
+   "detail": "10:05 - 1st Half",
    "period": 1,
-   "clock": "11:10",
+   "clock": "10:05",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 18,
+     "score": 20,
      "home_away": "home",
      "id": "145"
     },
@@ -89,8 +89,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Roman Siulepa subbing in for Ole Miss",
-   "last_play_id": "401929376123442303",
+   "last_play": "Yohance Connor subbing in for Ole Miss",
+   "last_play_id": "401929376123442610",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.99,
@@ -99,70 +99,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T21:20:42.525696+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "10:47 - 4th Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "Timeout Miami (OH), clock 10:47"
-  },
-  {
-   "ts": "2026-12-22T21:20:42.525726+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UCLA Bruins",
-   "from": 14,
-   "to": 18,
-   "detail": "11:57 - 1st Half",
-   "last_play": "Xavier Booker makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-22T21:20:42.525731+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UC Riverside Highlanders",
-   "from": 6,
-   "to": 7,
-   "detail": "11:57 - 1st Half",
-   "last_play": "Xavier Booker makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-22T21:20:42.525734+00:00",
-   "type": "play",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "11:57 - 1st Half",
-   "possession": null,
-   "last_play": "Xavier Booker makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-22T21:20:42.525738+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 12,
-   "to": 16,
-   "detail": "12:11 - 1st Half",
-   "last_play": "Ilias Kamardine Offensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T21:20:42.525740+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Southern Miss Golden Eagles",
-   "from": 6,
-   "to": 9,
-   "detail": "12:11 - 1st Half",
-   "last_play": "Ilias Kamardine Offensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T21:20:42.525743+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "12:11 - 1st Half",
-   "possession": null,
-   "last_play": "Ilias Kamardine Offensive Rebound."
-  },
   {
    "ts": "2026-12-22T21:22:45.998343+00:00",
    "type": "play",
@@ -242,14 +178,40 @@
    "detail": "11:10 - 1st Half",
    "possession": null,
    "last_play": "Roman Siulepa subbing in for Ole Miss"
+  },
+  {
+   "ts": "2026-12-22T21:26:41.570729+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "10:09 - 1st Half",
+   "possession": null,
+   "last_play": "Ben Waller Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T21:26:41.570754+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 18,
+   "to": 20,
+   "detail": "10:05 - 1st Half",
+   "last_play": "Yohance Connor subbing in for Ole Miss"
+  },
+  {
+   "ts": "2026-12-22T21:26:41.570760+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "10:05 - 1st Half",
+   "possession": null,
+   "last_play": "Yohance Connor subbing in for Ole Miss"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 3441,
-  "NCAAB": 1078,
-  "NBA": 788,
-  "NFL": 1071
+  "NCAAF": 1673,
+  "NCAAB": 1073,
+  "NBA": 967,
+  "NFL": 1155
  }
 }
