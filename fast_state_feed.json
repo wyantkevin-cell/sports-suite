@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:32:42.057061+00:00",
+ "generated_at": "2026-12-22T19:34:45.947918+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,14 +35,14 @@
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "11:51 - 2nd Half",
+   "detail": "11:43 - 2nd Half",
    "period": 2,
-   "clock": "11:51",
+   "clock": "11:43",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 56,
+     "score": 58,
      "home_away": "home",
      "id": "96"
     },
@@ -56,52 +56,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921807123431780",
+   "last_play": "Malachi Moreno makes 0-foot tip in layup",
+   "last_play_id": "401921807123432164",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.959,
-    "awayWinPercentage": 0.041000000000000036
+    "homeWinPercentage": 0.966,
+    "awayWinPercentage": 0.03400000000000003
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T19:28:40.012512+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "7:40 - 2nd Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "(07:41) Shotgun #4 N.Minicucci pass incomplete short left"
-  },
-  {
-   "ts": "2026-12-22T19:28:40.012537+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 51,
-   "to": 56,
-   "detail": "12:39 - 2nd Half",
-   "last_play": "Zoom Diallo makes 25-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-22T19:28:40.012542+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Sacred Heart Pioneers",
-   "from": 48,
-   "to": 50,
-   "detail": "12:39 - 2nd Half",
-   "last_play": "Zoom Diallo makes 25-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-22T19:28:40.012546+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "12:39 - 2nd Half",
-   "possession": null,
-   "last_play": "Zoom Diallo makes 25-foot three point jumper"
-  },
   {
    "ts": "2026-12-22T19:30:43.769062+00:00",
    "type": "score",
@@ -145,55 +109,90 @@
    "detail": "11:51 - 2nd Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T19:34:42.633317+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 56,
+   "to": 58,
+   "detail": "11:43 - 2nd Half",
+   "last_play": "Malachi Moreno makes 0-foot tip in layup"
+  },
+  {
+   "ts": "2026-12-22T19:34:42.633349+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "11:43 - 2nd Half",
+   "possession": null,
+   "last_play": "Malachi Moreno makes 0-foot tip in layup"
+  },
+  {
+   "ts": "2026-12-22T19:34:45.947898+00:00",
+   "type": "orderbook_imbalance",
+   "venue": "polymarket_us",
+   "market_id": "aec-cfb-toledo-gas-2026-12-22",
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "side": "Toledo Rockets",
+   "dominant_side": "ask",
+   "side_share": 0.8109,
+   "bid_share": 0.1891,
+   "total_near_usd": 975228.91,
+   "best_bid": 0.2,
+   "best_ask": 0.205,
+   "favors_candidate": false,
+   "candidate_side_share": 0.1891
   }
  ],
  "price_velocity": [],
  "book_signals": [
   {
    "type": "orderbook_imbalance",
-   "venue": "kalshi",
-   "market_id": "KXNCAAMBGAME-26DEC22PREWAKE-PRE",
-   "ts": "2026-12-22T19:32:41.234524+00:00",
-   "best_bid": 0.04,
-   "best_ask": 0.050000000000000044,
-   "spread": 0.01,
+   "venue": "polymarket_us",
+   "market_id": "aec-cfb-toledo-gas-2026-12-22",
+   "ts": "2026-12-22T19:34:45.066762+00:00",
+   "best_bid": 0.2,
+   "best_ask": 0.205,
+   "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 1221.95,
-   "near_ask_usd": 218617.67,
-   "near_bid_qty": 84451.84,
-   "near_ask_qty": 234545.35,
-   "near_bid_levels": 4,
-   "near_ask_levels": 6,
-   "total_near_usd": 219839.62,
-   "bid_share": 0.0056,
+   "near_bid_usd": 184438.14,
+   "near_ask_usd": 790790.77,
+   "near_bid_qty": 950127.81,
+   "near_ask_qty": 1003133.51,
+   "near_bid_levels": 11,
+   "near_ask_levels": 11,
+   "total_near_usd": 975228.91,
+   "bid_share": 0.1891,
    "share_basis": "usd",
-   "bid_share_usd": 0.0056,
-   "bid_share_qty": 0.2647,
+   "bid_share_usd": 0.1891,
+   "bid_share_qty": 0.4864,
    "dominant_side": "ask",
-   "side_share": 0.9944,
+   "side_share": 0.8109,
    "one_sided": false,
-   "full_bid_share_usd": 0.0021,
-   "full_total_usd": 581352.72,
+   "full_bid_share_usd": 0.1947,
+   "full_total_usd": 1085346.14,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 821,
-   "game": "Presbyterian Blue Hose @ Wake Forest Demon Deacons",
-   "side": "Presbyterian Blue Hose",
-   "sport": "basketball_ncaab",
-   "commence_time": "2026-12-22T21:00:00Z",
-   "fair": 0.0744,
+   "latency_ms": 880,
+   "game": "Toledo Rockets @ Georgia Southern Eagles",
+   "side": "Toledo Rockets",
+   "sport": "americanfootball_ncaaf",
+   "commence_time": "2026-12-22T22:00:00Z",
+   "fair": 0.2146,
    "source": "flag_feed",
-   "match": "matched_both_teams+side",
+   "match": "matched_search+moneyline",
+   "long_team": "Toledo",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0056,
+   "candidate_side_share": 0.1891,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1884,
-  "NCAAB": 931,
-  "NBA": 1229,
-  "NFL": 924
+  "NCAAF": 1348,
+  "NCAAB": 1485,
+  "NBA": 1790,
+  "NFL": 1675
  }
 }
