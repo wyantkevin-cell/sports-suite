@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T19:14:39.833357+00:00",
+ "generated_at": "2026-12-22T19:16:42.284809+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "13:17 - 2nd Quarter",
+   "detail": "12:21 - 2nd Quarter",
    "period": 2,
-   "clock": "13:17",
+   "clock": "12:21",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,47 +26,47 @@
     }
    ],
    "possession": "Miami (OH) RedHawks",
-   "down_distance": "2nd & 10 at M-OH 28",
-   "last_play": "(13:20) Shotgun #11 D.Bellisari pass incomplete short left to #10 L.Billups-Williams thrown to MIA25",
-   "last_play_id": "401874409180",
+   "down_distance": "4th & 17 at M-OH 21",
+   "last_play": "(12:27) Shotgun #11 D.Bellisari pass incomplete short middle to #30 J.Ringer thrown to MIA21",
+   "last_play_id": "401874409190",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.551,
-    "awayWinPercentage": 0.44899999999999995,
-    "secondsLeft": 2598
+    "homeWinPercentage": 0.5035,
+    "awayWinPercentage": 0.49650000000000005,
+    "secondsLeft": 2541
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "18:59 - 2nd Half",
+   "detail": "18:11 - 2nd Half",
    "period": 2,
-   "clock": "18:59",
+   "clock": "18:11",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 38,
+     "score": 44,
      "home_away": "home",
      "id": "96"
     },
     {
      "name": "Sacred Heart Pioneers",
      "abbr": "SHU",
-     "score": 42,
+     "score": 43,
      "home_away": "away",
      "id": "2529"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Malachi Moreno makes free throw 2 of 2",
-   "last_play_id": "401921807123429304",
+   "last_play": "Zoom Diallo makes 13-foot jumper (Milan Momcilovic assists)",
+   "last_play_id": "401921807123429573",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.921,
-    "awayWinPercentage": 0.07899999999999996
+    "homeWinPercentage": 0.953,
+    "awayWinPercentage": 0.04700000000000004
    }
   }
  ],
@@ -112,14 +112,50 @@
    "detail": "18:59 - 2nd Half",
    "possession": null,
    "last_play": "Malachi Moreno makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T19:16:42.284026+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "12:21 - 2nd Quarter",
+   "possession": "Miami (OH) RedHawks",
+   "last_play": "(12:27) Shotgun #11 D.Bellisari pass incomplete short middle to #30 J.Ringer thrown to MIA21"
+  },
+  {
+   "ts": "2026-12-22T19:16:42.284067+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 38,
+   "to": 44,
+   "detail": "18:11 - 2nd Half",
+   "last_play": "Zoom Diallo makes 13-foot jumper (Milan Momcilovic assists)"
+  },
+  {
+   "ts": "2026-12-22T19:16:42.284073+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Sacred Heart Pioneers",
+   "from": 42,
+   "to": 43,
+   "detail": "18:11 - 2nd Half",
+   "last_play": "Zoom Diallo makes 13-foot jumper (Milan Momcilovic assists)"
+  },
+  {
+   "ts": "2026-12-22T19:16:42.284077+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "18:11 - 2nd Half",
+   "possession": null,
+   "last_play": "Zoom Diallo makes 13-foot jumper (Milan Momcilovic assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1452,
-  "NCAAB": 651,
-  "NBA": 945,
-  "NFL": 933
+  "NCAAF": 1012,
+  "NCAAB": 605,
+  "NBA": 1105,
+  "NFL": 899
  }
 }
