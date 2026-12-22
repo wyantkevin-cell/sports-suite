@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T22:06:39.613797+00:00",
+ "generated_at": "2026-12-22T22:08:38.843376+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "15:00 - 1st Quarter",
+   "detail": "13:53 - 1st Quarter",
    "period": 1,
-   "clock": "15:00",
+   "clock": "13:53",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -25,15 +25,15 @@
      "id": "2649"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at TOL 25",
-   "last_play": "(15:00) #0 T.Bryant kickoff 65 yards to the TOL00, Touchback",
-   "last_play_id": "4018744103",
+   "possession": "Toledo Rockets",
+   "down_distance": "3rd & 4 at TOL 41",
+   "last_play": "(13:58) No Huddle-Shotgun #7 K.Robinson pass incomplete short right to #12 B.Hammer thrown to GS 40 QB hurried by #5 D.Aviles",
+   "last_play_id": "40187441023",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6778,
-    "awayWinPercentage": 0.32220000000000004,
-    "secondsLeft": 3600
+    "homeWinPercentage": 0.6739,
+    "awayWinPercentage": 0.32609999999999995,
+    "secondsLeft": 3538
    }
   },
   {
@@ -61,9 +61,13 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of 1st half",
-   "last_play_id": "401926139123445203",
-   "win_prob": {}
+   "last_play": "Easton Reagan subbing in for UC Riverside",
+   "last_play_id": "401926139123445726",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
+   }
   },
   {
    "sport": "NCAAB",
@@ -95,13 +99,30 @@
    "win_prob": {}
   }
  ],
- "events": [],
+ "events": [
+  {
+   "ts": "2026-12-22T22:08:38.838544+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "13:53 - 1st Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "(13:58) No Huddle-Shotgun #7 K.Robinson pass incomplete short right to #12 B.Hammer thrown to GS 40 QB hurried by #5 D.Aviles"
+  },
+  {
+   "ts": "2026-12-22T22:08:38.838571+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "Easton Reagan subbing in for UC Riverside"
+  }
+ ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 896,
-  "NCAAB": 708,
-  "NBA": 657,
-  "NFL": 707
+  "NCAAF": 1245,
+  "NCAAB": 514,
+  "NBA": 579,
+  "NFL": 540
  }
 }
