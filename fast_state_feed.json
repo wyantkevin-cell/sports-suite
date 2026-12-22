@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T23:20:39.106304+00:00",
+ "generated_at": "2026-12-22T23:22:40.208275+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "7:22 - 2nd Quarter",
+   "detail": "5:51 - 2nd Quarter",
    "period": 2,
-   "clock": "7:22",
+   "clock": "5:51",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Toledo Rockets",
-   "down_distance": "1st & 10 at TOL 39",
-   "last_play": "(07:27) #25 A.Smith punt 30 yards to the TOL39, out of bounds at TOL39",
-   "last_play_id": "401874410326",
+   "down_distance": null,
+   "last_play": "Timeout Georgia Southern, clock 05:49",
+   "last_play_id": "401874410346",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8676,
-    "awayWinPercentage": 0.13239999999999996,
-    "secondsLeft": 2242
+    "homeWinPercentage": 0.86,
+    "awayWinPercentage": 0.14,
+    "secondsLeft": 2149
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "12:28 - 1st Half",
+   "detail": "11:54 - 1st Half",
    "period": 1,
-   "clock": "12:28",
+   "clock": "11:54",
    "teams": [
     {
      "name": "LSU Tigers",
@@ -54,40 +54,40 @@
     {
      "name": "Louisiana Ragin' Cajuns",
      "abbr": "UL",
-     "score": 14,
+     "score": 16,
      "home_away": "away",
      "id": "309"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Trent Middleton Jr. Defensive Rebound.",
-   "last_play_id": "401921813123451188",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401921813123451254",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.946,
-    "awayWinPercentage": 0.05400000000000005
+    "homeWinPercentage": 0.937,
+    "awayWinPercentage": 0.06299999999999994
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401925759",
    "name": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "13:23 - 1st Half",
+   "detail": "12:03 - 1st Half",
    "period": 1,
-   "clock": "13:23",
+   "clock": "12:03",
    "teams": [
     {
      "name": "Michigan State Spartans",
      "abbr": "MSU",
-     "score": 16,
+     "score": 18,
      "home_away": "home",
      "id": "127"
     },
     {
      "name": "Oakland Golden Grizzlies",
      "abbr": "OAK",
-     "score": 11,
+     "score": 13,
      "home_away": "away",
      "id": "2473"
     }
@@ -95,11 +95,11 @@
    "possession": null,
    "down_distance": null,
    "last_play": "Foul on Ethan Taylor.",
-   "last_play_id": "401925759123451161",
+   "last_play_id": "401925759123451365",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.992,
-    "awayWinPercentage": 0.008000000000000007
+    "homeWinPercentage": 0.991,
+    "awayWinPercentage": 0.009000000000000008
    }
   },
   {
@@ -127,8 +127,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401909794123451019",
+   "last_play": "Alessio Calamita subbing in for Indiana State",
+   "last_play_id": "401909794123451312",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.995,
@@ -137,68 +137,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T23:16:40.401665+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "9:27 - 2nd Quarter",
-   "possession": "Toledo Rockets",
-   "last_play": "(09:27) No Huddle-Shotgun #7 K.Robinson rush middle for 1 yard gain to the TOL19 (#4 A.Bynum)"
-  },
-  {
-   "ts": "2026-12-22T23:16:40.401694+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "14:17 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Divine Ugochukwu."
-  },
-  {
-   "ts": "2026-12-22T23:16:40.401699+00:00",
-   "type": "score",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "team": "Michigan State Spartans",
-   "from": 6,
-   "to": 9,
-   "detail": "14:23 - 1st Half",
-   "last_play": "Chris Fields Jr. makes layup (Ryder Bradley assists)"
-  },
-  {
-   "ts": "2026-12-22T23:16:40.401703+00:00",
-   "type": "score",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "team": "Oakland Golden Grizzlies",
-   "from": 9,
-   "to": 11,
-   "detail": "14:23 - 1st Half",
-   "last_play": "Chris Fields Jr. makes layup (Ryder Bradley assists)"
-  },
-  {
-   "ts": "2026-12-22T23:16:40.401705+00:00",
-   "type": "play",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "14:23 - 1st Half",
-   "possession": null,
-   "last_play": "Chris Fields Jr. makes layup (Ryder Bradley assists)"
-  },
-  {
-   "ts": "2026-12-22T23:16:40.401708+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Kansas Jayhawks",
-   "from": 18,
-   "to": 20,
-   "detail": "13:09 - 1st Half",
-   "last_play": "Christian Reeves Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:16:40.401711+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "13:09 - 1st Half",
-   "possession": null,
-   "last_play": "Christian Reeves Defensive Rebound."
-  },
   {
    "ts": "2026-12-22T23:18:38.653568+00:00",
    "type": "play",
@@ -312,14 +250,76 @@
    "detail": "11:43 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T23:22:40.203743+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "5:51 - 2nd Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "Timeout Georgia Southern, clock 05:49"
+  },
+  {
+   "ts": "2026-12-22T23:22:40.203770+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "Louisiana Ragin' Cajuns",
+   "from": 14,
+   "to": 16,
+   "detail": "11:54 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T23:22:40.203775+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "11:54 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T23:22:40.203779+00:00",
+   "type": "score",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "team": "Michigan State Spartans",
+   "from": 16,
+   "to": 18,
+   "detail": "12:03 - 1st Half",
+   "last_play": "Foul on Ethan Taylor."
+  },
+  {
+   "ts": "2026-12-22T23:22:40.203781+00:00",
+   "type": "score",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "team": "Oakland Golden Grizzlies",
+   "from": 11,
+   "to": 13,
+   "detail": "12:03 - 1st Half",
+   "last_play": "Foul on Ethan Taylor."
+  },
+  {
+   "ts": "2026-12-22T23:22:40.203784+00:00",
+   "type": "play",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "detail": "12:03 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Ethan Taylor."
+  },
+  {
+   "ts": "2026-12-22T23:22:40.203788+00:00",
+   "type": "play",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "detail": "11:43 - 1st Half",
+   "possession": null,
+   "last_play": "Alessio Calamita subbing in for Indiana State"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1026,
-  "NCAAB": 496,
-  "NBA": 478,
-  "NFL": 613
+  "NCAAF": 1598,
+  "NCAAB": 783,
+  "NBA": 568,
+  "NFL": 649
  }
 }
