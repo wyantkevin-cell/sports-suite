@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T18:44:44.334580+00:00",
+ "generated_at": "2026-12-22T18:46:42.948688+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "10:16 - 1st Quarter",
+   "detail": "8:09 - 1st Quarter",
    "period": 1,
-   "clock": "10:16",
+   "clock": "8:09",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Delaware Blue Hens",
-   "down_distance": "2nd & 2 at DEL 28",
-   "last_play": "(10:56) Shotgun #4 N.Minicucci pass complete short right to #5 D.Lofton caught at DEL27, for 8 yards to the DEL28 (#18 I.Rollins)",
-   "last_play_id": "40187440949",
+   "down_distance": "3rd & 8 at DEL 37",
+   "last_play": "(09:08) No Huddle-Shotgun #4 N.Minicucci rush left for 5 yards gain to the DEL37 (#43 G.Lyons)",
+   "last_play_id": "40187440963",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.53,
-    "awayWinPercentage": 0.47,
-    "secondsLeft": 3348
+    "homeWinPercentage": 0.5381,
+    "awayWinPercentage": 0.4619,
+    "secondsLeft": 3236
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "4:04 - 1st Half",
+   "detail": "3:50 - 1st Half",
    "period": 1,
-   "clock": "4:04",
+   "clock": "3:50",
    "teams": [
     {
      "name": "Kentucky Wildcats",
@@ -61,42 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Sacred Heart Defensive Rebound.",
-   "last_play_id": "401921807123426234",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401921807123426330",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.928,
-    "awayWinPercentage": 0.07199999999999995
+    "homeWinPercentage": 0.935,
+    "awayWinPercentage": 0.06499999999999995
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T18:40:43.538246+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "10:56 - 1st Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "Timeout Miami (OH), clock 10:57"
-  },
-  {
-   "ts": "2026-12-22T18:40:43.538277+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Sacred Heart Pioneers",
-   "from": 24,
-   "to": 26,
-   "detail": "4:58 - 1st Half",
-   "last_play": "Foul on Jaden Slaughter."
-  },
-  {
-   "ts": "2026-12-22T18:40:43.538284+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "4:58 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Jaden Slaughter."
-  },
   {
    "ts": "2026-12-22T18:42:46.160448+00:00",
    "type": "score",
@@ -160,14 +134,30 @@
    "detail": "4:04 - 1st Half",
    "possession": null,
    "last_play": "Sacred Heart Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T18:46:42.947931+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "8:09 - 1st Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "(09:08) No Huddle-Shotgun #4 N.Minicucci rush left for 5 yards gain to the DEL37 (#43 G.Lyons)"
+  },
+  {
+   "ts": "2026-12-22T18:46:42.947968+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "3:50 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1519,
-  "NCAAB": 1218,
-  "NBA": 789,
-  "NFL": 711
+  "NCAAF": 1613,
+  "NCAAB": 769,
+  "NBA": 725,
+  "NFL": 729
  }
 }
