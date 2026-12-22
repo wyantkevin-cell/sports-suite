@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:50:43.121386+00:00",
+ "generated_at": "2026-12-22T21:52:46.035169+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,27 +27,27 @@
    ],
    "possession": "Delaware Blue Hens",
    "down_distance": null,
-   "last_play": "Timeout Delaware, clock 02:07",
-   "last_play_id": "401874409721",
+   "last_play": "Timeout Delaware, clock 02:00",
+   "last_play_id": "401874409727",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
     "awayWinPercentage": 0.0010000000000000009,
-    "secondsLeft": 127
+    "secondsLeft": 120
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "1:57 - 1st Half",
+   "detail": "0:15 - 1st Half",
    "period": 1,
-   "clock": "1:57",
+   "clock": "0:15",
    "teams": [
     {
      "name": "UCLA Bruins",
      "abbr": "UCLA",
-     "score": 34,
+     "score": 37,
      "home_away": "home",
      "id": "26"
     },
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Dallas Washington Defensive Rebound.",
-   "last_play_id": "401926139123445069",
+   "last_play": "Brayden Harris Defensive Rebound.",
+   "last_play_id": "401926139123445172",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,29 +73,29 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "1:50 - 1st Half",
+   "detail": "1:03 - 1st Half",
    "period": 1,
-   "clock": "1:50",
+   "clock": "1:03",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 43,
+     "score": 45,
      "home_away": "home",
      "id": "145"
     },
     {
      "name": "Southern Miss Golden Eagles",
      "abbr": "USM",
-     "score": 22,
+     "score": 24,
      "home_away": "away",
      "id": "2572"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Max Blank subbing in for Southern Miss",
-   "last_play_id": "401929376123445096",
+   "last_play": "Marcus Overstreet subbing in for Southern Miss",
+   "last_play_id": "401929376123445167",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -104,32 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T21:46:43.748924+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "3:40 - 4th Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "(03:43) No Huddle-Shotgun #4 N.Minicucci pass incomplete short middle to #5 D.Lofton thrown to DEL31"
-  },
-  {
-   "ts": "2026-12-22T21:46:43.748949+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 33,
-   "to": 35,
-   "detail": "3:20 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-22T21:46:43.748956+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "3:20 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-22T21:48:46.329103+00:00",
    "type": "play",
@@ -243,6 +217,60 @@
    "best_ask": 0.12,
    "favors_candidate": false,
    "candidate_side_share": 0.0954
+  },
+  {
+   "ts": "2026-12-22T21:52:45.382412+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "2:00 - 4th Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "Timeout Delaware, clock 02:00"
+  },
+  {
+   "ts": "2026-12-22T21:52:45.382434+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UCLA Bruins",
+   "from": 34,
+   "to": 37,
+   "detail": "0:15 - 1st Half",
+   "last_play": "Brayden Harris Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T21:52:45.382439+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "0:15 - 1st Half",
+   "possession": null,
+   "last_play": "Brayden Harris Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T21:52:45.382443+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 43,
+   "to": 45,
+   "detail": "1:03 - 1st Half",
+   "last_play": "Marcus Overstreet subbing in for Southern Miss"
+  },
+  {
+   "ts": "2026-12-22T21:52:45.382445+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Southern Miss Golden Eagles",
+   "from": 22,
+   "to": 24,
+   "detail": "1:03 - 1st Half",
+   "last_play": "Marcus Overstreet subbing in for Southern Miss"
+  },
+  {
+   "ts": "2026-12-22T21:52:45.382448+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "1:03 - 1st Half",
+   "possession": null,
+   "last_play": "Marcus Overstreet subbing in for Southern Miss"
   }
  ],
  "price_velocity": [],
@@ -251,31 +279,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-merc-tentch-2026-12-22",
-   "ts": "2026-12-22T21:50:42.778370+00:00",
+   "ts": "2026-12-22T21:52:45.406949+00:00",
    "best_bid": 0.11,
    "best_ask": 0.12,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7478.05,
-   "near_ask_usd": 70912.75,
-   "near_bid_qty": 89226.63,
-   "near_ask_qty": 83078.77,
+   "near_bid_usd": 7478.25,
+   "near_ask_usd": 70634.35,
+   "near_bid_qty": 89228.63,
+   "near_ask_qty": 82758.77,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 78390.8,
-   "bid_share": 0.0954,
+   "total_near_usd": 78112.6,
+   "bid_share": 0.0957,
    "share_basis": "usd",
-   "bid_share_usd": 0.0954,
-   "bid_share_qty": 0.5178,
+   "bid_share_usd": 0.0957,
+   "bid_share_qty": 0.5188,
    "dominant_side": "ask",
-   "side_share": 0.9046,
+   "side_share": 0.9043,
    "one_sided": false,
-   "full_bid_share_usd": 0.1023,
-   "full_total_usd": 103364.52,
+   "full_bid_share_usd": 0.0971,
+   "full_total_usd": 108873.56,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 342,
+   "latency_ms": 627,
    "game": "Mercer Bears @ Tennessee Tech Golden Eagles",
    "side": "Mercer Bears",
    "sport": "basketball_ncaab",
@@ -285,14 +313,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bears",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0954,
+   "candidate_side_share": 0.0957,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1775,
-  "NCAAB": 1277,
-  "NBA": 1018,
-  "NFL": 1034
+  "NCAAF": 1606,
+  "NCAAB": 2745,
+  "NBA": 2175,
+  "NFL": 2442
  }
 }
