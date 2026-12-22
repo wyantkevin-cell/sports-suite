@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-22T23:08:39.333503+00:00",
+ "generated_at": "2026-12-22T23:10:40.113967+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "10:13 - 2nd Quarter",
+   "detail": "10:03 - 2nd Quarter",
    "period": 2,
-   "clock": "10:13",
+   "clock": "10:03",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
      "abbr": "GASO",
-     "score": 7,
+     "score": 13,
      "home_away": "home",
      "id": "290"
     },
@@ -25,24 +25,19 @@
      "id": "2649"
     }
    ],
-   "possession": "Georgia Southern Eagles",
-   "down_distance": "2nd & 10 at TOL 28",
-   "last_play": "(10:14) No Huddle-Shotgun #14 T.Helton pass incomplete short left",
-   "last_play_id": "401874410275",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8119,
-    "awayWinPercentage": 0.18810000000000004,
-    "secondsLeft": 2413
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(T. Bryant KICK)",
+   "last_play_id": "-90049095",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "16:19 - 1st Half",
+   "detail": "15:50 - 1st Half",
    "period": 1,
-   "clock": "16:19",
+   "clock": "15:50",
    "teams": [
     {
      "name": "LSU Tigers",
@@ -61,54 +56,54 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "LSU Deadball Team Rebound.",
-   "last_play_id": "401921813123449997",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401921813123450114",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.965,
-    "awayWinPercentage": 0.03500000000000003
+    "homeWinPercentage": 0.96,
+    "awayWinPercentage": 0.040000000000000036
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401925759",
    "name": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "18:22 - 1st Half",
+   "detail": "16:46 - 1st Half",
    "period": 1,
-   "clock": "18:22",
+   "clock": "16:46",
    "teams": [
     {
      "name": "Michigan State Spartans",
      "abbr": "MSU",
-     "score": 3,
+     "score": 6,
      "home_away": "home",
      "id": "127"
     },
     {
      "name": "Oakland Golden Grizzlies",
      "abbr": "OAK",
-     "score": 3,
+     "score": 9,
      "home_away": "away",
      "id": "2473"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Anton Bonke makes layup (Coen Carr assists)",
-   "last_play_id": "401925759123449987",
+   "last_play": "Ryder Bradley makes 26-foot three point jumper (Chris Fields Jr. assists)",
+   "last_play_id": "401925759123450179",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.989,
-    "awayWinPercentage": 0.01100000000000001
+    "homeWinPercentage": 0.984,
+    "awayWinPercentage": 0.016000000000000014
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401909794",
    "name": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "15:57 - 1st Half",
+   "detail": "15:39 - 1st Half",
    "period": 1,
-   "clock": "15:57",
+   "clock": "15:39",
    "teams": [
     {
      "name": "Kansas Jayhawks",
@@ -127,80 +122,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Taylen Kinney makes 24-foot three point jumper (Tre White assists)",
-   "last_play_id": "401909794123449929",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401909794123449932",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.989,
-    "awayWinPercentage": 0.01100000000000001
+    "homeWinPercentage": 0.99,
+    "awayWinPercentage": 0.010000000000000009
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T23:04:47.099134+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "11:17 - 2nd Quarter",
-   "possession": "Georgia Southern Eagles",
-   "last_play": "(11:25) #47 M.Meincke punt 49 yards to the GS 38 #19 J.Dallas return 9 yards to the GS 47 (#25 T.Russell; #29 J.Fox)"
-  },
-  {
-   "ts": "2026-12-22T23:04:47.099161+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "LSU Tigers",
-   "from": 0,
-   "to": 2,
-   "detail": "18:21 - 1st Half",
-   "last_play": "Louisiana Offensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:04:47.099166+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "Louisiana Ragin' Cajuns",
-   "from": 3,
-   "to": 5,
-   "detail": "18:21 - 1st Half",
-   "last_play": "Louisiana Offensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:04:47.099170+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "18:21 - 1st Half",
-   "possession": null,
-   "last_play": "Louisiana Offensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:04:47.099173+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Kansas Jayhawks",
-   "from": 0,
-   "to": 5,
-   "detail": "18:02 - 1st Half",
-   "last_play": "Trey Kaufman-Renn makes 4-foot hook shot"
-  },
-  {
-   "ts": "2026-12-22T23:04:47.099176+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Indiana State Sycamores",
-   "from": 0,
-   "to": 5,
-   "detail": "18:02 - 1st Half",
-   "last_play": "Trey Kaufman-Renn makes 4-foot hook shot"
-  },
-  {
-   "ts": "2026-12-22T23:04:47.099179+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "18:02 - 1st Half",
-   "possession": null,
-   "last_play": "Trey Kaufman-Renn makes 4-foot hook shot"
-  },
   {
    "ts": "2026-12-22T23:06:41.032230+00:00",
    "type": "play",
@@ -328,14 +259,76 @@
    "detail": "15:57 - 1st Half",
    "possession": null,
    "last_play": "Taylen Kinney makes 24-foot three point jumper (Tre White assists)"
+  },
+  {
+   "ts": "2026-12-22T23:10:40.106683+00:00",
+   "type": "score",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "team": "Georgia Southern Eagles",
+   "from": 7,
+   "to": 13,
+   "detail": "10:03 - 2nd Quarter",
+   "last_play": "(T. Bryant KICK)"
+  },
+  {
+   "ts": "2026-12-22T23:10:40.106711+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "10:03 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(T. Bryant KICK)"
+  },
+  {
+   "ts": "2026-12-22T23:10:40.106718+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "15:50 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T23:10:40.106722+00:00",
+   "type": "score",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "team": "Michigan State Spartans",
+   "from": 3,
+   "to": 6,
+   "detail": "16:46 - 1st Half",
+   "last_play": "Ryder Bradley makes 26-foot three point jumper (Chris Fields Jr. assists)"
+  },
+  {
+   "ts": "2026-12-22T23:10:40.106724+00:00",
+   "type": "score",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "team": "Oakland Golden Grizzlies",
+   "from": 3,
+   "to": 9,
+   "detail": "16:46 - 1st Half",
+   "last_play": "Ryder Bradley makes 26-foot three point jumper (Chris Fields Jr. assists)"
+  },
+  {
+   "ts": "2026-12-22T23:10:40.106727+00:00",
+   "type": "play",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "detail": "16:46 - 1st Half",
+   "possession": null,
+   "last_play": "Ryder Bradley makes 26-foot three point jumper (Chris Fields Jr. assists)"
+  },
+  {
+   "ts": "2026-12-22T23:10:40.106731+00:00",
+   "type": "play",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "detail": "15:39 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1041,
-  "NCAAB": 698,
-  "NBA": 486,
-  "NFL": 682
+  "NCAAF": 923,
+  "NCAAB": 627,
+  "NBA": 523,
+  "NFL": 639
  }
 }
