@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T22:24:38.846718+00:00",
+ "generated_at": "2026-12-22T22:26:41.205075+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "7:34 - 1st Quarter",
+   "detail": "5:40 - 1st Quarter",
    "period": 1,
-   "clock": "7:34",
+   "clock": "5:40",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,28 +26,28 @@
     }
    ],
    "possession": "Toledo Rockets",
-   "down_distance": "1st & 10 at GASO 31",
-   "last_play": "(07:48) No Huddle-Shotgun #7 K.Robinson pass complete short right to #3 A.Dabbs caught at GS 31, for 12 yards to the GS 31 (#17 J.Jackson), 1ST DOWN",
-   "last_play_id": "401874410101",
+   "down_distance": "3rd & 18 at GASO 39",
+   "last_play": "(06:26) No Huddle-Shotgun #7 K.Robinson rush middle for 5 yards gain to the GS 39 (#1 B.Tyson; #12 T.Hill Jr.)",
+   "last_play_id": "401874410113",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6079,
-    "awayWinPercentage": 0.3921,
-    "secondsLeft": 3154
+    "homeWinPercentage": 0.6609,
+    "awayWinPercentage": 0.33909999999999996,
+    "secondsLeft": 3080
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "13:07 - 2nd Half",
+   "detail": "12:41 - 2nd Half",
    "period": 2,
-   "clock": "13:07",
+   "clock": "12:41",
    "teams": [
     {
      "name": "UCLA Bruins",
      "abbr": "UCLA",
-     "score": 54,
+     "score": 56,
      "home_away": "home",
      "id": "26"
     },
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Dallas Washington.",
-   "last_play_id": "401926139123447070",
+   "last_play": "Joe Philon III makes free throw 2 of 2",
+   "last_play_id": "401926139123447213",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,14 +73,14 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "15:26 - 2nd Half",
+   "detail": "13:47 - 2nd Half",
    "period": 2,
-   "clock": "15:26",
+   "clock": "13:47",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 55,
+     "score": 59,
      "home_away": "home",
      "id": "145"
     },
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jalyke Gaines-Wyatt bad pass\nturnover",
-   "last_play_id": "401929376123447011",
+   "last_play": "Adam Clark makes 8-foot jumper",
+   "last_play_id": "401929376123447214",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -104,40 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T22:20:37.468827+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "8:47 - 1st Quarter",
-   "possession": "Toledo Rockets",
-   "last_play": "(09:06) No Huddle-Shotgun Toledo rush middle for 0 yards to the TOL30, End Of Play. The previous play is under automatic review - \"Runner was down by contact\". CALL OVERTURNED. (Original Play: (09:06) No Huddle-Shotgun #4 A.Ison rush middle for 19 yards gain to the TOL49 (#5 D.Aviles), 1ST DOWN)"
-  },
-  {
-   "ts": "2026-12-22T22:20:37.468854+00:00",
-   "type": "play",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "14:50 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Dallas Washington."
-  },
-  {
-   "ts": "2026-12-22T22:20:37.468859+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 53,
-   "to": 55,
-   "detail": "16:06 - 2nd Half",
-   "last_play": "Christian Brown subbing in for Ole Miss"
-  },
-  {
-   "ts": "2026-12-22T22:20:37.468862+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "16:06 - 2nd Half",
-   "possession": null,
-   "last_play": "Christian Brown subbing in for Ole Miss"
-  },
   {
    "ts": "2026-12-22T22:22:39.369329+00:00",
    "type": "play",
@@ -215,14 +181,58 @@
    "detail": "15:26 - 2nd Half",
    "possession": null,
    "last_play": "Jalyke Gaines-Wyatt bad pass\nturnover"
+  },
+  {
+   "ts": "2026-12-22T22:26:41.196877+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "5:40 - 1st Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "(06:26) No Huddle-Shotgun #7 K.Robinson rush middle for 5 yards gain to the GS 39 (#1 B.Tyson; #12 T.Hill Jr.)"
+  },
+  {
+   "ts": "2026-12-22T22:26:41.196923+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UCLA Bruins",
+   "from": 54,
+   "to": 56,
+   "detail": "12:41 - 2nd Half",
+   "last_play": "Joe Philon III makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T22:26:41.196929+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "12:41 - 2nd Half",
+   "possession": null,
+   "last_play": "Joe Philon III makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T22:26:41.196932+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 55,
+   "to": 59,
+   "detail": "13:47 - 2nd Half",
+   "last_play": "Adam Clark makes 8-foot jumper"
+  },
+  {
+   "ts": "2026-12-22T22:26:41.196935+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "13:47 - 2nd Half",
+   "possession": null,
+   "last_play": "Adam Clark makes 8-foot jumper"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1513,
-  "NCAAB": 768,
-  "NBA": 504,
-  "NFL": 577
+  "NCAAF": 928,
+  "NCAAB": 792,
+  "NBA": 511,
+  "NFL": 773
  }
 }
