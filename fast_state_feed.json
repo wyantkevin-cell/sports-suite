@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T23:02:45.425175+00:00",
+ "generated_at": "2026-12-22T23:04:47.099795+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "11:45 - 2nd Quarter",
+   "detail": "11:17 - 2nd Quarter",
    "period": 2,
-   "clock": "11:45",
+   "clock": "11:17",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -25,144 +25,85 @@
      "id": "2649"
     }
    ],
-   "possession": "Toledo Rockets",
-   "down_distance": "2nd & 2 at TOL 17",
-   "last_play": "(12:26) No Huddle-Shotgun #4 A.Ison rush middle for 8 yards gain to the TOL17 (#9 F.Davies)",
-   "last_play_id": "401874410248",
+   "possession": "Georgia Southern Eagles",
+   "down_distance": "1st & 10 at GASO 47",
+   "last_play": "(11:25) #47 M.Meincke punt 49 yards to the GS 38 #19 J.Dallas return 9 yards to the GS 47 (#25 T.Russell; #29 J.Fox)",
+   "last_play_id": "401874410260",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7554,
-    "awayWinPercentage": 0.24460000000000004,
-    "secondsLeft": 2539
-   }
-  },
-  {
-   "sport": "NCAAB",
-   "espn_id": "401929376",
-   "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "0:23 - 2nd Half",
-   "period": 2,
-   "clock": "0:23",
-   "teams": [
-    {
-     "name": "Ole Miss Rebels",
-     "abbr": "MISS",
-     "score": 85,
-     "home_away": "home",
-     "id": "145"
-    },
-    {
-     "name": "Southern Miss Golden Eagles",
-     "abbr": "USM",
-     "score": 54,
-     "home_away": "away",
-     "id": "2572"
-    }
-   ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401929376123449276",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
+    "homeWinPercentage": 0.7931,
+    "awayWinPercentage": 0.20689999999999997,
+    "secondsLeft": 2477
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "19:24 - 1st Half",
+   "detail": "18:21 - 1st Half",
    "period": 1,
-   "clock": "19:24",
+   "clock": "18:21",
    "teams": [
     {
      "name": "LSU Tigers",
      "abbr": "LSU",
-     "score": 0,
+     "score": 2,
      "home_away": "home",
      "id": "99"
     },
     {
      "name": "Louisiana Ragin' Cajuns",
      "abbr": "UL",
-     "score": 3,
+     "score": 5,
      "home_away": "away",
      "id": "309"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Todd Jones Jr..",
-   "last_play_id": "401921813123449310",
+   "last_play": "Louisiana Offensive Rebound.",
+   "last_play_id": "401921813123449533",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.966,
-    "awayWinPercentage": 0.03400000000000003
+    "homeWinPercentage": 0.969,
+    "awayWinPercentage": 0.031000000000000028
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401909794",
    "name": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "19:58 - 1st Half",
+   "detail": "18:02 - 1st Half",
    "period": 1,
-   "clock": "19:58",
+   "clock": "18:02",
    "teams": [
     {
      "name": "Kansas Jayhawks",
      "abbr": "KU",
-     "score": 0,
+     "score": 5,
      "home_away": "home",
      "id": "2305"
     },
     {
      "name": "Indiana State Sycamores",
      "abbr": "INST",
-     "score": 0,
+     "score": 5,
      "home_away": "away",
      "id": "282"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Trey Kaufman-Renn.",
-   "last_play_id": "401909794123449366",
+   "last_play": "Trey Kaufman-Renn makes 4-foot hook shot",
+   "last_play_id": "401909794123449549",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.988,
-    "awayWinPercentage": 0.01200000000000001
+    "homeWinPercentage": 0.987,
+    "awayWinPercentage": 0.013000000000000012
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T22:58:50.036737+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "12:36 - 2nd Quarter",
-   "possession": "Georgia Southern Eagles",
-   "last_play": "(12:36) No Huddle-Shotgun #7 M.Johnson pass incomplete deep left to #21 Z.Hilliard thrown to TOL23 broken up by #25 T.Russell"
-  },
-  {
-   "ts": "2026-12-22T22:58:50.036765+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 80,
-   "to": 83,
-   "detail": "1:39 - 2nd Half",
-   "last_play": "Foul on Jaron Saulsberry."
-  },
-  {
-   "ts": "2026-12-22T22:58:50.036770+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "1:39 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Jaron Saulsberry."
-  },
   {
    "ts": "2026-12-22T23:00:40.250336+00:00",
    "type": "play",
@@ -214,14 +155,78 @@
    "detail": "0:23 - 2nd Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T23:04:47.099134+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "11:17 - 2nd Quarter",
+   "possession": "Georgia Southern Eagles",
+   "last_play": "(11:25) #47 M.Meincke punt 49 yards to the GS 38 #19 J.Dallas return 9 yards to the GS 47 (#25 T.Russell; #29 J.Fox)"
+  },
+  {
+   "ts": "2026-12-22T23:04:47.099161+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "LSU Tigers",
+   "from": 0,
+   "to": 2,
+   "detail": "18:21 - 1st Half",
+   "last_play": "Louisiana Offensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T23:04:47.099166+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "Louisiana Ragin' Cajuns",
+   "from": 3,
+   "to": 5,
+   "detail": "18:21 - 1st Half",
+   "last_play": "Louisiana Offensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T23:04:47.099170+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "18:21 - 1st Half",
+   "possession": null,
+   "last_play": "Louisiana Offensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T23:04:47.099173+00:00",
+   "type": "score",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "team": "Kansas Jayhawks",
+   "from": 0,
+   "to": 5,
+   "detail": "18:02 - 1st Half",
+   "last_play": "Trey Kaufman-Renn makes 4-foot hook shot"
+  },
+  {
+   "ts": "2026-12-22T23:04:47.099176+00:00",
+   "type": "score",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "team": "Indiana State Sycamores",
+   "from": 0,
+   "to": 5,
+   "detail": "18:02 - 1st Half",
+   "last_play": "Trey Kaufman-Renn makes 4-foot hook shot"
+  },
+  {
+   "ts": "2026-12-22T23:04:47.099179+00:00",
+   "type": "play",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "detail": "18:02 - 1st Half",
+   "possession": null,
+   "last_play": "Trey Kaufman-Renn makes 4-foot hook shot"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1450,
-  "NCAAB": 1112,
-  "NBA": 651,
-  "NFL": 680
+  "NCAAF": 924,
+  "NCAAB": 672,
+  "NBA": 577,
+  "NFL": 728
  }
 }
