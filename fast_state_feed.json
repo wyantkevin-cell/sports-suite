@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:46:45.609330+00:00",
+ "generated_at": "2026-12-22T11:48:47.040375+00:00",
  "source": "fast_state_espn",
  "live_games": [],
  "events": [],
@@ -9,7 +9,7 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNHLGAME-26DEC22STLTB-STL",
-   "ts": "2026-12-22T11:46:44.748537+00:00",
+   "ts": "2026-12-22T11:48:46.439893+00:00",
    "best_bid": 0.32,
    "best_ask": 0.32999999999999996,
    "spread": 0.01,
@@ -28,12 +28,12 @@
    "dominant_side": "ask",
    "side_share": 0.698,
    "one_sided": false,
-   "full_bid_share_usd": 0.2721,
-   "full_total_usd": 162765.25,
+   "full_bid_share_usd": 0.2798,
+   "full_total_usd": 158285.25,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 728,
+   "latency_ms": 477,
    "game": "St Louis Blues @ Tampa Bay Lightning",
    "side": "St Louis Blues",
    "sport": "icehockey_nhl",
@@ -49,7 +49,7 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-stl-tb-2026-12-22",
-   "ts": "2026-12-22T11:46:44.749406+00:00",
+   "ts": "2026-12-22T11:48:46.440686+00:00",
    "best_bid": 0.32,
    "best_ask": 0.33,
    "spread": 0.01,
@@ -73,7 +73,7 @@
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 859,
+   "latency_ms": 598,
    "game": "St Louis Blues @ Tampa Bay Lightning",
    "side": "St Louis Blues",
    "sport": "icehockey_nhl",
@@ -88,9 +88,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1501,
-  "NCAAB": 1022,
-  "NBA": 670,
-  "NFL": 645
+  "NCAAF": 1000,
+  "NCAAB": 703,
+  "NBA": 781,
+  "NFL": 1016
  }
 }
