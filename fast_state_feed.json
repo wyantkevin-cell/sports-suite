@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:10:40.113967+00:00",
+ "generated_at": "2026-12-22T23:12:39.826243+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "Georgia Southern Eagles",
      "abbr": "GASO",
-     "score": 13,
+     "score": 14,
      "home_away": "home",
      "id": "290"
     },
@@ -28,16 +28,16 @@
    "possession": null,
    "down_distance": null,
    "last_play": "(T. Bryant KICK)",
-   "last_play_id": "-90049095",
+   "last_play_id": "-90049099",
    "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "15:50 - 1st Half",
+   "detail": "15:29 - 1st Half",
    "period": 1,
-   "clock": "15:50",
+   "clock": "15:29",
    "teams": [
     {
      "name": "LSU Tigers",
@@ -49,28 +49,28 @@
     {
      "name": "Louisiana Ragin' Cajuns",
      "abbr": "UL",
-     "score": 7,
+     "score": 9,
      "home_away": "away",
      "id": "309"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921813123450114",
+   "last_play": "Deion Ware makes 10-foot jumper",
+   "last_play_id": "401921813123450316",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.96,
-    "awayWinPercentage": 0.040000000000000036
+    "homeWinPercentage": 0.954,
+    "awayWinPercentage": 0.04600000000000004
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401925759",
    "name": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "16:46 - 1st Half",
+   "detail": "15:51 - 1st Half",
    "period": 1,
-   "clock": "16:46",
+   "clock": "15:51",
    "teams": [
     {
      "name": "Michigan State Spartans",
@@ -89,26 +89,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ryder Bradley makes 26-foot three point jumper (Chris Fields Jr. assists)",
-   "last_play_id": "401925759123450179",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401925759123450245",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.984,
-    "awayWinPercentage": 0.016000000000000014
+    "homeWinPercentage": 0.981,
+    "awayWinPercentage": 0.019000000000000017
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401909794",
    "name": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "15:39 - 1st Half",
+   "detail": "15:01 - 1st Half",
    "period": 1,
-   "clock": "15:39",
+   "clock": "15:01",
    "teams": [
     {
      "name": "Kansas Jayhawks",
      "abbr": "KU",
-     "score": 14,
+     "score": 16,
      "home_away": "home",
      "id": "2305"
     },
@@ -122,52 +122,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401909794123449932",
+   "last_play": "Trey Kaufman-Renn Defensive Rebound.",
+   "last_play_id": "401909794123450310",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.99,
-    "awayWinPercentage": 0.010000000000000009
+    "homeWinPercentage": 0.992,
+    "awayWinPercentage": 0.008000000000000007
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T23:06:41.032230+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "17:22 - 1st Half",
-   "possession": null,
-   "last_play": "Isaiah Wilks subbing in for Louisiana"
-  },
-  {
-   "ts": "2026-12-22T23:06:41.032259+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Kansas Jayhawks",
-   "from": 5,
-   "to": 6,
-   "detail": "17:33 - 1st Half",
-   "last_play": "Duce Paschal Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:06:41.032264+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Indiana State Sycamores",
-   "from": 5,
-   "to": 8,
-   "detail": "17:33 - 1st Half",
-   "last_play": "Duce Paschal Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:06:41.032267+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "17:33 - 1st Half",
-   "possession": null,
-   "last_play": "Duce Paschal Defensive Rebound."
-  },
   {
    "ts": "2026-12-22T23:08:39.332800+00:00",
    "type": "play",
@@ -321,14 +285,76 @@
    "detail": "15:39 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T23:12:39.825482+00:00",
+   "type": "score",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "team": "Georgia Southern Eagles",
+   "from": 13,
+   "to": 14,
+   "detail": "10:03 - 2nd Quarter",
+   "last_play": "(T. Bryant KICK)"
+  },
+  {
+   "ts": "2026-12-22T23:12:39.825511+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "10:03 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(T. Bryant KICK)"
+  },
+  {
+   "ts": "2026-12-22T23:12:39.825517+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "Louisiana Ragin' Cajuns",
+   "from": 7,
+   "to": 9,
+   "detail": "15:29 - 1st Half",
+   "last_play": "Deion Ware makes 10-foot jumper"
+  },
+  {
+   "ts": "2026-12-22T23:12:39.825520+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "15:29 - 1st Half",
+   "possession": null,
+   "last_play": "Deion Ware makes 10-foot jumper"
+  },
+  {
+   "ts": "2026-12-22T23:12:39.825525+00:00",
+   "type": "play",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "detail": "15:51 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T23:12:39.825528+00:00",
+   "type": "score",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "team": "Kansas Jayhawks",
+   "from": 14,
+   "to": 16,
+   "detail": "15:01 - 1st Half",
+   "last_play": "Trey Kaufman-Renn Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T23:12:39.825530+00:00",
+   "type": "play",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "detail": "15:01 - 1st Half",
+   "possession": null,
+   "last_play": "Trey Kaufman-Renn Defensive Rebound."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 923,
-  "NCAAB": 627,
-  "NBA": 523,
-  "NFL": 639
+  "NCAAF": 1286,
+  "NCAAB": 635,
+  "NBA": 469,
+  "NFL": 782
  }
 }
