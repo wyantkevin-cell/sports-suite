@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T18:24:42.538377+00:00",
+ "generated_at": "2026-12-22T18:26:51.737898+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "10:39 - 1st Half",
+   "detail": "10:07 - 1st Half",
    "period": 1,
-   "clock": "10:39",
+   "clock": "10:07",
    "teams": [
     {
      "name": "Kentucky Wildcats",
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Abdou Yadd Defensive Rebound.",
-   "last_play_id": "401921807123422767",
+   "last_play": "Foul on Kam Williams.",
+   "last_play_id": "401921807123423241",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.928,
-    "awayWinPercentage": 0.07199999999999995
+    "homeWinPercentage": 0.923,
+    "awayWinPercentage": 0.07699999999999996
    }
   }
  ],
@@ -72,14 +72,22 @@
    "detail": "10:39 - 1st Half",
    "possession": null,
    "last_play": "Abdou Yadd Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T18:26:51.736938+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "10:07 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Kam Williams."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1107,
-  "NCAAB": 454,
-  "NBA": 931,
-  "NFL": 589
+  "NCAAF": 1081,
+  "NCAAB": 805,
+  "NBA": 1090,
+  "NFL": 1035
  }
 }
