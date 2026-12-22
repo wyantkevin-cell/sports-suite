@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T19:18:40.066370+00:00",
+ "generated_at": "2026-12-22T19:20:44.533376+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "12:16 - 2nd Quarter",
+   "detail": "12:10 - 2nd Quarter",
    "period": 2,
-   "clock": "12:16",
+   "clock": "12:10",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Delaware Blue Hens",
-   "down_distance": null,
-   "last_play": "Timeout Miami (OH), clock 12:16",
-   "last_play_id": "401874409199",
+   "down_distance": "1st & 20 at DEL 25",
+   "last_play": "(12:16) No Huddle-Shotgun #4 N.Minicucci pass incomplete short left to #28 Q.Smith thrown to DEL39 PENALTY DEL Holding 10 yards from DEL35 to DEL25. NO PLAY",
+   "last_play_id": "401874409197",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5007,
-    "awayWinPercentage": 0.49929999999999997,
-    "secondsLeft": 2536
+    "homeWinPercentage": 0.5189,
+    "awayWinPercentage": 0.48109999999999997,
+    "secondsLeft": 2530
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "18:13 - 2nd Half",
+   "detail": "17:20 - 2nd Half",
    "period": 2,
-   "clock": "18:13",
+   "clock": "17:20",
    "teams": [
     {
      "name": "Kentucky Wildcats",
@@ -61,42 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Sacred Heart Timeout",
-   "last_play_id": "401921807123429617",
+   "last_play": "Kedrick Curtis Defensive Rebound.",
+   "last_play_id": "401921807123430186",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.952,
-    "awayWinPercentage": 0.04800000000000004
+    "homeWinPercentage": 0.949,
+    "awayWinPercentage": 0.051000000000000045
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T19:14:39.826803+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "13:17 - 2nd Quarter",
-   "possession": "Miami (OH) RedHawks",
-   "last_play": "(13:20) Shotgun #11 D.Bellisari pass incomplete short left to #10 L.Billups-Williams thrown to MIA25"
-  },
-  {
-   "ts": "2026-12-22T19:14:39.826843+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 34,
-   "to": 38,
-   "detail": "18:59 - 2nd Half",
-   "last_play": "Malachi Moreno makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-22T19:14:39.826851+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "18:59 - 2nd Half",
-   "possession": null,
-   "last_play": "Malachi Moreno makes free throw 2 of 2"
-  },
   {
    "ts": "2026-12-22T19:16:42.284026+00:00",
    "type": "play",
@@ -164,6 +138,22 @@
    "best_ask": 0.050000000000000044,
    "favors_candidate": false,
    "candidate_side_share": 0.0059
+  },
+  {
+   "ts": "2026-12-22T19:20:43.965194+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "12:10 - 2nd Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "(12:16) No Huddle-Shotgun #4 N.Minicucci pass incomplete short left to #28 Q.Smith thrown to DEL39 PENALTY DEL Holding 10 yards from DEL35 to DEL25. NO PLAY"
+  },
+  {
+   "ts": "2026-12-22T19:20:43.965224+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "17:20 - 2nd Half",
+   "possession": null,
+   "last_play": "Kedrick Curtis Defensive Rebound."
   }
  ],
  "price_velocity": [],
@@ -172,31 +162,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC22PREWAKE-PRE",
-   "ts": "2026-12-22T19:18:39.434409+00:00",
+   "ts": "2026-12-22T19:20:43.988595+00:00",
    "best_bid": 0.04,
    "best_ask": 0.050000000000000044,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 1295.25,
-   "near_ask_usd": 219421.93,
-   "near_bid_qty": 77803.82,
-   "near_ask_qty": 235188.6,
+   "near_bid_usd": 1333.18,
+   "near_ask_usd": 225912.32,
+   "near_bid_qty": 78757.07,
+   "near_ask_qty": 242353.6,
    "near_bid_levels": 4,
    "near_ask_levels": 6,
-   "total_near_usd": 220717.18,
+   "total_near_usd": 227245.5,
    "bid_share": 0.0059,
    "share_basis": "usd",
    "bid_share_usd": 0.0059,
-   "bid_share_qty": 0.2486,
+   "bid_share_qty": 0.2453,
    "dominant_side": "ask",
    "side_share": 0.9941,
    "one_sided": false,
-   "full_bid_share_usd": 0.0021,
-   "full_total_usd": 616027.73,
+   "full_bid_share_usd": 0.0022,
+   "full_total_usd": 602188.66,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 631,
+   "latency_ms": 543,
    "game": "Presbyterian Blue Hose @ Wake Forest Demon Deacons",
    "side": "Presbyterian Blue Hose",
    "sport": "basketball_ncaab",
@@ -210,9 +200,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1229,
-  "NCAAB": 1054,
-  "NBA": 582,
-  "NFL": 661
+  "NCAAF": 2949,
+  "NCAAB": 1990,
+  "NBA": 1779,
+  "NFL": 2252
  }
 }
