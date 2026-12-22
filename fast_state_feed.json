@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-22T18:14:39.869441+00:00",
+ "generated_at": "2026-12-22T18:16:45.960814+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "14:04 - 1st Half",
+   "detail": "13:06 - 1st Half",
    "period": 1,
-   "clock": "14:04",
+   "clock": "13:06",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 4,
+     "score": 6,
      "home_away": "home",
      "id": "96"
     },
     {
      "name": "Sacred Heart Pioneers",
      "abbr": "SHU",
-     "score": 13,
+     "score": 17,
      "home_away": "away",
      "id": "2529"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Franck Kepnang.",
-   "last_play_id": "401921807123421120",
+   "last_play": "Abdou Yadd makes layup (Jaden Slaughter assists)",
+   "last_play_id": "401921807123421608",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.942,
-    "awayWinPercentage": 0.05800000000000005
+    "homeWinPercentage": 0.931,
+    "awayWinPercentage": 0.06899999999999995
    }
   }
  ],
@@ -72,14 +72,42 @@
    "detail": "14:04 - 1st Half",
    "possession": null,
    "last_play": "Foul on Franck Kepnang."
+  },
+  {
+   "ts": "2026-12-22T18:16:45.960080+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 4,
+   "to": 6,
+   "detail": "13:06 - 1st Half",
+   "last_play": "Abdou Yadd makes layup (Jaden Slaughter assists)"
+  },
+  {
+   "ts": "2026-12-22T18:16:45.960110+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Sacred Heart Pioneers",
+   "from": 13,
+   "to": 17,
+   "detail": "13:06 - 1st Half",
+   "last_play": "Abdou Yadd makes layup (Jaden Slaughter assists)"
+  },
+  {
+   "ts": "2026-12-22T18:16:45.960116+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "13:06 - 1st Half",
+   "possession": null,
+   "last_play": "Abdou Yadd makes layup (Jaden Slaughter assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1362,
-  "NCAAB": 446,
-  "NBA": 848,
-  "NFL": 627
+  "NCAAF": 1303,
+  "NCAAB": 443,
+  "NBA": 451,
+  "NFL": 517
  }
 }
