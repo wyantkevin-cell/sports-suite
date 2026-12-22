@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T20:52:43.280911+00:00",
+ "generated_at": "2026-12-22T20:54:41.539660+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "4:21 - 3rd Quarter",
+   "detail": "3:37 - 3rd Quarter",
    "period": 3,
-   "clock": "4:21",
+   "clock": "3:37",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -25,15 +25,15 @@
      "id": "48"
     }
    ],
-   "possession": "Delaware Blue Hens",
-   "down_distance": "4th & 7 at M-OH 45",
-   "last_play": "(04:27) No Huddle-Shotgun #27 J.Silver rush middle for 2 yards gain to the MIA45 (#43 G.Lyons)",
-   "last_play_id": "401874409494",
+   "possession": "Miami (OH) RedHawks",
+   "down_distance": null,
+   "last_play": "Timeout Delaware, clock 03:37",
+   "last_play_id": "401874409505",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7027,
-    "awayWinPercentage": 0.2973,
-    "secondsLeft": 1161
+    "homeWinPercentage": 0.7803,
+    "awayWinPercentage": 0.2197,
+    "secondsLeft": 1117
    }
   }
  ],
@@ -53,6 +53,14 @@
    "detail": "4:21 - 3rd Quarter",
    "possession": "Delaware Blue Hens",
    "last_play": "(04:27) No Huddle-Shotgun #27 J.Silver rush middle for 2 yards gain to the MIA45 (#43 G.Lyons)"
+  },
+  {
+   "ts": "2026-12-22T20:54:41.013344+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "3:37 - 3rd Quarter",
+   "possession": "Miami (OH) RedHawks",
+   "last_play": "Timeout Delaware, clock 03:37"
   }
  ],
  "price_velocity": [],
@@ -61,31 +69,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-toledo-gas-2026-12-22",
-   "ts": "2026-12-22T20:52:42.914771+00:00",
+   "ts": "2026-12-22T20:54:41.036364+00:00",
    "best_bid": 0.2,
    "best_ask": 0.205,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 186654.32,
-   "near_ask_usd": 755979.21,
-   "near_bid_qty": 959001.22,
-   "near_ask_qty": 958241.73,
+   "near_bid_usd": 184498.16,
+   "near_ask_usd": 770574.05,
+   "near_bid_qty": 950715.72,
+   "near_ask_qty": 977691.71,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 942633.53,
-   "bid_share": 0.198,
+   "total_near_usd": 955072.21,
+   "bid_share": 0.1932,
    "share_basis": "usd",
-   "bid_share_usd": 0.198,
-   "bid_share_qty": 0.5002,
+   "bid_share_usd": 0.1932,
+   "bid_share_qty": 0.493,
    "dominant_side": "ask",
-   "side_share": 0.802,
+   "side_share": 0.8068,
    "one_sided": false,
-   "full_bid_share_usd": 0.2028,
-   "full_total_usd": 1054233.89,
+   "full_bid_share_usd": 0.1984,
+   "full_total_usd": 1066672.57,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 366,
+   "latency_ms": 503,
    "game": "Toledo Rockets @ Georgia Southern Eagles",
    "side": "Toledo Rockets",
    "sport": "americanfootball_ncaaf",
@@ -95,14 +103,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Toledo",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.198,
+   "candidate_side_share": 0.1932,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 3173,
-  "NCAAB": 1227,
-  "NBA": 1293,
-  "NFL": 1349
+  "NCAAF": 1585,
+  "NCAAB": 1155,
+  "NBA": 1134,
+  "NFL": 1453
  }
 }
