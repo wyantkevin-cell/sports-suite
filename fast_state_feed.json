@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T18:50:50.003429+00:00",
+ "generated_at": "2026-12-22T18:52:45.643227+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "7:28 - 1st Quarter",
+   "detail": "6:48 - 1st Quarter",
    "period": 1,
-   "clock": "7:28",
+   "clock": "6:48",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,28 +26,28 @@
     }
    ],
    "possession": "Miami (OH) RedHawks",
-   "down_distance": null,
-   "last_play": "Timeout Delaware, clock 07:28",
-   "last_play_id": "40187440983",
+   "down_distance": "3rd & 8 at M-OH 19",
+   "last_play": "(06:49) Shotgun #11 D.Bellisari pass incomplete short left",
+   "last_play_id": "40187440986",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5572,
-    "awayWinPercentage": 0.44279999999999997,
-    "secondsLeft": 3148
+    "homeWinPercentage": 0.5312,
+    "awayWinPercentage": 0.4688,
+    "secondsLeft": 3108
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "1:45 - 1st Half",
+   "detail": "1:01 - 1st Half",
    "period": 1,
-   "clock": "1:45",
+   "clock": "1:01",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 28,
+     "score": 29,
      "home_away": "home",
      "id": "96"
     },
@@ -61,32 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ousmane N'Diaye subbing in for Kentucky",
-   "last_play_id": "401921807123426896",
+   "last_play": "Foul on Abdou Yadd.",
+   "last_play_id": "401921807123426987",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.863,
-    "awayWinPercentage": 0.137
+    "homeWinPercentage": 0.887,
+    "awayWinPercentage": 0.11299999999999999
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T18:46:42.947931+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "8:09 - 1st Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "(09:08) No Huddle-Shotgun #4 N.Minicucci rush left for 5 yards gain to the DEL37 (#43 G.Lyons)"
-  },
-  {
-   "ts": "2026-12-22T18:46:42.947968+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "3:50 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-22T18:48:42.749832+00:00",
    "type": "play",
@@ -130,14 +114,40 @@
    "detail": "1:45 - 1st Half",
    "possession": null,
    "last_play": "Ousmane N'Diaye subbing in for Kentucky"
+  },
+  {
+   "ts": "2026-12-22T18:52:45.642425+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "6:48 - 1st Quarter",
+   "possession": "Miami (OH) RedHawks",
+   "last_play": "(06:49) Shotgun #11 D.Bellisari pass incomplete short left"
+  },
+  {
+   "ts": "2026-12-22T18:52:45.642455+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 28,
+   "to": 29,
+   "detail": "1:01 - 1st Half",
+   "last_play": "Foul on Abdou Yadd."
+  },
+  {
+   "ts": "2026-12-22T18:52:45.642462+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "1:01 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Abdou Yadd."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 948,
-  "NCAAB": 1096,
-  "NBA": 565,
-  "NFL": 1056
+  "NCAAF": 1093,
+  "NCAAB": 1085,
+  "NBA": 5995,
+  "NFL": 667
  }
 }
