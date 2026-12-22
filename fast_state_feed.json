@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T22:20:37.469410+00:00",
+ "generated_at": "2026-12-22T22:22:39.374083+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "8:47 - 1st Quarter",
+   "detail": "7:56 - 1st Quarter",
    "period": 1,
-   "clock": "8:47",
+   "clock": "7:56",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,43 +26,43 @@
     }
    ],
    "possession": "Toledo Rockets",
-   "down_distance": "2nd & 10 at TOL 30",
-   "last_play": "(09:06) No Huddle-Shotgun Toledo rush middle for 0 yards to the TOL30, End Of Play. The previous play is under automatic review - \"Runner was down by contact\". CALL OVERTURNED. (Original Play: (09:06) No Huddle-Shotgun #4 A.Ison rush middle for 19 yards gain to the TOL49 (#5 D.Aviles), 1ST DOWN)",
-   "last_play_id": "40187441081",
+   "down_distance": "2nd & 10 at TOL 42",
+   "last_play": "(08:00) No Huddle-Shotgun #7 K.Robinson pass incomplete short right to #43 S.Lee thrown to TOL45",
+   "last_play_id": "40187441093",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6759,
-    "awayWinPercentage": 0.32410000000000005,
-    "secondsLeft": 3246
+    "homeWinPercentage": 0.6592,
+    "awayWinPercentage": 0.3408,
+    "secondsLeft": 3176
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "14:50 - 2nd Half",
+   "detail": "13:59 - 2nd Half",
    "period": 2,
-   "clock": "14:50",
+   "clock": "13:59",
    "teams": [
     {
      "name": "UCLA Bruins",
      "abbr": "UCLA",
-     "score": 48,
+     "score": 51,
      "home_away": "home",
      "id": "26"
     },
     {
      "name": "UC Riverside Highlanders",
      "abbr": "UCR",
-     "score": 22,
+     "score": 27,
      "home_away": "away",
      "id": "27"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Dallas Washington.",
-   "last_play_id": "401926139123446743",
+   "last_play": "Filip Jovic makes 0-foot tip in layup",
+   "last_play_id": "401926139123446875",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,9 +73,9 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "16:06 - 2nd Half",
+   "detail": "15:55 - 2nd Half",
    "period": 2,
-   "clock": "16:06",
+   "clock": "15:55",
    "teams": [
     {
      "name": "Ole Miss Rebels",
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Christian Brown subbing in for Ole Miss",
-   "last_play_id": "401929376123446711",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401929376123446785",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -104,52 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T22:16:42.169866+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UCLA Bruins",
-   "from": 46,
-   "to": 48,
-   "detail": "15:57 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-22T22:16:42.169906+00:00",
-   "type": "play",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "15:57 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-22T22:16:42.169911+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 51,
-   "to": 53,
-   "detail": "17:50 - 2nd Half",
-   "last_play": "Corey Stephenson makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-22T22:16:42.169914+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Southern Miss Golden Eagles",
-   "from": 25,
-   "to": 27,
-   "detail": "17:50 - 2nd Half",
-   "last_play": "Corey Stephenson makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-22T22:16:42.169917+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "17:50 - 2nd Half",
-   "possession": null,
-   "last_play": "Corey Stephenson makes free throw 2 of 2"
-  },
   {
    "ts": "2026-12-22T22:18:38.600058+00:00",
    "type": "play",
@@ -227,14 +181,58 @@
    "detail": "16:06 - 2nd Half",
    "possession": null,
    "last_play": "Christian Brown subbing in for Ole Miss"
+  },
+  {
+   "ts": "2026-12-22T22:22:39.369329+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "7:56 - 1st Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "(08:00) No Huddle-Shotgun #7 K.Robinson pass incomplete short right to #43 S.Lee thrown to TOL45"
+  },
+  {
+   "ts": "2026-12-22T22:22:39.369358+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UCLA Bruins",
+   "from": 48,
+   "to": 51,
+   "detail": "13:59 - 2nd Half",
+   "last_play": "Filip Jovic makes 0-foot tip in layup"
+  },
+  {
+   "ts": "2026-12-22T22:22:39.369363+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UC Riverside Highlanders",
+   "from": 22,
+   "to": 27,
+   "detail": "13:59 - 2nd Half",
+   "last_play": "Filip Jovic makes 0-foot tip in layup"
+  },
+  {
+   "ts": "2026-12-22T22:22:39.369366+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "13:59 - 2nd Half",
+   "possession": null,
+   "last_play": "Filip Jovic makes 0-foot tip in layup"
+  },
+  {
+   "ts": "2026-12-22T22:22:39.369370+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "15:55 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 859,
-  "NCAAB": 698,
-  "NBA": 504,
-  "NFL": 743
+  "NCAAF": 909,
+  "NCAAB": 624,
+  "NBA": 569,
+  "NFL": 716
  }
 }
