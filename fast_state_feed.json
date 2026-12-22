@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T18:34:43.029412+00:00",
+ "generated_at": "2026-12-22T18:36:46.472311+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "14:59 - 1st Quarter",
+   "detail": "12:52 - 1st Quarter",
    "period": 1,
-   "clock": "14:59",
+   "clock": "12:52",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -25,15 +25,15 @@
      "id": "48"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at DEL 25",
-   "last_play": "(15:00)  kickoff 65 yards to the DEL00, Touchback",
-   "last_play_id": "4018744093",
+   "possession": "Miami (OH) RedHawks",
+   "down_distance": "1st & 10 at M-OH 30",
+   "last_play": "(13:00)  punt 45 yards to the MIA24 #10 L.Billups-Williams return 6 yards to the MIA30 (#35 G.Moul)",
+   "last_play_id": "40187440925",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5341,
-    "awayWinPercentage": 0.4659,
-    "secondsLeft": 3600
+    "homeWinPercentage": 0.5709,
+    "awayWinPercentage": 0.42910000000000004,
+    "secondsLeft": 3472
    }
   },
   {
@@ -61,34 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921807123424533",
+   "last_play": "Samson Reilly subbing in for Sacred Heart",
+   "last_play_id": "401921807123425084",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.932,
-    "awayWinPercentage": 0.06799999999999995
+    "homeWinPercentage": 0.926,
+    "awayWinPercentage": 0.07399999999999995
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T18:30:41.496155+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 12,
-   "to": 15,
-   "detail": "8:52 - 1st Half",
-   "last_play": "Malachi Moreno makes 2-foot dunk (Zoom Diallo assists)"
-  },
-  {
-   "ts": "2026-12-22T18:30:41.496184+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "8:52 - 1st Half",
-   "possession": null,
-   "last_play": "Malachi Moreno makes 2-foot dunk (Zoom Diallo assists)"
-  },
   {
    "ts": "2026-12-22T18:32:43.525341+00:00",
    "type": "play",
@@ -124,14 +106,30 @@
    "detail": "7:02 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T18:36:46.465858+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "12:52 - 1st Quarter",
+   "possession": "Miami (OH) RedHawks",
+   "last_play": "(13:00)  punt 45 yards to the MIA24 #10 L.Billups-Williams return 6 yards to the MIA30 (#35 G.Moul)"
+  },
+  {
+   "ts": "2026-12-22T18:36:46.465889+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "7:02 - 1st Half",
+   "possession": null,
+   "last_play": "Samson Reilly subbing in for Sacred Heart"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1543,
-  "NCAAB": 760,
-  "NBA": 766,
-  "NFL": 597
+  "NCAAF": 1123,
+  "NCAAB": 763,
+  "NBA": 551,
+  "NFL": 612
  }
 }
