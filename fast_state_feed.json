@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T22:12:39.459582+00:00",
+ "generated_at": "2026-12-22T22:14:39.765341+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "11:03 - 1st Quarter",
+   "detail": "10:14 - 1st Quarter",
    "period": 1,
-   "clock": "11:03",
+   "clock": "10:14",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -25,44 +25,44 @@
      "id": "2649"
     }
    ],
-   "possession": "Georgia Southern Eagles",
-   "down_distance": "3rd & 8 at TOL 41",
-   "last_play": "(11:09) No Huddle-Shotgun #6 D.Mbadinga rush middle for 1 yard gain to the TOL41 (#19 I.Prince)",
-   "last_play_id": "40187441055",
+   "possession": "Toledo Rockets",
+   "down_distance": "1st & 10 at TOL 20",
+   "last_play": "(10:14) #25 A.Smith punt 41 yards to the TOL00, Touchback",
+   "last_play_id": "40187441062",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7133,
-    "awayWinPercentage": 0.28669999999999995,
-    "secondsLeft": 3363
+    "homeWinPercentage": 0.6753,
+    "awayWinPercentage": 0.3247,
+    "secondsLeft": 3315
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "18:02 - 2nd Half",
+   "detail": "16:41 - 2nd Half",
    "period": 2,
-   "clock": "18:02",
+   "clock": "16:41",
    "teams": [
     {
      "name": "UCLA Bruins",
      "abbr": "UCLA",
-     "score": 40,
+     "score": 46,
      "home_away": "home",
      "id": "26"
     },
     {
      "name": "UC Riverside Highlanders",
      "abbr": "UCR",
-     "score": 15,
+     "score": 19,
      "home_away": "away",
      "id": "27"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Dallas Washington misses 17-foot jumper",
-   "last_play_id": "401926139123445973",
+   "last_play": "Dallas Washington makes layup",
+   "last_play_id": "401926139123446198",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,14 +73,14 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "19:19 - 2nd Half",
+   "detail": "18:28 - 2nd Half",
    "period": 2,
-   "clock": "19:19",
+   "clock": "18:28",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 46,
+     "score": 51,
      "home_away": "home",
      "id": "145"
     },
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ole Miss Defensive Rebound.",
-   "last_play_id": "401929376123445968",
+   "last_play": "Corey Stephenson makes 23-foot three point jumper (Adam Clark assists)",
+   "last_play_id": "401929376123446186",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -104,22 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T22:08:38.838544+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "13:53 - 1st Quarter",
-   "possession": "Toledo Rockets",
-   "last_play": "(13:58) No Huddle-Shotgun #7 K.Robinson pass incomplete short right to #12 B.Hammer thrown to GS 40 QB hurried by #5 D.Aviles"
-  },
-  {
-   "ts": "2026-12-22T22:08:38.838571+00:00",
-   "type": "play",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "Easton Reagan subbing in for UC Riverside"
-  },
   {
    "ts": "2026-12-22T22:10:40.437609+00:00",
    "type": "play",
@@ -207,14 +191,68 @@
    "detail": "19:19 - 2nd Half",
    "possession": null,
    "last_play": "Ole Miss Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T22:14:39.764595+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "10:14 - 1st Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "(10:14) #25 A.Smith punt 41 yards to the TOL00, Touchback"
+  },
+  {
+   "ts": "2026-12-22T22:14:39.764628+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UCLA Bruins",
+   "from": 40,
+   "to": 46,
+   "detail": "16:41 - 2nd Half",
+   "last_play": "Dallas Washington makes layup"
+  },
+  {
+   "ts": "2026-12-22T22:14:39.764632+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UC Riverside Highlanders",
+   "from": 15,
+   "to": 19,
+   "detail": "16:41 - 2nd Half",
+   "last_play": "Dallas Washington makes layup"
+  },
+  {
+   "ts": "2026-12-22T22:14:39.764636+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "16:41 - 2nd Half",
+   "possession": null,
+   "last_play": "Dallas Washington makes layup"
+  },
+  {
+   "ts": "2026-12-22T22:14:39.764639+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 46,
+   "to": 51,
+   "detail": "18:28 - 2nd Half",
+   "last_play": "Corey Stephenson makes 23-foot three point jumper (Adam Clark assists)"
+  },
+  {
+   "ts": "2026-12-22T22:14:39.764642+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "18:28 - 2nd Half",
+   "possession": null,
+   "last_play": "Corey Stephenson makes 23-foot three point jumper (Adam Clark assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1042,
-  "NCAAB": 874,
-  "NBA": 696,
-  "NFL": 722
+  "NCAAF": 1048,
+  "NCAAB": 618,
+  "NBA": 648,
+  "NFL": 698
  }
 }
