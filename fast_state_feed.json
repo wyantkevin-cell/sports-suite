@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-22T18:04:41.908654+00:00",
+ "generated_at": "2026-12-22T18:06:49.162382+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "17:56 - 1st Half",
+   "detail": "16:24 - 1st Half",
    "period": 1,
-   "clock": "17:56",
+   "clock": "16:24",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 0,
+     "score": 3,
      "home_away": "home",
      "id": "96"
     },
     {
      "name": "Sacred Heart Pioneers",
      "abbr": "SHU",
-     "score": 4,
+     "score": 8,
      "home_away": "away",
      "id": "2529"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jaylen Robinson Defensive Rebound.",
-   "last_play_id": "401921807123419487",
+   "last_play": "Alex Wilkins makes 24-foot three point jumper",
+   "last_play_id": "401921807123419838",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.976,
-    "awayWinPercentage": 0.02400000000000002
+    "homeWinPercentage": 0.97,
+    "awayWinPercentage": 0.030000000000000027
    }
   }
  ],
@@ -54,14 +54,42 @@
    "detail": "17:56 - 1st Half",
    "possession": null,
    "last_play": "Jaylen Robinson Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T18:06:49.155236+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 0,
+   "to": 3,
+   "detail": "16:24 - 1st Half",
+   "last_play": "Alex Wilkins makes 24-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-22T18:06:49.155265+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Sacred Heart Pioneers",
+   "from": 4,
+   "to": 8,
+   "detail": "16:24 - 1st Half",
+   "last_play": "Alex Wilkins makes 24-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-22T18:06:49.155271+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "16:24 - 1st Half",
+   "possession": null,
+   "last_play": "Alex Wilkins makes 24-foot three point jumper"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1208,
-  "NCAAB": 691,
-  "NBA": 758,
-  "NFL": 932
+  "NCAAF": 1137,
+  "NCAAB": 779,
+  "NBA": 1034,
+  "NFL": 940
  }
 }
