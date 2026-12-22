@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T05:28:41.489777+00:00",
+ "generated_at": "2026-12-22T05:30:42.136754+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910168",
    "name": "Denver Nuggets at LA Clippers",
-   "detail": "8:54 - 4th Quarter",
+   "detail": "8:24 - 4th Quarter",
    "period": 4,
-   "clock": "8:54",
+   "clock": "8:24",
    "teams": [
     {
      "name": "LA Clippers",
@@ -20,15 +20,15 @@
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 105,
+     "score": 107,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Marvin Bagley III makes driving layup (Kris Dunn assists)",
-   "last_play_id": "401910168555",
+   "last_play": "Ryan Nembhard personal foul",
+   "last_play_id": "401910168571",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.001,
@@ -37,52 +37,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T05:24:47.727607+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Los Angeles Lakers",
-   "team": "Indiana Pacers",
-   "from": 106,
-   "to": 108,
-   "detail": "4.3 - 4th Quarter",
-   "last_play": "Pacers Full timeout"
-  },
-  {
-   "ts": "2026-12-22T05:24:47.727640+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Los Angeles Lakers",
-   "detail": "4.3 - 4th Quarter",
-   "possession": null,
-   "last_play": "Pacers Full timeout"
-  },
-  {
-   "ts": "2026-12-22T05:24:47.727648+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at LA Clippers",
-   "team": "LA Clippers",
-   "from": 62,
-   "to": 64,
-   "detail": "9:58 - 4th Quarter",
-   "last_play": "Clippers Full timeout"
-  },
-  {
-   "ts": "2026-12-22T05:24:47.727653+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at LA Clippers",
-   "team": "Denver Nuggets",
-   "from": 94,
-   "to": 103,
-   "detail": "9:58 - 4th Quarter",
-   "last_play": "Clippers Full timeout"
-  },
-  {
-   "ts": "2026-12-22T05:24:47.727658+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at LA Clippers",
-   "detail": "9:58 - 4th Quarter",
-   "possession": null,
-   "last_play": "Clippers Full timeout"
-  },
   {
    "ts": "2026-12-22T05:28:40.754317+00:00",
    "type": "score",
@@ -100,6 +54,24 @@
    "detail": "8:54 - 4th Quarter",
    "possession": null,
    "last_play": "Marvin Bagley III makes driving layup (Kris Dunn assists)"
+  },
+  {
+   "ts": "2026-12-22T05:30:41.378960+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at LA Clippers",
+   "team": "Denver Nuggets",
+   "from": 105,
+   "to": 107,
+   "detail": "8:24 - 4th Quarter",
+   "last_play": "Ryan Nembhard personal foul"
+  },
+  {
+   "ts": "2026-12-22T05:30:41.378995+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at LA Clippers",
+   "detail": "8:24 - 4th Quarter",
+   "possession": null,
+   "last_play": "Ryan Nembhard personal foul"
   }
  ],
  "price_velocity": [],
@@ -108,31 +80,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNHLGAME-26DEC22STLTB-STL",
-   "ts": "2026-12-22T05:28:40.783341+00:00",
+   "ts": "2026-12-22T05:30:41.409943+00:00",
    "best_bid": 0.32,
    "best_ask": 0.32999999999999996,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 9800.16,
-   "near_ask_usd": 28566.27,
-   "near_bid_qty": 32741.55,
-   "near_ask_qty": 43890.45,
+   "near_bid_usd": 9929.74,
+   "near_ask_usd": 28828.87,
+   "near_bid_qty": 33172.55,
+   "near_ask_qty": 44294.45,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 38366.43,
-   "bid_share": 0.2554,
+   "total_near_usd": 38758.61,
+   "bid_share": 0.2562,
    "share_basis": "usd",
-   "bid_share_usd": 0.2554,
-   "bid_share_qty": 0.4273,
+   "bid_share_usd": 0.2562,
+   "bid_share_qty": 0.4282,
    "dominant_side": "ask",
-   "side_share": 0.7446,
+   "side_share": 0.7438,
    "one_sided": false,
-   "full_bid_share_usd": 0.2237,
-   "full_total_usd": 64431.45,
+   "full_bid_share_usd": 0.2244,
+   "full_total_usd": 64823.63,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 705,
+   "latency_ms": 435,
    "game": "St Louis Blues @ Tampa Bay Lightning",
    "side": "St Louis Blues",
    "sport": "icehockey_nhl",
@@ -141,25 +113,25 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2554,
+   "candidate_side_share": 0.2562,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-stl-tb-2026-12-22",
-   "ts": "2026-12-22T05:28:40.784131+00:00",
+   "ts": "2026-12-22T05:30:41.410587+00:00",
    "best_bid": 0.32,
    "best_ask": 0.33,
    "spread": 0.01,
    "band": 0.05,
    "near_bid_usd": 13530.01,
-   "near_ask_usd": 28800.69,
+   "near_ask_usd": 28799.35,
    "near_bid_qty": 44241.86,
-   "near_ask_qty": 44444.5,
+   "near_ask_qty": 44442.5,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 42330.71,
+   "total_near_usd": 42329.37,
    "bid_share": 0.3196,
    "share_basis": "usd",
    "bid_share_usd": 0.3196,
@@ -168,11 +140,11 @@
    "side_share": 0.6804,
    "one_sided": false,
    "full_bid_share_usd": 0.3242,
-   "full_total_usd": 53198.19,
+   "full_total_usd": 53196.85,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 555,
+   "latency_ms": 724,
    "game": "St Louis Blues @ Tampa Bay Lightning",
    "side": "St Louis Blues",
    "sport": "icehockey_nhl",
@@ -187,9 +159,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1027,
-  "NCAAB": 557,
-  "NBA": 656,
-  "NFL": 1048
+  "NCAAF": 1580,
+  "NCAAB": 1204,
+  "NBA": 864,
+  "NFL": 1146
  }
 }
