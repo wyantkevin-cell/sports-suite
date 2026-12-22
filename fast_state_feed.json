@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T18:56:42.284850+00:00",
+ "generated_at": "2026-12-22T18:58:41.685013+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "6:33 - 1st Quarter",
+   "detail": "6:20 - 1st Quarter",
    "period": 1,
-   "clock": "6:33",
+   "clock": "6:20",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Delaware Blue Hens",
-   "down_distance": null,
-   "last_play": "Timeout Miami (OH), clock 06:33",
-   "last_play_id": "40187440999",
+   "down_distance": "2nd & 10 at DEL 40",
+   "last_play": "(06:27) No Huddle-Shotgun #4 N.Minicucci pass incomplete deep middle to #14 D.Lewis thrown to MIA30",
+   "last_play_id": "401874409102",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5211,
-    "awayWinPercentage": 0.4789,
-    "secondsLeft": 3093
+    "homeWinPercentage": 0.5161,
+    "awayWinPercentage": 0.4839,
+    "secondsLeft": 3080
    }
   },
   {
@@ -67,32 +67,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T18:52:45.642425+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "6:48 - 1st Quarter",
-   "possession": "Miami (OH) RedHawks",
-   "last_play": "(06:49) Shotgun #11 D.Bellisari pass incomplete short left"
-  },
-  {
-   "ts": "2026-12-22T18:52:45.642455+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 28,
-   "to": 29,
-   "detail": "1:01 - 1st Half",
-   "last_play": "Foul on Abdou Yadd."
-  },
-  {
-   "ts": "2026-12-22T18:52:45.642462+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "1:01 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Abdou Yadd."
-  },
   {
    "ts": "2026-12-22T18:54:39.825805+00:00",
    "type": "play",
@@ -164,14 +138,22 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "End of 1st half"
+  },
+  {
+   "ts": "2026-12-22T18:58:41.684357+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "6:20 - 1st Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "(06:27) No Huddle-Shotgun #4 N.Minicucci pass incomplete deep middle to #14 D.Lewis thrown to MIA30"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1456,
-  "NCAAB": 782,
-  "NBA": 598,
-  "NFL": 801
+  "NCAAF": 1287,
+  "NCAAB": 1046,
+  "NBA": 713,
+  "NFL": 948
  }
 }
