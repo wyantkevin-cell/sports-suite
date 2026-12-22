@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:28:41.537626+00:00",
+ "generated_at": "2026-12-22T22:30:38.193285+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -73,29 +73,29 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "12:27 - 2nd Half",
+   "detail": "11:31 - 2nd Half",
    "period": 2,
-   "clock": "12:27",
+   "clock": "11:31",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 61,
+     "score": 63,
      "home_away": "home",
      "id": "145"
     },
     {
      "name": "Southern Miss Golden Eagles",
      "abbr": "USM",
-     "score": 32,
+     "score": 35,
      "home_away": "away",
      "id": "2572"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cameron Wallace makes 1-foot dunk (Anthony Igiede assists)",
-   "last_play_id": "401929376123447364",
+   "last_play": "Jalyke Gaines-Wyatt misses 26-foot three point jumper",
+   "last_play_id": "401929376123447514",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -104,40 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T22:24:38.844470+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "7:34 - 1st Quarter",
-   "possession": "Toledo Rockets",
-   "last_play": "(07:48) No Huddle-Shotgun #7 K.Robinson pass complete short right to #3 A.Dabbs caught at GS 31, for 12 yards to the GS 31 (#17 J.Jackson), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-22T22:24:38.844498+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UCLA Bruins",
-   "from": 51,
-   "to": 54,
-   "detail": "13:07 - 2nd Half",
-   "last_play": "Foul on Dallas Washington."
-  },
-  {
-   "ts": "2026-12-22T22:24:38.844504+00:00",
-   "type": "play",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "13:07 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Dallas Washington."
-  },
-  {
-   "ts": "2026-12-22T22:24:38.844508+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "15:26 - 2nd Half",
-   "possession": null,
-   "last_play": "Jalyke Gaines-Wyatt bad pass\nturnover"
-  },
   {
    "ts": "2026-12-22T22:26:41.196877+00:00",
    "type": "play",
@@ -245,14 +211,42 @@
    "detail": "12:27 - 2nd Half",
    "possession": null,
    "last_play": "Cameron Wallace makes 1-foot dunk (Anthony Igiede assists)"
+  },
+  {
+   "ts": "2026-12-22T22:30:38.192413+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 61,
+   "to": 63,
+   "detail": "11:31 - 2nd Half",
+   "last_play": "Jalyke Gaines-Wyatt misses 26-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-22T22:30:38.192439+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Southern Miss Golden Eagles",
+   "from": 32,
+   "to": 35,
+   "detail": "11:31 - 2nd Half",
+   "last_play": "Jalyke Gaines-Wyatt misses 26-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-22T22:30:38.192442+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "11:31 - 2nd Half",
+   "possession": null,
+   "last_play": "Jalyke Gaines-Wyatt misses 26-foot three point jumper"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 857,
-  "NCAAB": 624,
-  "NBA": 713,
-  "NFL": 620
+  "NCAAF": 1035,
+  "NCAAB": 617,
+  "NBA": 824,
+  "NFL": 591
  }
 }
