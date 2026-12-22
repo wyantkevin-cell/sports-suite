@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T00:06:26.757782+00:00",
+ "generated_at": "2026-12-22T00:06:47.810411+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401909692",
    "name": "Duke Blue Devils at Texas Tech Red Raiders",
-   "detail": "18:08 - 1st Half",
+   "detail": "17:51 - 1st Half",
    "period": 1,
-   "clock": "18:08",
+   "clock": "17:51",
    "teams": [
     {
      "name": "Texas Tech Red Raiders",
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cameron Williams Defensive Rebound.",
-   "last_play_id": "401909692123387027",
+   "last_play": "Foul on Jamichael Stillwell.",
+   "last_play_id": "401909692123387041",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.299,
-    "awayWinPercentage": 0.7010000000000001
+    "homeWinPercentage": 0.294,
+    "awayWinPercentage": 0.706
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401906777",
    "name": "Florida A&M Rattlers at Florida Gators",
-   "detail": "17:16 - 1st Half",
+   "detail": "16:39 - 1st Half",
    "period": 1,
-   "clock": "17:16",
+   "clock": "16:39",
    "teams": [
     {
      "name": "Florida Gators",
@@ -60,8 +60,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Rueben Chinyelu makes layup",
-   "last_play_id": "401906777123387011",
+   "last_play": "Ralph Martino Jr. misses shot",
+   "last_play_id": "401906777123387038",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -72,14 +72,14 @@
    "sport": "NCAAB",
    "espn_id": "401911216",
    "name": "George Washington Revolutionaries at Utah State Aggies",
-   "detail": "4:15 - 1st Half",
+   "detail": "4:01 - 1st Half",
    "period": 1,
-   "clock": "4:15",
+   "clock": "4:01",
    "teams": [
     {
      "name": "Utah State Aggies",
      "abbr": "USU",
-     "score": 28,
+     "score": 31,
      "home_away": "home",
      "id": "328"
     },
@@ -93,21 +93,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Connor Turnbull Defensive Rebound.",
-   "last_play_id": "401911216123387032",
+   "last_play": "Mason Falslev makes 23-foot three point jumper (Kingston Tosi assists)",
+   "last_play_id": "401911216123387043",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.407,
-    "awayWinPercentage": 0.593
+    "homeWinPercentage": 0.492,
+    "awayWinPercentage": 0.508
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921771",
    "name": "South Carolina State Bulldogs at West Virginia Mountaineers",
-   "detail": "17:50 - 1st Half",
+   "detail": "17:31 - 1st Half",
    "period": 1,
-   "clock": "17:50",
+   "clock": "17:31",
    "teams": [
     {
      "name": "West Virginia Mountaineers",
@@ -119,19 +119,19 @@
     {
      "name": "South Carolina State Bulldogs",
      "abbr": "SCST",
-     "score": 4,
+     "score": 6,
      "home_away": "away",
      "id": "2569"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mouhamed Sylla Offensive Rebound.",
-   "last_play_id": "401921771123386791",
+   "last_play": "Treven Raymon makes 8-foot jumper (Bryce Adams assists)",
+   "last_play_id": "401921771123386942",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.993,
-    "awayWinPercentage": 0.007000000000000006
+    "homeWinPercentage": 0.991,
+    "awayWinPercentage": 0.009000000000000008
    }
   }
  ],
@@ -163,6 +163,58 @@
    "detail": "4:15 - 1st Half",
    "possession": null,
    "last_play": "Connor Turnbull Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T00:06:47.809814+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Texas Tech Red Raiders",
+   "detail": "17:51 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Jamichael Stillwell."
+  },
+  {
+   "ts": "2026-12-22T00:06:47.809849+00:00",
+   "type": "play",
+   "game": "Florida A&M Rattlers at Florida Gators",
+   "detail": "16:39 - 1st Half",
+   "possession": null,
+   "last_play": "Ralph Martino Jr. misses shot"
+  },
+  {
+   "ts": "2026-12-22T00:06:47.809855+00:00",
+   "type": "score",
+   "game": "George Washington Revolutionaries at Utah State Aggies",
+   "team": "Utah State Aggies",
+   "from": 28,
+   "to": 31,
+   "detail": "4:01 - 1st Half",
+   "last_play": "Mason Falslev makes 23-foot three point jumper (Kingston Tosi assists)"
+  },
+  {
+   "ts": "2026-12-22T00:06:47.809860+00:00",
+   "type": "play",
+   "game": "George Washington Revolutionaries at Utah State Aggies",
+   "detail": "4:01 - 1st Half",
+   "possession": null,
+   "last_play": "Mason Falslev makes 23-foot three point jumper (Kingston Tosi assists)"
+  },
+  {
+   "ts": "2026-12-22T00:06:47.809866+00:00",
+   "type": "score",
+   "game": "South Carolina State Bulldogs at West Virginia Mountaineers",
+   "team": "South Carolina State Bulldogs",
+   "from": 4,
+   "to": 6,
+   "detail": "17:31 - 1st Half",
+   "last_play": "Treven Raymon makes 8-foot jumper (Bryce Adams assists)"
+  },
+  {
+   "ts": "2026-12-22T00:06:47.809870+00:00",
+   "type": "play",
+   "game": "South Carolina State Bulldogs at West Virginia Mountaineers",
+   "detail": "17:31 - 1st Half",
+   "possession": null,
+   "last_play": "Treven Raymon makes 8-foot jumper (Bryce Adams assists)"
   }
  ],
  "price_velocity": [],
@@ -250,9 +302,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1181,
-  "NCAAB": 892,
-  "NBA": 660,
-  "NFL": 942
+  "NCAAF": 1085,
+  "NCAAB": 1102,
+  "NBA": 758,
+  "NFL": 685
  }
 }
