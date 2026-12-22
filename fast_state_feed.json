@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:12:39.826243+00:00",
+ "generated_at": "2026-12-22T23:14:38.796403+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,14 +35,14 @@
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "15:29 - 1st Half",
+   "detail": "14:25 - 1st Half",
    "period": 1,
-   "clock": "15:29",
+   "clock": "14:25",
    "teams": [
     {
      "name": "LSU Tigers",
      "abbr": "LSU",
-     "score": 5,
+     "score": 8,
      "home_away": "home",
      "id": "99"
     },
@@ -56,12 +56,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Deion Ware makes 10-foot jumper",
-   "last_play_id": "401921813123450316",
+   "last_play": "Foul on Jamyron Keller.",
+   "last_play_id": "401921813123450511",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.954,
-    "awayWinPercentage": 0.04600000000000004
+    "homeWinPercentage": 0.966,
+    "awayWinPercentage": 0.03400000000000003
    }
   },
   {
@@ -101,129 +101,37 @@
    "sport": "NCAAB",
    "espn_id": "401909794",
    "name": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "15:01 - 1st Half",
+   "detail": "14:01 - 1st Half",
    "period": 1,
-   "clock": "15:01",
+   "clock": "14:01",
    "teams": [
     {
      "name": "Kansas Jayhawks",
      "abbr": "KU",
-     "score": 16,
+     "score": 18,
      "home_away": "home",
      "id": "2305"
     },
     {
      "name": "Indiana State Sycamores",
      "abbr": "INST",
-     "score": 11,
+     "score": 14,
      "home_away": "away",
      "id": "282"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Trey Kaufman-Renn Defensive Rebound.",
-   "last_play_id": "401909794123450310",
+   "last_play": "Maguire Mitchell Defensive Rebound.",
+   "last_play_id": "401909794123450505",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.992,
-    "awayWinPercentage": 0.008000000000000007
+    "homeWinPercentage": 0.99,
+    "awayWinPercentage": 0.010000000000000009
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T23:08:39.332800+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "10:13 - 2nd Quarter",
-   "possession": "Georgia Southern Eagles",
-   "last_play": "(10:14) No Huddle-Shotgun #14 T.Helton pass incomplete short left"
-  },
-  {
-   "ts": "2026-12-22T23:08:39.332826+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "LSU Tigers",
-   "from": 2,
-   "to": 5,
-   "detail": "16:19 - 1st Half",
-   "last_play": "LSU Deadball Team Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:08:39.332831+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "Louisiana Ragin' Cajuns",
-   "from": 5,
-   "to": 7,
-   "detail": "16:19 - 1st Half",
-   "last_play": "LSU Deadball Team Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:08:39.332834+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "16:19 - 1st Half",
-   "possession": null,
-   "last_play": "LSU Deadball Team Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:08:39.332837+00:00",
-   "type": "score",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "team": "Michigan State Spartans",
-   "from": 0,
-   "to": 3,
-   "detail": "18:22 - 1st Half",
-   "last_play": "Anton Bonke makes layup (Coen Carr assists)"
-  },
-  {
-   "ts": "2026-12-22T23:08:39.332839+00:00",
-   "type": "score",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "team": "Oakland Golden Grizzlies",
-   "from": 2,
-   "to": 3,
-   "detail": "18:22 - 1st Half",
-   "last_play": "Anton Bonke makes layup (Coen Carr assists)"
-  },
-  {
-   "ts": "2026-12-22T23:08:39.332841+00:00",
-   "type": "play",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "18:22 - 1st Half",
-   "possession": null,
-   "last_play": "Anton Bonke makes layup (Coen Carr assists)"
-  },
-  {
-   "ts": "2026-12-22T23:08:39.332844+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Kansas Jayhawks",
-   "from": 6,
-   "to": 14,
-   "detail": "15:57 - 1st Half",
-   "last_play": "Taylen Kinney makes 24-foot three point jumper (Tre White assists)"
-  },
-  {
-   "ts": "2026-12-22T23:08:39.332846+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Indiana State Sycamores",
-   "from": 8,
-   "to": 11,
-   "detail": "15:57 - 1st Half",
-   "last_play": "Taylen Kinney makes 24-foot three point jumper (Tre White assists)"
-  },
-  {
-   "ts": "2026-12-22T23:08:39.332848+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "15:57 - 1st Half",
-   "possession": null,
-   "last_play": "Taylen Kinney makes 24-foot three point jumper (Tre White assists)"
-  },
   {
    "ts": "2026-12-22T23:10:40.106683+00:00",
    "type": "score",
@@ -347,14 +255,60 @@
    "detail": "15:01 - 1st Half",
    "possession": null,
    "last_play": "Trey Kaufman-Renn Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T23:14:38.769458+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "LSU Tigers",
+   "from": 5,
+   "to": 8,
+   "detail": "14:25 - 1st Half",
+   "last_play": "Foul on Jamyron Keller."
+  },
+  {
+   "ts": "2026-12-22T23:14:38.769491+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "14:25 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Jamyron Keller."
+  },
+  {
+   "ts": "2026-12-22T23:14:38.769498+00:00",
+   "type": "score",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "team": "Kansas Jayhawks",
+   "from": 16,
+   "to": 18,
+   "detail": "14:01 - 1st Half",
+   "last_play": "Maguire Mitchell Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T23:14:38.769501+00:00",
+   "type": "score",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "team": "Indiana State Sycamores",
+   "from": 11,
+   "to": 14,
+   "detail": "14:01 - 1st Half",
+   "last_play": "Maguire Mitchell Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-22T23:14:38.769503+00:00",
+   "type": "play",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "detail": "14:01 - 1st Half",
+   "possession": null,
+   "last_play": "Maguire Mitchell Defensive Rebound."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1286,
-  "NCAAB": 635,
-  "NBA": 469,
-  "NFL": 782
+  "NCAAF": 850,
+  "NCAAB": 691,
+  "NBA": 464,
+  "NFL": 714
  }
 }
