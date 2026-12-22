@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T19:12:41.877310+00:00",
+ "generated_at": "2026-12-22T19:14:39.833357+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "14:01 - 2nd Quarter",
+   "detail": "13:17 - 2nd Quarter",
    "period": 2,
-   "clock": "14:01",
+   "clock": "13:17",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -25,29 +25,29 @@
      "id": "48"
     }
    ],
-   "possession": "Delaware Blue Hens",
-   "down_distance": "4th & Goal at M-OH 2",
-   "last_play": "(14:11) No Huddle-Shotgun #4 N.Minicucci pass incomplete short left to #0 B.Graves thrown to MIA00",
-   "last_play_id": "401874409168",
+   "possession": "Miami (OH) RedHawks",
+   "down_distance": "2nd & 10 at M-OH 28",
+   "last_play": "(13:20) Shotgun #11 D.Bellisari pass incomplete short left to #10 L.Billups-Williams thrown to MIA25",
+   "last_play_id": "401874409180",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4745,
-    "awayWinPercentage": 0.5255000000000001,
-    "secondsLeft": 2648
+    "homeWinPercentage": 0.551,
+    "awayWinPercentage": 0.44899999999999995,
+    "secondsLeft": 2598
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "Halftime",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "18:59 - 2nd Half",
+   "period": 2,
+   "clock": "18:59",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 34,
+     "score": 38,
      "home_away": "home",
      "id": "96"
     },
@@ -61,24 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Abdou Yadd subbing in for Sacred Heart",
-   "last_play_id": "401921807123429011",
+   "last_play": "Malachi Moreno makes free throw 2 of 2",
+   "last_play_id": "401921807123429304",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.842,
-    "awayWinPercentage": 0.15800000000000003
+    "homeWinPercentage": 0.921,
+    "awayWinPercentage": 0.07899999999999996
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T19:08:40.996033+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "End of 1st Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "End of 1st quarter."
-  },
   {
    "ts": "2026-12-22T19:12:41.868428+00:00",
    "type": "play",
@@ -94,14 +86,40 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "Abdou Yadd subbing in for Sacred Heart"
+  },
+  {
+   "ts": "2026-12-22T19:14:39.826803+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "13:17 - 2nd Quarter",
+   "possession": "Miami (OH) RedHawks",
+   "last_play": "(13:20) Shotgun #11 D.Bellisari pass incomplete short left to #10 L.Billups-Williams thrown to MIA25"
+  },
+  {
+   "ts": "2026-12-22T19:14:39.826843+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 34,
+   "to": 38,
+   "detail": "18:59 - 2nd Half",
+   "last_play": "Malachi Moreno makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T19:14:39.826851+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "18:59 - 2nd Half",
+   "possession": null,
+   "last_play": "Malachi Moreno makes free throw 2 of 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1293,
-  "NCAAB": 1265,
-  "NBA": 635,
-  "NFL": 1177
+  "NCAAF": 1452,
+  "NCAAB": 651,
+  "NBA": 945,
+  "NFL": 933
  }
 }
