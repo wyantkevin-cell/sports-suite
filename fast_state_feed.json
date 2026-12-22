@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T22:18:38.600740+00:00",
+ "generated_at": "2026-12-22T22:20:37.469410+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "9:01 - 1st Quarter",
+   "detail": "8:47 - 1st Quarter",
    "period": 1,
-   "clock": "9:01",
+   "clock": "8:47",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Toledo Rockets",
-   "down_distance": "1st & 10 at TOL 49",
-   "last_play": "(09:06) No Huddle-Shotgun #4 A.Ison rush middle for 19 yards gain to the TOL49 (#5 D.Aviles), 1ST DOWN",
-   "last_play_id": "40187441074",
+   "down_distance": "2nd & 10 at TOL 30",
+   "last_play": "(09:06) No Huddle-Shotgun Toledo rush middle for 0 yards to the TOL30, End Of Play. The previous play is under automatic review - \"Runner was down by contact\". CALL OVERTURNED. (Original Play: (09:06) No Huddle-Shotgun #4 A.Ison rush middle for 19 yards gain to the TOL49 (#5 D.Aviles), 1ST DOWN)",
+   "last_play_id": "40187441081",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6396,
-    "awayWinPercentage": 0.36040000000000005,
-    "secondsLeft": 3241
+    "homeWinPercentage": 0.6759,
+    "awayWinPercentage": 0.32410000000000005,
+    "secondsLeft": 3246
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "15:46 - 2nd Half",
+   "detail": "14:50 - 2nd Half",
    "period": 2,
-   "clock": "15:46",
+   "clock": "14:50",
    "teams": [
     {
      "name": "UCLA Bruins",
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Aidan Rice makes 28-foot three point jumper (Easton Reagan assists)",
-   "last_play_id": "401926139123446572",
+   "last_play": "Foul on Dallas Washington.",
+   "last_play_id": "401926139123446743",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,14 +73,14 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "17:05 - 2nd Half",
+   "detail": "16:06 - 2nd Half",
    "period": 2,
-   "clock": "17:05",
+   "clock": "16:06",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 53,
+     "score": 55,
      "home_away": "home",
      "id": "145"
     },
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Fallou Diagne subbing in for Southern Miss",
-   "last_play_id": "401929376123446542",
+   "last_play": "Christian Brown subbing in for Ole Miss",
+   "last_play_id": "401929376123446711",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -104,60 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T22:14:39.764595+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "10:14 - 1st Quarter",
-   "possession": "Toledo Rockets",
-   "last_play": "(10:14) #25 A.Smith punt 41 yards to the TOL00, Touchback"
-  },
-  {
-   "ts": "2026-12-22T22:14:39.764628+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UCLA Bruins",
-   "from": 40,
-   "to": 46,
-   "detail": "16:41 - 2nd Half",
-   "last_play": "Dallas Washington makes layup"
-  },
-  {
-   "ts": "2026-12-22T22:14:39.764632+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UC Riverside Highlanders",
-   "from": 15,
-   "to": 19,
-   "detail": "16:41 - 2nd Half",
-   "last_play": "Dallas Washington makes layup"
-  },
-  {
-   "ts": "2026-12-22T22:14:39.764636+00:00",
-   "type": "play",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "16:41 - 2nd Half",
-   "possession": null,
-   "last_play": "Dallas Washington makes layup"
-  },
-  {
-   "ts": "2026-12-22T22:14:39.764639+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 46,
-   "to": 51,
-   "detail": "18:28 - 2nd Half",
-   "last_play": "Corey Stephenson makes 23-foot three point jumper (Adam Clark assists)"
-  },
-  {
-   "ts": "2026-12-22T22:14:39.764642+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "18:28 - 2nd Half",
-   "possession": null,
-   "last_play": "Corey Stephenson makes 23-foot three point jumper (Adam Clark assists)"
-  },
   {
    "ts": "2026-12-22T22:16:42.169866+00:00",
    "type": "score",
@@ -247,14 +193,48 @@
    "detail": "17:05 - 2nd Half",
    "possession": null,
    "last_play": "Fallou Diagne subbing in for Southern Miss"
+  },
+  {
+   "ts": "2026-12-22T22:20:37.468827+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "8:47 - 1st Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "(09:06) No Huddle-Shotgun Toledo rush middle for 0 yards to the TOL30, End Of Play. The previous play is under automatic review - \"Runner was down by contact\". CALL OVERTURNED. (Original Play: (09:06) No Huddle-Shotgun #4 A.Ison rush middle for 19 yards gain to the TOL49 (#5 D.Aviles), 1ST DOWN)"
+  },
+  {
+   "ts": "2026-12-22T22:20:37.468854+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "14:50 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on Dallas Washington."
+  },
+  {
+   "ts": "2026-12-22T22:20:37.468859+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 53,
+   "to": 55,
+   "detail": "16:06 - 2nd Half",
+   "last_play": "Christian Brown subbing in for Ole Miss"
+  },
+  {
+   "ts": "2026-12-22T22:20:37.468862+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "16:06 - 2nd Half",
+   "possession": null,
+   "last_play": "Christian Brown subbing in for Ole Miss"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1262,
-  "NCAAB": 625,
-  "NBA": 688,
-  "NFL": 769
+  "NCAAF": 859,
+  "NCAAB": 698,
+  "NBA": 504,
+  "NFL": 743
  }
 }
