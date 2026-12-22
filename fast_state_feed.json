@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T19:42:45.980976+00:00",
+ "generated_at": "2026-12-22T19:44:47.290255+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "5:14 - 2nd Quarter",
+   "detail": "3:21 - 2nd Quarter",
    "period": 2,
-   "clock": "5:14",
+   "clock": "3:21",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -26,28 +26,28 @@
     }
    ],
    "possession": "Delaware Blue Hens",
-   "down_distance": "1st & 10 at DEL 32",
-   "last_play": "(05:25) No Huddle-Shotgun #11 D.Bellisari rush left for 4 yards gain to the DEL32 (#52 D.Brogna), TURNOVER ON DOWNS",
-   "last_play_id": "401874409279",
+   "down_distance": "3rd & 1 at M-OH 47",
+   "last_play": "(03:55) Shotgun #4 N.Minicucci pass complete short left to #18 S.Wilson caught at MIA47, for 4 yards to the MIA47 (#21 L.Rogers)",
+   "last_play_id": "401874409297",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4227,
-    "awayWinPercentage": 0.5772999999999999,
-    "secondsLeft": 2115
+    "homeWinPercentage": 0.3939,
+    "awayWinPercentage": 0.6061000000000001,
+    "secondsLeft": 2017
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "7:12 - 2nd Half",
+   "detail": "6:03 - 2nd Half",
    "period": 2,
-   "clock": "7:12",
+   "clock": "6:03",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 69,
+     "score": 74,
      "home_away": "home",
      "id": "96"
     },
@@ -61,42 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "team  makes 23-foot three point jumper",
-   "last_play_id": "401921807123433344",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401921807123433533",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.989,
-    "awayWinPercentage": 0.01100000000000001
+    "homeWinPercentage": 0.997,
+    "awayWinPercentage": 0.0030000000000000027
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T19:38:45.330171+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "5:25 - 2nd Quarter",
-   "possession": "Miami (OH) RedHawks",
-   "last_play": "(05:30) No Huddle-Shotgun #11 D.Bellisari pass incomplete short left to #10 L.Billups-Williams thrown to DEL28"
-  },
-  {
-   "ts": "2026-12-22T19:38:45.330202+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 58,
-   "to": 62,
-   "detail": "8:54 - 2nd Half",
-   "last_play": "Sacred Heart Timeout"
-  },
-  {
-   "ts": "2026-12-22T19:38:45.330210+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "8:54 - 2nd Half",
-   "possession": null,
-   "last_play": "Sacred Heart Timeout"
-  },
   {
    "ts": "2026-12-22T19:40:45.326964+00:00",
    "type": "play",
@@ -158,6 +132,32 @@
    "detail": "7:12 - 2nd Half",
    "possession": null,
    "last_play": "team  makes 23-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-22T19:44:46.923475+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "3:21 - 2nd Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "(03:55) Shotgun #4 N.Minicucci pass complete short left to #18 S.Wilson caught at MIA47, for 4 yards to the MIA47 (#21 L.Rogers)"
+  },
+  {
+   "ts": "2026-12-22T19:44:46.923501+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 69,
+   "to": 74,
+   "detail": "6:03 - 2nd Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T19:44:46.923506+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "6:03 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
@@ -166,31 +166,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-toledo-gas-2026-12-22",
-   "ts": "2026-12-22T19:42:45.404178+00:00",
+   "ts": "2026-12-22T19:44:46.948065+00:00",
    "best_bid": 0.2,
    "best_ask": 0.205,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 185251.66,
-   "near_ask_usd": 791804.5,
-   "near_bid_qty": 956667.58,
-   "near_ask_qty": 1004407.35,
+   "near_bid_usd": 185261.54,
+   "near_ask_usd": 793066.47,
+   "near_bid_qty": 956719.58,
+   "near_ask_qty": 1005995.28,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 977056.17,
-   "bid_share": 0.1896,
+   "total_near_usd": 978328.02,
+   "bid_share": 0.1894,
    "share_basis": "usd",
-   "bid_share_usd": 0.1896,
-   "bid_share_qty": 0.4878,
+   "bid_share_usd": 0.1894,
+   "bid_share_qty": 0.4874,
    "dominant_side": "ask",
-   "side_share": 0.8104,
+   "side_share": 0.8106,
    "one_sided": false,
-   "full_bid_share_usd": 0.1951,
-   "full_total_usd": 1087173.4,
+   "full_bid_share_usd": 0.1949,
+   "full_total_usd": 1088445.25,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 576,
+   "latency_ms": 341,
    "game": "Toledo Rockets @ Georgia Southern Eagles",
    "side": "Toledo Rockets",
    "sport": "americanfootball_ncaaf",
@@ -200,14 +200,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Toledo",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1896,
+   "candidate_side_share": 0.1894,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1680,
-  "NCAAB": 2466,
-  "NBA": 2093,
-  "NFL": 1447
+  "NCAAF": 1472,
+  "NCAAB": 1840,
+  "NBA": 2372,
+  "NFL": 2813
  }
 }
