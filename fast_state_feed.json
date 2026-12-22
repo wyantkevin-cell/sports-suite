@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T22:08:38.843376+00:00",
+ "generated_at": "2026-12-22T22:10:40.438398+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "13:53 - 1st Quarter",
+   "detail": "12:35 - 1st Quarter",
    "period": 1,
-   "clock": "13:53",
+   "clock": "12:35",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -25,24 +25,24 @@
      "id": "2649"
     }
    ],
-   "possession": "Toledo Rockets",
-   "down_distance": "3rd & 4 at TOL 41",
-   "last_play": "(13:58) No Huddle-Shotgun #7 K.Robinson pass incomplete short right to #12 B.Hammer thrown to GS 40 QB hurried by #5 D.Aviles",
-   "last_play_id": "40187441023",
+   "possession": "Georgia Southern Eagles",
+   "down_distance": "2nd & 1 at GASO 37",
+   "last_play": "(13:08) No Huddle-Shotgun #7 M.Johnson pass complete short right to #19 J.Dallas caught at GS 31, for 9 yards to the GS 37 (#10 J.Fox; #96 N.Chandler)",
+   "last_play_id": "40187441036",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6739,
-    "awayWinPercentage": 0.32609999999999995,
-    "secondsLeft": 3538
+    "homeWinPercentage": 0.7143,
+    "awayWinPercentage": 0.28569999999999995,
+    "secondsLeft": 3472
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "Halftime",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "19:43 - 2nd Half",
+   "period": 2,
+   "clock": "19:43",
    "teams": [
     {
      "name": "UCLA Bruins",
@@ -54,15 +54,15 @@
     {
      "name": "UC Riverside Highlanders",
      "abbr": "UCR",
-     "score": 15,
+     "score": 16,
      "home_away": "away",
      "id": "27"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Easton Reagan subbing in for UC Riverside",
-   "last_play_id": "401926139123445726",
+   "last_play": "Joe Philon III subbing in for UCLA",
+   "last_play_id": "401926139123445886",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,9 +73,9 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "Halftime",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "19:47 - 2nd Half",
+   "period": 2,
+   "clock": "19:47",
    "teams": [
     {
      "name": "Ole Miss Rebels",
@@ -94,9 +94,13 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of 1st half",
-   "last_play_id": "401929376123445241",
-   "win_prob": {}
+   "last_play": "Foul on Anthony Igiede.",
+   "last_play_id": "401929376123445888",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
+   }
   }
  ],
  "events": [
@@ -115,14 +119,48 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "Easton Reagan subbing in for UC Riverside"
+  },
+  {
+   "ts": "2026-12-22T22:10:40.437609+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "12:35 - 1st Quarter",
+   "possession": "Georgia Southern Eagles",
+   "last_play": "(13:08) No Huddle-Shotgun #7 M.Johnson pass complete short right to #19 J.Dallas caught at GS 31, for 9 yards to the GS 37 (#10 J.Fox; #96 N.Chandler)"
+  },
+  {
+   "ts": "2026-12-22T22:10:40.437636+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UC Riverside Highlanders",
+   "from": 15,
+   "to": 16,
+   "detail": "19:43 - 2nd Half",
+   "last_play": "Joe Philon III subbing in for UCLA"
+  },
+  {
+   "ts": "2026-12-22T22:10:40.437641+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "19:43 - 2nd Half",
+   "possession": null,
+   "last_play": "Joe Philon III subbing in for UCLA"
+  },
+  {
+   "ts": "2026-12-22T22:10:40.437645+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "19:47 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on Anthony Igiede."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1245,
-  "NCAAB": 514,
-  "NBA": 579,
-  "NFL": 540
+  "NCAAF": 1148,
+  "NCAAB": 592,
+  "NBA": 630,
+  "NFL": 634
  }
 }
