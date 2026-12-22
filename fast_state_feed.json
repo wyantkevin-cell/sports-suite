@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T22:16:42.170572+00:00",
+ "generated_at": "2026-12-22T22:18:38.600740+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "10:14 - 1st Quarter",
+   "detail": "9:01 - 1st Quarter",
    "period": 1,
-   "clock": "10:14",
+   "clock": "9:01",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Toledo Rockets",
-   "down_distance": "1st & 10 at TOL 20",
-   "last_play": "(10:14) #25 A.Smith punt 41 yards to the TOL00, Touchback",
-   "last_play_id": "40187441062",
+   "down_distance": "1st & 10 at TOL 49",
+   "last_play": "(09:06) No Huddle-Shotgun #4 A.Ison rush middle for 19 yards gain to the TOL49 (#5 D.Aviles), 1ST DOWN",
+   "last_play_id": "40187441074",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6753,
-    "awayWinPercentage": 0.3247,
-    "secondsLeft": 3315
+    "homeWinPercentage": 0.6396,
+    "awayWinPercentage": 0.36040000000000005,
+    "secondsLeft": 3241
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926139",
    "name": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "15:57 - 2nd Half",
+   "detail": "15:46 - 2nd Half",
    "period": 2,
-   "clock": "15:57",
+   "clock": "15:46",
    "teams": [
     {
      "name": "UCLA Bruins",
@@ -54,15 +54,15 @@
     {
      "name": "UC Riverside Highlanders",
      "abbr": "UCR",
-     "score": 19,
+     "score": 22,
      "home_away": "away",
      "id": "27"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401926139123446296",
+   "last_play": "Aidan Rice makes 28-foot three point jumper (Easton Reagan assists)",
+   "last_play_id": "401926139123446572",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,9 +73,9 @@
    "sport": "NCAAB",
    "espn_id": "401929376",
    "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "17:50 - 2nd Half",
+   "detail": "17:05 - 2nd Half",
    "period": 2,
-   "clock": "17:50",
+   "clock": "17:05",
    "teams": [
     {
      "name": "Ole Miss Rebels",
@@ -87,15 +87,15 @@
     {
      "name": "Southern Miss Golden Eagles",
      "abbr": "USM",
-     "score": 27,
+     "score": 28,
      "home_away": "away",
      "id": "2572"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Corey Stephenson makes free throw 2 of 2",
-   "last_play_id": "401929376123446375",
+   "last_play": "Fallou Diagne subbing in for Southern Miss",
+   "last_play_id": "401929376123446542",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -104,60 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T22:12:39.458161+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "11:03 - 1st Quarter",
-   "possession": "Georgia Southern Eagles",
-   "last_play": "(11:09) No Huddle-Shotgun #6 D.Mbadinga rush middle for 1 yard gain to the TOL41 (#19 I.Prince)"
-  },
-  {
-   "ts": "2026-12-22T22:12:39.458188+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UCLA Bruins",
-   "from": 37,
-   "to": 40,
-   "detail": "18:02 - 2nd Half",
-   "last_play": "Dallas Washington misses 17-foot jumper"
-  },
-  {
-   "ts": "2026-12-22T22:12:39.458192+00:00",
-   "type": "score",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "team": "UC Riverside Highlanders",
-   "from": 16,
-   "to": 15,
-   "detail": "18:02 - 2nd Half",
-   "last_play": "Dallas Washington misses 17-foot jumper"
-  },
-  {
-   "ts": "2026-12-22T22:12:39.458196+00:00",
-   "type": "play",
-   "game": "UC Riverside Highlanders at UCLA Bruins",
-   "detail": "18:02 - 2nd Half",
-   "possession": null,
-   "last_play": "Dallas Washington misses 17-foot jumper"
-  },
-  {
-   "ts": "2026-12-22T22:12:39.458199+00:00",
-   "type": "score",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 45,
-   "to": 46,
-   "detail": "19:19 - 2nd Half",
-   "last_play": "Ole Miss Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T22:12:39.458202+00:00",
-   "type": "play",
-   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
-   "detail": "19:19 - 2nd Half",
-   "possession": null,
-   "last_play": "Ole Miss Defensive Rebound."
-  },
   {
    "ts": "2026-12-22T22:14:39.764595+00:00",
    "type": "play",
@@ -257,14 +203,58 @@
    "detail": "17:50 - 2nd Half",
    "possession": null,
    "last_play": "Corey Stephenson makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T22:18:38.600058+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "9:01 - 1st Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "(09:06) No Huddle-Shotgun #4 A.Ison rush middle for 19 yards gain to the TOL49 (#5 D.Aviles), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-22T22:18:38.600086+00:00",
+   "type": "score",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "team": "UC Riverside Highlanders",
+   "from": 19,
+   "to": 22,
+   "detail": "15:46 - 2nd Half",
+   "last_play": "Aidan Rice makes 28-foot three point jumper (Easton Reagan assists)"
+  },
+  {
+   "ts": "2026-12-22T22:18:38.600091+00:00",
+   "type": "play",
+   "game": "UC Riverside Highlanders at UCLA Bruins",
+   "detail": "15:46 - 2nd Half",
+   "possession": null,
+   "last_play": "Aidan Rice makes 28-foot three point jumper (Easton Reagan assists)"
+  },
+  {
+   "ts": "2026-12-22T22:18:38.600095+00:00",
+   "type": "score",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "team": "Southern Miss Golden Eagles",
+   "from": 27,
+   "to": 28,
+   "detail": "17:05 - 2nd Half",
+   "last_play": "Fallou Diagne subbing in for Southern Miss"
+  },
+  {
+   "ts": "2026-12-22T22:18:38.600098+00:00",
+   "type": "play",
+   "game": "Southern Miss Golden Eagles at Ole Miss Rebels",
+   "detail": "17:05 - 2nd Half",
+   "possession": null,
+   "last_play": "Fallou Diagne subbing in for Southern Miss"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1557,
-  "NCAAB": 899,
-  "NBA": 774,
-  "NFL": 1067
+  "NCAAF": 1262,
+  "NCAAB": 625,
+  "NBA": 688,
+  "NFL": 769
  }
 }
