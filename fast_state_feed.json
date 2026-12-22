@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T03:36:48.531259+00:00",
+ "generated_at": "2026-12-22T03:38:44.544487+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401909748",
    "name": "Northern Illinois Huskies at Arizona Wildcats",
-   "detail": "10:19 - 2nd Half",
+   "detail": "9:37 - 2nd Half",
    "period": 2,
-   "clock": "10:19",
+   "clock": "9:37",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nino Carter-Smith misses 26-foot three point jumper",
-   "last_play_id": "401909748123413669",
+   "last_play": "Foul on Caleb Holt.",
+   "last_play_id": "401909748123413713",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -92,90 +92,18 @@
     }
    ],
    "possession": "Kansas City Chiefs",
-   "down_distance": "1st & 10 at KC 16",
-   "last_play": "Official Timeout at 13:41.",
-   "last_play_id": "4018731393253",
+   "down_distance": "2nd & 3 at KC 23",
+   "last_play": " P.Mahomes pass short left to N.Gray to KC 23 for 7 yards (E.Ponder).",
+   "last_play_id": "4018731393262",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.908,
-    "awayWinPercentage": 0.09199999999999997,
+    "homeWinPercentage": 0.9168,
+    "awayWinPercentage": 0.08320000000000005,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T03:32:52.903165+00:00",
-   "type": "score",
-   "game": "Northern Illinois Huskies at Arizona Wildcats",
-   "team": "Arizona Wildcats",
-   "from": 60,
-   "to": 62,
-   "detail": "11:37 - 2nd Half",
-   "last_play": "Uzziah Buntyn Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T03:32:52.903213+00:00",
-   "type": "score",
-   "game": "Northern Illinois Huskies at Arizona Wildcats",
-   "team": "Northern Illinois Huskies",
-   "from": 40,
-   "to": 43,
-   "detail": "11:37 - 2nd Half",
-   "last_play": "Uzziah Buntyn Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T03:32:52.903223+00:00",
-   "type": "play",
-   "game": "Northern Illinois Huskies at Arizona Wildcats",
-   "detail": "11:37 - 2nd Half",
-   "possession": null,
-   "last_play": "Uzziah Buntyn Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T03:32:52.903236+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Minnesota Timberwolves",
-   "detail": "9.6 - 4th Quarter",
-   "possession": null,
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-22T03:32:52.903245+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 28,
-   "to": 29,
-   "detail": "1:55 - 1st Quarter",
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-22T03:32:52.903252+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Los Angeles Lakers",
-   "team": "Indiana Pacers",
-   "from": 13,
-   "to": 15,
-   "detail": "1:55 - 1st Quarter",
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-22T03:32:52.903258+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Los Angeles Lakers",
-   "detail": "1:55 - 1st Quarter",
-   "possession": null,
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-22T03:32:52.903266+00:00",
-   "type": "play",
-   "game": "New England Patriots at Kansas City Chiefs",
-   "detail": "15:00 - 4th Quarter",
-   "possession": "New England Patriots",
-   "last_play": "END QUARTER 3"
-  },
   {
    "ts": "2026-12-22T03:34:54.436435+00:00",
    "type": "score",
@@ -255,6 +183,22 @@
    "detail": "13:41 - 4th Quarter",
    "possession": "Kansas City Chiefs",
    "last_play": "Official Timeout at 13:41."
+  },
+  {
+   "ts": "2026-12-22T03:38:43.472069+00:00",
+   "type": "play",
+   "game": "Northern Illinois Huskies at Arizona Wildcats",
+   "detail": "9:37 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on Caleb Holt."
+  },
+  {
+   "ts": "2026-12-22T03:38:43.472119+00:00",
+   "type": "play",
+   "game": "New England Patriots at Kansas City Chiefs",
+   "detail": "13:41 - 4th Quarter",
+   "possession": "Kansas City Chiefs",
+   "last_play": " P.Mahomes pass short left to N.Gray to KC 23 for 7 yards (E.Ponder)."
   }
  ],
  "price_velocity": [],
@@ -263,31 +207,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-stl-tb-2026-12-22",
-   "ts": "2026-12-22T03:36:47.749280+00:00",
+   "ts": "2026-12-22T03:38:43.527012+00:00",
    "best_bid": 0.32,
    "best_ask": 0.33,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 14313.55,
-   "near_ask_usd": 29430.0,
-   "near_bid_qty": 47240.46,
-   "near_ask_qty": 45725.16,
+   "near_bid_usd": 14323.45,
+   "near_ask_usd": 29425.31,
+   "near_bid_qty": 47273.46,
+   "near_ask_qty": 45718.16,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 43743.55,
-   "bid_share": 0.3272,
+   "total_near_usd": 43748.76,
+   "bid_share": 0.3274,
    "share_basis": "usd",
-   "bid_share_usd": 0.3272,
-   "bid_share_qty": 0.5081,
+   "bid_share_usd": 0.3274,
+   "bid_share_qty": 0.5084,
    "dominant_side": "ask",
-   "side_share": 0.6728,
+   "side_share": 0.6726,
    "one_sided": false,
-   "full_bid_share_usd": 0.3299,
-   "full_total_usd": 59693.92,
+   "full_bid_share_usd": 0.33,
+   "full_total_usd": 59699.13,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 781,
+   "latency_ms": 1016,
    "game": "St Louis Blues @ Tampa Bay Lightning",
    "side": "St Louis Blues",
    "sport": "icehockey_nhl",
@@ -297,14 +241,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Blues",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3272,
+   "candidate_side_share": 0.3274,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2407,
-  "NCAAB": 1322,
-  "NBA": 1209,
-  "NFL": 1424
+  "NCAAF": 2822,
+  "NCAAB": 1138,
+  "NBA": 968,
+  "NFL": 1388
  }
 }
