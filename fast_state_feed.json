@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T19:34:45.947918+00:00",
+ "generated_at": "2026-12-22T19:36:42.486128+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "6:45 - 2nd Quarter",
+   "detail": "5:30 - 2nd Quarter",
    "period": 2,
-   "clock": "6:45",
+   "clock": "5:30",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -25,19 +25,24 @@
      "id": "48"
     }
    ],
-   "possession": "Delaware Blue Hens",
-   "down_distance": null,
-   "last_play": "Timeout Delaware, clock 06:45",
-   "last_play_id": "401874409259",
-   "win_prob": {}
+   "possession": "Miami (OH) RedHawks",
+   "down_distance": "2nd & 3 at DEL 31",
+   "last_play": "(06:05) No Huddle-Shotgun #0 R.Nelson rush middle for 7 yards gain to the DEL31 (#10 B.Matthews; #27 A.Graham)",
+   "last_play_id": "401874409266",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.5304,
+    "awayWinPercentage": 0.4696,
+    "secondsLeft": 2159
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "11:43 - 2nd Half",
+   "detail": "10:04 - 2nd Half",
    "period": 2,
-   "clock": "11:43",
+   "clock": "10:04",
    "teams": [
     {
      "name": "Kentucky Wildcats",
@@ -49,59 +54,23 @@
     {
      "name": "Sacred Heart Pioneers",
      "abbr": "SHU",
-     "score": 52,
+     "score": 54,
      "home_away": "away",
      "id": "2529"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Malachi Moreno makes 0-foot tip in layup",
-   "last_play_id": "401921807123432164",
+   "last_play": "Foul on Samson Reilly.",
+   "last_play_id": "401921807123432465",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.966,
-    "awayWinPercentage": 0.03400000000000003
+    "homeWinPercentage": 0.958,
+    "awayWinPercentage": 0.04200000000000004
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T19:30:43.769062+00:00",
-   "type": "score",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "team": "Delaware Blue Hens",
-   "from": 0,
-   "to": 3,
-   "detail": "6:45 - 2nd Quarter",
-   "last_play": "Timeout Delaware, clock 06:44"
-  },
-  {
-   "ts": "2026-12-22T19:30:43.769080+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "6:45 - 2nd Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "Timeout Delaware, clock 06:44"
-  },
-  {
-   "ts": "2026-12-22T19:30:43.769086+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Sacred Heart Pioneers",
-   "from": 50,
-   "to": 52,
-   "detail": "12:11 - 2nd Half",
-   "last_play": "Abdou Yadd makes 21-foot jumper"
-  },
-  {
-   "ts": "2026-12-22T19:30:43.769089+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "12:11 - 2nd Half",
-   "possession": null,
-   "last_play": "Abdou Yadd makes 21-foot jumper"
-  },
   {
    "ts": "2026-12-22T19:32:41.217166+00:00",
    "type": "play",
@@ -143,6 +112,32 @@
    "best_ask": 0.205,
    "favors_candidate": false,
    "candidate_side_share": 0.1891
+  },
+  {
+   "ts": "2026-12-22T19:36:41.795224+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "5:30 - 2nd Quarter",
+   "possession": "Miami (OH) RedHawks",
+   "last_play": "(06:05) No Huddle-Shotgun #0 R.Nelson rush middle for 7 yards gain to the DEL31 (#10 B.Matthews; #27 A.Graham)"
+  },
+  {
+   "ts": "2026-12-22T19:36:41.795250+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Sacred Heart Pioneers",
+   "from": 52,
+   "to": 54,
+   "detail": "10:04 - 2nd Half",
+   "last_play": "Foul on Samson Reilly."
+  },
+  {
+   "ts": "2026-12-22T19:36:41.795255+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "10:04 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on Samson Reilly."
   }
  ],
  "price_velocity": [],
@@ -151,31 +146,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-toledo-gas-2026-12-22",
-   "ts": "2026-12-22T19:34:45.066762+00:00",
+   "ts": "2026-12-22T19:36:41.824929+00:00",
    "best_bid": 0.2,
    "best_ask": 0.205,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 184438.14,
-   "near_ask_usd": 790790.77,
-   "near_bid_qty": 950127.81,
-   "near_ask_qty": 1003133.51,
+   "near_bid_usd": 184662.26,
+   "near_ask_usd": 790698.16,
+   "near_bid_qty": 950112.81,
+   "near_ask_qty": 1003016.39,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 975228.91,
-   "bid_share": 0.1891,
+   "total_near_usd": 975360.41,
+   "bid_share": 0.1893,
    "share_basis": "usd",
-   "bid_share_usd": 0.1891,
-   "bid_share_qty": 0.4864,
+   "bid_share_usd": 0.1893,
+   "bid_share_qty": 0.4865,
    "dominant_side": "ask",
-   "side_share": 0.8109,
+   "side_share": 0.8107,
    "one_sided": false,
-   "full_bid_share_usd": 0.1947,
-   "full_total_usd": 1085346.14,
+   "full_bid_share_usd": 0.1948,
+   "full_total_usd": 1085477.65,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 880,
+   "latency_ms": 660,
    "game": "Toledo Rockets @ Georgia Southern Eagles",
    "side": "Toledo Rockets",
    "sport": "americanfootball_ncaaf",
@@ -185,14 +180,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Toledo",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1891,
+   "candidate_side_share": 0.1893,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1348,
-  "NCAAB": 1485,
-  "NBA": 1790,
-  "NFL": 1675
+  "NCAAF": 1879,
+  "NCAAB": 1237,
+  "NBA": 1421,
+  "NFL": 1005
  }
 }
