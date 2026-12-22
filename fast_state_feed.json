@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T19:52:42.055959+00:00",
+ "generated_at": "2026-12-22T19:54:44.795786+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874409",
    "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "1:50 - 2nd Quarter",
+   "detail": "1:26 - 2nd Quarter",
    "period": 2,
-   "clock": "1:50",
+   "clock": "1:26",
    "teams": [
     {
      "name": "Miami (OH) RedHawks",
@@ -25,24 +25,29 @@
      "id": "48"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(B. Stidham KICK)",
-   "last_play_id": "-90048370",
-   "win_prob": {}
+   "possession": "Delaware Blue Hens",
+   "down_distance": "1st & 10 at M-OH 29",
+   "last_play": "(01:33) No Huddle-Shotgun #4 N.Minicucci pass complete short middle to #14 D.Lewis caught at MIA34, for 17 yards to the MIA29 (#13 D.Yharbrough), 1ST DOWN",
+   "last_play_id": "401874409340",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.5776,
+    "awayWinPercentage": 0.4224,
+    "secondsLeft": 1887
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921807",
    "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "3:47 - 2nd Half",
+   "detail": "3:46 - 2nd Half",
    "period": 2,
-   "clock": "3:47",
+   "clock": "3:46",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 79,
+     "score": 80,
      "home_away": "home",
      "id": "96"
     },
@@ -56,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921807123434352",
+   "last_play": "Ousmane N'Diaye misses free throw 2 of 2",
+   "last_play_id": "401921807123434592",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -66,32 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T19:48:46.084629+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "1:58 - 2nd Quarter",
-   "possession": "Miami (OH) RedHawks",
-   "last_play": "Timeout Miami (OH), clock 01:58"
-  },
-  {
-   "ts": "2026-12-22T19:48:46.084670+00:00",
-   "type": "score",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 74,
-   "to": 78,
-   "detail": "4:31 - 2nd Half",
-   "last_play": "Foul on Griffin Barrouk."
-  },
-  {
-   "ts": "2026-12-22T19:48:46.084675+00:00",
-   "type": "play",
-   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-   "detail": "4:31 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Griffin Barrouk."
-  },
   {
    "ts": "2026-12-22T19:50:41.220707+00:00",
    "type": "score",
@@ -145,6 +124,32 @@
    "detail": "3:47 - 2nd Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T19:54:44.264059+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "1:26 - 2nd Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "(01:33) No Huddle-Shotgun #4 N.Minicucci pass complete short middle to #14 D.Lewis caught at MIA34, for 17 yards to the MIA29 (#13 D.Yharbrough), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-22T19:54:44.264085+00:00",
+   "type": "score",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 79,
+   "to": 80,
+   "detail": "3:46 - 2nd Half",
+   "last_play": "Ousmane N'Diaye misses free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T19:54:44.264090+00:00",
+   "type": "play",
+   "game": "Sacred Heart Pioneers at Kentucky Wildcats",
+   "detail": "3:46 - 2nd Half",
+   "possession": null,
+   "last_play": "Ousmane N'Diaye misses free throw 2 of 2"
   }
  ],
  "price_velocity": [],
@@ -153,31 +158,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-toledo-gas-2026-12-22",
-   "ts": "2026-12-22T19:52:41.466554+00:00",
+   "ts": "2026-12-22T19:54:44.281536+00:00",
    "best_bid": 0.2,
    "best_ask": 0.205,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 180651.32,
-   "near_ask_usd": 782073.3,
-   "near_bid_qty": 928205.32,
-   "near_ask_qty": 991866.14,
+   "near_bid_usd": 180646.32,
+   "near_ask_usd": 808045.68,
+   "near_bid_qty": 928180.32,
+   "near_ask_qty": 1026003.14,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 962724.61,
-   "bid_share": 0.1876,
+   "total_near_usd": 988692.0,
+   "bid_share": 0.1827,
    "share_basis": "usd",
-   "bid_share_usd": 0.1876,
-   "bid_share_qty": 0.4834,
+   "bid_share_usd": 0.1827,
+   "bid_share_qty": 0.475,
    "dominant_side": "ask",
-   "side_share": 0.8124,
+   "side_share": 0.8173,
    "one_sided": false,
-   "full_bid_share_usd": 0.1934,
-   "full_total_usd": 1072841.85,
+   "full_bid_share_usd": 0.1888,
+   "full_total_usd": 1098809.23,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 589,
+   "latency_ms": 513,
    "game": "Toledo Rockets @ Georgia Southern Eagles",
    "side": "Toledo Rockets",
    "sport": "americanfootball_ncaaf",
@@ -187,14 +192,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Toledo",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1876,
+   "candidate_side_share": 0.1827,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1440,
-  "NCAAB": 427,
-  "NBA": 888,
-  "NFL": 1139
+  "NCAAF": 833,
+  "NCAAB": 2108,
+  "NBA": 1532,
+  "NFL": 2339
  }
 }
