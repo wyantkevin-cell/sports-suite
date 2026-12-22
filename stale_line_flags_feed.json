@@ -4,33 +4,33 @@
     {
       "admission": "ev",
       "commence_time": "2026-12-22T22:00:00Z",
-      "edge_pp": 1.8,
-      "edge_pp_shrunk": 0.9,
+      "edge_pp": 1.57,
+      "edge_pp_shrunk": 0.785,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.2035,
-        "novig_taker": 0.4271,
-        "prophetx_taker": 0.5059
+        "kalshi_taker": -0.3185,
+        "novig_taker": 0.3121,
+        "prophetx_taker": 0.3909
       },
-      "ev_pct": 9.2,
+      "ev_pct": 8.0,
       "event_id": "ebb4c46adec63fa370e60207b51e0400",
       "execution_tier": "taker_viable",
       "fair_bucket": "20-25",
       "fee_adj_ev_pct": {
-        "kalshi_taker": 3.57,
-        "novig_taker": 6.79,
-        "prophetx_taker": 7.19
+        "kalshi_taker": 2.37,
+        "novig_taker": 5.59,
+        "prophetx_taker": 5.99
       },
       "flagged_at": "2026-12-22T19:32:37.460114+00:00",
       "game": "Toledo Rockets @ Georgia Southern Eagles",
       "gate_qualifies_pp": false,
-      "id": "2fd67df6e5afe562",
-      "last_flagged_at": "2026-12-22T20:47:32.789044+00:00",
+      "id": "ac26611822077da4",
+      "last_flagged_at": "2026-12-22T21:02:33.742633+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.2141,
-      "pinnacle_last_update": "2026-12-22T20:47:16Z",
-      "pinnacle_quote_age_secs": 16.8,
+      "pinnacle_fair_prob": 0.2118,
+      "pinnacle_last_update": "2026-12-22T21:02:28Z",
+      "pinnacle_quote_age_secs": 5.7,
       "point": null,
-      "rank_score_pp": 0.5059,
+      "rank_score_pp": 0.3909,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
       "side": "Toledo Rockets",
@@ -109,11 +109,11 @@
       "game": "Creighton Bluejays @ Xavier Musketeers",
       "gate_qualifies_pp": false,
       "id": "dee70190fc320eec",
-      "last_flagged_at": "2026-12-22T20:47:32.044941+00:00",
+      "last_flagged_at": "2026-12-22T21:02:32.620238+00:00",
       "market": "h2h",
       "pinnacle_fair_prob": 0.3673,
-      "pinnacle_last_update": "2026-12-22T20:47:22Z",
-      "pinnacle_quote_age_secs": 10.0,
+      "pinnacle_last_update": "2026-12-22T21:02:21Z",
+      "pinnacle_quote_age_secs": 11.6,
       "point": null,
       "rank_score_pp": -0.0639,
       "rank_venue": "prophetx_taker",
@@ -151,11 +151,11 @@
       "game": "Creighton Bluejays @ Xavier Musketeers",
       "gate_qualifies_pp": false,
       "id": "f3f45ed6253903ba",
-      "last_flagged_at": "2026-12-22T20:47:32.044941+00:00",
+      "last_flagged_at": "2026-12-22T21:02:32.620238+00:00",
       "market": "h2h",
       "pinnacle_fair_prob": 0.3673,
-      "pinnacle_last_update": "2026-12-22T20:47:22Z",
-      "pinnacle_quote_age_secs": 10.0,
+      "pinnacle_last_update": "2026-12-22T21:02:21Z",
+      "pinnacle_quote_age_secs": 11.6,
       "point": null,
       "rank_score_pp": -0.0639,
       "rank_venue": "prophetx_taker",
@@ -171,7 +171,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-22T20:47:37.233218+00:00",
+  "generated_at": "2026-12-22T21:02:38.046717+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -182,12 +182,12 @@
     "buckets_before_cap": {
       "20-25": 2,
       "35-55": 3,
-      "<20": 17
+      "<20": 14
     },
-    "dropped_lt25_fair": 18,
+    "dropped_lt25_fair": 15,
     "favorites_gt50_kept": 1,
     "flags_after_cap": 4,
-    "flags_before_cap": 22,
+    "flags_before_cap": 19,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": 0.25,
@@ -196,7 +196,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-22T20:47:32.793085+00:00",
+  "snapshot_generated_at": "2026-12-22T21:02:33.746873+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
