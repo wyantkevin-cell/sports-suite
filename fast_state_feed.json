@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:06:38.106150+00:00",
+ "generated_at": "2026-12-22T19:08:41.002267+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Delaware Blue Hens",
-   "down_distance": "1st & Goal at M-OH 1",
-   "last_play": "(00:55) No Huddle-Shotgun #4 N.Minicucci rush middle for 3 yards gain to the MIA01 (#1 D.Tatum; #52 M.Moore Jr), 1ST DOWN",
-   "last_play_id": "401874409148",
+   "down_distance": "2nd & Goal at M-OH 1",
+   "last_play": "End of 1st quarter.",
+   "last_play_id": "401874409158",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3777,
-    "awayWinPercentage": 0.6223000000000001,
-    "secondsLeft": 2746
+    "homeWinPercentage": 0.3915,
+    "awayWinPercentage": 0.6085,
+    "secondsLeft": 2700
    }
   },
   {
@@ -68,14 +68,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-22T19:02:43.117289+00:00",
-   "type": "play",
-   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
-   "detail": "3:43 - 1st Quarter",
-   "possession": "Delaware Blue Hens",
-   "last_play": "(03:48) No Huddle-Shotgun #4 N.Minicucci pass incomplete deep right to #18 S.Wilson thrown to MIA12 PENALTY MIA Offside 5 yards from MIA45 to MIA40. NO PLAY"
-  },
-  {
    "ts": "2026-12-22T19:04:40.045893+00:00",
    "type": "play",
    "game": "Delaware Blue Hens at Miami (OH) RedHawks",
@@ -90,14 +82,22 @@
    "detail": "End of 1st Quarter",
    "possession": "Delaware Blue Hens",
    "last_play": "(00:55) No Huddle-Shotgun #4 N.Minicucci rush middle for 3 yards gain to the MIA01 (#1 D.Tatum; #52 M.Moore Jr), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-22T19:08:40.996033+00:00",
+   "type": "play",
+   "game": "Delaware Blue Hens at Miami (OH) RedHawks",
+   "detail": "End of 1st Quarter",
+   "possession": "Delaware Blue Hens",
+   "last_play": "End of 1st quarter."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 854,
-  "NCAAB": 722,
-  "NBA": 557,
-  "NFL": 795
+  "NCAAF": 1381,
+  "NCAAB": 553,
+  "NBA": 791,
+  "NFL": 1179
  }
 }
