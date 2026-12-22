@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T23:22:40.208275+00:00",
+ "generated_at": "2026-12-22T23:24:40.905343+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "5:51 - 2nd Quarter",
+   "detail": "5:06 - 2nd Quarter",
    "period": 2,
-   "clock": "5:51",
+   "clock": "5:06",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,28 +26,28 @@
     }
    ],
    "possession": "Toledo Rockets",
-   "down_distance": null,
-   "last_play": "Timeout Georgia Southern, clock 05:49",
-   "last_play_id": "401874410346",
+   "down_distance": "1st & 10 at GASO 40",
+   "last_play": "(05:15) No Huddle-Shotgun #7 K.Robinson pass complete short right to #81 E.Malafa caught at GS 44, for 8 yards to the GS 40 (#1 B.Tyson), 1ST DOWN",
+   "last_play_id": "401874410349",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.86,
-    "awayWinPercentage": 0.14,
-    "secondsLeft": 2149
+    "homeWinPercentage": 0.85,
+    "awayWinPercentage": 0.15000000000000002,
+    "secondsLeft": 2106
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "11:54 - 1st Half",
+   "detail": "11:49 - 1st Half",
    "period": 1,
-   "clock": "11:54",
+   "clock": "11:49",
    "teams": [
     {
      "name": "LSU Tigers",
      "abbr": "LSU",
-     "score": 11,
+     "score": 13,
      "home_away": "home",
      "id": "99"
     },
@@ -61,21 +61,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921813123451254",
+   "last_play": "Saliou Niang makes free throw 2 of 2",
+   "last_play_id": "401921813123451546",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.937,
-    "awayWinPercentage": 0.06299999999999994
+    "homeWinPercentage": 0.944,
+    "awayWinPercentage": 0.05600000000000005
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401925759",
    "name": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "12:03 - 1st Half",
+   "detail": "11:05 - 1st Half",
    "period": 1,
-   "clock": "12:03",
+   "clock": "11:05",
    "teams": [
     {
      "name": "Michigan State Spartans",
@@ -94,91 +94,49 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Ethan Taylor.",
-   "last_play_id": "401925759123451365",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401925759123451492",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.991,
-    "awayWinPercentage": 0.009000000000000008
+    "homeWinPercentage": 0.992,
+    "awayWinPercentage": 0.008000000000000007
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401909794",
    "name": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "11:43 - 1st Half",
+   "detail": "10:13 - 1st Half",
    "period": 1,
-   "clock": "11:43",
+   "clock": "10:13",
    "teams": [
     {
      "name": "Kansas Jayhawks",
      "abbr": "KU",
-     "score": 24,
+     "score": 27,
      "home_away": "home",
      "id": "2305"
     },
     {
      "name": "Indiana State Sycamores",
      "abbr": "INST",
-     "score": 14,
+     "score": 19,
      "home_away": "away",
      "id": "282"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Alessio Calamita subbing in for Indiana State",
-   "last_play_id": "401909794123451312",
+   "last_play": "Alessio Calamita makes layup (Meechie White assists)",
+   "last_play_id": "401909794123451518",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.995,
-    "awayWinPercentage": 0.0050000000000000044
+    "homeWinPercentage": 0.994,
+    "awayWinPercentage": 0.006000000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T23:18:38.653568+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "8:12 - 2nd Quarter",
-   "possession": "Georgia Southern Eagles",
-   "last_play": "(08:47) No Huddle-Shotgun #6 D.Mbadinga rush middle for 1 yard gain to the GS 32 (#10 J.Fox)"
-  },
-  {
-   "ts": "2026-12-22T23:18:38.653598+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "13:48 - 1st Half",
-   "possession": null,
-   "last_play": "Skyy Clark Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-22T23:18:38.653602+00:00",
-   "type": "score",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "team": "Michigan State Spartans",
-   "from": 9,
-   "to": 11,
-   "detail": "14:21 - 1st Half",
-   "last_play": "Foul on Ryder Bradley."
-  },
-  {
-   "ts": "2026-12-22T23:18:38.653605+00:00",
-   "type": "play",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "14:21 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Ryder Bradley."
-  },
-  {
-   "ts": "2026-12-22T23:18:38.653609+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "12:08 - 1st Half",
-   "possession": null,
-   "last_play": "Leroy Blyden Jr. makes 27-foot three pointer"
-  },
   {
    "ts": "2026-12-22T23:20:39.099229+00:00",
    "type": "play",
@@ -312,14 +270,76 @@
    "detail": "11:43 - 1st Half",
    "possession": null,
    "last_play": "Alessio Calamita subbing in for Indiana State"
+  },
+  {
+   "ts": "2026-12-22T23:24:40.904619+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "5:06 - 2nd Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "(05:15) No Huddle-Shotgun #7 K.Robinson pass complete short right to #81 E.Malafa caught at GS 44, for 8 yards to the GS 40 (#1 B.Tyson), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-22T23:24:40.904657+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "LSU Tigers",
+   "from": 11,
+   "to": 13,
+   "detail": "11:49 - 1st Half",
+   "last_play": "Saliou Niang makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T23:24:40.904662+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "11:49 - 1st Half",
+   "possession": null,
+   "last_play": "Saliou Niang makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T23:24:40.904667+00:00",
+   "type": "play",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "detail": "11:05 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-22T23:24:40.904670+00:00",
+   "type": "score",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "team": "Kansas Jayhawks",
+   "from": 24,
+   "to": 27,
+   "detail": "10:13 - 1st Half",
+   "last_play": "Alessio Calamita makes layup (Meechie White assists)"
+  },
+  {
+   "ts": "2026-12-22T23:24:40.904672+00:00",
+   "type": "score",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "team": "Indiana State Sycamores",
+   "from": 14,
+   "to": 19,
+   "detail": "10:13 - 1st Half",
+   "last_play": "Alessio Calamita makes layup (Meechie White assists)"
+  },
+  {
+   "ts": "2026-12-22T23:24:40.904674+00:00",
+   "type": "play",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "detail": "10:13 - 1st Half",
+   "possession": null,
+   "last_play": "Alessio Calamita makes layup (Meechie White assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1598,
-  "NCAAB": 783,
-  "NBA": 568,
-  "NFL": 649
+  "NCAAF": 1230,
+  "NCAAB": 895,
+  "NBA": 689,
+  "NFL": 745
  }
 }
