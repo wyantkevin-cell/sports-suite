@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-22T04:48:45.898138+00:00",
+ "generated_at": "2026-12-22T04:50:44.267808+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910167",
    "name": "Indiana Pacers at Los Angeles Lakers",
-   "detail": "1:23 - 3rd Quarter",
+   "detail": "25.3 - 3rd Quarter",
    "period": 3,
-   "clock": "1:23",
+   "clock": "25.3",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 82,
+     "score": 84,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 74,
+     "score": 78,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Obi Toppin defensive rebound",
-   "last_play_id": "401910167474",
+   "last_play": "Larry Nance Jr. makes 24-foot shot (Blake Wesley assists)",
+   "last_play_id": "401910167489",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.899,
-    "awayWinPercentage": 0.10099999999999998
+    "homeWinPercentage": 0.881,
+    "awayWinPercentage": 0.119
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910168",
    "name": "Denver Nuggets at LA Clippers",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0.0",
+   "detail": "11:03 - 3rd Quarter",
+   "period": 3,
+   "clock": "11:03",
    "teams": [
     {
      "name": "LA Clippers",
@@ -60,44 +60,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 2nd Quarter",
-   "last_play_id": "401910168330",
+   "last_play": "Nikola Jokic personal foul",
+   "last_play_id": "401910168348",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.05,
-    "awayWinPercentage": 0.95
+    "homeWinPercentage": 0.049,
+    "awayWinPercentage": 0.951
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T04:44:44.628936+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 76,
-   "to": 80,
-   "detail": "3:01 - 3rd Quarter",
-   "last_play": "makes 1-foot shot"
-  },
-  {
-   "ts": "2026-12-22T04:44:44.628978+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Los Angeles Lakers",
-   "team": "Indiana Pacers",
-   "from": 66,
-   "to": 71,
-   "detail": "3:01 - 3rd Quarter",
-   "last_play": "makes 1-foot shot"
-  },
-  {
-   "ts": "2026-12-22T04:44:44.628990+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Los Angeles Lakers",
-   "detail": "3:01 - 3rd Quarter",
-   "possession": null,
-   "last_play": "makes 1-foot shot"
-  },
   {
    "ts": "2026-12-22T04:46:52.885981+00:00",
    "type": "score",
@@ -143,6 +115,42 @@
    "detail": "1:23 - 3rd Quarter",
    "possession": null,
    "last_play": "Obi Toppin defensive rebound"
+  },
+  {
+   "ts": "2026-12-22T04:50:43.332149+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 82,
+   "to": 84,
+   "detail": "25.3 - 3rd Quarter",
+   "last_play": "Larry Nance Jr. makes 24-foot shot (Blake Wesley assists)"
+  },
+  {
+   "ts": "2026-12-22T04:50:43.332190+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Los Angeles Lakers",
+   "team": "Indiana Pacers",
+   "from": 74,
+   "to": 78,
+   "detail": "25.3 - 3rd Quarter",
+   "last_play": "Larry Nance Jr. makes 24-foot shot (Blake Wesley assists)"
+  },
+  {
+   "ts": "2026-12-22T04:50:43.332201+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Los Angeles Lakers",
+   "detail": "25.3 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Larry Nance Jr. makes 24-foot shot (Blake Wesley assists)"
+  },
+  {
+   "ts": "2026-12-22T04:50:43.332212+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at LA Clippers",
+   "detail": "11:03 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Nikola Jokic personal foul"
   }
  ],
  "price_velocity": [],
@@ -151,31 +159,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNHLGAME-26DEC22STLTB-STL",
-   "ts": "2026-12-22T04:48:44.786457+00:00",
+   "ts": "2026-12-22T04:50:43.368905+00:00",
    "best_bid": 0.32,
    "best_ask": 0.32999999999999996,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 6325.1,
-   "near_ask_usd": 17459.91,
-   "near_bid_qty": 21384.71,
-   "near_ask_qty": 26939.25,
+   "near_bid_usd": 6269.07,
+   "near_ask_usd": 17066.4,
+   "near_bid_qty": 21195.37,
+   "near_ask_qty": 26292.25,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 23785.01,
-   "bid_share": 0.2659,
+   "total_near_usd": 23335.46,
+   "bid_share": 0.2686,
    "share_basis": "usd",
-   "bid_share_usd": 0.2659,
-   "bid_share_qty": 0.4425,
+   "bid_share_usd": 0.2686,
+   "bid_share_qty": 0.4463,
    "dominant_side": "ask",
-   "side_share": 0.7341,
+   "side_share": 0.7314,
    "one_sided": false,
-   "full_bid_share_usd": 0.2074,
-   "full_total_usd": 61513.03,
+   "full_bid_share_usd": 0.208,
+   "full_total_usd": 61063.49,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 1110,
+   "latency_ms": 888,
    "game": "St Louis Blues @ Tampa Bay Lightning",
    "side": "St Louis Blues",
    "sport": "icehockey_nhl",
@@ -184,38 +192,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2659,
+   "candidate_side_share": 0.2686,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-stl-tb-2026-12-22",
-   "ts": "2026-12-22T04:48:44.788563+00:00",
+   "ts": "2026-12-22T04:50:43.369807+00:00",
    "best_bid": 0.32,
    "best_ask": 0.33,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 13760.92,
-   "near_ask_usd": 27970.89,
-   "near_bid_qty": 45580.18,
-   "near_ask_qty": 43546.2,
+   "near_bid_usd": 10222.42,
+   "near_ask_usd": 19285.13,
+   "near_bid_qty": 33381.96,
+   "near_ask_qty": 30031.58,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 41731.81,
-   "bid_share": 0.3297,
+   "total_near_usd": 29507.55,
+   "bid_share": 0.3464,
    "share_basis": "usd",
-   "bid_share_usd": 0.3297,
-   "bid_share_qty": 0.5114,
+   "bid_share_usd": 0.3464,
+   "bid_share_qty": 0.5264,
    "dominant_side": "ask",
-   "side_share": 0.6703,
+   "side_share": 0.6536,
    "one_sided": false,
-   "full_bid_share_usd": 0.3252,
-   "full_total_usd": 58858.82,
+   "full_bid_share_usd": 0.3346,
+   "full_total_usd": 46634.55,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 735,
+   "latency_ms": 897,
    "game": "St Louis Blues @ Tampa Bay Lightning",
    "side": "St Louis Blues",
    "sport": "icehockey_nhl",
@@ -225,14 +233,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Blues",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3297,
+   "candidate_side_share": 0.3464,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2232,
-  "NCAAB": 1640,
-  "NBA": 1588,
-  "NFL": 2059
+  "NCAAF": 1467,
+  "NCAAB": 1348,
+  "NBA": 1241,
+  "NFL": 1222
  }
 }
