@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:00:44.553723+00:00",
+ "generated_at": "2026-12-22T01:02:48.221611+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,43 +35,47 @@
    "sport": "NCAAB",
    "espn_id": "401906777",
    "name": "Florida A&M Rattlers at Florida Gators",
-   "detail": "Halftime",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "19:23 - 2nd Half",
+   "period": 2,
+   "clock": "19:23",
    "teams": [
     {
      "name": "Florida Gators",
      "abbr": "FLA",
-     "score": 57,
+     "score": 58,
      "home_away": "home",
      "id": "57"
     },
     {
      "name": "Florida A&M Rattlers",
      "abbr": "FAMU",
-     "score": 25,
+     "score": 28,
      "home_away": "away",
      "id": "50"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of 1st half",
-   "last_play_id": "401906777123394122",
-   "win_prob": {}
+   "last_play": "Thomas Haugh makes free throw 1 of 2",
+   "last_play_id": "401906777123396017",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401911216",
    "name": "George Washington Revolutionaries at Utah State Aggies",
-   "detail": "8:13 - 2nd Half",
+   "detail": "8:01 - 2nd Half",
    "period": 2,
-   "clock": "8:13",
+   "clock": "8:01",
    "teams": [
     {
      "name": "Utah State Aggies",
      "abbr": "USU",
-     "score": 53,
+     "score": 54,
      "home_away": "home",
      "id": "328"
     },
@@ -85,12 +89,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401911216123395617",
+   "last_play": "Kingston Tosi makes free throw 2 of 2",
+   "last_play_id": "401911216123396016",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.024,
-    "awayWinPercentage": 0.976
+    "homeWinPercentage": 0.026,
+    "awayWinPercentage": 0.974
    }
   },
   {
@@ -123,50 +127,83 @@
    "win_prob": {}
   },
   {
+   "sport": "NCAAB",
+   "espn_id": "401906874",
+   "name": "Prairie View A&M Panthers at Texas Longhorns",
+   "detail": "19:10 - 1st Half",
+   "period": 1,
+   "clock": "19:10",
+   "teams": [
+    {
+     "name": "Texas Longhorns",
+     "abbr": "TEX",
+     "score": 2,
+     "home_away": "home",
+     "id": "251"
+    },
+    {
+     "name": "Prairie View A&M Panthers",
+     "abbr": "PV",
+     "score": 0,
+     "home_away": "away",
+     "id": "2504"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Michael Eley bad pass\nturnover",
+   "last_play_id": "401906874123396018",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.997,
+    "awayWinPercentage": 0.0030000000000000027
+   }
+  },
+  {
    "sport": "NBA",
    "espn_id": "401910159",
    "name": "Philadelphia 76ers at Charlotte Hornets",
-   "detail": "3:42 - 2nd Quarter",
+   "detail": "2:14 - 2nd Quarter",
    "period": 2,
-   "clock": "3:42",
+   "clock": "2:14",
    "teams": [
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 47,
+     "score": 52,
      "home_away": "home",
      "id": "30"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 49,
+     "score": 50,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Grayson Allen enters the game for Christian Anderson",
-   "last_play_id": "401910159301",
+   "last_play": "76ers Full timeout",
+   "last_play_id": "401910159315",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.327,
-    "awayWinPercentage": 0.673
+    "homeWinPercentage": 0.407,
+    "awayWinPercentage": 0.593
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910160",
    "name": "New York Knicks at Cleveland Cavaliers",
-   "detail": "5:06 - 2nd Quarter",
+   "detail": "3:34 - 2nd Quarter",
    "period": 2,
-   "clock": "5:06",
+   "clock": "3:34",
    "teams": [
     {
      "name": "Cleveland Cavaliers",
      "abbr": "CLE",
-     "score": 42,
+     "score": 47,
      "home_away": "home",
      "id": "5"
     },
@@ -180,54 +217,54 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cavaliers Full timeout",
-   "last_play_id": "401910160251",
+   "last_play": "Tyler Kolek misses shot",
+   "last_play_id": "401910160275",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.716,
-    "awayWinPercentage": 0.28400000000000003
+    "homeWinPercentage": 0.836,
+    "awayWinPercentage": 0.16400000000000003
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910161",
    "name": "Sacramento Kings at Orlando Magic",
-   "detail": "4:11 - 2nd Quarter",
+   "detail": "3:26 - 2nd Quarter",
    "period": 2,
-   "clock": "4:11",
+   "clock": "3:26",
    "teams": [
     {
      "name": "Orlando Magic",
      "abbr": "ORL",
-     "score": 61,
+     "score": 63,
      "home_away": "home",
      "id": "19"
     },
     {
      "name": "Sacramento Kings",
      "abbr": "SAC",
-     "score": 38,
+     "score": 40,
      "home_away": "away",
      "id": "23"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Anthony Black makes driving layup (Desmond Bane assists)",
-   "last_play_id": "401910161302",
+   "last_play": "Magic defensive team rebound",
+   "last_play_id": "401910161319",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.991,
-    "awayWinPercentage": 0.009000000000000008
+    "homeWinPercentage": 0.989,
+    "awayWinPercentage": 0.01100000000000001
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910162",
    "name": "Portland Trail Blazers at Brooklyn Nets",
-   "detail": "3:04 - 1st Quarter",
+   "detail": "2:24 - 1st Quarter",
    "period": 1,
-   "clock": "3:04",
+   "clock": "2:24",
    "teams": [
     {
      "name": "Brooklyn Nets",
@@ -246,185 +283,49 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Trail Blazers Full timeout",
-   "last_play_id": "401910162111",
+   "last_play": "Moritz Wagner defensive rebound",
+   "last_play_id": "401910162131",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.297,
-    "awayWinPercentage": 0.7030000000000001
+    "homeWinPercentage": 0.323,
+    "awayWinPercentage": 0.677
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910163",
    "name": "Chicago Bulls at Miami Heat",
-   "detail": "2:54 - 1st Quarter",
+   "detail": "1:23 - 1st Quarter",
    "period": 1,
-   "clock": "2:54",
+   "clock": "1:23",
    "teams": [
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 32,
+     "score": 35,
      "home_away": "home",
      "id": "14"
     },
     {
      "name": "Chicago Bulls",
      "abbr": "CHI",
-     "score": 26,
+     "score": 28,
      "home_away": "away",
      "id": "4"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nikola Jovic makes free throw 1 of 1",
-   "last_play_id": "401910163137",
+   "last_play": "Heat defensive team rebound",
+   "last_play_id": "401910163144",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.828,
-    "awayWinPercentage": 0.17200000000000004
+    "homeWinPercentage": 0.844,
+    "awayWinPercentage": 0.15600000000000003
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-22T00:56:42.744308+00:00",
-   "type": "play",
-   "game": "George Washington Revolutionaries at Utah State Aggies",
-   "detail": "10:05 - 2nd Half",
-   "possession": null,
-   "last_play": "Utah State Deadball Team Rebound."
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744343+00:00",
-   "type": "score",
-   "game": "South Carolina State Bulldogs at West Virginia Mountaineers",
-   "team": "West Virginia Mountaineers",
-   "from": 39,
-   "to": 41,
-   "detail": "0:00 - 1st Half",
-   "last_play": "Amadou Seini subbing in for West Virginia"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744371+00:00",
-   "type": "play",
-   "game": "South Carolina State Bulldogs at West Virginia Mountaineers",
-   "detail": "0:00 - 1st Half",
-   "possession": null,
-   "last_play": "Amadou Seini subbing in for West Virginia"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744376+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Charlotte Hornets",
-   "team": "Charlotte Hornets",
-   "from": 43,
-   "to": 45,
-   "detail": "4:52 - 2nd Quarter",
-   "last_play": "VJ Edgecombe bad pass\nturnover (Tidjane Salaun steals)"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744381+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Charlotte Hornets",
-   "detail": "4:52 - 2nd Quarter",
-   "possession": null,
-   "last_play": "VJ Edgecombe bad pass\nturnover (Tidjane Salaun steals)"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744386+00:00",
-   "type": "score",
-   "game": "New York Knicks at Cleveland Cavaliers",
-   "team": "New York Knicks",
-   "from": 30,
-   "to": 33,
-   "detail": "5:23 - 2nd Quarter",
-   "last_play": "James Wiseman defensive rebound"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744390+00:00",
-   "type": "play",
-   "game": "New York Knicks at Cleveland Cavaliers",
-   "detail": "5:23 - 2nd Quarter",
-   "possession": null,
-   "last_play": "James Wiseman defensive rebound"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744394+00:00",
-   "type": "score",
-   "game": "Sacramento Kings at Orlando Magic",
-   "team": "Orlando Magic",
-   "from": 54,
-   "to": 56,
-   "detail": "5:15 - 2nd Quarter",
-   "last_play": "Kevin Porter Jr. makes running dunk"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744398+00:00",
-   "type": "play",
-   "game": "Sacramento Kings at Orlando Magic",
-   "detail": "5:15 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Kevin Porter Jr. makes running dunk"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744401+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Brooklyn Nets",
-   "team": "Brooklyn Nets",
-   "from": 13,
-   "to": 16,
-   "detail": "4:25 - 1st Quarter",
-   "last_play": "Toumani Camara defensive rebound"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744405+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Brooklyn Nets",
-   "team": "Portland Trail Blazers",
-   "from": 12,
-   "to": 14,
-   "detail": "4:25 - 1st Quarter",
-   "last_play": "Toumani Camara defensive rebound"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744409+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Brooklyn Nets",
-   "detail": "4:25 - 1st Quarter",
-   "possession": null,
-   "last_play": "Toumani Camara defensive rebound"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744412+00:00",
-   "type": "score",
-   "game": "Chicago Bulls at Miami Heat",
-   "team": "Miami Heat",
-   "from": 22,
-   "to": 29,
-   "detail": "3:33 - 1st Quarter",
-   "last_play": "makes 27-foot shot"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744416+00:00",
-   "type": "score",
-   "game": "Chicago Bulls at Miami Heat",
-   "team": "Chicago Bulls",
-   "from": 20,
-   "to": 24,
-   "detail": "3:33 - 1st Quarter",
-   "last_play": "makes 27-foot shot"
-  },
-  {
-   "ts": "2026-12-22T00:56:42.744419+00:00",
-   "type": "play",
-   "game": "Chicago Bulls at Miami Heat",
-   "detail": "3:33 - 1st Quarter",
-   "possession": null,
-   "last_play": "makes 27-foot shot"
-  },
   {
    "ts": "2026-12-22T00:58:43.390272+00:00",
    "type": "score",
@@ -672,6 +573,162 @@
    "detail": "2:54 - 1st Quarter",
    "possession": null,
    "last_play": "Nikola Jovic makes free throw 1 of 1"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.239972+00:00",
+   "type": "score",
+   "game": "Florida A&M Rattlers at Florida Gators",
+   "team": "Florida Gators",
+   "from": 57,
+   "to": 58,
+   "detail": "19:23 - 2nd Half",
+   "last_play": "Thomas Haugh makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240102+00:00",
+   "type": "score",
+   "game": "Florida A&M Rattlers at Florida Gators",
+   "team": "Florida A&M Rattlers",
+   "from": 25,
+   "to": 28,
+   "detail": "19:23 - 2nd Half",
+   "last_play": "Thomas Haugh makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240110+00:00",
+   "type": "play",
+   "game": "Florida A&M Rattlers at Florida Gators",
+   "detail": "19:23 - 2nd Half",
+   "possession": null,
+   "last_play": "Thomas Haugh makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240118+00:00",
+   "type": "score",
+   "game": "George Washington Revolutionaries at Utah State Aggies",
+   "team": "Utah State Aggies",
+   "from": 53,
+   "to": 54,
+   "detail": "8:01 - 2nd Half",
+   "last_play": "Kingston Tosi makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240123+00:00",
+   "type": "play",
+   "game": "George Washington Revolutionaries at Utah State Aggies",
+   "detail": "8:01 - 2nd Half",
+   "possession": null,
+   "last_play": "Kingston Tosi makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240131+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Charlotte Hornets",
+   "team": "Charlotte Hornets",
+   "from": 47,
+   "to": 52,
+   "detail": "2:14 - 2nd Quarter",
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240135+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Charlotte Hornets",
+   "team": "Philadelphia 76ers",
+   "from": 49,
+   "to": 50,
+   "detail": "2:14 - 2nd Quarter",
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240138+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Charlotte Hornets",
+   "detail": "2:14 - 2nd Quarter",
+   "possession": null,
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240143+00:00",
+   "type": "score",
+   "game": "New York Knicks at Cleveland Cavaliers",
+   "team": "Cleveland Cavaliers",
+   "from": 42,
+   "to": 47,
+   "detail": "3:34 - 2nd Quarter",
+   "last_play": "Tyler Kolek misses shot"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240147+00:00",
+   "type": "play",
+   "game": "New York Knicks at Cleveland Cavaliers",
+   "detail": "3:34 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Tyler Kolek misses shot"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240152+00:00",
+   "type": "score",
+   "game": "Sacramento Kings at Orlando Magic",
+   "team": "Orlando Magic",
+   "from": 61,
+   "to": 63,
+   "detail": "3:26 - 2nd Quarter",
+   "last_play": "Magic defensive team rebound"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240156+00:00",
+   "type": "score",
+   "game": "Sacramento Kings at Orlando Magic",
+   "team": "Sacramento Kings",
+   "from": 38,
+   "to": 40,
+   "detail": "3:26 - 2nd Quarter",
+   "last_play": "Magic defensive team rebound"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240160+00:00",
+   "type": "play",
+   "game": "Sacramento Kings at Orlando Magic",
+   "detail": "3:26 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Magic defensive team rebound"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240165+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Brooklyn Nets",
+   "detail": "2:24 - 1st Quarter",
+   "possession": null,
+   "last_play": "Moritz Wagner defensive rebound"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240169+00:00",
+   "type": "score",
+   "game": "Chicago Bulls at Miami Heat",
+   "team": "Miami Heat",
+   "from": 32,
+   "to": 35,
+   "detail": "1:23 - 1st Quarter",
+   "last_play": "Heat defensive team rebound"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240172+00:00",
+   "type": "score",
+   "game": "Chicago Bulls at Miami Heat",
+   "team": "Chicago Bulls",
+   "from": 26,
+   "to": 28,
+   "detail": "1:23 - 1st Quarter",
+   "last_play": "Heat defensive team rebound"
+  },
+  {
+   "ts": "2026-12-22T01:02:47.240176+00:00",
+   "type": "play",
+   "game": "Chicago Bulls at Miami Heat",
+   "detail": "1:23 - 1st Quarter",
+   "possession": null,
+   "last_play": "Heat defensive team rebound"
   }
  ],
  "price_velocity": [],
@@ -680,31 +737,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC21BELILST-BEL",
-   "ts": "2026-12-22T01:00:43.694022+00:00",
+   "ts": "2026-12-22T01:02:47.279521+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 9996.67,
-   "near_ask_usd": 174330.01,
-   "near_bid_qty": 46741.58,
-   "near_ask_qty": 240631.99,
+   "near_bid_usd": 11745.18,
+   "near_ask_usd": 181248.66,
+   "near_bid_qty": 54306.08,
+   "near_ask_qty": 250124.75,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 184326.68,
-   "bid_share": 0.0542,
+   "total_near_usd": 192993.84,
+   "bid_share": 0.0609,
    "share_basis": "usd",
-   "bid_share_usd": 0.0542,
-   "bid_share_qty": 0.1627,
+   "bid_share_usd": 0.0609,
+   "bid_share_qty": 0.1784,
    "dominant_side": "ask",
-   "side_share": 0.9458,
+   "side_share": 0.9391,
    "one_sided": false,
-   "full_bid_share_usd": 0.1017,
-   "full_total_usd": 361978.78,
+   "full_bid_share_usd": 0.1037,
+   "full_total_usd": 387066.48,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 362,
+   "latency_ms": 941,
    "game": "Belmont Bruins @ Illinois St Redbirds",
    "side": "Belmont Bruins",
    "sport": "basketball_ncaab",
@@ -713,38 +770,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0542,
+   "candidate_side_share": 0.0609,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-belm-illst-2026-12-21",
-   "ts": "2026-12-22T01:00:43.695085+00:00",
+   "ts": "2026-12-22T01:02:47.280967+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 10623.17,
-   "near_ask_usd": 39270.46,
-   "near_bid_qty": 49496.0,
-   "near_ask_qty": 54005.26,
+   "near_bid_usd": 14108.74,
+   "near_ask_usd": 44930.4,
+   "near_bid_qty": 65322.86,
+   "near_ask_qty": 61661.29,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 49893.63,
-   "bid_share": 0.2129,
+   "total_near_usd": 59039.14,
+   "bid_share": 0.239,
    "share_basis": "usd",
-   "bid_share_usd": 0.2129,
-   "bid_share_qty": 0.4782,
+   "bid_share_usd": 0.239,
+   "bid_share_qty": 0.5144,
    "dominant_side": "ask",
-   "side_share": 0.7871,
+   "side_share": 0.761,
    "one_sided": false,
-   "full_bid_share_usd": 0.1854,
-   "full_total_usd": 103686.72,
+   "full_bid_share_usd": 0.1939,
+   "full_total_usd": 121215.84,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 857,
+   "latency_ms": 760,
    "game": "Belmont Bruins @ Illinois St Redbirds",
    "side": "Belmont Bruins",
    "sport": "basketball_ncaab",
@@ -754,14 +811,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bruins",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2129,
+   "candidate_side_share": 0.239,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1741,
-  "NCAAB": 892,
-  "NBA": 875,
-  "NFL": 1034
+  "NCAAF": 1689,
+  "NCAAB": 1474,
+  "NBA": 966,
+  "NFL": 615
  }
 }
