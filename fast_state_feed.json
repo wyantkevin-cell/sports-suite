@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T03:46:45.474373+00:00",
+ "generated_at": "2026-12-23T03:48:46.786389+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "12:16 - 3rd Quarter",
+   "period": 3,
+   "clock": "12:16",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -25,24 +25,24 @@
      "id": "9"
     }
    ],
-   "possession": null,
-   "down_distance": "4th & 16 at ASU 37",
-   "last_play": "(13:08) No Huddle-Shotgun #2 J.Fette sacked for loss of 7 yards to the Ariz37 (#0 T.Al-Uqdah)",
-   "last_play_id": "401874411458",
+   "possession": "Washington Huskies",
+   "down_distance": "1st & 10 at WASH 17",
+   "last_play": "(12:28) #31 K.Floyd punt 46 yards to the Wash17",
+   "last_play_id": "401874411462",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9576,
-    "awayWinPercentage": 0.04239999999999999,
-    "secondsLeft": 1684
+    "homeWinPercentage": 0.956,
+    "awayWinPercentage": 0.04400000000000004,
+    "secondsLeft": 1636
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926775",
    "name": "Western Michigan Broncos at USC Trojans",
-   "detail": "7:11 - 1st Half",
+   "detail": "6:21 - 1st Half",
    "period": 1,
-   "clock": "7:11",
+   "clock": "6:21",
    "teams": [
     {
      "name": "USC Trojans",
@@ -54,52 +54,52 @@
     {
      "name": "Western Michigan Broncos",
      "abbr": "WMU",
-     "score": 17,
+     "score": 15,
      "home_away": "away",
      "id": "2711"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "USC Timeout",
-   "last_play_id": "401926775123480514",
+   "last_play": "Darius Ratliff misses driving layup",
+   "last_play_id": "401926775123480713",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.981,
-    "awayWinPercentage": 0.019000000000000017
+    "homeWinPercentage": 0.984,
+    "awayWinPercentage": 0.016000000000000014
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910171",
    "name": "Dallas Mavericks at Golden State Warriors",
-   "detail": "11:41 - 1st Quarter",
+   "detail": "10:07 - 1st Quarter",
    "period": 1,
-   "clock": "11:41",
+   "clock": "10:07",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 0,
+     "score": 7,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 0,
+     "score": 3,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Daniel Gafford vs. Charles Bassey (Malevy Leons gains possession)",
-   "last_play_id": "4019101714",
+   "last_play": "Daniel Gafford out of bounds bad pass turnover",
+   "last_play_id": "40191017117",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.468,
-    "awayWinPercentage": 0.532
+    "homeWinPercentage": 0.522,
+    "awayWinPercentage": 0.478
    }
   }
  ],
@@ -155,6 +155,60 @@
    "detail": "7:11 - 1st Half",
    "possession": null,
    "last_play": "USC Timeout"
+  },
+  {
+   "ts": "2026-12-23T03:48:45.789701+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "12:16 - 3rd Quarter",
+   "possession": "Washington Huskies",
+   "last_play": "(12:28) #31 K.Floyd punt 46 yards to the Wash17"
+  },
+  {
+   "ts": "2026-12-23T03:48:45.789766+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "Western Michigan Broncos",
+   "from": 17,
+   "to": 15,
+   "detail": "6:21 - 1st Half",
+   "last_play": "Darius Ratliff misses driving layup"
+  },
+  {
+   "ts": "2026-12-23T03:48:45.789787+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "6:21 - 1st Half",
+   "possession": null,
+   "last_play": "Darius Ratliff misses driving layup"
+  },
+  {
+   "ts": "2026-12-23T03:48:45.789793+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 0,
+   "to": 7,
+   "detail": "10:07 - 1st Quarter",
+   "last_play": "Daniel Gafford out of bounds bad pass turnover"
+  },
+  {
+   "ts": "2026-12-23T03:48:45.789799+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Dallas Mavericks",
+   "from": 0,
+   "to": 3,
+   "detail": "10:07 - 1st Quarter",
+   "last_play": "Daniel Gafford out of bounds bad pass turnover"
+  },
+  {
+   "ts": "2026-12-23T03:48:45.789804+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "detail": "10:07 - 1st Quarter",
+   "possession": null,
+   "last_play": "Daniel Gafford out of bounds bad pass turnover"
   }
  ],
  "price_velocity": [],
@@ -163,31 +217,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T03:46:44.625973+00:00",
+   "ts": "2026-12-23T03:48:45.832446+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7242.89,
-   "near_ask_usd": 227536.53,
-   "near_bid_qty": 29326.95,
-   "near_ask_qty": 322213.19,
+   "near_bid_usd": 7056.27,
+   "near_ask_usd": 230857.18,
+   "near_bid_qty": 28357.95,
+   "near_ask_qty": 326748.28,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 234779.42,
-   "bid_share": 0.0308,
+   "total_near_usd": 237913.45,
+   "bid_share": 0.0297,
    "share_basis": "usd",
-   "bid_share_usd": 0.0308,
-   "bid_share_qty": 0.0834,
+   "bid_share_usd": 0.0297,
+   "bid_share_qty": 0.0799,
    "dominant_side": "ask",
-   "side_share": 0.9692,
+   "side_share": 0.9703,
    "one_sided": false,
-   "full_bid_share_usd": 0.1091,
-   "full_total_usd": 457678.33,
+   "full_bid_share_usd": 0.1079,
+   "full_total_usd": 460124.16,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 721,
+   "latency_ms": 846,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -196,38 +250,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0308,
+   "candidate_side_share": 0.0297,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T03:46:44.626676+00:00",
+   "ts": "2026-12-23T03:48:45.833180+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 30154.23,
-   "near_ask_usd": 99491.54,
-   "near_bid_qty": 120606.68,
-   "near_ask_qty": 140032.02,
-   "near_bid_levels": 6,
+   "near_bid_usd": 30148.66,
+   "near_ask_usd": 98143.6,
+   "near_bid_qty": 120323.78,
+   "near_ask_qty": 138066.83,
+   "near_bid_levels": 5,
    "near_ask_levels": 6,
-   "total_near_usd": 129645.77,
-   "bid_share": 0.2326,
+   "total_near_usd": 128292.26,
+   "bid_share": 0.235,
    "share_basis": "usd",
-   "bid_share_usd": 0.2326,
-   "bid_share_qty": 0.4627,
+   "bid_share_usd": 0.235,
+   "bid_share_qty": 0.4657,
    "dominant_side": "ask",
-   "side_share": 0.7674,
+   "side_share": 0.765,
    "one_sided": false,
-   "full_bid_share_usd": 0.2269,
-   "full_total_usd": 164727.06,
+   "full_bid_share_usd": 0.2278,
+   "full_total_usd": 163145.88,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 847,
+   "latency_ms": 950,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -237,14 +291,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2326,
+   "candidate_side_share": 0.235,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2855,
-  "NCAAB": 1146,
-  "NBA": 961,
-  "NFL": 1310
+  "NCAAF": 1806,
+  "NCAAB": 1348,
+  "NBA": 562,
+  "NFL": 1175
  }
 }
