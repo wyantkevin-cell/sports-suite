@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:18:41.657882+00:00",
+ "generated_at": "2026-12-23T21:20:41.372497+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -20,49 +20,44 @@
     {
      "name": "Louisiana Ragin' Cajuns",
      "abbr": "UL",
-     "score": 30,
+     "score": 31,
      "home_away": "away",
      "id": "309"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(01:04) Shotgun #21 K.Smith rush middle for 9 yards gain to the Jax St00 TOUCHDOWN, clock 00:58",
-   "last_play_id": "401874412543",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0085,
-    "awayWinPercentage": 0.9915,
-    "secondsLeft": 958
-   }
+   "last_play": "(T. Sterner KICK)",
+   "last_play_id": "-90051285",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "18:06 - 2nd Half",
+   "detail": "16:58 - 2nd Half",
    "period": 2,
-   "clock": "18:06",
+   "clock": "16:58",
    "teams": [
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 48,
+     "score": 49,
      "home_away": "home",
      "id": "41"
     },
     {
      "name": "Georgetown Hoyas",
      "abbr": "GTWN",
-     "score": 26,
+     "score": 28,
      "home_away": "away",
      "id": "46"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Vince Iwuchukwu makes 0-foot tip in layup",
-   "last_play_id": "401920578123488557",
+   "last_play": "Caleb Williams subbing in for Georgetown",
+   "last_play_id": "401920578123488593",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.998,
@@ -71,14 +66,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T21:14:38.831482+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "5:13 - 3rd Quarter",
-   "possession": "Louisiana Ragin' Cajuns",
-   "last_play": "(05:20) Shotgun #4 T.Chaney rush left for 21 yards gain to the Jax St47 (#1 C.Nix), out of bounds, 1ST DOWN"
-  },
   {
    "ts": "2026-12-23T21:16:39.519741+00:00",
    "type": "play",
@@ -150,14 +137,60 @@
    "detail": "18:06 - 2nd Half",
    "possession": null,
    "last_play": "Vince Iwuchukwu makes 0-foot tip in layup"
+  },
+  {
+   "ts": "2026-12-23T21:20:41.368100+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+   "team": "Louisiana Ragin' Cajuns",
+   "from": 30,
+   "to": 31,
+   "detail": "0:58 - 3rd Quarter",
+   "last_play": "(T. Sterner KICK)"
+  },
+  {
+   "ts": "2026-12-23T21:20:41.368123+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+   "detail": "0:58 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(T. Sterner KICK)"
+  },
+  {
+   "ts": "2026-12-23T21:20:41.368131+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "UConn Huskies",
+   "from": 48,
+   "to": 49,
+   "detail": "16:58 - 2nd Half",
+   "last_play": "Caleb Williams subbing in for Georgetown"
+  },
+  {
+   "ts": "2026-12-23T21:20:41.368136+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "Georgetown Hoyas",
+   "from": 26,
+   "to": 28,
+   "detail": "16:58 - 2nd Half",
+   "last_play": "Caleb Williams subbing in for Georgetown"
+  },
+  {
+   "ts": "2026-12-23T21:20:41.368141+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "16:58 - 2nd Half",
+   "possession": null,
+   "last_play": "Caleb Williams subbing in for Georgetown"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1062,
-  "NCAAB": 900,
-  "NBA": 1104,
-  "NFL": 650
+  "NCAAF": 905,
+  "NCAAB": 848,
+  "NBA": 748,
+  "NFL": 1122
  }
 }
