@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T23:50:42.970124+00:00",
+ "generated_at": "2026-12-23T23:52:43.992175+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "2:00 - 2nd Quarter",
+   "detail": "1:48 - 2nd Quarter",
    "period": 2,
-   "clock": "2:00",
+   "clock": "1:48",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -26,36 +26,18 @@
     }
    ],
    "possession": "UTSA Roadrunners",
-   "down_distance": null,
-   "last_play": "Timeout UTSA, clock 02:00",
-   "last_play_id": "401874413305",
+   "down_distance": "1st & 10 at AF 24",
+   "last_play": "(01:50) No Huddle-Shotgun #2 O.McCown pass complete deep right to #89 B.Young Jr. caught at AFA24, for 25 yards to the AFA24, End Of Play, 1ST DOWN",
+   "last_play_id": "401874413303",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9875,
-    "awayWinPercentage": 0.012499999999999956,
-    "secondsLeft": 1920
+    "homeWinPercentage": 0.981,
+    "awayWinPercentage": 0.019000000000000017,
+    "secondsLeft": 1908
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T23:46:45.979575+00:00",
-   "type": "score",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "team": "Air Force Falcons",
-   "from": 24,
-   "to": 31,
-   "detail": "3:12 - 2nd Quarter",
-   "last_play": "(C. Cremascoli KICK)"
-  },
-  {
-   "ts": "2026-12-23T23:46:45.979604+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "3:12 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(C. Cremascoli KICK)"
-  },
   {
    "ts": "2026-12-23T23:48:48.135125+00:00",
    "type": "play",
@@ -71,14 +53,22 @@
    "detail": "2:00 - 2nd Quarter",
    "possession": "UTSA Roadrunners",
    "last_play": "Timeout UTSA, clock 02:00"
+  },
+  {
+   "ts": "2026-12-23T23:52:43.991557+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "1:48 - 2nd Quarter",
+   "possession": "UTSA Roadrunners",
+   "last_play": "(01:50) No Huddle-Shotgun #2 O.McCown pass complete deep right to #89 B.Young Jr. caught at AFA24, for 25 yards to the AFA24, End Of Play, 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1937,
-  "NCAAB": 1660,
-  "NBA": 1517,
-  "NFL": 1573
+  "NCAAF": 1863,
+  "NCAAB": 1858,
+  "NBA": 1696,
+  "NFL": 1718
  }
 }
