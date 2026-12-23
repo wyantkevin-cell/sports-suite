@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T01:46:40.003652+00:00",
+ "generated_at": "2026-12-23T01:48:42.498531+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "14:04 - 1st Quarter",
+   "detail": "13:22 - 1st Quarter",
    "period": 1,
-   "clock": "14:04",
+   "clock": "13:22",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -20,34 +20,29 @@
     {
      "name": "Arizona State Sun Devils",
      "abbr": "ASU",
-     "score": 0,
+     "score": 7,
      "home_away": "away",
      "id": "9"
     }
    ],
-   "possession": "Arizona State Sun Devils",
-   "down_distance": "1st & 10 at WASH 34",
-   "last_play": "(14:13) Shotgun #17 J.Limar rush middle for 0 yards to the Wash34 (#5 R.Pitre), TURNOVER ON DOWNS",
-   "last_play_id": "40187441124",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5522,
-    "awayWinPercentage": 0.4478,
-    "secondsLeft": 3548
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(Ca. Smith KICK)",
+   "last_play_id": "-90049738",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401916295",
    "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "detail": "7:02 - 2nd Half",
+   "detail": "5:18 - 2nd Half",
    "period": 2,
-   "clock": "7:02",
+   "clock": "5:18",
    "teams": [
     {
      "name": "Indiana Hoosiers",
      "abbr": "IU",
-     "score": 84,
+     "score": 86,
      "home_away": "home",
      "id": "84"
     },
@@ -61,8 +56,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Aiden Sherrell makes layup (Darren Harris assists)",
-   "last_play_id": "401916295123470206",
+   "last_play": "Sam Alexis Defensive Rebound.",
+   "last_play_id": "401916295123470621",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,9 +68,9 @@
    "sport": "NBA",
    "espn_id": "401910169",
    "name": "Toronto Raptors at Washington Wizards",
-   "detail": "6:18 - 3rd Quarter",
+   "detail": "5:37 - 3rd Quarter",
    "period": 3,
-   "clock": "6:18",
+   "clock": "5:37",
    "teams": [
     {
      "name": "Washington Wizards",
@@ -87,130 +82,56 @@
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 68,
+     "score": 69,
      "home_away": "away",
      "id": "28"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ja'Kobe Walter foul",
-   "last_play_id": "401910169449",
+   "last_play": "Anthony Davis defensive rebound",
+   "last_play_id": "401910169461",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.326,
-    "awayWinPercentage": 0.6739999999999999
+    "homeWinPercentage": 0.288,
+    "awayWinPercentage": 0.712
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910170",
    "name": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "9:40 - 2nd Quarter",
+   "detail": "9:05 - 2nd Quarter",
    "period": 2,
-   "clock": "9:40",
+   "clock": "9:05",
    "teams": [
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 38,
+     "score": 40,
      "home_away": "home",
      "id": "25"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 38,
+     "score": 40,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ebuka Okorie personal foul",
-   "last_play_id": "401910170198",
+   "last_play": "Pistons offensive team rebound",
+   "last_play_id": "401910170211",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.43,
-    "awayWinPercentage": 0.5700000000000001
+    "homeWinPercentage": 0.489,
+    "awayWinPercentage": 0.511
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T01:42:45.162589+00:00",
-   "type": "score",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "team": "Fairleigh Dickinson Knights",
-   "from": 49,
-   "to": 51,
-   "detail": "8:15 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-23T01:42:45.162622+00:00",
-   "type": "play",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "detail": "8:15 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-23T01:42:45.162628+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 61,
-   "to": 63,
-   "detail": "6:52 - 3rd Quarter",
-   "last_play": "Trae Young makes 5-foot driving floating jump shot"
-  },
-  {
-   "ts": "2026-12-23T01:42:45.162631+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Toronto Raptors",
-   "from": 63,
-   "to": 68,
-   "detail": "6:52 - 3rd Quarter",
-   "last_play": "Trae Young makes 5-foot driving floating jump shot"
-  },
-  {
-   "ts": "2026-12-23T01:42:45.162633+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Washington Wizards",
-   "detail": "6:52 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Trae Young makes 5-foot driving floating jump shot"
-  },
-  {
-   "ts": "2026-12-23T01:42:45.162636+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "team": "Oklahoma City Thunder",
-   "from": 32,
-   "to": 34,
-   "detail": "11:05 - 2nd Quarter",
-   "last_play": "Nikola Topic offensive rebound"
-  },
-  {
-   "ts": "2026-12-23T01:42:45.162638+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "team": "Detroit Pistons",
-   "from": 32,
-   "to": 34,
-   "detail": "11:05 - 2nd Quarter",
-   "last_play": "Nikola Topic offensive rebound"
-  },
-  {
-   "ts": "2026-12-23T01:42:45.162640+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "11:05 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Nikola Topic offensive rebound"
-  },
   {
    "ts": "2026-12-23T01:44:44.204029+00:00",
    "type": "play",
@@ -334,14 +255,96 @@
    "detail": "9:40 - 2nd Quarter",
    "possession": null,
    "last_play": "Ebuka Okorie personal foul"
+  },
+  {
+   "ts": "2026-12-23T01:48:42.497921+00:00",
+   "type": "score",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "team": "Arizona State Sun Devils",
+   "from": 0,
+   "to": 7,
+   "detail": "13:22 - 1st Quarter",
+   "last_play": "(Ca. Smith KICK)"
+  },
+  {
+   "ts": "2026-12-23T01:48:42.497954+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "13:22 - 1st Quarter",
+   "possession": null,
+   "last_play": "(Ca. Smith KICK)"
+  },
+  {
+   "ts": "2026-12-23T01:48:42.497959+00:00",
+   "type": "score",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "team": "Indiana Hoosiers",
+   "from": 84,
+   "to": 86,
+   "detail": "5:18 - 2nd Half",
+   "last_play": "Sam Alexis Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-23T01:48:42.497963+00:00",
+   "type": "play",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "detail": "5:18 - 2nd Half",
+   "possession": null,
+   "last_play": "Sam Alexis Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-23T01:48:42.497966+00:00",
+   "type": "score",
+   "game": "Toronto Raptors at Washington Wizards",
+   "team": "Toronto Raptors",
+   "from": 68,
+   "to": 69,
+   "detail": "5:37 - 3rd Quarter",
+   "last_play": "Anthony Davis defensive rebound"
+  },
+  {
+   "ts": "2026-12-23T01:48:42.497969+00:00",
+   "type": "play",
+   "game": "Toronto Raptors at Washington Wizards",
+   "detail": "5:37 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Anthony Davis defensive rebound"
+  },
+  {
+   "ts": "2026-12-23T01:48:42.497971+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "team": "Oklahoma City Thunder",
+   "from": 38,
+   "to": 40,
+   "detail": "9:05 - 2nd Quarter",
+   "last_play": "Pistons offensive team rebound"
+  },
+  {
+   "ts": "2026-12-23T01:48:42.497973+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "team": "Detroit Pistons",
+   "from": 38,
+   "to": 40,
+   "detail": "9:05 - 2nd Quarter",
+   "last_play": "Pistons offensive team rebound"
+  },
+  {
+   "ts": "2026-12-23T01:48:42.497975+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "detail": "9:05 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Pistons offensive team rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1607,
-  "NCAAB": 1362,
-  "NBA": 946,
-  "NFL": 988
+  "NCAAF": 1659,
+  "NCAAB": 736,
+  "NBA": 1122,
+  "NFL": 1230
  }
 }
