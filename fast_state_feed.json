@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:42:36.622097+00:00",
+ "generated_at": "2026-12-23T21:44:36.876138+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,29 +35,29 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "11:20 - 2nd Half",
+   "detail": "10:33 - 2nd Half",
    "period": 2,
-   "clock": "11:20",
+   "clock": "10:33",
    "teams": [
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 61,
+     "score": 63,
      "home_away": "home",
      "id": "41"
     },
     {
      "name": "Georgetown Hoyas",
      "abbr": "GTWN",
-     "score": 37,
+     "score": 40,
      "home_away": "away",
      "id": "46"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Oskar Giltay.",
-   "last_play_id": "401920578123488694",
+   "last_play": "Vince Iwuchukwu makes free throw 2 of 2",
+   "last_play_id": "401920578123488702",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -66,32 +66,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T21:38:38.441794+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "11:47 - 4th Quarter",
-   "possession": "Louisiana Ragin' Cajuns",
-   "last_play": "(11:51) Shotgun #24 S.Blanco rush middle for 0 yards to the Jax St18 (#28 C.Johnson; #45 D.Musgrove)"
-  },
-  {
-   "ts": "2026-12-23T21:38:38.441820+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "UConn Huskies",
-   "from": 58,
-   "to": 60,
-   "detail": "11:43 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-23T21:38:38.441825+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "11:43 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-23T21:40:37.165624+00:00",
    "type": "score",
@@ -155,14 +129,42 @@
    "detail": "11:20 - 2nd Half",
    "possession": null,
    "last_play": "Foul on Oskar Giltay."
+  },
+  {
+   "ts": "2026-12-23T21:44:36.875549+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "UConn Huskies",
+   "from": 61,
+   "to": 63,
+   "detail": "10:33 - 2nd Half",
+   "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T21:44:36.875573+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "Georgetown Hoyas",
+   "from": 37,
+   "to": 40,
+   "detail": "10:33 - 2nd Half",
+   "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T21:44:36.875577+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "10:33 - 2nd Half",
+   "possession": null,
+   "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 971,
-  "NCAAB": 723,
-  "NBA": 606,
-  "NFL": 461
+  "NCAAF": 942,
+  "NCAAB": 655,
+  "NBA": 1057,
+  "NFL": 656
  }
 }
