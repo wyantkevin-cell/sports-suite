@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T23:20:43.102272+00:00",
+ "generated_at": "2026-12-23T23:22:46.587819+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "14:16 - 2nd Quarter",
+   "detail": "13:28 - 2nd Quarter",
    "period": 2,
-   "clock": "14:16",
+   "clock": "13:28",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -25,37 +25,19 @@
      "id": "2636"
     }
    ],
-   "possession": "UTSA Roadrunners",
-   "down_distance": "3rd & 10 at UTSA 25",
-   "last_play": "(14:16) No Huddle-Shotgun #2 O.McCown pass incomplete short right",
-   "last_play_id": "401874413171",
+   "possession": "Air Force Falcons",
+   "down_distance": "1st & 10 at AF 23",
+   "last_play": "(13:28) #30 C.Hogan punt 52 yards to the AFA23",
+   "last_play_id": "401874413179",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8913,
-    "awayWinPercentage": 0.10870000000000002,
-    "secondsLeft": 2656
+    "homeWinPercentage": 0.8942,
+    "awayWinPercentage": 0.1058,
+    "secondsLeft": 2608
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T23:16:42.996872+00:00",
-   "type": "score",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "team": "Air Force Falcons",
-   "from": 10,
-   "to": 17,
-   "detail": "14:54 - 2nd Quarter",
-   "last_play": "(C. Cremascoli KICK)"
-  },
-  {
-   "ts": "2026-12-23T23:16:42.996926+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "14:54 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(C. Cremascoli KICK)"
-  },
   {
    "ts": "2026-12-23T23:20:43.085737+00:00",
    "type": "play",
@@ -63,14 +45,22 @@
    "detail": "14:16 - 2nd Quarter",
    "possession": "UTSA Roadrunners",
    "last_play": "(14:16) No Huddle-Shotgun #2 O.McCown pass incomplete short right"
+  },
+  {
+   "ts": "2026-12-23T23:22:46.586707+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "13:28 - 2nd Quarter",
+   "possession": "Air Force Falcons",
+   "last_play": "(13:28) #30 C.Hogan punt 52 yards to the AFA23"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2103,
-  "NCAAB": 1297,
-  "NBA": 1994,
-  "NFL": 1914
+  "NCAAF": 1505,
+  "NCAAB": 930,
+  "NBA": 1101,
+  "NFL": 1357
  }
 }
