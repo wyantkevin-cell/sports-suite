@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T21:22:39.299204+00:00",
+ "generated_at": "2026-12-23T21:24:39.663441+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874412",
    "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "0:52 - 3rd Quarter",
+   "detail": "0:39 - 3rd Quarter",
    "period": 3,
-   "clock": "0:52",
+   "clock": "0:39",
    "teams": [
     {
      "name": "Jacksonville State Gamecocks",
@@ -25,19 +25,24 @@
      "id": "309"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(T. Sterner KICK)",
-   "last_play_id": "-90051285",
-   "win_prob": {}
+   "possession": "Jacksonville State Gamecocks",
+   "down_distance": "2nd & 10 at JXST 9",
+   "last_play": "(00:52) No Huddle-Shotgun #15 J.Moran pass incomplete deep right to #11 D.Johnson thrown to U of L43",
+   "last_play_id": "401874412556",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.0057,
+    "awayWinPercentage": 0.9943,
+    "secondsLeft": 945
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "16:23 - 2nd Half",
+   "detail": "15:45 - 2nd Half",
    "period": 2,
-   "clock": "16:23",
+   "clock": "15:45",
    "teams": [
     {
      "name": "UConn Huskies",
@@ -56,62 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Vince Iwuchukwu makes free throw 2 of 2",
-   "last_play_id": "401920578123488609",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401920578123488577",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.998,
-    "awayWinPercentage": 0.0020000000000000018
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T21:18:41.657275+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "team": "Louisiana Ragin' Cajuns",
-   "from": 24,
-   "to": 30,
-   "detail": "0:58 - 3rd Quarter",
-   "last_play": "(01:04) Shotgun #21 K.Smith rush middle for 9 yards gain to the Jax St00 TOUCHDOWN, clock 00:58"
-  },
-  {
-   "ts": "2026-12-23T21:18:41.657320+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "0:58 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(01:04) Shotgun #21 K.Smith rush middle for 9 yards gain to the Jax St00 TOUCHDOWN, clock 00:58"
-  },
-  {
-   "ts": "2026-12-23T21:18:41.657326+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "UConn Huskies",
-   "from": 42,
-   "to": 48,
-   "detail": "18:06 - 2nd Half",
-   "last_play": "Vince Iwuchukwu makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-23T21:18:41.657329+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "Georgetown Hoyas",
-   "from": 20,
-   "to": 26,
-   "detail": "18:06 - 2nd Half",
-   "last_play": "Vince Iwuchukwu makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-23T21:18:41.657332+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "18:06 - 2nd Half",
-   "possession": null,
-   "last_play": "Vince Iwuchukwu makes 0-foot tip in layup"
-  },
   {
    "ts": "2026-12-23T21:20:41.368100+00:00",
    "type": "score",
@@ -185,14 +144,30 @@
    "detail": "16:23 - 2nd Half",
    "possession": null,
    "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T21:24:39.662798+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+   "detail": "0:39 - 3rd Quarter",
+   "possession": "Jacksonville State Gamecocks",
+   "last_play": "(00:52) No Huddle-Shotgun #15 J.Moran pass incomplete deep right to #11 D.Johnson thrown to U of L43"
+  },
+  {
+   "ts": "2026-12-23T21:24:39.662825+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "15:45 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 818,
-  "NCAAB": 511,
-  "NBA": 523,
-  "NFL": 1339
+  "NCAAF": 1047,
+  "NCAAB": 843,
+  "NBA": 1158,
+  "NFL": 1278
  }
 }
