@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:40:37.166118+00:00",
+ "generated_at": "2026-12-23T21:42:36.622097+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "Jacksonville State Gamecocks",
      "abbr": "JXST",
-     "score": 16,
+     "score": 18,
      "home_away": "home",
      "id": "55"
     },
@@ -27,42 +27,37 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(10:28) Shotgun #7 L.Winfield pass intercepted by #9 J.Carr at Jax St12 #9 J.Carr return 88 yards to the U of L00 TOUCHDOWN, clock 10:14",
-   "last_play_id": "401874412619",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.018,
-    "awayWinPercentage": 0.982,
-    "secondsLeft": 614
-   }
+   "last_play": "(J. Moran pass to L. Gilbert GOOD for Two-Point Conversion)",
+   "last_play_id": "-90051380",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "11:43 - 2nd Half",
+   "detail": "11:20 - 2nd Half",
    "period": 2,
-   "clock": "11:43",
+   "clock": "11:20",
    "teams": [
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 60,
+     "score": 61,
      "home_away": "home",
      "id": "41"
     },
     {
      "name": "Georgetown Hoyas",
      "abbr": "GTWN",
-     "score": 35,
+     "score": 37,
      "home_away": "away",
      "id": "46"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401920578123488681",
+   "last_play": "Foul on Oskar Giltay.",
+   "last_play_id": "401920578123488694",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -71,22 +66,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T21:36:38.181071+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "13:06 - 4th Quarter",
-   "possession": "Louisiana Ragin' Cajuns",
-   "last_play": "(13:18) No Huddle-Shotgun #15 J.Moran pass intercepted by #3 M.Johnson at Jax St44 #3 M.Johnson return 11 yards to the Jax St33 (#6 J.Likely; #30 L.Gilbert)"
-  },
-  {
-   "ts": "2026-12-23T21:36:38.181098+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "12:24 - 2nd Half",
-   "possession": null,
-   "last_play": "Oskar Giltay subbing in for UConn"
-  },
   {
    "ts": "2026-12-23T21:38:38.441794+00:00",
    "type": "play",
@@ -130,14 +109,60 @@
    "detail": "10:14 - 4th Quarter",
    "possession": null,
    "last_play": "(10:28) Shotgun #7 L.Winfield pass intercepted by #9 J.Carr at Jax St12 #9 J.Carr return 88 yards to the U of L00 TOUCHDOWN, clock 10:14"
+  },
+  {
+   "ts": "2026-12-23T21:42:36.617013+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+   "team": "Jacksonville State Gamecocks",
+   "from": 16,
+   "to": 18,
+   "detail": "10:14 - 4th Quarter",
+   "last_play": "(J. Moran pass to L. Gilbert GOOD for Two-Point Conversion)"
+  },
+  {
+   "ts": "2026-12-23T21:42:36.617037+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+   "detail": "10:14 - 4th Quarter",
+   "possession": null,
+   "last_play": "(J. Moran pass to L. Gilbert GOOD for Two-Point Conversion)"
+  },
+  {
+   "ts": "2026-12-23T21:42:36.617042+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "UConn Huskies",
+   "from": 60,
+   "to": 61,
+   "detail": "11:20 - 2nd Half",
+   "last_play": "Foul on Oskar Giltay."
+  },
+  {
+   "ts": "2026-12-23T21:42:36.617045+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "Georgetown Hoyas",
+   "from": 35,
+   "to": 37,
+   "detail": "11:20 - 2nd Half",
+   "last_play": "Foul on Oskar Giltay."
+  },
+  {
+   "ts": "2026-12-23T21:42:36.617048+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "11:20 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on Oskar Giltay."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1000,
-  "NCAAB": 455,
-  "NBA": 654,
-  "NFL": 913
+  "NCAAF": 971,
+  "NCAAB": 723,
+  "NBA": 606,
+  "NFL": 461
  }
 }
