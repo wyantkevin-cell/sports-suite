@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:36:39.190359+00:00",
+ "generated_at": "2026-12-23T20:38:41.010588+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,9 +35,9 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "7:38 - 1st Half",
+   "detail": "6:54 - 1st Half",
    "period": 1,
-   "clock": "7:38",
+   "clock": "6:54",
    "teams": [
     {
      "name": "UConn Huskies",
@@ -56,44 +56,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401920578123488041",
+   "last_play": "Foul on Oskar Giltay.",
+   "last_play_id": "401920578123488087",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.991,
-    "awayWinPercentage": 0.009000000000000008
+    "homeWinPercentage": 0.99,
+    "awayWinPercentage": 0.010000000000000009
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T20:32:38.495131+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "UConn Huskies",
-   "from": 24,
-   "to": 25,
-   "detail": "8:25 - 1st Half",
-   "last_play": "Oskar Giltay subbing in for UConn"
-  },
-  {
-   "ts": "2026-12-23T20:32:38.495150+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "Georgetown Hoyas",
-   "from": 10,
-   "to": 12,
-   "detail": "8:25 - 1st Half",
-   "last_play": "Oskar Giltay subbing in for UConn"
-  },
-  {
-   "ts": "2026-12-23T20:32:38.495154+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "8:25 - 1st Half",
-   "possession": null,
-   "last_play": "Oskar Giltay subbing in for UConn"
-  },
   {
    "ts": "2026-12-23T20:34:38.034157+00:00",
    "type": "score",
@@ -111,14 +83,22 @@
    "detail": "7:38 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T20:38:41.009959+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "6:54 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Oskar Giltay."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1099,
-  "NCAAB": 865,
-  "NBA": 1091,
-  "NFL": 1034
+  "NCAAF": 1109,
+  "NCAAB": 752,
+  "NBA": 807,
+  "NFL": 717
  }
 }
