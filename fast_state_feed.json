@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-23T00:52:41.768656+00:00",
+ "generated_at": "2026-12-23T00:54:40.248098+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "12:52 - 4th Quarter",
+   "detail": "10:55 - 4th Quarter",
    "period": 4,
-   "clock": "12:52",
+   "clock": "10:55",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
      "abbr": "GASO",
-     "score": 14,
+     "score": 20,
      "home_away": "home",
      "id": "290"
     },
@@ -25,29 +25,29 @@
      "id": "2649"
     }
    ],
-   "possession": "Georgia Southern Eagles",
-   "down_distance": "2nd & Goal at TOL 4",
-   "last_play": "(12:57) No Huddle-Shotgun #9 W.Bryan rush left for 5 yards gain to the TOL04 (#13 K.Jackson), out of bounds",
-   "last_play_id": "401874410635",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(11:00) No Huddle-Shotgun #9 W.Bryan rush middle for 1 yard gain to the TOL00 TOUCHDOWN, clock 10:55",
+   "last_play_id": "401874410649",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8286,
-    "awayWinPercentage": 0.1714,
-    "secondsLeft": 772
+    "homeWinPercentage": 0.8845,
+    "awayWinPercentage": 0.11550000000000005,
+    "secondsLeft": 655
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "5:33 - 2nd Half",
+   "detail": "5:03 - 2nd Half",
    "period": 2,
-   "clock": "5:33",
+   "clock": "5:03",
    "teams": [
     {
      "name": "LSU Tigers",
      "abbr": "LSU",
-     "score": 66,
+     "score": 69,
      "home_away": "home",
      "id": "99"
     },
@@ -61,12 +61,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on De'Vion Lavergne.",
-   "last_play_id": "401921813123462738",
+   "last_play": "Divine Ugochukwu makes 3-foot dunk",
+   "last_play_id": "401921813123462889",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.995,
-    "awayWinPercentage": 0.0050000000000000044
+    "homeWinPercentage": 0.998,
+    "awayWinPercentage": 0.0020000000000000018
    }
   },
   {
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401925759123462634",
+   "last_play": "Ethan Taylor subbing in for Michigan State",
+   "last_play_id": "401925759123462900",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -106,9 +106,9 @@
    "sport": "NCAAB",
    "espn_id": "401909794",
    "name": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "2:27 - 2nd Half",
+   "detail": "1:51 - 2nd Half",
    "period": 2,
-   "clock": "2:27",
+   "clock": "1:51",
    "teams": [
     {
      "name": "Kansas Jayhawks",
@@ -127,8 +127,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Paul Mbiya traveling turnover",
-   "last_play_id": "401909794123462750",
+   "last_play": "Will Thengvall subbing in for Kansas",
+   "last_play_id": "401909794123462868",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -139,29 +139,29 @@
    "sport": "NCAAB",
    "espn_id": "401916295",
    "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "detail": "1:04 - 1st Half",
+   "detail": "1:01 - 1st Half",
    "period": 1,
-   "clock": "1:04",
+   "clock": "1:01",
    "teams": [
     {
      "name": "Indiana Hoosiers",
      "abbr": "IU",
-     "score": 49,
+     "score": 52,
      "home_away": "home",
      "id": "84"
     },
     {
      "name": "Fairleigh Dickinson Knights",
      "abbr": "FDU",
-     "score": 30,
+     "score": 31,
      "home_away": "away",
      "id": "161"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Pavle Stosic.",
-   "last_play_id": "401916295123462746",
+   "last_play": "Pavle Stosic makes free throw 1 of 2",
+   "last_play_id": "401916295123462874",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -203,114 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T00:48:41.293437+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "14:05 - 4th Quarter",
-   "possession": "Georgia Southern Eagles",
-   "last_play": "(14:13) No Huddle-Shotgun #7 M.Johnson pass complete short right to #5 A.Taylor caught at GS 32, for 11 yards to the GS 36 (#25 T.Russell), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293469+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "6:58 - 2nd Half",
-   "possession": null,
-   "last_play": "Mikhail Dulkay Offensive Rebound."
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293473+00:00",
-   "type": "score",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "team": "Michigan State Spartans",
-   "from": 82,
-   "to": 85,
-   "detail": "5:30 - 2nd Half",
-   "last_play": "Anton Bonke subbing in for Michigan State"
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293475+00:00",
-   "type": "score",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "team": "Oakland Golden Grizzlies",
-   "from": 44,
-   "to": 46,
-   "detail": "5:30 - 2nd Half",
-   "last_play": "Anton Bonke subbing in for Michigan State"
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293478+00:00",
-   "type": "play",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "5:30 - 2nd Half",
-   "possession": null,
-   "last_play": "Anton Bonke subbing in for Michigan State"
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293481+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Kansas Jayhawks",
-   "from": 79,
-   "to": 85,
-   "detail": "2:56 - 2nd Half",
-   "last_play": "Chance Puryear makes 1-foot dunk (Aleksa Vlajic assists)"
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293483+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Indiana State Sycamores",
-   "from": 53,
-   "to": 56,
-   "detail": "2:56 - 2nd Half",
-   "last_play": "Chance Puryear makes 1-foot dunk (Aleksa Vlajic assists)"
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293485+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "2:56 - 2nd Half",
-   "possession": null,
-   "last_play": "Chance Puryear makes 1-foot dunk (Aleksa Vlajic assists)"
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293487+00:00",
-   "type": "score",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "team": "Indiana Hoosiers",
-   "from": 40,
-   "to": 43,
-   "detail": "3:05 - 1st Half",
-   "last_play": "Foul on Bryce Lindsay."
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293490+00:00",
-   "type": "play",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "detail": "3:05 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Bryce Lindsay."
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293493+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Toronto Raptors",
-   "from": 23,
-   "to": 27,
-   "detail": "10:13 - 2nd Quarter",
-   "last_play": "Wizards Full timeout"
-  },
-  {
-   "ts": "2026-12-23T00:48:41.293494+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Washington Wizards",
-   "detail": "10:13 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Wizards Full timeout"
-  },
   {
    "ts": "2026-12-23T00:50:41.296976+00:00",
    "type": "play",
@@ -498,6 +390,86 @@
    "detail": "10:00 - 2nd Quarter",
    "possession": null,
    "last_play": "Raptors Full timeout"
+  },
+  {
+   "ts": "2026-12-23T00:54:39.695848+00:00",
+   "type": "score",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "team": "Georgia Southern Eagles",
+   "from": 14,
+   "to": 20,
+   "detail": "10:55 - 4th Quarter",
+   "last_play": "(11:00) No Huddle-Shotgun #9 W.Bryan rush middle for 1 yard gain to the TOL00 TOUCHDOWN, clock 10:55"
+  },
+  {
+   "ts": "2026-12-23T00:54:39.695879+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "10:55 - 4th Quarter",
+   "possession": null,
+   "last_play": "(11:00) No Huddle-Shotgun #9 W.Bryan rush middle for 1 yard gain to the TOL00 TOUCHDOWN, clock 10:55"
+  },
+  {
+   "ts": "2026-12-23T00:54:39.695885+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "LSU Tigers",
+   "from": 66,
+   "to": 69,
+   "detail": "5:03 - 2nd Half",
+   "last_play": "Divine Ugochukwu makes 3-foot dunk"
+  },
+  {
+   "ts": "2026-12-23T00:54:39.695888+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "5:03 - 2nd Half",
+   "possession": null,
+   "last_play": "Divine Ugochukwu makes 3-foot dunk"
+  },
+  {
+   "ts": "2026-12-23T00:54:39.695892+00:00",
+   "type": "play",
+   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "detail": "3:30 - 2nd Half",
+   "possession": null,
+   "last_play": "Ethan Taylor subbing in for Michigan State"
+  },
+  {
+   "ts": "2026-12-23T00:54:39.695895+00:00",
+   "type": "play",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "detail": "1:51 - 2nd Half",
+   "possession": null,
+   "last_play": "Will Thengvall subbing in for Kansas"
+  },
+  {
+   "ts": "2026-12-23T00:54:39.695897+00:00",
+   "type": "score",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "team": "Indiana Hoosiers",
+   "from": 49,
+   "to": 52,
+   "detail": "1:01 - 1st Half",
+   "last_play": "Pavle Stosic makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-23T00:54:39.695900+00:00",
+   "type": "score",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "team": "Fairleigh Dickinson Knights",
+   "from": 30,
+   "to": 31,
+   "detail": "1:01 - 1st Half",
+   "last_play": "Pavle Stosic makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-23T00:54:39.695901+00:00",
+   "type": "play",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "detail": "1:01 - 1st Half",
+   "possession": null,
+   "last_play": "Pavle Stosic makes free throw 1 of 2"
   }
  ],
  "price_velocity": [],
@@ -506,31 +478,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-houbap-tcu-2026-12-22",
-   "ts": "2026-12-23T00:52:41.293710+00:00",
+   "ts": "2026-12-23T00:54:39.703095+00:00",
    "best_bid": 0.02,
    "best_ask": 0.03,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 579.77,
-   "near_ask_usd": 40094.54,
-   "near_bid_qty": 46023.29,
-   "near_ask_qty": 42504.65,
+   "near_bid_usd": 468.89,
+   "near_ask_usd": 31005.41,
+   "near_bid_qty": 34935.29,
+   "near_ask_qty": 33046.62,
    "near_bid_levels": 2,
    "near_ask_levels": 6,
-   "total_near_usd": 40674.32,
-   "bid_share": 0.0143,
+   "total_near_usd": 31474.31,
+   "bid_share": 0.0149,
    "share_basis": "usd",
-   "bid_share_usd": 0.0143,
-   "bid_share_qty": 0.5199,
+   "bid_share_usd": 0.0149,
+   "bid_share_qty": 0.5139,
    "dominant_side": "ask",
-   "side_share": 0.9857,
+   "side_share": 0.9851,
    "one_sided": false,
-   "full_bid_share_usd": 0.0052,
-   "full_total_usd": 111045.32,
+   "full_bid_share_usd": 0.0049,
+   "full_total_usd": 95566.07,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 473,
+   "latency_ms": 544,
    "game": "Houston Christian Huskies @ TCU Horned Frogs",
    "side": "Houston Christian Huskies",
    "sport": "basketball_ncaab",
@@ -540,14 +512,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Huskies",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0143,
+   "candidate_side_share": 0.0149,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1430,
-  "NCAAB": 835,
-  "NBA": 744,
-  "NFL": 775
+  "NCAAF": 1288,
+  "NCAAB": 775,
+  "NBA": 860,
+  "NFL": 818
  }
 }
