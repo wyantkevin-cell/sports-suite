@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-23T04:54:38.801664+00:00",
+ "generated_at": "2026-12-23T04:56:49.086321+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "3:42 - 4th Quarter",
+   "detail": "3:02 - 4th Quarter",
    "period": 4,
-   "clock": "3:42",
+   "clock": "3:02",
    "teams": [
     {
      "name": "Washington Huskies",
      "abbr": "WASH",
-     "score": 38,
+     "score": 41,
      "home_away": "home",
      "id": "264"
     },
@@ -25,29 +25,29 @@
      "id": "9"
     }
    ],
-   "possession": "Washington Huskies",
-   "down_distance": "4th & 6 at ASU 16",
-   "last_play": "(03:49) #2 D.Roebuck rush right for 0 yards to the Ariz16 (#8 M.Hughes; #35 A.Belgrave-Shorter)",
-   "last_play_id": "401874411723",
+   "possession": null,
+   "down_distance": "1st & 10 at ASU 25",
+   "last_play": "(03:02) #93 H.Green kickoff 65 yards to the Ariz00, Touchback",
+   "last_play_id": "401874411731",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9988,
-    "awayWinPercentage": 0.0011999999999999789,
-    "secondsLeft": 222
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009,
+    "secondsLeft": 182
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926775",
    "name": "Western Michigan Broncos at USC Trojans",
-   "detail": "9:14 - 2nd Half",
+   "detail": "8:26 - 2nd Half",
    "period": 2,
-   "clock": "9:14",
+   "clock": "8:26",
    "teams": [
     {
      "name": "USC Trojans",
      "abbr": "USC",
-     "score": 61,
+     "score": 64,
      "home_away": "home",
      "id": "30"
     },
@@ -61,12 +61,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tanner Hayhurst subbing in for Western Michigan",
-   "last_play_id": "401926775123482663",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401926775123482728",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.994,
-    "awayWinPercentage": 0.006000000000000005
+    "homeWinPercentage": 0.998,
+    "awayWinPercentage": 0.0020000000000000018
    }
   },
   {
@@ -104,22 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T04:50:38.139870+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "6:03 - 4th Quarter",
-   "possession": "Washington Huskies",
-   "last_play": "Timeout Arizona State, clock 06:03"
-  },
-  {
-   "ts": "2026-12-23T04:50:38.139900+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "11:16 - 2nd Half",
-   "possession": null,
-   "last_play": "Julien Gomez subbing in for Western Michigan"
-  },
   {
    "ts": "2026-12-23T04:52:40.195465+00:00",
    "type": "play",
@@ -181,6 +165,42 @@
    "detail": "9:14 - 2nd Half",
    "possession": null,
    "last_play": "Tanner Hayhurst subbing in for Western Michigan"
+  },
+  {
+   "ts": "2026-12-23T04:56:48.026289+00:00",
+   "type": "score",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "team": "Washington Huskies",
+   "from": 38,
+   "to": 41,
+   "detail": "3:02 - 4th Quarter",
+   "last_play": "(03:02) #93 H.Green kickoff 65 yards to the Ariz00, Touchback"
+  },
+  {
+   "ts": "2026-12-23T04:56:48.026316+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "3:02 - 4th Quarter",
+   "possession": null,
+   "last_play": "(03:02) #93 H.Green kickoff 65 yards to the Ariz00, Touchback"
+  },
+  {
+   "ts": "2026-12-23T04:56:48.026322+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "USC Trojans",
+   "from": 61,
+   "to": 64,
+   "detail": "8:26 - 2nd Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T04:56:48.026325+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "8:26 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
@@ -189,31 +209,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T04:54:37.934253+00:00",
+   "ts": "2026-12-23T04:56:48.040296+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 6803.8,
-   "near_ask_usd": 194443.37,
-   "near_bid_qty": 27419.23,
-   "near_ask_qty": 275360.38,
+   "near_bid_usd": 6857.01,
+   "near_ask_usd": 194392.93,
+   "near_bid_qty": 27632.06,
+   "near_ask_qty": 275307.53,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 201247.17,
-   "bid_share": 0.0338,
+   "total_near_usd": 201249.94,
+   "bid_share": 0.0341,
    "share_basis": "usd",
-   "bid_share_usd": 0.0338,
-   "bid_share_qty": 0.0906,
+   "bid_share_usd": 0.0341,
+   "bid_share_qty": 0.0912,
    "dominant_side": "ask",
-   "side_share": 0.9662,
+   "side_share": 0.9659,
    "one_sided": false,
-   "full_bid_share_usd": 0.1179,
-   "full_total_usd": 422411.71,
+   "full_bid_share_usd": 0.118,
+   "full_total_usd": 422414.36,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 865,
+   "latency_ms": 1045,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -222,25 +242,25 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0338,
+   "candidate_side_share": 0.0341,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T04:54:37.934768+00:00",
+   "ts": "2026-12-23T04:56:48.040750+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
    "near_bid_usd": 26516.98,
-   "near_ask_usd": 94142.78,
+   "near_ask_usd": 94131.98,
    "near_bid_qty": 105592.31,
-   "near_ask_qty": 132200.68,
+   "near_ask_qty": 132185.68,
    "near_bid_levels": 5,
    "near_ask_levels": 4,
-   "total_near_usd": 120659.76,
+   "total_near_usd": 120648.96,
    "bid_share": 0.2198,
    "share_basis": "usd",
    "bid_share_usd": 0.2198,
@@ -249,11 +269,11 @@
    "side_share": 0.7802,
    "one_sided": false,
    "full_bid_share_usd": 0.2139,
-   "full_total_usd": 150263.88,
+   "full_total_usd": 150253.08,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 499,
+   "latency_ms": 740,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -268,9 +288,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1238,
-  "NCAAB": 640,
-  "NBA": 944,
-  "NFL": 564
+  "NCAAF": 815,
+  "NCAAB": 894,
+  "NBA": 565,
+  "NFL": 878
  }
 }
