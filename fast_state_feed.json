@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T23:40:41.693300+00:00",
+ "generated_at": "2026-12-23T23:42:39.652464+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "5:35 - 2nd Quarter",
+   "detail": "5:10 - 2nd Quarter",
    "period": 2,
-   "clock": "5:35",
+   "clock": "5:10",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -25,15 +25,15 @@
      "id": "2636"
     }
    ],
-   "possession": "UTSA Roadrunners",
-   "down_distance": "4th & 7 at UTSA 33",
-   "last_play": "(05:36) No Huddle-Shotgun #2 O.McCown pass incomplete short left to #13 J.Hardy thrown to UTSA45 QB hurried by #47 J.Kepler",
-   "last_play_id": "401874413255",
+   "possession": "Air Force Falcons",
+   "down_distance": "1st & 10 at UTSA 43",
+   "last_play": "(05:14) No Huddle #2 O.Allen rush middle for 40 yards gain to the UTSA43 (#27 J.Rodgers), 1ST DOWN",
+   "last_play_id": "401874413263",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9738,
-    "awayWinPercentage": 0.0262,
-    "secondsLeft": 2136
+    "homeWinPercentage": 0.9794,
+    "awayWinPercentage": 0.02059999999999995,
+    "secondsLeft": 2110
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "5:35 - 2nd Quarter",
    "possession": "UTSA Roadrunners",
    "last_play": "(05:36) No Huddle-Shotgun #2 O.McCown pass incomplete short left to #13 J.Hardy thrown to UTSA45 QB hurried by #47 J.Kepler"
+  },
+  {
+   "ts": "2026-12-23T23:42:39.651780+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "5:10 - 2nd Quarter",
+   "possession": "Air Force Falcons",
+   "last_play": "(05:14) No Huddle #2 O.Allen rush middle for 40 yards gain to the UTSA43 (#27 J.Rodgers), 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1446,
-  "NCAAB": 797,
-  "NBA": 914,
-  "NFL": 1003
+  "NCAAF": 1346,
+  "NCAAB": 798,
+  "NBA": 1135,
+  "NFL": 771
  }
 }
