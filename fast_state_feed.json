@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-23T22:40:41.808970+00:00",
+ "generated_at": "2026-12-23T22:42:43.211565+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "12:11 - 1st Quarter",
+   "detail": "10:48 - 1st Quarter",
    "period": 1,
-   "clock": "12:11",
+   "clock": "10:48",
    "teams": [
     {
      "name": "Air Force Falcons",
      "abbr": "AFA",
-     "score": 0,
+     "score": 7,
      "home_away": "home",
      "id": "2005"
     },
@@ -25,16 +25,11 @@
      "id": "2636"
     }
    ],
-   "possession": "Air Force Falcons",
-   "down_distance": "3rd & 7 at UTSA 45",
-   "last_play": "(12:14) No Huddle #5 E.Medders rush middle for 3 yards gain to the UTSA45 (#5 D.White; #53 E.Osondu)",
-   "last_play_id": "40187441328",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5298,
-    "awayWinPercentage": 0.47019999999999995,
-    "secondsLeft": 3431
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(C. Cremascoli KICK)",
+   "last_play_id": "-90051590",
+   "win_prob": {}
   }
  ],
  "events": [
@@ -53,14 +48,32 @@
    "detail": "12:11 - 1st Quarter",
    "possession": "Air Force Falcons",
    "last_play": "(12:14) No Huddle #5 E.Medders rush middle for 3 yards gain to the UTSA45 (#5 D.White; #53 E.Osondu)"
+  },
+  {
+   "ts": "2026-12-23T22:42:43.210924+00:00",
+   "type": "score",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "team": "Air Force Falcons",
+   "from": 0,
+   "to": 7,
+   "detail": "10:48 - 1st Quarter",
+   "last_play": "(C. Cremascoli KICK)"
+  },
+  {
+   "ts": "2026-12-23T22:42:43.210951+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "10:48 - 1st Quarter",
+   "possession": null,
+   "last_play": "(C. Cremascoli KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1174,
-  "NCAAB": 863,
-  "NBA": 974,
-  "NFL": 1275
+  "NCAAF": 1165,
+  "NCAAB": 842,
+  "NBA": 1098,
+  "NFL": 949
  }
 }
