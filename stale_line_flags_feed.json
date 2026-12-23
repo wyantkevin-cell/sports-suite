@@ -1,203 +1,27 @@
 {
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-24T01:10:00Z",
-      "edge_pp": 1.58,
-      "edge_pp_shrunk": 0.79,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.2972,
-        "novig_taker": 0.324,
-        "prophetx_taker": 0.4017
-      },
-      "ev_pct": 8.19,
-      "event_id": "a215e7359254ae74596ad8c6867202ab",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "20-25",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": 2.54,
-        "novig_taker": 5.77,
-        "prophetx_taker": 6.17
-      },
-      "flagged_at": "2026-12-23T19:32:31.632498+00:00",
-      "game": "Minnesota Timberwolves @ Milwaukee Bucks",
-      "gate_qualifies_pp": false,
-      "id": "f74c73b36fd66745",
-      "last_flagged_at": "2026-12-23T20:02:28.015570+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.2081,
-      "pinnacle_last_update": "2026-12-23T20:02:11Z",
-      "pinnacle_quote_age_secs": 17.0,
-      "point": null,
-      "rank_score_pp": 0.4017,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Milwaukee Bucks",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.1923,
-      "soft_price_american": 420,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "kalshi_taker",
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-23T22:30:00Z",
-      "edge_pp": 1.22,
-      "edge_pp_shrunk": 0.61,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.6809,
-        "novig_taker": 0.0568,
-        "prophetx_taker": 0.149
-      },
-      "ev_pct": 5.01,
-      "event_id": "af8900e946a6840c2f6e9b3af9282d8e",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "25-35",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -0.28,
-        "novig_taker": 2.74,
-        "prophetx_taker": 3.12
-      },
-      "flagged_at": "2026-12-23T19:02:42.822097+00:00",
-      "game": "UTSA Roadrunners @ Air Force Falcons",
-      "gate_qualifies_pp": false,
-      "id": "7bdbd9d272370f6d",
-      "last_flagged_at": "2026-12-23T20:02:31.029955+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.2561,
-      "pinnacle_last_update": "2026-12-23T20:02:26Z",
-      "pinnacle_quote_age_secs": 5.0,
-      "point": null,
-      "rank_score_pp": 0.149,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "UTSA Roadrunners",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.2439,
-      "soft_price_american": 310,
-      "sport": "americanfootball_ncaaf",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-23T20:30:00Z",
-      "edge_pp": 1.07,
-      "edge_pp_shrunk": 0.535,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -1.156,
-        "novig_taker": -0.1897,
-        "prophetx_taker": -0.0689
-      },
-      "ev_pct": 2.63,
-      "event_id": "f90ab791968432700ab792d579fad387",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "35-55",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.51,
-        "novig_taker": 0.85,
-        "prophetx_taker": 1.15
-      },
-      "flagged_at": "2026-12-23T17:47:35.618645+00:00",
-      "game": "Boise State Broncos @ New Mexico Lobos",
-      "gate_qualifies_pp": false,
-      "id": "0c45d830314c95f2",
-      "last_flagged_at": "2026-12-23T20:02:30.049213+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.4189,
-      "pinnacle_last_update": "2026-12-23T20:02:27Z",
-      "pinnacle_quote_age_secs": 3.0,
-      "point": null,
-      "rank_score_pp": -0.0689,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Boise State Broncos",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.4082,
-      "soft_price_american": 145,
-      "sport": "basketball_ncaab",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-23T20:30:00Z",
-      "edge_pp": 1.07,
-      "edge_pp_shrunk": 0.535,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -1.156,
-        "novig_taker": -0.1897,
-        "prophetx_taker": -0.0689
-      },
-      "ev_pct": 2.63,
-      "event_id": "f90ab791968432700ab792d579fad387",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "35-55",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.51,
-        "novig_taker": 0.85,
-        "prophetx_taker": 1.15
-      },
-      "flagged_at": "2026-12-23T17:47:35.618645+00:00",
-      "game": "Boise State Broncos @ New Mexico Lobos",
-      "gate_qualifies_pp": false,
-      "id": "3b7215f2473b7fac",
-      "last_flagged_at": "2026-12-23T20:02:30.049213+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.4189,
-      "pinnacle_last_update": "2026-12-23T20:02:27Z",
-      "pinnacle_quote_age_secs": 3.0,
-      "point": null,
-      "rank_score_pp": -0.0689,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Boise State Broncos",
-      "soft_book": "hardrockbet",
-      "soft_implied_prob": 0.4082,
-      "soft_price_american": 145,
-      "sport": "basketball_ncaab",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    }
-  ],
-  "generated_at": "2026-12-23T20:02:33.684384+00:00",
+  "flags": [],
+  "generated_at": "2026-12-23T20:17:42.432906+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {
-      "20-25": 1,
-      "25-35": 1,
-      "35-55": 2
-    },
+    "buckets_after_cap": {},
     "buckets_before_cap": {
-      "20-25": 3,
-      "25-35": 1,
-      "35-55": 2
+      "20-25": 3
     },
-    "dropped_lt25_fair": 2,
+    "dropped_lt25_fair": 3,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 4,
-    "flags_before_cap": 6,
+    "flags_after_cap": 0,
+    "flags_before_cap": 3,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.25,
+    "lt25_frac_after_cap": null,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-23T20:02:31.036353+00:00",
+  "snapshot_generated_at": "2026-12-23T20:17:37.086868+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
