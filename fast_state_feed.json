@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T00:06:40.025398+00:00",
+ "generated_at": "2026-12-23T00:08:39.296131+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "11:47 - 3rd Quarter",
+   "detail": "11:01 - 3rd Quarter",
    "period": 3,
-   "clock": "11:47",
+   "clock": "11:01",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Toledo Rockets",
-   "down_distance": "2nd & 8 at GASO 24",
-   "last_play": "(12:14) No Huddle-Shotgun #4 A.Ison rush middle for 2 yards gain to the GS 24 (#90 O.Brown; #9 F.Davies)",
-   "last_play_id": "401874410452",
+   "down_distance": "1st & Goal at GASO 10",
+   "last_play": "(11:22) No Huddle-Shotgun #11 W.Moses pass complete short right to #4 A.Ison caught at GS 10, for 10 yards to the GS 10, End Of Play, 1ST DOWN",
+   "last_play_id": "401874410460",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8446,
-    "awayWinPercentage": 0.15539999999999998,
-    "secondsLeft": 1630
+    "homeWinPercentage": 0.8171,
+    "awayWinPercentage": 0.18289999999999995,
+    "secondsLeft": 1564
    }
   },
   {
@@ -98,29 +98,29 @@
    "sport": "NCAAB",
    "espn_id": "401909794",
    "name": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "17:57 - 2nd Half",
+   "detail": "16:54 - 2nd Half",
    "period": 2,
-   "clock": "17:57",
+   "clock": "16:54",
    "teams": [
     {
      "name": "Kansas Jayhawks",
      "abbr": "KU",
-     "score": 48,
+     "score": 50,
      "home_away": "home",
      "id": "2305"
     },
     {
      "name": "Indiana State Sycamores",
      "abbr": "INST",
-     "score": 29,
+     "score": 33,
      "home_away": "away",
      "id": "282"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Indiana State Offensive Rebound.",
-   "last_play_id": "401909794123454874",
+   "last_play": "Leroy Blyden Jr. makes free throw 2 of 2",
+   "last_play_id": "401909794123455170",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -131,9 +131,9 @@
    "sport": "NCAAB",
    "espn_id": "401916295",
    "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "detail": "17:16 - 1st Half",
+   "detail": "16:23 - 1st Half",
    "period": 1,
-   "clock": "17:16",
+   "clock": "16:23",
    "teams": [
     {
      "name": "Indiana Hoosiers",
@@ -145,39 +145,23 @@
     {
      "name": "Fairleigh Dickinson Knights",
      "abbr": "FDU",
-     "score": 0,
+     "score": 2,
      "home_away": "away",
      "id": "161"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Vophcy Prophete subbing in for Fairleigh Dickinson",
-   "last_play_id": "401916295123454848",
+   "last_play": "Foul on David Jevtic.",
+   "last_play_id": "401916295123455197",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.993,
-    "awayWinPercentage": 0.007000000000000006
+    "homeWinPercentage": 0.992,
+    "awayWinPercentage": 0.008000000000000007
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T00:02:38.887420+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "14:07 - 3rd Quarter",
-   "possession": "Georgia Southern Eagles",
-   "last_play": "(14:18) No Huddle-Shotgun #7 M.Johnson pass complete short left to #19 J.Dallas caught at GS 22, for 2 yards to the GS 22 (#4 D.Watkins), out of bounds"
-  },
-  {
-   "ts": "2026-12-23T00:02:38.887455+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "Alessio Calamita subbing in for Indiana State"
-  },
   {
    "ts": "2026-12-23T00:04:40.175302+00:00",
    "type": "play",
@@ -247,14 +231,68 @@
    "detail": "17:16 - 1st Half",
    "possession": null,
    "last_play": "Vophcy Prophete subbing in for Fairleigh Dickinson"
+  },
+  {
+   "ts": "2026-12-23T00:08:39.295439+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "11:01 - 3rd Quarter",
+   "possession": "Toledo Rockets",
+   "last_play": "(11:22) No Huddle-Shotgun #11 W.Moses pass complete short right to #4 A.Ison caught at GS 10, for 10 yards to the GS 10, End Of Play, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-23T00:08:39.295480+00:00",
+   "type": "score",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "team": "Kansas Jayhawks",
+   "from": 48,
+   "to": 50,
+   "detail": "16:54 - 2nd Half",
+   "last_play": "Leroy Blyden Jr. makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T00:08:39.295485+00:00",
+   "type": "score",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "team": "Indiana State Sycamores",
+   "from": 29,
+   "to": 33,
+   "detail": "16:54 - 2nd Half",
+   "last_play": "Leroy Blyden Jr. makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T00:08:39.295487+00:00",
+   "type": "play",
+   "game": "Indiana State Sycamores at Kansas Jayhawks",
+   "detail": "16:54 - 2nd Half",
+   "possession": null,
+   "last_play": "Leroy Blyden Jr. makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T00:08:39.295491+00:00",
+   "type": "score",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "team": "Fairleigh Dickinson Knights",
+   "from": 0,
+   "to": 2,
+   "detail": "16:23 - 1st Half",
+   "last_play": "Foul on David Jevtic."
+  },
+  {
+   "ts": "2026-12-23T00:08:39.295493+00:00",
+   "type": "play",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "detail": "16:23 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on David Jevtic."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1428,
-  "NCAAB": 908,
-  "NBA": 705,
-  "NFL": 926
+  "NCAAF": 1256,
+  "NCAAB": 989,
+  "NBA": 885,
+  "NFL": 892
  }
 }
