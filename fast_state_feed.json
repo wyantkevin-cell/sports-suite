@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:52:37.276813+00:00",
+ "generated_at": "2026-12-23T21:54:38.250238+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "8:13 - 2nd Half",
+   "detail": "7:48 - 2nd Half",
    "period": 2,
-   "clock": "8:13",
+   "clock": "7:48",
    "teams": [
     {
      "name": "UConn Huskies",
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Elmarko Jackson makes layup",
-   "last_play_id": "401920578123488789",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401920578123488793",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -71,22 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T21:48:38.808065+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "8:57 - 4th Quarter",
-   "possession": "Louisiana Ragin' Cajuns",
-   "last_play": "(09:33) Shotgun #24 S.Blanco rush right for 4 yards gain to the U of L35 (#5 R.Billings)"
-  },
-  {
-   "ts": "2026-12-23T21:48:38.808091+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "9:40 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Colben Landrew."
-  },
   {
    "ts": "2026-12-23T21:50:37.722825+00:00",
    "type": "play",
@@ -158,14 +142,22 @@
    "detail": "8:13 - 2nd Half",
    "possession": null,
    "last_play": "Elmarko Jackson makes layup"
+  },
+  {
+   "ts": "2026-12-23T21:54:38.249561+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "7:48 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1365,
-  "NCAAB": 863,
-  "NBA": 614,
-  "NFL": 727
+  "NCAAF": 1052,
+  "NCAAB": 493,
+  "NBA": 844,
+  "NFL": 682
  }
 }
