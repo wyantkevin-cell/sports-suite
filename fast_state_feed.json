@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T23:18:41.581790+00:00",
+ "generated_at": "2026-12-23T23:20:43.102272+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "14:54 - 2nd Quarter",
+   "detail": "14:16 - 2nd Quarter",
    "period": 2,
-   "clock": "14:54",
+   "clock": "14:16",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -25,11 +25,16 @@
      "id": "2636"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(C. Cremascoli KICK)",
-   "last_play_id": "-90051697",
-   "win_prob": {}
+   "possession": "UTSA Roadrunners",
+   "down_distance": "3rd & 10 at UTSA 25",
+   "last_play": "(14:16) No Huddle-Shotgun #2 O.McCown pass incomplete short right",
+   "last_play_id": "401874413171",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.8913,
+    "awayWinPercentage": 0.10870000000000002,
+    "secondsLeft": 2656
+   }
   }
  ],
  "events": [
@@ -50,14 +55,22 @@
    "detail": "14:54 - 2nd Quarter",
    "possession": null,
    "last_play": "(C. Cremascoli KICK)"
+  },
+  {
+   "ts": "2026-12-23T23:20:43.085737+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "14:16 - 2nd Quarter",
+   "possession": "UTSA Roadrunners",
+   "last_play": "(14:16) No Huddle-Shotgun #2 O.McCown pass incomplete short right"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1118,
-  "NCAAB": 641,
-  "NBA": 1195,
-  "NFL": 939
+  "NCAAF": 2103,
+  "NCAAB": 1297,
+  "NBA": 1994,
+  "NFL": 1914
  }
 }
