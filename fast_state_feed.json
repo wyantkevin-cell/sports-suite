@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T22:38:45.159230+00:00",
+ "generated_at": "2026-12-23T22:40:41.808970+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "13:21 - 1st Quarter",
+   "detail": "12:11 - 1st Quarter",
    "period": 1,
-   "clock": "13:21",
+   "clock": "12:11",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Air Force Falcons",
-   "down_distance": "1st & 10 at UTSA 48",
-   "last_play": "(13:34) No Huddle #44 R.Conti rush left for 20 yards gain to the UTSA48 (#2 O.Pewee), 1ST DOWN",
-   "last_play_id": "40187441320",
+   "down_distance": "3rd & 7 at UTSA 45",
+   "last_play": "(12:14) No Huddle #5 E.Medders rush middle for 3 yards gain to the UTSA45 (#5 D.White; #53 E.Osondu)",
+   "last_play_id": "40187441328",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5505,
-    "awayWinPercentage": 0.4495,
-    "secondsLeft": 3508
+    "homeWinPercentage": 0.5298,
+    "awayWinPercentage": 0.47019999999999995,
+    "secondsLeft": 3431
    }
   }
  ],
@@ -45,14 +45,22 @@
    "detail": "13:21 - 1st Quarter",
    "possession": "Air Force Falcons",
    "last_play": "(13:34) No Huddle #44 R.Conti rush left for 20 yards gain to the UTSA48 (#2 O.Pewee), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-23T22:40:41.808409+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "12:11 - 1st Quarter",
+   "possession": "Air Force Falcons",
+   "last_play": "(12:14) No Huddle #5 E.Medders rush middle for 3 yards gain to the UTSA45 (#5 D.White; #53 E.Osondu)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1614,
-  "NCAAB": 1007,
-  "NBA": 943,
-  "NFL": 1728
+  "NCAAF": 1174,
+  "NCAAB": 863,
+  "NBA": 974,
+  "NFL": 1275
  }
 }
