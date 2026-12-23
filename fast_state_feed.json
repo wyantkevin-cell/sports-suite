@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:58:39.536084+00:00",
+ "generated_at": "2026-12-23T04:00:41.637516+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "Washington Huskies",
      "abbr": "WASH",
-     "score": 31,
+     "score": 38,
      "home_away": "home",
      "id": "264"
     },
@@ -27,60 +27,55 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(08:09) Shotgun #1 D.Williams Jr. rush right for 1 yard gain to the Ariz00 TOUCHDOWN, clock 08:07",
-   "last_play_id": "401874411505",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9918,
-    "awayWinPercentage": 0.008199999999999985,
-    "secondsLeft": 1387
-   }
+   "last_play": "(T. Robles KICK)",
+   "last_play_id": "-90050250",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926775",
    "name": "Western Michigan Broncos at USC Trojans",
-   "detail": "2:19 - 1st Half",
+   "detail": "1:20 - 1st Half",
    "period": 1,
-   "clock": "2:19",
+   "clock": "1:20",
    "teams": [
     {
      "name": "USC Trojans",
      "abbr": "USC",
-     "score": 30,
+     "score": 32,
      "home_away": "home",
      "id": "30"
     },
     {
      "name": "Western Michigan Broncos",
      "abbr": "WMU",
-     "score": 19,
+     "score": 22,
      "home_away": "away",
      "id": "2711"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Darius Ratliff Defensive Rebound.",
-   "last_play_id": "401926775123481067",
+   "last_play": "Jaylen Washington makes 24-foot three point jumper (Rob Lee Jr. assists)",
+   "last_play_id": "401926775123481094",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.985,
-    "awayWinPercentage": 0.015000000000000013
+    "homeWinPercentage": 0.982,
+    "awayWinPercentage": 0.018000000000000016
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910171",
    "name": "Dallas Mavericks at Golden State Warriors",
-   "detail": "5:59 - 1st Quarter",
+   "detail": "5:23 - 1st Quarter",
    "period": 1,
-   "clock": "5:59",
+   "clock": "5:23",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 16,
+     "score": 20,
      "home_away": "home",
      "id": "9"
     },
@@ -94,70 +89,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Graham Ike offensive rebound",
-   "last_play_id": "40191017172",
+   "last_play": "Brandon Williams makes driving layup (Graham Ike assists)",
+   "last_play_id": "40191017187",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.394,
-    "awayWinPercentage": 0.606
+    "homeWinPercentage": 0.473,
+    "awayWinPercentage": 0.527
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T03:55:33.200650+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "9:35 - 3rd Quarter",
-   "possession": "Washington Huskies",
-   "last_play": "(09:45) Shotgun #1 D.Williams Jr. rush middle for 11 yards gain to the Ariz32 (#7 M.Warren), 1ST DOWN, PENALTY Ariz Personal Foul (#7 M.Warren) 15 yards from Ariz32 to Ariz17, 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-23T03:55:33.200675+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "Western Michigan Broncos",
-   "from": 17,
-   "to": 19,
-   "detail": "2:24 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-23T03:55:33.200680+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "2:24 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-23T03:55:33.200684+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 11,
-   "to": 14,
-   "detail": "6:49 - 1st Quarter",
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-23T03:55:33.200686+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Dallas Mavericks",
-   "from": 12,
-   "to": 17,
-   "detail": "6:49 - 1st Quarter",
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-23T03:55:33.200689+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "detail": "6:49 - 1st Quarter",
-   "possession": null,
-   "last_play": "Warriors Full timeout"
-  },
   {
    "ts": "2026-12-23T03:58:38.924527+00:00",
    "type": "play",
@@ -201,6 +142,70 @@
    "detail": "5:59 - 1st Quarter",
    "possession": null,
    "last_play": "Graham Ike offensive rebound"
+  },
+  {
+   "ts": "2026-12-23T04:00:40.908775+00:00",
+   "type": "score",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "team": "Washington Huskies",
+   "from": 31,
+   "to": 38,
+   "detail": "8:07 - 3rd Quarter",
+   "last_play": "(T. Robles KICK)"
+  },
+  {
+   "ts": "2026-12-23T04:00:40.908809+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "8:07 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(T. Robles KICK)"
+  },
+  {
+   "ts": "2026-12-23T04:00:40.908817+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "USC Trojans",
+   "from": 30,
+   "to": 32,
+   "detail": "1:20 - 1st Half",
+   "last_play": "Jaylen Washington makes 24-foot three point jumper (Rob Lee Jr. assists)"
+  },
+  {
+   "ts": "2026-12-23T04:00:40.908821+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "Western Michigan Broncos",
+   "from": 19,
+   "to": 22,
+   "detail": "1:20 - 1st Half",
+   "last_play": "Jaylen Washington makes 24-foot three point jumper (Rob Lee Jr. assists)"
+  },
+  {
+   "ts": "2026-12-23T04:00:40.908825+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "1:20 - 1st Half",
+   "possession": null,
+   "last_play": "Jaylen Washington makes 24-foot three point jumper (Rob Lee Jr. assists)"
+  },
+  {
+   "ts": "2026-12-23T04:00:40.908830+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 16,
+   "to": 20,
+   "detail": "5:23 - 1st Quarter",
+   "last_play": "Brandon Williams makes driving layup (Graham Ike assists)"
+  },
+  {
+   "ts": "2026-12-23T04:00:40.908835+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "detail": "5:23 - 1st Quarter",
+   "possession": null,
+   "last_play": "Brandon Williams makes driving layup (Graham Ike assists)"
   }
  ],
  "price_velocity": [],
@@ -209,31 +214,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T03:58:38.940015+00:00",
+   "ts": "2026-12-23T04:00:40.930688+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7482.58,
-   "near_ask_usd": 231555.29,
-   "near_bid_qty": 30246.95,
-   "near_ask_qty": 327780.88,
+   "near_bid_usd": 7226.35,
+   "near_ask_usd": 99972.06,
+   "near_bid_qty": 29269.95,
+   "near_ask_qty": 141788.88,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 239037.87,
-   "bid_share": 0.0313,
+   "total_near_usd": 107198.41,
+   "bid_share": 0.0674,
    "share_basis": "usd",
-   "bid_share_usd": 0.0313,
-   "bid_share_qty": 0.0845,
+   "bid_share_usd": 0.0674,
+   "bid_share_qty": 0.1711,
    "dominant_side": "ask",
-   "side_share": 0.9687,
+   "side_share": 0.9326,
    "one_sided": false,
-   "full_bid_share_usd": 0.1095,
-   "full_total_usd": 462444.09,
+   "full_bid_share_usd": 0.1546,
+   "full_total_usd": 332182.6,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 595,
+   "latency_ms": 637,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -242,38 +247,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0313,
+   "candidate_side_share": 0.0674,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T03:58:38.940496+00:00",
+   "ts": "2026-12-23T04:00:40.931155+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 30660.43,
-   "near_ask_usd": 99556.29,
-   "near_bid_qty": 122523.84,
-   "near_ask_qty": 140132.05,
-   "near_bid_levels": 5,
+   "near_bid_usd": 25979.84,
+   "near_ask_usd": 90540.51,
+   "near_bid_qty": 103560.84,
+   "near_ask_qty": 127244.92,
+   "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 130216.72,
-   "bid_share": 0.2355,
+   "total_near_usd": 116520.35,
+   "bid_share": 0.223,
    "share_basis": "usd",
-   "bid_share_usd": 0.2355,
-   "bid_share_qty": 0.4665,
+   "bid_share_usd": 0.223,
+   "bid_share_qty": 0.4487,
    "dominant_side": "ask",
-   "side_share": 0.7645,
+   "side_share": 0.777,
    "one_sided": false,
-   "full_bid_share_usd": 0.2292,
-   "full_total_usd": 165252.63,
+   "full_bid_share_usd": 0.2078,
+   "full_total_usd": 149989.13,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 447,
+   "latency_ms": 705,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -283,14 +288,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2355,
+   "candidate_side_share": 0.223,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1245,
-  "NCAAB": 556,
-  "NBA": 724,
-  "NFL": 632
+  "NCAAF": 1180,
+  "NCAAB": 828,
+  "NBA": 605,
+  "NFL": 847
  }
 }
