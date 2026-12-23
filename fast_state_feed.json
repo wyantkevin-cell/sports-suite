@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:32:38.495698+00:00",
+ "generated_at": "2026-12-23T20:34:38.034772+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,14 +35,14 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "8:25 - 1st Half",
+   "detail": "7:38 - 1st Half",
    "period": 1,
-   "clock": "8:25",
+   "clock": "7:38",
    "teams": [
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 25,
+     "score": 28,
      "home_away": "home",
      "id": "41"
     },
@@ -56,62 +56,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Oskar Giltay subbing in for UConn",
-   "last_play_id": "401920578123487996",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401920578123488041",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.986,
-    "awayWinPercentage": 0.014000000000000012
+    "homeWinPercentage": 0.991,
+    "awayWinPercentage": 0.009000000000000008
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T20:29:25.545897+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "team": "Louisiana Ragin' Cajuns",
-   "from": 14,
-   "to": 21,
-   "detail": "0:27 - 2nd Quarter",
-   "last_play": "(T. Sterner KICK)"
-  },
-  {
-   "ts": "2026-12-23T20:29:25.545921+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "0:27 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(T. Sterner KICK)"
-  },
-  {
-   "ts": "2026-12-23T20:29:25.545927+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "UConn Huskies",
-   "from": 22,
-   "to": 24,
-   "detail": "10:32 - 1st Half",
-   "last_play": "Na'jai Hines makes 6-foot dunk (Colben Landrew assists)"
-  },
-  {
-   "ts": "2026-12-23T20:29:25.545930+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "Georgetown Hoyas",
-   "from": 5,
-   "to": 8,
-   "detail": "10:32 - 1st Half",
-   "last_play": "Na'jai Hines makes 6-foot dunk (Colben Landrew assists)"
-  },
-  {
-   "ts": "2026-12-23T20:29:25.545933+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "10:32 - 1st Half",
-   "possession": null,
-   "last_play": "Na'jai Hines makes 6-foot dunk (Colben Landrew assists)"
-  },
   {
    "ts": "2026-12-23T20:30:39.364825+00:00",
    "type": "score",
@@ -157,14 +111,32 @@
    "detail": "8:25 - 1st Half",
    "possession": null,
    "last_play": "Oskar Giltay subbing in for UConn"
+  },
+  {
+   "ts": "2026-12-23T20:34:38.034157+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "UConn Huskies",
+   "from": 25,
+   "to": 28,
+   "detail": "7:38 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T20:34:38.034181+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "7:38 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 875,
-  "NCAAB": 596,
-  "NBA": 1043,
-  "NFL": 597
+  "NCAAF": 937,
+  "NCAAB": 430,
+  "NBA": 762,
+  "NFL": 792
  }
 }
