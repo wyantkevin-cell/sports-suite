@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:04:37.581348+00:00",
+ "generated_at": "2026-12-23T22:06:41.678606+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "3:59 - 2nd Half",
+   "detail": "3:45 - 2nd Half",
    "period": 2,
-   "clock": "3:59",
+   "clock": "3:45",
    "teams": [
     {
      "name": "UConn Huskies",
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401920578123488884",
+   "last_play": "Vince Iwuchukwu subbing in for Georgetown",
+   "last_play_id": "401920578123488899",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -71,32 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T22:00:39.663596+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "3:48 - 4th Quarter",
-   "possession": "Jacksonville State Gamecocks",
-   "last_play": "(04:08) No Huddle-Shotgun #6 J.Likely rush middle for 13 yards gain to the Jax St41 (#35 C.Jacob), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-23T22:00:39.663624+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "Georgetown Hoyas",
-   "from": 50,
-   "to": 55,
-   "detail": "4:52 - 2nd Half",
-   "last_play": "UConn Timeout"
-  },
-  {
-   "ts": "2026-12-23T22:00:39.663629+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "4:52 - 2nd Half",
-   "possession": null,
-   "last_play": "UConn Timeout"
-  },
   {
    "ts": "2026-12-23T22:02:39.015431+00:00",
    "type": "play",
@@ -130,14 +104,22 @@
    "detail": "2:00 - 4th Quarter",
    "possession": "Jacksonville State Gamecocks",
    "last_play": "Timeout Jacksonville State, clock 02:00"
+  },
+  {
+   "ts": "2026-12-23T22:06:41.677901+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "3:45 - 2nd Half",
+   "possession": null,
+   "last_play": "Vince Iwuchukwu subbing in for Georgetown"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1097,
-  "NCAAB": 641,
-  "NBA": 880,
-  "NFL": 1058
+  "NCAAF": 1698,
+  "NCAAB": 1051,
+  "NBA": 1492,
+  "NFL": 1279
  }
 }
