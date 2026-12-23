@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T21:20:41.372497+00:00",
+ "generated_at": "2026-12-23T21:22:39.299204+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874412",
    "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "0:58 - 3rd Quarter",
+   "detail": "0:52 - 3rd Quarter",
    "period": 3,
-   "clock": "0:58",
+   "clock": "0:52",
    "teams": [
     {
      "name": "Jacksonville State Gamecocks",
@@ -35,29 +35,29 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "16:58 - 2nd Half",
+   "detail": "16:23 - 2nd Half",
    "period": 2,
-   "clock": "16:58",
+   "clock": "16:23",
    "teams": [
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 49,
+     "score": 52,
      "home_away": "home",
      "id": "41"
     },
     {
      "name": "Georgetown Hoyas",
      "abbr": "GTWN",
-     "score": 28,
+     "score": 29,
      "home_away": "away",
      "id": "46"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Caleb Williams subbing in for Georgetown",
-   "last_play_id": "401920578123488593",
+   "last_play": "Vince Iwuchukwu makes free throw 2 of 2",
+   "last_play_id": "401920578123488609",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.998,
@@ -66,32 +66,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T21:16:39.519741+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "3:08 - 3rd Quarter",
-   "possession": "Louisiana Ragin' Cajuns",
-   "last_play": "(03:14) Shotgun #24 S.Blanco rush right for 3 yards gain to the Jax St22 (#0 M.Butler)"
-  },
-  {
-   "ts": "2026-12-23T21:16:39.519767+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "UConn Huskies",
-   "from": 41,
-   "to": 42,
-   "detail": "19:41 - 2nd Half",
-   "last_play": "Colben Landrew makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-23T21:16:39.519772+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "19:41 - 2nd Half",
-   "possession": null,
-   "last_play": "Colben Landrew makes free throw 1 of 2"
-  },
   {
    "ts": "2026-12-23T21:18:41.657275+00:00",
    "type": "score",
@@ -183,14 +157,42 @@
    "detail": "16:58 - 2nd Half",
    "possession": null,
    "last_play": "Caleb Williams subbing in for Georgetown"
+  },
+  {
+   "ts": "2026-12-23T21:22:39.298610+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "UConn Huskies",
+   "from": 49,
+   "to": 52,
+   "detail": "16:23 - 2nd Half",
+   "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T21:22:39.298635+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "Georgetown Hoyas",
+   "from": 28,
+   "to": 29,
+   "detail": "16:23 - 2nd Half",
+   "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T21:22:39.298639+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "16:23 - 2nd Half",
+   "possession": null,
+   "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 905,
-  "NCAAB": 848,
-  "NBA": 748,
-  "NFL": 1122
+  "NCAAF": 818,
+  "NCAAB": 511,
+  "NBA": 523,
+  "NFL": 1339
  }
 }
