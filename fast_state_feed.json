@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:40:40.994968+00:00",
+ "generated_at": "2026-12-23T20:42:41.825043+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,14 +35,14 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "6:11 - 1st Half",
+   "detail": "5:10 - 1st Half",
    "period": 1,
-   "clock": "6:11",
+   "clock": "5:10",
    "teams": [
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 31,
+     "score": 33,
      "home_away": "home",
      "id": "41"
     },
@@ -56,12 +56,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Vince Iwuchukwu subbing in for Georgetown",
-   "last_play_id": "401920578123488138",
+   "last_play": "team  misses shot",
+   "last_play_id": "401920578123488159",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.992,
-    "awayWinPercentage": 0.008000000000000007
+    "homeWinPercentage": 0.995,
+    "awayWinPercentage": 0.0050000000000000044
    }
   }
  ],
@@ -101,14 +101,32 @@
    "detail": "6:11 - 1st Half",
    "possession": null,
    "last_play": "Vince Iwuchukwu subbing in for Georgetown"
+  },
+  {
+   "ts": "2026-12-23T20:42:41.824508+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "UConn Huskies",
+   "from": 31,
+   "to": 33,
+   "detail": "5:10 - 1st Half",
+   "last_play": "team  misses shot"
+  },
+  {
+   "ts": "2026-12-23T20:42:41.824530+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "5:10 - 1st Half",
+   "possession": null,
+   "last_play": "team  misses shot"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1800,
-  "NCAAB": 446,
-  "NBA": 771,
-  "NFL": 647
+  "NCAAF": 1801,
+  "NCAAB": 880,
+  "NBA": 860,
+  "NFL": 1154
  }
 }
