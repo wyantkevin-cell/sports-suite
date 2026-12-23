@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:32:41.962371+00:00",
+ "generated_at": "2026-12-23T23:34:46.834162+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "Air Force Falcons",
      "abbr": "AFA",
-     "score": 23,
+     "score": 24,
      "home_away": "home",
      "id": "2005"
     },
@@ -27,25 +27,17 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(06:50) No Huddle #20 K.Sack rush left for 1 yard gain to the UTSA00 TOUCHDOWN, clock 06:52",
-   "last_play_id": "401874413225",
+   "last_play": "PENALTY UTSA Personal Foul (#10 L.Brown Jr.) 15 yards from AFA35 to AFA50. NO PLAY",
+   "last_play_id": "401874413232",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9626,
-    "awayWinPercentage": 0.03739999999999999,
+    "homeWinPercentage": 0.9716,
+    "awayWinPercentage": 0.02839999999999998,
     "secondsLeft": 2212
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T23:28:43.002355+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "10:28 - 2nd Quarter",
-   "possession": "Air Force Falcons",
-   "last_play": "(10:44) No Huddle-Shotgun #28 G.LaDue rush right for 6 yards gain to the AFA44 (#21 J.Dickerson; #22 E.Newell), 1ST DOWN"
-  },
   {
    "ts": "2026-12-23T23:30:42.212048+00:00",
    "type": "play",
@@ -71,14 +63,32 @@
    "detail": "6:50 - 2nd Quarter",
    "possession": null,
    "last_play": "(06:50) No Huddle #20 K.Sack rush left for 1 yard gain to the UTSA00 TOUCHDOWN, clock 06:52"
+  },
+  {
+   "ts": "2026-12-23T23:34:46.833150+00:00",
+   "type": "score",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "team": "Air Force Falcons",
+   "from": 23,
+   "to": 24,
+   "detail": "6:50 - 2nd Quarter",
+   "last_play": "PENALTY UTSA Personal Foul (#10 L.Brown Jr.) 15 yards from AFA35 to AFA50. NO PLAY"
+  },
+  {
+   "ts": "2026-12-23T23:34:46.833183+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "6:50 - 2nd Quarter",
+   "possession": null,
+   "last_play": "PENALTY UTSA Personal Foul (#10 L.Brown Jr.) 15 yards from AFA35 to AFA50. NO PLAY"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1795,
-  "NCAAB": 836,
-  "NBA": 706,
-  "NFL": 888
+  "NCAAF": 1175,
+  "NCAAB": 895,
+  "NBA": 1177,
+  "NFL": 943
  }
 }
