@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:48:39.622394+00:00",
+ "generated_at": "2026-12-23T04:50:38.880920+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,9 +26,9 @@
     }
    ],
    "possession": "Washington Huskies",
-   "down_distance": "1st & 10 at ASU 46",
-   "last_play": "(06:05) No Huddle-Shotgun #2 J.Fette pass incomplete short middle to #7 R.Vines-Bright thrown to Ariz49 broken up by #90 E.Davis, TURNOVER ON DOWNS",
-   "last_play_id": "401874411704",
+   "down_distance": null,
+   "last_play": "Timeout Arizona State, clock 06:03",
+   "last_play_id": "401874411710",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -40,9 +40,9 @@
    "sport": "NCAAB",
    "espn_id": "401926775",
    "name": "Western Michigan Broncos at USC Trojans",
-   "detail": "11:59 - 2nd Half",
+   "detail": "11:16 - 2nd Half",
    "period": 2,
-   "clock": "11:59",
+   "clock": "11:16",
    "teams": [
     {
      "name": "USC Trojans",
@@ -61,12 +61,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Adonis Ratliff makes free throw 2 of 2",
-   "last_play_id": "401926775123482529",
+   "last_play": "Julien Gomez subbing in for Western Michigan",
+   "last_play_id": "401926775123482592",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.994,
-    "awayWinPercentage": 0.006000000000000005
+    "homeWinPercentage": 0.995,
+    "awayWinPercentage": 0.0050000000000000044
    }
   },
   {
@@ -104,70 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T04:44:41.072362+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "7:20 - 4th Quarter",
-   "possession": "Arizona State Sun Devils",
-   "last_play": "(07:34) #93 H.Green punt 32 yards to the Ariz06"
-  },
-  {
-   "ts": "2026-12-23T04:44:41.072390+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "USC Trojans",
-   "from": 54,
-   "to": 55,
-   "detail": "11:59 - 2nd Half",
-   "last_play": "Foul on Mason Bendinger."
-  },
-  {
-   "ts": "2026-12-23T04:44:41.072394+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "Western Michigan Broncos",
-   "from": 39,
-   "to": 41,
-   "detail": "11:59 - 2nd Half",
-   "last_play": "Foul on Mason Bendinger."
-  },
-  {
-   "ts": "2026-12-23T04:44:41.072397+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "11:59 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Mason Bendinger."
-  },
-  {
-   "ts": "2026-12-23T04:44:41.072401+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 56,
-   "to": 58,
-   "detail": "Halftime",
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-23T04:44:41.072403+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Dallas Mavericks",
-   "from": 63,
-   "to": 66,
-   "detail": "Halftime",
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-23T04:44:41.072405+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "End of the 2nd Quarter"
-  },
   {
    "ts": "2026-12-23T04:46:40.029367+00:00",
    "type": "play",
@@ -209,6 +145,22 @@
    "detail": "11:59 - 2nd Half",
    "possession": null,
    "last_play": "Adonis Ratliff makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T04:50:38.139870+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "6:03 - 4th Quarter",
+   "possession": "Washington Huskies",
+   "last_play": "Timeout Arizona State, clock 06:03"
+  },
+  {
+   "ts": "2026-12-23T04:50:38.139900+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "11:16 - 2nd Half",
+   "possession": null,
+   "last_play": "Julien Gomez subbing in for Western Michigan"
   }
  ],
  "price_velocity": [],
@@ -217,18 +169,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T04:48:38.979852+00:00",
+   "ts": "2026-12-23T04:50:38.163608+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 6974.14,
-   "near_ask_usd": 194701.67,
+   "near_bid_usd": 6977.44,
+   "near_ask_usd": 194651.27,
    "near_bid_qty": 28137.1,
-   "near_ask_qty": 275727.38,
+   "near_ask_qty": 275657.38,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 201675.81,
+   "total_near_usd": 201628.71,
    "bid_share": 0.0346,
    "share_basis": "usd",
    "bid_share_usd": 0.0346,
@@ -236,12 +188,12 @@
    "dominant_side": "ask",
    "side_share": 0.9654,
    "one_sided": false,
-   "full_bid_share_usd": 0.1181,
-   "full_total_usd": 422812.29,
+   "full_bid_share_usd": 0.1182,
+   "full_total_usd": 422793.25,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 512,
+   "latency_ms": 285,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -257,31 +209,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T04:48:38.980489+00:00",
+   "ts": "2026-12-23T04:50:38.164051+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 26526.81,
-   "near_ask_usd": 88470.08,
-   "near_bid_qty": 105590.18,
-   "near_ask_qty": 124322.88,
+   "near_bid_usd": 26557.89,
+   "near_ask_usd": 94142.78,
+   "near_bid_qty": 105725.31,
+   "near_ask_qty": 132200.68,
    "near_bid_levels": 5,
    "near_ask_levels": 4,
-   "total_near_usd": 114996.89,
-   "bid_share": 0.2307,
+   "total_near_usd": 120700.67,
+   "bid_share": 0.22,
    "share_basis": "usd",
-   "bid_share_usd": 0.2307,
-   "bid_share_qty": 0.4593,
+   "bid_share_usd": 0.22,
+   "bid_share_qty": 0.4444,
    "dominant_side": "ask",
-   "side_share": 0.7693,
+   "side_share": 0.78,
    "one_sided": false,
-   "full_bid_share_usd": 0.2223,
-   "full_total_usd": 144601.02,
+   "full_bid_share_usd": 0.2141,
+   "full_total_usd": 150304.79,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 641,
+   "latency_ms": 716,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -291,14 +243,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2307,
+   "candidate_side_share": 0.22,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 951,
-  "NCAAB": 893,
-  "NBA": 608,
-  "NFL": 956
+  "NCAAF": 812,
+  "NCAAB": 548,
+  "NBA": 692,
+  "NFL": 401
  }
 }
