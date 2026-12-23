@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T23:54:46.197366+00:00",
+ "generated_at": "2026-12-23T23:56:42.761831+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "0:32 - 2nd Quarter",
+   "detail": "0:18 - 2nd Quarter",
    "period": 2,
-   "clock": "0:32",
+   "clock": "0:18",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -27,25 +27,17 @@
    ],
    "possession": "UTSA Roadrunners",
    "down_distance": null,
-   "last_play": "Timeout UTSA, clock 00:32",
-   "last_play_id": "401874413324",
+   "last_play": "Timeout UTSA, clock 00:28",
+   "last_play_id": "401874413334",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9918,
-    "awayWinPercentage": 0.008199999999999985,
-    "secondsLeft": 1832
+    "homeWinPercentage": 0.9833,
+    "awayWinPercentage": 0.016700000000000048,
+    "secondsLeft": 1828
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T23:50:42.969388+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "2:00 - 2nd Quarter",
-   "possession": "UTSA Roadrunners",
-   "last_play": "Timeout UTSA, clock 02:00"
-  },
   {
    "ts": "2026-12-23T23:52:43.991557+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "0:32 - 2nd Quarter",
    "possession": "UTSA Roadrunners",
    "last_play": "Timeout UTSA, clock 00:32"
+  },
+  {
+   "ts": "2026-12-23T23:56:42.745738+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "0:18 - 2nd Quarter",
+   "possession": "UTSA Roadrunners",
+   "last_play": "Timeout UTSA, clock 00:28"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2099,
-  "NCAAB": 2349,
-  "NBA": 2945,
-  "NFL": 2544
+  "NCAAF": 3068,
+  "NCAAB": 1108,
+  "NBA": 1649,
+  "NFL": 1691
  }
 }
