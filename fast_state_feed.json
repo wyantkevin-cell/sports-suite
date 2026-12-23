@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T01:00:43.350688+00:00",
+ "generated_at": "2026-12-23T01:02:39.413157+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "10:36 - 4th Quarter",
+   "detail": "10:01 - 4th Quarter",
    "period": 4,
-   "clock": "10:36",
+   "clock": "10:01",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -25,24 +25,24 @@
      "id": "2649"
     }
    ],
-   "possession": "Toledo Rockets",
-   "down_distance": "2nd & 4 at TOL 33",
-   "last_play": "(10:47) No Huddle-Shotgun #20 C.Smith rush middle for 6 yards gain to the TOL33 (#2 A.Sears)",
-   "last_play_id": "401874410662",
+   "possession": "Georgia Southern Eagles",
+   "down_distance": "1st & 10 at GASO 8",
+   "last_play": "(10:07) #47 M.Meincke punt 59 yards to the GS 08",
+   "last_play_id": "401874410672",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8787,
-    "awayWinPercentage": 0.12129999999999996,
-    "secondsLeft": 636
+    "homeWinPercentage": 0.9031,
+    "awayWinPercentage": 0.09689999999999999,
+    "secondsLeft": 601
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "2:21 - 2nd Half",
+   "detail": "1:55 - 2nd Half",
    "period": 2,
-   "clock": "2:21",
+   "clock": "1:55",
    "teams": [
     {
      "name": "LSU Tigers",
@@ -54,15 +54,15 @@
     {
      "name": "Louisiana Ragin' Cajuns",
      "abbr": "UL",
-     "score": 56,
+     "score": 57,
      "home_away": "away",
      "id": "309"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Skyy Clark makes 27-foot three point jumper (Donovan Dent assists)",
-   "last_play_id": "401921813123463386",
+   "last_play": "Jamyron Keller makes free throw 2 of 2",
+   "last_play_id": "401921813123463535",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -102,14 +102,14 @@
    "sport": "NBA",
    "espn_id": "401910169",
    "name": "Toronto Raptors at Washington Wizards",
-   "detail": "6:32 - 2nd Quarter",
+   "detail": "6:06 - 2nd Quarter",
    "period": 2,
-   "clock": "6:32",
+   "clock": "6:06",
    "teams": [
     {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "score": 39,
+     "score": 41,
      "home_away": "home",
      "id": "27"
     },
@@ -123,164 +123,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ja'Kobe Walter enters the game for Malachi Smith",
-   "last_play_id": "401910169268",
+   "last_play": "Allen Graves defensive rebound",
+   "last_play_id": "401910169280",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.588,
-    "awayWinPercentage": 0.41200000000000003
+    "homeWinPercentage": 0.641,
+    "awayWinPercentage": 0.359
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T00:56:39.565715+00:00",
-   "type": "score",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "team": "Georgia Southern Eagles",
-   "from": 20,
-   "to": 21,
-   "detail": "10:55 - 4th Quarter",
-   "last_play": "(T. Bryant KICK)"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565749+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "10:55 - 4th Quarter",
-   "possession": null,
-   "last_play": "(T. Bryant KICK)"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565755+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "LSU Tigers",
-   "from": 69,
-   "to": 71,
-   "detail": "3:46 - 2nd Half",
-   "last_play": "Louisiana Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565758+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "Louisiana Ragin' Cajuns",
-   "from": 54,
-   "to": 56,
-   "detail": "3:46 - 2nd Half",
-   "last_play": "Louisiana Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565760+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "3:46 - 2nd Half",
-   "possession": null,
-   "last_play": "Louisiana Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565764+00:00",
-   "type": "score",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "team": "Michigan State Spartans",
-   "from": 89,
-   "to": 94,
-   "detail": "1:56 - 2nd Half",
-   "last_play": "Michigan State Timeout"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565766+00:00",
-   "type": "score",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "team": "Oakland Golden Grizzlies",
-   "from": 50,
-   "to": 52,
-   "detail": "1:56 - 2nd Half",
-   "last_play": "Michigan State Timeout"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565768+00:00",
-   "type": "play",
-   "game": "Oakland Golden Grizzlies at Michigan State Spartans",
-   "detail": "1:56 - 2nd Half",
-   "possession": null,
-   "last_play": "Michigan State Timeout"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565770+00:00",
-   "type": "score",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "team": "Kansas Jayhawks",
-   "from": 86,
-   "to": 88,
-   "detail": "0:30 - 2nd Half",
-   "last_play": "Will Thengvall Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565773+00:00",
-   "type": "play",
-   "game": "Indiana State Sycamores at Kansas Jayhawks",
-   "detail": "0:30 - 2nd Half",
-   "possession": null,
-   "last_play": "Will Thengvall Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565775+00:00",
-   "type": "score",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "team": "Indiana Hoosiers",
-   "from": 52,
-   "to": 57,
-   "detail": "0:37 - 1st Half",
-   "last_play": "Sam Alexis subbing in for Indiana"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565777+00:00",
-   "type": "score",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "team": "Fairleigh Dickinson Knights",
-   "from": 31,
-   "to": 32,
-   "detail": "0:37 - 1st Half",
-   "last_play": "Sam Alexis subbing in for Indiana"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565779+00:00",
-   "type": "play",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "detail": "0:37 - 1st Half",
-   "possession": null,
-   "last_play": "Sam Alexis subbing in for Indiana"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565781+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 29,
-   "to": 32,
-   "detail": "8:17 - 2nd Quarter",
-   "last_play": "Alijah Martin defensive rebound"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565783+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Toronto Raptors",
-   "from": 27,
-   "to": 29,
-   "detail": "8:17 - 2nd Quarter",
-   "last_play": "Alijah Martin defensive rebound"
-  },
-  {
-   "ts": "2026-12-23T00:56:39.565785+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Washington Wizards",
-   "detail": "8:17 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Alijah Martin defensive rebound"
-  },
   {
    "ts": "2026-12-23T00:58:41.019974+00:00",
    "type": "play",
@@ -416,6 +268,50 @@
    "detail": "6:32 - 2nd Quarter",
    "possession": null,
    "last_play": "Ja'Kobe Walter enters the game for Malachi Smith"
+  },
+  {
+   "ts": "2026-12-23T01:02:38.925430+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "10:01 - 4th Quarter",
+   "possession": "Georgia Southern Eagles",
+   "last_play": "(10:07) #47 M.Meincke punt 59 yards to the GS 08"
+  },
+  {
+   "ts": "2026-12-23T01:02:38.925462+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "Louisiana Ragin' Cajuns",
+   "from": 56,
+   "to": 57,
+   "detail": "1:55 - 2nd Half",
+   "last_play": "Jamyron Keller makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T01:02:38.925467+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "1:55 - 2nd Half",
+   "possession": null,
+   "last_play": "Jamyron Keller makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T01:02:38.925472+00:00",
+   "type": "score",
+   "game": "Toronto Raptors at Washington Wizards",
+   "team": "Washington Wizards",
+   "from": 39,
+   "to": 41,
+   "detail": "6:06 - 2nd Quarter",
+   "last_play": "Allen Graves defensive rebound"
+  },
+  {
+   "ts": "2026-12-23T01:02:38.925474+00:00",
+   "type": "play",
+   "game": "Toronto Raptors at Washington Wizards",
+   "detail": "6:06 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Allen Graves defensive rebound"
   }
  ],
  "price_velocity": [],
@@ -424,31 +320,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-houbap-tcu-2026-12-22",
-   "ts": "2026-12-23T01:00:42.821388+00:00",
+   "ts": "2026-12-23T01:02:38.946144+00:00",
    "best_bid": 0.02,
    "best_ask": 0.03,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 150.91,
-   "near_ask_usd": 33118.52,
-   "near_bid_qty": 8513.25,
-   "near_ask_qty": 35306.61,
+   "near_bid_usd": 668.08,
+   "near_ask_usd": 59468.46,
+   "near_bid_qty": 45627.79,
+   "near_ask_qty": 62569.7,
    "near_bid_levels": 2,
    "near_ask_levels": 6,
-   "total_near_usd": 33269.43,
-   "bid_share": 0.0045,
+   "total_near_usd": 60136.54,
+   "bid_share": 0.0111,
    "share_basis": "usd",
-   "bid_share_usd": 0.0045,
-   "bid_share_qty": 0.1943,
+   "bid_share_usd": 0.0111,
+   "bid_share_qty": 0.4217,
    "dominant_side": "ask",
-   "side_share": 0.9955,
+   "side_share": 0.9889,
    "one_sided": false,
-   "full_bid_share_usd": 0.0018,
-   "full_total_usd": 82075.46,
+   "full_bid_share_usd": 0.0059,
+   "full_total_usd": 112567.71,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 529,
+   "latency_ms": 466,
    "game": "Houston Christian Huskies @ TCU Horned Frogs",
    "side": "Houston Christian Huskies",
    "sport": "basketball_ncaab",
@@ -458,14 +354,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Huskies",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0045,
+   "candidate_side_share": 0.0111,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1323,
-  "NCAAB": 923,
-  "NBA": 748,
-  "NFL": 772
+  "NCAAF": 1219,
+  "NCAAB": 877,
+  "NBA": 818,
+  "NFL": 615
  }
 }
