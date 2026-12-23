@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T23:46:45.989709+00:00",
+ "generated_at": "2026-12-23T23:48:48.141072+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "3:12 - 2nd Quarter",
+   "detail": "2:00 - 2nd Quarter",
    "period": 2,
-   "clock": "3:12",
+   "clock": "2:00",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -25,22 +25,19 @@
      "id": "2636"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(C. Cremascoli KICK)",
-   "last_play_id": "-90051826",
-   "win_prob": {}
+   "possession": "UTSA Roadrunners",
+   "down_distance": "1st & 10 at AF 49",
+   "last_play": "(02:10) No Huddle-Shotgun #2 O.McCown pass complete short right to #89 B.Young Jr. caught at UTSA49, for 8 yards to the AFA49 (#2 K.Johnson), out of bounds, 1ST DOWN",
+   "last_play_id": "401874413298",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9871,
+    "awayWinPercentage": 0.012900000000000023,
+    "secondsLeft": 1928
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T23:42:39.651780+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "5:10 - 2nd Quarter",
-   "possession": "Air Force Falcons",
-   "last_play": "(05:14) No Huddle #2 O.Allen rush middle for 40 yards gain to the UTSA43 (#27 J.Rodgers), 1ST DOWN"
-  },
   {
    "ts": "2026-12-23T23:44:39.456032+00:00",
    "type": "play",
@@ -66,14 +63,22 @@
    "detail": "3:12 - 2nd Quarter",
    "possession": null,
    "last_play": "(C. Cremascoli KICK)"
+  },
+  {
+   "ts": "2026-12-23T23:48:48.135125+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "UTSA Roadrunners",
+   "last_play": "(02:10) No Huddle-Shotgun #2 O.McCown pass complete short right to #89 B.Young Jr. caught at UTSA49, for 8 yards to the AFA49 (#2 K.Johnson), out of bounds, 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1986,
-  "NCAAB": 2432,
-  "NBA": 3133,
-  "NFL": 1774
+  "NCAAF": 3710,
+  "NCAAB": 1826,
+  "NBA": 2022,
+  "NFL": 2097
  }
 }
