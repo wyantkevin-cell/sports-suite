@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T05:06:38.100530+00:00",
+ "generated_at": "2026-12-23T05:08:38.975475+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "0:47 - 4th Quarter",
+   "detail": "End of 4th Quarter",
    "period": 4,
-   "clock": "0:47",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -26,47 +26,47 @@
     }
    ],
    "possession": "Washington Huskies",
-   "down_distance": "3rd & 11 at WASH 6",
-   "last_play": "PENALTY Wash Personal Foul (#11 J.Clay) 5 yards from Wash11 to Wash06. NO PLAY",
-   "last_play_id": "401874411774",
+   "down_distance": null,
+   "last_play": "End of 4th quarter.",
+   "last_play_id": "401874411786",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009,
-    "secondsLeft": 48
+    "homeWinPercentage": 1.0,
+    "awayWinPercentage": 0.0,
+    "secondsLeft": 0
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926775",
    "name": "Western Michigan Broncos at USC Trojans",
-   "detail": "5:46 - 2nd Half",
+   "detail": "4:44 - 2nd Half",
    "period": 2,
-   "clock": "5:46",
+   "clock": "4:44",
    "teams": [
     {
      "name": "USC Trojans",
      "abbr": "USC",
-     "score": 67,
+     "score": 68,
      "home_away": "home",
      "id": "30"
     },
     {
      "name": "Western Michigan Broncos",
      "abbr": "WMU",
-     "score": 53,
+     "score": 57,
      "home_away": "away",
      "id": "2711"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tanner Hayhurst Steal.",
-   "last_play_id": "401926775123482924",
+   "last_play": "Foul on Augustinas Kiudulas.",
+   "last_play_id": "401926775123482954",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.994,
-    "awayWinPercentage": 0.006000000000000005
+    "homeWinPercentage": 0.988,
+    "awayWinPercentage": 0.01200000000000001
    }
   },
   {
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Warriors offensive team rebound",
-   "last_play_id": "401910171431",
+   "last_play": "Warriors Full timeout",
+   "last_play_id": "401910171434",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.069,
@@ -104,52 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T05:02:38.583754+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "Western Michigan Broncos",
-   "from": 46,
-   "to": 50,
-   "detail": "6:41 - 2nd Half",
-   "last_play": "Adonis Ratliff misses 26-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-23T05:02:38.583782+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "6:41 - 2nd Half",
-   "possession": null,
-   "last_play": "Adonis Ratliff misses 26-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-23T05:02:38.583787+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 58,
-   "to": 61,
-   "detail": "10:27 - 3rd Quarter",
-   "last_play": "Morez Johnson Jr. offensive rebound"
-  },
-  {
-   "ts": "2026-12-23T05:02:38.583791+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Dallas Mavericks",
-   "from": 66,
-   "to": 73,
-   "detail": "10:27 - 3rd Quarter",
-   "last_play": "Morez Johnson Jr. offensive rebound"
-  },
-  {
-   "ts": "2026-12-23T05:02:38.583793+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "detail": "10:27 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Morez Johnson Jr. offensive rebound"
-  },
   {
    "ts": "2026-12-23T05:04:39.193126+00:00",
    "type": "play",
@@ -277,6 +231,50 @@
    "detail": "7:48 - 3rd Quarter",
    "possession": null,
    "last_play": "Warriors offensive team rebound"
+  },
+  {
+   "ts": "2026-12-23T05:08:38.352040+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "End of 4th Quarter",
+   "possession": "Washington Huskies",
+   "last_play": "End of 4th quarter."
+  },
+  {
+   "ts": "2026-12-23T05:08:38.352067+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "USC Trojans",
+   "from": 67,
+   "to": 68,
+   "detail": "4:44 - 2nd Half",
+   "last_play": "Foul on Augustinas Kiudulas."
+  },
+  {
+   "ts": "2026-12-23T05:08:38.352072+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "Western Michigan Broncos",
+   "from": 53,
+   "to": 57,
+   "detail": "4:44 - 2nd Half",
+   "last_play": "Foul on Augustinas Kiudulas."
+  },
+  {
+   "ts": "2026-12-23T05:08:38.352075+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "4:44 - 2nd Half",
+   "possession": null,
+   "last_play": "Foul on Augustinas Kiudulas."
+  },
+  {
+   "ts": "2026-12-23T05:08:38.352079+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "detail": "7:48 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Warriors Full timeout"
   }
  ],
  "price_velocity": [],
@@ -285,31 +283,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T05:06:37.724343+00:00",
+   "ts": "2026-12-23T05:08:38.367534+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7681.42,
-   "near_ask_usd": 221912.29,
-   "near_bid_qty": 30822.34,
-   "near_ask_qty": 314084.46,
+   "near_bid_usd": 7598.68,
+   "near_ask_usd": 100685.08,
+   "near_bid_qty": 30490.34,
+   "near_ask_qty": 142618.86,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 229593.71,
-   "bid_share": 0.0335,
+   "total_near_usd": 108283.76,
+   "bid_share": 0.0702,
    "share_basis": "usd",
-   "bid_share_usd": 0.0335,
-   "bid_share_qty": 0.0894,
+   "bid_share_usd": 0.0702,
+   "bid_share_qty": 0.1761,
    "dominant_side": "ask",
-   "side_share": 0.9665,
+   "side_share": 0.9298,
    "one_sided": false,
-   "full_bid_share_usd": 0.112,
-   "full_total_usd": 450844.7,
+   "full_bid_share_usd": 0.153,
+   "full_total_usd": 329538.36,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 375,
+   "latency_ms": 607,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -318,38 +316,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0335,
+   "candidate_side_share": 0.0702,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T05:06:37.724789+00:00",
+   "ts": "2026-12-23T05:08:38.368012+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 27778.2,
-   "near_ask_usd": 97076.51,
-   "near_bid_qty": 110651.74,
-   "near_ask_qty": 136422.06,
+   "near_bid_usd": 27779.45,
+   "near_ask_usd": 96479.95,
+   "near_bid_qty": 110656.74,
+   "near_ask_qty": 135564.06,
    "near_bid_levels": 5,
    "near_ask_levels": 4,
-   "total_near_usd": 124854.71,
-   "bid_share": 0.2225,
+   "total_near_usd": 124259.4,
+   "bid_share": 0.2236,
    "share_basis": "usd",
-   "bid_share_usd": 0.2225,
-   "bid_share_qty": 0.4478,
+   "bid_share_usd": 0.2236,
+   "bid_share_qty": 0.4494,
    "dominant_side": "ask",
-   "side_share": 0.7775,
+   "side_share": 0.7764,
    "one_sided": false,
-   "full_bid_share_usd": 0.2142,
-   "full_total_usd": 155028.53,
+   "full_bid_share_usd": 0.2162,
+   "full_total_usd": 154653.96,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 361,
+   "latency_ms": 491,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -359,14 +357,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2225,
+   "candidate_side_share": 0.2236,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 873,
-  "NCAAB": 520,
-  "NBA": 449,
-  "NFL": 976
+  "NCAAF": 933,
+  "NCAAB": 1599,
+  "NBA": 1137,
+  "NFL": 427
  }
 }
