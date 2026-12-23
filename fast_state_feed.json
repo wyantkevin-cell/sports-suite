@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T21:30:38.990254+00:00",
+ "generated_at": "2026-12-23T21:32:44.348304+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874412",
    "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "14:52 - 4th Quarter",
+   "detail": "14:46 - 4th Quarter",
    "period": 4,
-   "clock": "14:52",
+   "clock": "14:46",
    "teams": [
     {
      "name": "Jacksonville State Gamecocks",
@@ -40,9 +40,9 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "13:24 - 2nd Half",
+   "detail": "12:56 - 2nd Half",
    "period": 2,
-   "clock": "13:24",
+   "clock": "12:56",
    "teams": [
     {
      "name": "UConn Huskies",
@@ -54,39 +54,23 @@
     {
      "name": "Georgetown Hoyas",
      "abbr": "GTWN",
-     "score": 32,
+     "score": 35,
      "home_away": "away",
      "id": "46"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Georgetown Defensive Rebound.",
-   "last_play_id": "401920578123488645",
+   "last_play": "Gabriel Landeira subbing in for Georgetown",
+   "last_play_id": "401920578123488660",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
+    "homeWinPercentage": 0.998,
+    "awayWinPercentage": 0.0020000000000000018
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T21:26:40.987269+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "15:00 - 4th Quarter",
-   "possession": "Jacksonville State Gamecocks",
-   "last_play": "End of 3rd quarter."
-  },
-  {
-   "ts": "2026-12-23T21:26:40.987307+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "15:17 - 2nd Half",
-   "possession": null,
-   "last_play": "Jayden Ross bad pass\nturnover"
-  },
   {
    "ts": "2026-12-23T21:28:39.865138+00:00",
    "type": "score",
@@ -140,14 +124,32 @@
    "detail": "13:24 - 2nd Half",
    "possession": null,
    "last_play": "Georgetown Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-23T21:32:44.347704+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "Georgetown Hoyas",
+   "from": 32,
+   "to": 35,
+   "detail": "12:56 - 2nd Half",
+   "last_play": "Gabriel Landeira subbing in for Georgetown"
+  },
+  {
+   "ts": "2026-12-23T21:32:44.347726+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "12:56 - 2nd Half",
+   "possession": null,
+   "last_play": "Gabriel Landeira subbing in for Georgetown"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 973,
-  "NCAAB": 718,
-  "NBA": 802,
-  "NFL": 664
+  "NCAAF": 1282,
+  "NCAAB": 618,
+  "NBA": 846,
+  "NFL": 815
  }
 }
