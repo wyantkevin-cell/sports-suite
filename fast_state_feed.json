@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T01:16:42.741904+00:00",
+ "generated_at": "2026-12-23T01:18:49.119016+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874410",
    "name": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "7:23 - 4th Quarter",
+   "detail": "6:30 - 4th Quarter",
    "period": 4,
-   "clock": "7:23",
+   "clock": "6:30",
    "teams": [
     {
      "name": "Georgia Southern Eagles",
@@ -26,28 +26,28 @@
     }
    ],
    "possession": "Georgia Southern Eagles",
-   "down_distance": "1st & 10 at GASO 18",
-   "last_play": "(07:27) #47 M.Meincke punt 55 yards to the GS 10 muffed by #7 N.Mangham at GS 10 recovered by GS  #7 N.Mangham at GS 02 #7 N.Mangham return 23 yards to the GS 25 (#12 M.Conteh), out of bounds PENALTY TOL Personal Foul (#15 M.Ezirim) 15 yards from GS 03 to GS 18, 1ST DOWN",
-   "last_play_id": "401874410711",
+   "down_distance": "2nd & 2 at GASO 26",
+   "last_play": "(07:22) No Huddle-Shotgun #9 W.Bryan rush right for 8 yards gain to the GS 26 (#10 J.Fox; #96 N.Chandler)",
+   "last_play_id": "401874410724",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9497,
-    "awayWinPercentage": 0.05030000000000001,
-    "secondsLeft": 443
+    "homeWinPercentage": 0.9473,
+    "awayWinPercentage": 0.05269999999999997,
+    "secondsLeft": 436
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401916295",
    "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "detail": "18:24 - 2nd Half",
+   "detail": "17:28 - 2nd Half",
    "period": 2,
-   "clock": "18:24",
+   "clock": "17:28",
    "teams": [
     {
      "name": "Indiana Hoosiers",
      "abbr": "IU",
-     "score": 61,
+     "score": 63,
      "home_away": "home",
      "id": "84"
     },
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "JR Jacobs traveling turnover",
-   "last_play_id": "401916295123465529",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401916295123465758",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,96 +73,70 @@
    "sport": "NBA",
    "espn_id": "401910169",
    "name": "Toronto Raptors at Washington Wizards",
-   "detail": "42.2 - 2nd Quarter",
+   "detail": "0.0 - 2nd Quarter",
    "period": 2,
-   "clock": "42.2",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "score": 48,
+     "score": 54,
      "home_away": "home",
      "id": "27"
     },
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 51,
+     "score": 56,
      "home_away": "away",
      "id": "28"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Immanuel Quickley makes free throw 1 of 1",
-   "last_play_id": "401910169360",
+   "last_play": "AJ Dybantsa makes 25-foot three point step back jumpshot (Trae Young assists)",
+   "last_play_id": "401910169375",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.32,
-    "awayWinPercentage": 0.6799999999999999
+    "homeWinPercentage": 0.413,
+    "awayWinPercentage": 0.587
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910170",
    "name": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "9:15 - 1st Quarter",
+   "detail": "8:06 - 1st Quarter",
    "period": 1,
-   "clock": "9:15",
+   "clock": "8:06",
    "teams": [
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 8,
+     "score": 11,
      "home_away": "home",
      "id": "25"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 6,
+     "score": 12,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Duncan Robinson personal foul",
-   "last_play_id": "40191017025",
+   "last_play": "Isaiah Joe makes 25-foot shot",
+   "last_play_id": "40191017036",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.568,
-    "awayWinPercentage": 0.43200000000000005
+    "homeWinPercentage": 0.491,
+    "awayWinPercentage": 0.509
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T01:12:42.702330+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "7:58 - 4th Quarter",
-   "possession": "Toledo Rockets",
-   "last_play": "(08:14) No Huddle-Shotgun #11 W.Moses rush right for 3 yards gain to the TOL36 (#1 B.Tyson)"
-  },
-  {
-   "ts": "2026-12-23T01:12:42.702374+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Toronto Raptors",
-   "from": 43,
-   "to": 45,
-   "detail": "2:41 - 2nd Quarter",
-   "last_play": "Wizards Full timeout"
-  },
-  {
-   "ts": "2026-12-23T01:12:42.702380+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Washington Wizards",
-   "detail": "2:41 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Wizards Full timeout"
-  },
   {
    "ts": "2026-12-23T01:14:39.603687+00:00",
    "type": "play",
@@ -280,56 +254,96 @@
    "detail": "9:15 - 1st Quarter",
    "possession": null,
    "last_play": "Duncan Robinson personal foul"
+  },
+  {
+   "ts": "2026-12-23T01:18:49.118355+00:00",
+   "type": "play",
+   "game": "Toledo Rockets at Georgia Southern Eagles",
+   "detail": "6:30 - 4th Quarter",
+   "possession": "Georgia Southern Eagles",
+   "last_play": "(07:22) No Huddle-Shotgun #9 W.Bryan rush right for 8 yards gain to the GS 26 (#10 J.Fox; #96 N.Chandler)"
+  },
+  {
+   "ts": "2026-12-23T01:18:49.118386+00:00",
+   "type": "score",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "team": "Indiana Hoosiers",
+   "from": 61,
+   "to": 63,
+   "detail": "17:28 - 2nd Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T01:18:49.118391+00:00",
+   "type": "play",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "detail": "17:28 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T01:18:49.118394+00:00",
+   "type": "score",
+   "game": "Toronto Raptors at Washington Wizards",
+   "team": "Washington Wizards",
+   "from": 48,
+   "to": 54,
+   "detail": "0.0 - 2nd Quarter",
+   "last_play": "AJ Dybantsa makes 25-foot three point step back jumpshot (Trae Young assists)"
+  },
+  {
+   "ts": "2026-12-23T01:18:49.118397+00:00",
+   "type": "score",
+   "game": "Toronto Raptors at Washington Wizards",
+   "team": "Toronto Raptors",
+   "from": 51,
+   "to": 56,
+   "detail": "0.0 - 2nd Quarter",
+   "last_play": "AJ Dybantsa makes 25-foot three point step back jumpshot (Trae Young assists)"
+  },
+  {
+   "ts": "2026-12-23T01:18:49.118399+00:00",
+   "type": "play",
+   "game": "Toronto Raptors at Washington Wizards",
+   "detail": "0.0 - 2nd Quarter",
+   "possession": null,
+   "last_play": "AJ Dybantsa makes 25-foot three point step back jumpshot (Trae Young assists)"
+  },
+  {
+   "ts": "2026-12-23T01:18:49.118401+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "team": "Oklahoma City Thunder",
+   "from": 8,
+   "to": 11,
+   "detail": "8:06 - 1st Quarter",
+   "last_play": "Isaiah Joe makes 25-foot shot"
+  },
+  {
+   "ts": "2026-12-23T01:18:49.118403+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "team": "Detroit Pistons",
+   "from": 6,
+   "to": 12,
+   "detail": "8:06 - 1st Quarter",
+   "last_play": "Isaiah Joe makes 25-foot shot"
+  },
+  {
+   "ts": "2026-12-23T01:18:49.118405+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "detail": "8:06 - 1st Quarter",
+   "possession": null,
+   "last_play": "Isaiah Joe makes 25-foot shot"
   }
  ],
  "price_velocity": [],
- "book_signals": [
-  {
-   "type": "orderbook_imbalance",
-   "venue": "polymarket_us",
-   "market_id": "aec-cbb-wmich-usc-2026-12-22",
-   "ts": "2026-12-23T01:16:42.447090+00:00",
-   "best_bid": 0.02,
-   "best_ask": 0.03,
-   "spread": 0.01,
-   "band": 0.05,
-   "near_bid_usd": 299.06,
-   "near_ask_usd": 55413.73,
-   "near_bid_qty": 20892.06,
-   "near_ask_qty": 58535.77,
-   "near_bid_levels": 2,
-   "near_ask_levels": 6,
-   "total_near_usd": 55712.79,
-   "bid_share": 0.0054,
-   "share_basis": "usd",
-   "bid_share_usd": 0.0054,
-   "bid_share_qty": 0.263,
-   "dominant_side": "ask",
-   "side_share": 0.9946,
-   "one_sided": false,
-   "full_bid_share_usd": 0.0034,
-   "full_total_usd": 87423.15,
-   "signal": true,
-   "min_notional": 50.0,
-   "threshold": 0.7,
-   "latency_ms": 294,
-   "game": "Western Michigan Broncos @ USC Trojans",
-   "side": "Western Michigan Broncos",
-   "sport": "basketball_ncaab",
-   "commence_time": "2026-12-23T03:00:00Z",
-   "fair": 0.0451,
-   "source": "flag_feed",
-   "match": "matched_search+moneyline",
-   "long_team": "Broncos",
-   "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0054,
-   "favors_candidate": false
-  }
- ],
+ "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1374,
-  "NCAAB": 1556,
-  "NBA": 1605,
-  "NFL": 1731
+  "NCAAF": 2669,
+  "NCAAB": 2792,
+  "NBA": 2089,
+  "NFL": 2524
  }
 }
