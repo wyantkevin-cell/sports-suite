@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T02:48:45.682065+00:00",
+ "generated_at": "2026-12-23T02:50:49.555991+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "11:15 - 2nd Quarter",
+   "detail": "9:51 - 2nd Quarter",
    "period": 2,
-   "clock": "11:15",
+   "clock": "9:51",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -26,10 +26,15 @@
     }
    ],
    "possession": "Arizona State Sun Devils",
-   "down_distance": null,
-   "last_play": "(11:20) No Huddle-Shotgun #2 J.Fette sacked for loss of 0 yards to the Ariz35 (#48 J.Lane)",
-   "last_play_id": "401874411273",
-   "win_prob": {}
+   "down_distance": "4th & 7 at ASU 48",
+   "last_play": "(10:07) No Huddle-Shotgun #2 J.Fette pass complete short left to #6 M.Gillis caught at Ariz37, for 9 yards to the Ariz48 (#23 Z.Rainey-Sale)",
+   "last_play_id": "401874411282",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.7839,
+    "awayWinPercentage": 0.21609999999999996,
+    "secondsLeft": 2391
+   }
   },
   {
    "sport": "NBA",
@@ -56,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Thunder Full timeout",
-   "last_play_id": "401910170446",
+   "last_play": "Ebuka Okorie enters the game for John Collins",
+   "last_play_id": "401910170454",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.074,
@@ -66,34 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T02:44:48.527688+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "team": "Oklahoma City Thunder",
-   "from": 72,
-   "to": 76,
-   "detail": "6:09 - 3rd Quarter",
-   "last_play": "Shai Gilgeous-Alexander makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-23T02:44:48.527719+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "team": "Detroit Pistons",
-   "from": 81,
-   "to": 87,
-   "detail": "6:09 - 3rd Quarter",
-   "last_play": "Shai Gilgeous-Alexander makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-23T02:44:48.527726+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "6:09 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Shai Gilgeous-Alexander makes free throw 2 of 2"
-  },
   {
    "ts": "2026-12-23T02:46:43.656364+00:00",
    "type": "score",
@@ -147,14 +124,88 @@
    "detail": "4:28 - 3rd Quarter",
    "possession": null,
    "last_play": "Thunder Full timeout"
+  },
+  {
+   "ts": "2026-12-23T02:50:45.918515+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "9:51 - 2nd Quarter",
+   "possession": "Arizona State Sun Devils",
+   "last_play": "(10:07) No Huddle-Shotgun #2 J.Fette pass complete short left to #6 M.Gillis caught at Ariz37, for 9 yards to the Ariz48 (#23 Z.Rainey-Sale)"
+  },
+  {
+   "ts": "2026-12-23T02:50:45.918542+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "detail": "4:28 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Ebuka Okorie enters the game for John Collins"
+  },
+  {
+   "ts": "2026-12-23T02:50:49.555971+00:00",
+   "type": "orderbook_imbalance",
+   "venue": "polymarket_us",
+   "market_id": "aec-cbb-marq-butl-2026-12-23",
+   "game": "Marquette Golden Eagles @ Butler Bulldogs",
+   "side": "Butler Bulldogs",
+   "dominant_side": "bid",
+   "side_share": 0.8143,
+   "bid_share": 0.8143,
+   "total_near_usd": 5902.56,
+   "best_bid": 0.74,
+   "best_ask": 0.76,
+   "favors_candidate": false,
+   "candidate_side_share": 0.1857
   }
  ],
  "price_velocity": [],
- "book_signals": [],
+ "book_signals": [
+  {
+   "type": "orderbook_imbalance",
+   "venue": "polymarket_us",
+   "market_id": "aec-cbb-marq-butl-2026-12-23",
+   "ts": "2026-12-23T02:50:48.647178+00:00",
+   "best_bid": 0.74,
+   "best_ask": 0.76,
+   "spread": 0.02,
+   "band": 0.05,
+   "near_bid_usd": 4806.2,
+   "near_ask_usd": 1096.36,
+   "near_bid_qty": 6668.88,
+   "near_ask_qty": 5193.48,
+   "near_bid_levels": 6,
+   "near_ask_levels": 6,
+   "total_near_usd": 5902.56,
+   "bid_share": 0.8143,
+   "share_basis": "usd",
+   "bid_share_usd": 0.8143,
+   "bid_share_qty": 0.5622,
+   "dominant_side": "bid",
+   "side_share": 0.8143,
+   "one_sided": false,
+   "full_bid_share_usd": 0.7521,
+   "full_total_usd": 14329.09,
+   "signal": true,
+   "min_notional": 50.0,
+   "threshold": 0.7,
+   "latency_ms": 908,
+   "game": "Marquette Golden Eagles @ Butler Bulldogs",
+   "side": "Butler Bulldogs",
+   "sport": "basketball_ncaab",
+   "commence_time": "2026-12-23T23:00:00Z",
+   "fair": 0.2645,
+   "source": "flag_feed",
+   "match": "matched_search+moneyline",
+   "long_team": "Golden Eagles",
+   "candidate_is_yes_or_long": false,
+   "candidate_side_share": 0.1857,
+   "favors_candidate": false
+  }
+ ],
  "espn_latency_ms": {
-  "NCAAF": 1317,
-  "NCAAB": 1892,
-  "NBA": 3496,
-  "NFL": 1817
+  "NCAAF": 2780,
+  "NCAAB": 1687,
+  "NBA": 1574,
+  "NFL": 2146
  }
 }
