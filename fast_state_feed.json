@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:28:38.813656+00:00",
+ "generated_at": "2026-12-23T05:30:39.750852+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "USC Trojans",
      "abbr": "USC",
-     "score": 80,
+     "score": 81,
      "home_away": "home",
      "id": "30"
     },
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Darius Ratliff makes 0-foot tip in layup",
-   "last_play_id": "401926775123483153",
+   "last_play": "Darius Ratliff makes free throw 2 of 2",
+   "last_play_id": "401926775123483192",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,93 +39,37 @@
    "sport": "NBA",
    "espn_id": "401910171",
    "name": "Dallas Mavericks at Golden State Warriors",
-   "detail": "1:11 - 3rd Quarter",
+   "detail": "30.4 - 3rd Quarter",
    "period": 3,
-   "clock": "1:11",
+   "clock": "30.4",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 88,
+     "score": 90,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 98,
+     "score": 103,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Max Christie bad pass\nturnover",
-   "last_play_id": "401910171559",
+   "last_play": "Max Christie makes 25-foot three point jumper (Cooper Flagg assists)",
+   "last_play_id": "401910171569",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.117,
-    "awayWinPercentage": 0.883
+    "homeWinPercentage": 0.058,
+    "awayWinPercentage": 0.942
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T05:24:40.825966+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "USC Trojans",
-   "from": 76,
-   "to": 80,
-   "detail": "0:03 - 2nd Half",
-   "last_play": "Jalen Cox misses 26-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-23T05:24:40.825994+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "Western Michigan Broncos",
-   "from": 60,
-   "to": 62,
-   "detail": "0:03 - 2nd Half",
-   "last_play": "Jalen Cox misses 26-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-23T05:24:40.825998+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "0:03 - 2nd Half",
-   "possession": null,
-   "last_play": "Jalen Cox misses 26-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-23T05:24:40.826003+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 81,
-   "to": 83,
-   "detail": "2:37 - 3rd Quarter",
-   "last_play": "Mavericks defensive team rebound"
-  },
-  {
-   "ts": "2026-12-23T05:24:40.826006+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Dallas Mavericks",
-   "from": 95,
-   "to": 98,
-   "detail": "2:37 - 3rd Quarter",
-   "last_play": "Mavericks defensive team rebound"
-  },
-  {
-   "ts": "2026-12-23T05:24:40.826008+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "detail": "2:37 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Mavericks defensive team rebound"
-  },
   {
    "ts": "2026-12-23T05:26:41.084786+00:00",
    "type": "play",
@@ -159,6 +103,52 @@
    "detail": "1:11 - 3rd Quarter",
    "possession": null,
    "last_play": "Max Christie bad pass\nturnover"
+  },
+  {
+   "ts": "2026-12-23T05:30:39.019223+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "USC Trojans",
+   "from": 80,
+   "to": 81,
+   "detail": "0:03 - 2nd Half",
+   "last_play": "Darius Ratliff makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T05:30:39.019255+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "0:03 - 2nd Half",
+   "possession": null,
+   "last_play": "Darius Ratliff makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T05:30:39.019261+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 88,
+   "to": 90,
+   "detail": "30.4 - 3rd Quarter",
+   "last_play": "Max Christie makes 25-foot three point jumper (Cooper Flagg assists)"
+  },
+  {
+   "ts": "2026-12-23T05:30:39.019264+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Dallas Mavericks",
+   "from": 98,
+   "to": 103,
+   "detail": "30.4 - 3rd Quarter",
+   "last_play": "Max Christie makes 25-foot three point jumper (Cooper Flagg assists)"
+  },
+  {
+   "ts": "2026-12-23T05:30:39.019266+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "detail": "30.4 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Max Christie makes 25-foot three point jumper (Cooper Flagg assists)"
   }
  ],
  "price_velocity": [],
@@ -167,31 +157,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T05:28:38.338957+00:00",
+   "ts": "2026-12-23T05:30:39.044766+00:00",
    "best_bid": 0.26,
    "best_ask": 0.27,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 3832.88,
-   "near_ask_usd": 74188.72,
-   "near_bid_qty": 15736.34,
-   "near_ask_qty": 105013.37,
+   "near_bid_usd": 6310.95,
+   "near_ask_usd": 105245.26,
+   "near_bid_qty": 25362.34,
+   "near_ask_qty": 148988.94,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 78021.6,
-   "bid_share": 0.0491,
+   "total_near_usd": 111556.21,
+   "bid_share": 0.0566,
    "share_basis": "usd",
-   "bid_share_usd": 0.0491,
-   "bid_share_qty": 0.1303,
+   "bid_share_usd": 0.0566,
+   "bid_share_qty": 0.1455,
    "dominant_side": "ask",
-   "side_share": 0.9509,
+   "side_share": 0.9434,
    "one_sided": false,
-   "full_bid_share_usd": 0.1492,
-   "full_total_usd": 302126.42,
+   "full_bid_share_usd": 0.1379,
+   "full_total_usd": 334118.34,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 403,
+   "latency_ms": 705,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -200,38 +190,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0491,
+   "candidate_side_share": 0.0566,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T05:28:38.339565+00:00",
+   "ts": "2026-12-23T05:30:39.045254+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 20162.09,
-   "near_ask_usd": 33185.64,
-   "near_bid_qty": 82152.54,
-   "near_ask_qty": 47034.5,
+   "near_bid_usd": 27345.1,
+   "near_ask_usd": 47387.27,
+   "near_bid_qty": 109324.54,
+   "near_ask_qty": 66550.22,
    "near_bid_levels": 5,
-   "near_ask_levels": 5,
-   "total_near_usd": 53347.73,
-   "bid_share": 0.3779,
+   "near_ask_levels": 4,
+   "total_near_usd": 74732.37,
+   "bid_share": 0.3659,
    "share_basis": "usd",
-   "bid_share_usd": 0.3779,
-   "bid_share_qty": 0.6359,
+   "bid_share_usd": 0.3659,
+   "bid_share_qty": 0.6216,
    "dominant_side": "ask",
-   "side_share": 0.6221,
+   "side_share": 0.6341,
    "one_sided": false,
-   "full_bid_share_usd": 0.3375,
-   "full_total_usd": 87840.74,
+   "full_bid_share_usd": 0.3949,
+   "full_total_usd": 88590.74,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 473,
+   "latency_ms": 479,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -241,14 +231,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3779,
+   "candidate_side_share": 0.3659,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1105,
-  "NCAAB": 747,
-  "NBA": 453,
-  "NFL": 577
+  "NCAAF": 942,
+  "NCAAB": 760,
+  "NBA": 477,
+  "NFL": 621
  }
 }
