@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T23:26:49.813609+00:00",
+ "generated_at": "2026-12-23T23:28:43.006129+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "12:41 - 2nd Quarter",
+   "detail": "10:28 - 2nd Quarter",
    "period": 2,
-   "clock": "12:41",
+   "clock": "10:28",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Air Force Falcons",
-   "down_distance": "3rd & 2 at AF 31",
-   "last_play": "(12:43) No Huddle-Shotgun #5 E.Medders rush middle for 3 yards gain to the AFA31 (#97 K.Justice; #31 D.Spencer)",
-   "last_play_id": "401874413187",
+   "down_distance": "1st & 10 at AF 44",
+   "last_play": "(10:44) No Huddle-Shotgun #28 G.LaDue rush right for 6 yards gain to the AFA44 (#21 J.Dickerson; #22 E.Newell), 1ST DOWN",
+   "last_play_id": "401874413199",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8951,
-    "awayWinPercentage": 0.1049,
-    "secondsLeft": 2561
+    "homeWinPercentage": 0.914,
+    "awayWinPercentage": 0.08599999999999997,
+    "secondsLeft": 2428
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T23:22:46.586707+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "13:28 - 2nd Quarter",
-   "possession": "Air Force Falcons",
-   "last_play": "(13:28) #30 C.Hogan punt 52 yards to the AFA23"
-  },
   {
    "ts": "2026-12-23T23:26:49.811238+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "12:41 - 2nd Quarter",
    "possession": "Air Force Falcons",
    "last_play": "(12:43) No Huddle-Shotgun #5 E.Medders rush middle for 3 yards gain to the AFA31 (#97 K.Justice; #31 D.Spencer)"
+  },
+  {
+   "ts": "2026-12-23T23:28:43.002355+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "10:28 - 2nd Quarter",
+   "possession": "Air Force Falcons",
+   "last_play": "(10:44) No Huddle-Shotgun #28 G.LaDue rush right for 6 yards gain to the AFA44 (#21 J.Dickerson; #22 E.Newell), 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1510,
-  "NCAAB": 1406,
-  "NBA": 2350,
-  "NFL": 2031
+  "NCAAF": 2339,
+  "NCAAB": 817,
+  "NBA": 1169,
+  "NFL": 832
  }
 }
