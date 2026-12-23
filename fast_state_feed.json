@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T22:36:40.834090+00:00",
+ "generated_at": "2026-12-23T22:38:45.159230+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "14:49 - 1st Quarter",
+   "detail": "13:21 - 1st Quarter",
    "period": 1,
-   "clock": "14:49",
+   "clock": "13:21",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -25,25 +25,34 @@
      "id": "2636"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at AF 25",
-   "last_play": "(15:00) #46 B.Doane kickoff 59 yards to the AFA06 fair catch by #3 M.Long at AFA06",
-   "last_play_id": "4018744133",
+   "possession": "Air Force Falcons",
+   "down_distance": "1st & 10 at UTSA 48",
+   "last_play": "(13:34) No Huddle #44 R.Conti rush left for 20 yards gain to the UTSA48 (#2 O.Pewee), 1ST DOWN",
+   "last_play_id": "40187441320",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5163,
-    "awayWinPercentage": 0.4837,
-    "secondsLeft": 3600
+    "homeWinPercentage": 0.5505,
+    "awayWinPercentage": 0.4495,
+    "secondsLeft": 3508
    }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "ts": "2026-12-23T22:38:45.157035+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "13:21 - 1st Quarter",
+   "possession": "Air Force Falcons",
+   "last_play": "(13:34) No Huddle #44 R.Conti rush left for 20 yards gain to the UTSA48 (#2 O.Pewee), 1ST DOWN"
+  }
+ ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2238,
-  "NCAAB": 990,
-  "NBA": 885,
-  "NFL": 1196
+  "NCAAF": 1614,
+  "NCAAB": 1007,
+  "NBA": 943,
+  "NFL": 1728
  }
 }
