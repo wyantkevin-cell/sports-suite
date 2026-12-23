@@ -3,83 +3,40 @@
   "flags": [
     {
       "admission": "ev",
-      "commence_time": "2026-12-24T00:10:00Z",
-      "edge_pp": 1.48,
-      "edge_pp_shrunk": 0.74,
+      "commence_time": "2026-12-24T03:10:00Z",
+      "edge_pp": 0.79,
+      "edge_pp_shrunk": 0.395,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.5946,
-        "novig_taker": 0.168,
-        "prophetx_taker": 0.2634
+        "kalshi_taker": -1.0335,
+        "novig_taker": -0.2172,
+        "prophetx_taker": -0.1152
       },
-      "ev_pct": 5.76,
-      "event_id": "eb98535bebbe883e46240dc1f45a5edb",
+      "ev_pct": 2.77,
+      "event_id": "7ad4333a30fe80a84de777d5dd36bf15",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": 0.55,
-        "novig_taker": 3.53,
-        "prophetx_taker": 3.9
+        "kalshi_taker": -2.23,
+        "novig_taker": 0.63,
+        "prophetx_taker": 0.98
       },
-      "flagged_at": "2026-12-23T20:47:32.756095+00:00",
-      "game": "Cleveland Cavaliers @ Washington Wizards",
+      "flagged_at": "2026-12-23T21:02:33.587505+00:00",
+      "game": "Dallas Mavericks @ Sacramento Kings",
       "gate_qualifies_pp": false,
-      "id": "28cf92a6a9481119",
-      "last_flagged_at": "2026-12-23T20:47:32.756095+00:00",
+      "id": "2e6cda94e6544568",
+      "last_flagged_at": "2026-12-23T21:02:33.587505+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.2712,
-      "pinnacle_last_update": "2026-12-23T20:47:23Z",
-      "pinnacle_quote_age_secs": 9.8,
+      "pinnacle_fair_prob": 0.2936,
+      "pinnacle_last_update": "2026-12-23T21:02:17Z",
+      "pinnacle_quote_age_secs": 16.6,
       "point": null,
-      "rank_score_pp": 0.2634,
+      "rank_score_pp": -0.1152,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
-      "side": "Washington Wizards",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.2564,
-      "soft_price_american": 290,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "kalshi_taker",
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-24T00:10:00Z",
-      "edge_pp": 0.8,
-      "edge_pp_shrunk": 0.4,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9575,
-        "novig_taker": -0.1818,
-        "prophetx_taker": -0.0848
-      },
-      "ev_pct": 3.05,
-      "event_id": "eb98535bebbe883e46240dc1f45a5edb",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "25-35",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -2.11,
-        "novig_taker": 0.84,
-        "prophetx_taker": 1.21
-      },
-      "flagged_at": "2026-12-23T20:47:32.756095+00:00",
-      "game": "Cleveland Cavaliers @ Washington Wizards",
-      "gate_qualifies_pp": false,
-      "id": "bb89746e448ec487",
-      "last_flagged_at": "2026-12-23T20:47:32.756095+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.2712,
-      "pinnacle_last_update": "2026-12-23T20:47:23Z",
-      "pinnacle_quote_age_secs": 9.8,
-      "point": null,
-      "rank_score_pp": -0.0848,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Washington Wizards",
-      "soft_book": "betmgm",
-      "soft_implied_prob": 0.2632,
-      "soft_price_american": 280,
+      "side": "Sacramento Kings",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2857,
+      "soft_price_american": 250,
       "sport": "basketball_nba",
       "taker_viable_venues": [
         "novig_taker",
@@ -87,21 +44,21 @@
       ]
     }
   ],
-  "generated_at": "2026-12-23T20:47:44.435214+00:00",
+  "generated_at": "2026-12-23T21:02:40.639404+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {
-      "25-35": 2
+      "25-35": 1
     },
     "buckets_before_cap": {
       "20-25": 3,
-      "25-35": 2
+      "25-35": 1
     },
     "dropped_lt25_fair": 3,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 2,
-    "flags_before_cap": 5,
+    "flags_after_cap": 1,
+    "flags_before_cap": 4,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": 0.0,
@@ -110,7 +67,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-23T20:47:34.945033+00:00",
+  "snapshot_generated_at": "2026-12-23T21:02:37.025885+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
