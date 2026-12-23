@@ -1,60 +1,42 @@
 {
- "generated_at": "2026-12-23T05:54:41.691572+00:00",
+ "generated_at": "2026-12-23T05:56:42.160770+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910171",
    "name": "Dallas Mavericks at Golden State Warriors",
-   "detail": "3:34 - 4th Quarter",
+   "detail": "2:10 - 4th Quarter",
    "period": 4,
-   "clock": "3:34",
+   "clock": "2:10",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 110,
+     "score": 113,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 122,
+     "score": 124,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Morez Johnson Jr. foul",
-   "last_play_id": "401910171694",
+   "last_play": "Daniel Gafford defensive rebound",
+   "last_play_id": "401910171707",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.04,
-    "awayWinPercentage": 0.96
+    "homeWinPercentage": 0.003,
+    "awayWinPercentage": 0.997
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T05:50:38.551683+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Dallas Mavericks",
-   "from": 118,
-   "to": 122,
-   "detail": "4:14 - 4th Quarter",
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-23T05:50:38.551712+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "detail": "4:14 - 4th Quarter",
-   "possession": null,
-   "last_play": "Warriors Full timeout"
-  },
   {
    "ts": "2026-12-23T05:52:38.479888+00:00",
    "type": "orderbook_imbalance",
@@ -78,6 +60,34 @@
    "detail": "3:34 - 4th Quarter",
    "possession": null,
    "last_play": "Morez Johnson Jr. foul"
+  },
+  {
+   "ts": "2026-12-23T05:56:41.441123+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 110,
+   "to": 113,
+   "detail": "2:10 - 4th Quarter",
+   "last_play": "Daniel Gafford defensive rebound"
+  },
+  {
+   "ts": "2026-12-23T05:56:41.441151+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Dallas Mavericks",
+   "from": 122,
+   "to": 124,
+   "detail": "2:10 - 4th Quarter",
+   "last_play": "Daniel Gafford defensive rebound"
+  },
+  {
+   "ts": "2026-12-23T05:56:41.441156+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "detail": "2:10 - 4th Quarter",
+   "possession": null,
+   "last_play": "Daniel Gafford defensive rebound"
   }
  ],
  "price_velocity": [],
@@ -86,31 +96,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T05:54:40.998104+00:00",
+   "ts": "2026-12-23T05:56:41.460519+00:00",
    "best_bid": 0.26,
    "best_ask": 0.28,
    "spread": 0.02,
    "band": 0.05,
-   "near_bid_usd": 9506.99,
-   "near_ask_usd": 100755.53,
-   "near_bid_qty": 38451.74,
-   "near_ask_qty": 142460.75,
+   "near_bid_usd": 9518.01,
+   "near_ask_usd": 101278.7,
+   "near_bid_qty": 38495.74,
+   "near_ask_qty": 143207.95,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 110262.52,
-   "bid_share": 0.0862,
+   "total_near_usd": 110796.71,
+   "bid_share": 0.0859,
    "share_basis": "usd",
-   "bid_share_usd": 0.0862,
-   "bid_share_qty": 0.2125,
+   "bid_share_usd": 0.0859,
+   "bid_share_qty": 0.2119,
    "dominant_side": "ask",
-   "side_share": 0.9138,
+   "side_share": 0.9141,
    "one_sided": false,
-   "full_bid_share_usd": 0.1579,
-   "full_total_usd": 336385.99,
+   "full_bid_share_usd": 0.1471,
+   "full_total_usd": 332765.84,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 601,
+   "latency_ms": 378,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -119,25 +129,25 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0862,
+   "candidate_side_share": 0.0859,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T05:54:40.998592+00:00",
+   "ts": "2026-12-23T05:56:41.460944+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 29945.06,
+   "near_bid_usd": 29945.15,
    "near_ask_usd": 103187.53,
    "near_bid_qty": 120007.85,
    "near_ask_qty": 145046.03,
    "near_bid_levels": 6,
    "near_ask_levels": 4,
-   "total_near_usd": 133132.59,
+   "total_near_usd": 133132.68,
    "bid_share": 0.2249,
    "share_basis": "usd",
    "bid_share_usd": 0.2249,
@@ -145,12 +155,12 @@
    "dominant_side": "ask",
    "side_share": 0.7751,
    "one_sided": false,
-   "full_bid_share_usd": 0.208,
-   "full_total_usd": 176815.68,
+   "full_bid_share_usd": 0.2088,
+   "full_total_usd": 176981.27,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 692,
+   "latency_ms": 699,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -165,9 +175,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1149,
-  "NCAAB": 581,
-  "NBA": 458,
-  "NFL": 1045
+  "NCAAF": 1160,
+  "NCAAB": 616,
+  "NBA": 760,
+  "NFL": 1131
  }
 }
