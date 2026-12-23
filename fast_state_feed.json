@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T23:42:39.652464+00:00",
+ "generated_at": "2026-12-23T23:44:39.461850+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "5:10 - 2nd Quarter",
+   "detail": "3:46 - 2nd Quarter",
    "period": 2,
-   "clock": "5:10",
+   "clock": "3:46",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Air Force Falcons",
-   "down_distance": "1st & 10 at UTSA 43",
-   "last_play": "(05:14) No Huddle #2 O.Allen rush middle for 40 yards gain to the UTSA43 (#27 J.Rodgers), 1ST DOWN",
-   "last_play_id": "401874413263",
+   "down_distance": "1st & 10 at UTSA 28",
+   "last_play": "(03:54) No Huddle #28 G.LaDue rush middle for 5 yards gain to the UTSA28 (#11 C.Upshaw Jr.), 1ST DOWN",
+   "last_play_id": "401874413271",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9794,
-    "awayWinPercentage": 0.02059999999999995,
-    "secondsLeft": 2110
+    "homeWinPercentage": 0.9837,
+    "awayWinPercentage": 0.01629999999999998,
+    "secondsLeft": 2032
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T23:38:39.502661+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "6:22 - 2nd Quarter",
-   "possession": "UTSA Roadrunners",
-   "last_play": "(06:40) No Huddle-Shotgun #2 O.McCown pass incomplete deep middle to #84 A.Wilson thrown to UTSA50"
-  },
   {
    "ts": "2026-12-23T23:40:41.685092+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "5:10 - 2nd Quarter",
    "possession": "Air Force Falcons",
    "last_play": "(05:14) No Huddle #2 O.Allen rush middle for 40 yards gain to the UTSA43 (#27 J.Rodgers), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-23T23:44:39.456032+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "3:46 - 2nd Quarter",
+   "possession": "Air Force Falcons",
+   "last_play": "(03:54) No Huddle #28 G.LaDue rush middle for 5 yards gain to the UTSA28 (#11 C.Upshaw Jr.), 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1346,
-  "NCAAB": 798,
-  "NBA": 1135,
-  "NFL": 771
+  "NCAAF": 1055,
+  "NCAAB": 859,
+  "NBA": 1190,
+  "NFL": 845
  }
 }
