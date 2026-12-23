@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T03:00:44.667310+00:00",
+ "generated_at": "2026-12-23T03:02:43.876338+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "5:06 - 2nd Quarter",
+   "detail": "4:46 - 2nd Quarter",
    "period": 2,
-   "clock": "5:06",
+   "clock": "4:46",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -25,11 +25,16 @@
      "id": "9"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(T. Robles KICK)",
-   "last_play_id": "-90050063",
-   "win_prob": {}
+   "possession": "Arizona State Sun Devils",
+   "down_distance": "2nd & 11 at ASU 24",
+   "last_play": "(05:06) Shotgun #2 J.Fette pass complete short left to #25 C.Mack caught at Ariz20, for 1 yard loss to the Ariz24 (#3 E.Karnley)",
+   "last_play_id": "401874411333",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9094,
+    "awayWinPercentage": 0.09060000000000001,
+    "secondsLeft": 2094
+   }
   },
   {
    "sport": "NBA",
@@ -66,42 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T02:56:44.541133+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "8:01 - 2nd Quarter",
-   "possession": "Washington Huskies",
-   "last_play": "(08:09) #44 K.Eldridge rush middle for 6 yards gain to the Wash35 (#21 K.McDonald), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-23T02:56:44.541162+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "team": "Oklahoma City Thunder",
-   "from": 89,
-   "to": 93,
-   "detail": "42.7 - 3rd Quarter",
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-23T02:56:44.541169+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "team": "Detroit Pistons",
-   "from": 100,
-   "to": 102,
-   "detail": "42.7 - 3rd Quarter",
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-23T02:56:44.541174+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "42.7 - 3rd Quarter",
-   "possession": null,
-   "last_play": "foul"
-  },
   {
    "ts": "2026-12-23T02:58:42.531613+00:00",
    "type": "play",
@@ -163,6 +132,14 @@
    "detail": "End of 3rd Quarter",
    "possession": null,
    "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-23T03:02:43.127818+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "4:46 - 2nd Quarter",
+   "possession": "Arizona State Sun Devils",
+   "last_play": "(05:06) Shotgun #2 J.Fette pass complete short left to #25 C.Mack caught at Ariz20, for 1 yard loss to the Ariz24 (#3 E.Karnley)"
   }
  ],
  "price_velocity": [],
@@ -171,31 +148,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-marq-butl-2026-12-23",
-   "ts": "2026-12-23T03:00:44.126036+00:00",
+   "ts": "2026-12-23T03:02:43.152513+00:00",
    "best_bid": 0.74,
    "best_ask": 0.76,
    "spread": 0.02,
    "band": 0.05,
    "near_bid_usd": 4176.07,
-   "near_ask_usd": 1003.42,
+   "near_ask_usd": 997.99,
    "near_bid_qty": 5817.43,
-   "near_ask_qty": 4716.82,
+   "near_ask_qty": 4693.82,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 5179.49,
-   "bid_share": 0.8063,
+   "total_near_usd": 5174.06,
+   "bid_share": 0.8071,
    "share_basis": "usd",
-   "bid_share_usd": 0.8063,
-   "bid_share_qty": 0.5522,
+   "bid_share_usd": 0.8071,
+   "bid_share_qty": 0.5534,
    "dominant_side": "bid",
-   "side_share": 0.8063,
+   "side_share": 0.8071,
    "one_sided": false,
-   "full_bid_share_usd": 0.7422,
-   "full_total_usd": 13810.89,
+   "full_bid_share_usd": 0.7424,
+   "full_total_usd": 13803.1,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 540,
+   "latency_ms": 723,
    "game": "Marquette Golden Eagles @ Butler Bulldogs",
    "side": "Butler Bulldogs",
    "sport": "basketball_ncaab",
@@ -205,14 +182,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Golden Eagles",
    "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.1937,
+   "candidate_side_share": 0.1929,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1787,
-  "NCAAB": 1594,
-  "NBA": 1381,
-  "NFL": 2247
+  "NCAAF": 2332,
+  "NCAAB": 1751,
+  "NBA": 1206,
+  "NFL": 1382
  }
 }
