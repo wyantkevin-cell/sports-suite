@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T01:54:41.301663+00:00",
+ "generated_at": "2026-12-23T01:56:44.786038+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "12:38 - 1st Quarter",
+   "detail": "10:32 - 1st Quarter",
    "period": 1,
-   "clock": "12:38",
+   "clock": "10:32",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Washington Huskies",
-   "down_distance": "3rd & 12 at WASH 23",
-   "last_play": "(12:43) Shotgun #1 D.Williams Jr. pass incomplete short right to #8 C.Lawson thrown to Wash31",
-   "last_play_id": "40187441150",
+   "down_distance": "2nd & 5 at ASU 45",
+   "last_play": "(11:17) Shotgun #1 D.Williams Jr. pass complete short left to #2 D.Roebuck caught at Ariz48, for 5 yards to the Ariz45 (#1 A.Stamps)",
+   "last_play_id": "40187441162",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4327,
-    "awayWinPercentage": 0.5673,
-    "secondsLeft": 3458
+    "homeWinPercentage": 0.4957,
+    "awayWinPercentage": 0.5043,
+    "secondsLeft": 3369
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401916295",
    "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "detail": "3:33 - 2nd Half",
+   "detail": "2:28 - 2nd Half",
    "period": 2,
-   "clock": "3:33",
+   "clock": "2:28",
    "teams": [
     {
      "name": "Indiana Hoosiers",
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Darren Harris makes driving layup",
-   "last_play_id": "401916295123471358",
+   "last_play": "Trevor Manhertz Steal.",
+   "last_play_id": "401916295123471495",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,9 +73,9 @@
    "sport": "NBA",
    "espn_id": "401910169",
    "name": "Toronto Raptors at Washington Wizards",
-   "detail": "3:35 - 3rd Quarter",
+   "detail": "2:59 - 3rd Quarter",
    "period": 3,
-   "clock": "3:35",
+   "clock": "2:59",
    "teams": [
     {
      "name": "Washington Wizards",
@@ -87,110 +87,56 @@
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 74,
+     "score": 76,
      "home_away": "away",
      "id": "28"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "RJ Barrett makes 7-foot pullup jump shot",
-   "last_play_id": "401910169483",
+   "last_play": "Ja'Kobe Walter makes free throw 2 of 2",
+   "last_play_id": "401910169500",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.354,
-    "awayWinPercentage": 0.646
+    "homeWinPercentage": 0.391,
+    "awayWinPercentage": 0.609
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910170",
    "name": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "7:39 - 2nd Quarter",
+   "detail": "7:24 - 2nd Quarter",
    "period": 2,
-   "clock": "7:39",
+   "clock": "7:24",
    "teams": [
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 40,
+     "score": 42,
      "home_away": "home",
      "id": "25"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 40,
+     "score": 42,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Aday Mara defensive rebound",
-   "last_play_id": "401910170238",
+   "last_play": "Thunder Full timeout",
+   "last_play_id": "401910170251",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.52,
-    "awayWinPercentage": 0.48
+    "homeWinPercentage": 0.519,
+    "awayWinPercentage": 0.481
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T01:50:41.812592+00:00",
-   "type": "score",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "team": "Indiana Hoosiers",
-   "from": 86,
-   "to": 88,
-   "detail": "4:23 - 2nd Half",
-   "last_play": "Trent Sisley makes 1-foot alley oop dunk (Bryce Lindsay assists)"
-  },
-  {
-   "ts": "2026-12-23T01:50:41.812630+00:00",
-   "type": "score",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "team": "Fairleigh Dickinson Knights",
-   "from": 52,
-   "to": 54,
-   "detail": "4:23 - 2nd Half",
-   "last_play": "Trent Sisley makes 1-foot alley oop dunk (Bryce Lindsay assists)"
-  },
-  {
-   "ts": "2026-12-23T01:50:41.812634+00:00",
-   "type": "play",
-   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-   "detail": "4:23 - 2nd Half",
-   "possession": null,
-   "last_play": "Trent Sisley makes 1-foot alley oop dunk (Bryce Lindsay assists)"
-  },
-  {
-   "ts": "2026-12-23T01:50:41.812638+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 63,
-   "to": 66,
-   "detail": "5:15 - 3rd Quarter",
-   "last_play": "Wizards Full timeout"
-  },
-  {
-   "ts": "2026-12-23T01:50:41.812641+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Washington Wizards",
-   "detail": "5:15 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Wizards Full timeout"
-  },
-  {
-   "ts": "2026-12-23T01:50:41.812644+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "8:49 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Isaiah Hartenstein offensive foul turnover"
-  },
   {
    "ts": "2026-12-23T01:52:45.836951+00:00",
    "type": "play",
@@ -294,14 +240,76 @@
    "detail": "7:39 - 2nd Quarter",
    "possession": null,
    "last_play": "Aday Mara defensive rebound"
+  },
+  {
+   "ts": "2026-12-23T01:56:44.785436+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "10:32 - 1st Quarter",
+   "possession": "Washington Huskies",
+   "last_play": "(11:17) Shotgun #1 D.Williams Jr. pass complete short left to #2 D.Roebuck caught at Ariz48, for 5 yards to the Ariz45 (#1 A.Stamps)"
+  },
+  {
+   "ts": "2026-12-23T01:56:44.785475+00:00",
+   "type": "play",
+   "game": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "detail": "2:28 - 2nd Half",
+   "possession": null,
+   "last_play": "Trevor Manhertz Steal."
+  },
+  {
+   "ts": "2026-12-23T01:56:44.785480+00:00",
+   "type": "score",
+   "game": "Toronto Raptors at Washington Wizards",
+   "team": "Toronto Raptors",
+   "from": 74,
+   "to": 76,
+   "detail": "2:59 - 3rd Quarter",
+   "last_play": "Ja'Kobe Walter makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T01:56:44.785483+00:00",
+   "type": "play",
+   "game": "Toronto Raptors at Washington Wizards",
+   "detail": "2:59 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Ja'Kobe Walter makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T01:56:44.785486+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "team": "Oklahoma City Thunder",
+   "from": 40,
+   "to": 42,
+   "detail": "7:24 - 2nd Quarter",
+   "last_play": "Thunder Full timeout"
+  },
+  {
+   "ts": "2026-12-23T01:56:44.785488+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "team": "Detroit Pistons",
+   "from": 40,
+   "to": 42,
+   "detail": "7:24 - 2nd Quarter",
+   "last_play": "Thunder Full timeout"
+  },
+  {
+   "ts": "2026-12-23T01:56:44.785490+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "detail": "7:24 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Thunder Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1120,
-  "NCAAB": 1426,
-  "NBA": 1164,
-  "NFL": 1191
+  "NCAAF": 1876,
+  "NCAAB": 1996,
+  "NBA": 1646,
+  "NFL": 2448
  }
 }
