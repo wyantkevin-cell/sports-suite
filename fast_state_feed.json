@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:48:48.141072+00:00",
+ "generated_at": "2026-12-23T23:50:42.970124+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "UTSA Roadrunners",
-   "down_distance": "1st & 10 at AF 49",
-   "last_play": "(02:10) No Huddle-Shotgun #2 O.McCown pass complete short right to #89 B.Young Jr. caught at UTSA49, for 8 yards to the AFA49 (#2 K.Johnson), out of bounds, 1ST DOWN",
-   "last_play_id": "401874413298",
+   "down_distance": null,
+   "last_play": "Timeout UTSA, clock 02:00",
+   "last_play_id": "401874413305",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9871,
-    "awayWinPercentage": 0.012900000000000023,
-    "secondsLeft": 1928
+    "homeWinPercentage": 0.9875,
+    "awayWinPercentage": 0.012499999999999956,
+    "secondsLeft": 1920
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T23:44:39.456032+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "3:46 - 2nd Quarter",
-   "possession": "Air Force Falcons",
-   "last_play": "(03:54) No Huddle #28 G.LaDue rush middle for 5 yards gain to the UTSA28 (#11 C.Upshaw Jr.), 1ST DOWN"
-  },
   {
    "ts": "2026-12-23T23:46:45.979575+00:00",
    "type": "score",
@@ -71,14 +63,22 @@
    "detail": "2:00 - 2nd Quarter",
    "possession": "UTSA Roadrunners",
    "last_play": "(02:10) No Huddle-Shotgun #2 O.McCown pass complete short right to #89 B.Young Jr. caught at UTSA49, for 8 yards to the AFA49 (#2 K.Johnson), out of bounds, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-23T23:50:42.969388+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "UTSA Roadrunners",
+   "last_play": "Timeout UTSA, clock 02:00"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 3710,
-  "NCAAB": 1826,
-  "NBA": 2022,
-  "NFL": 2097
+  "NCAAF": 1937,
+  "NCAAB": 1660,
+  "NBA": 1517,
+  "NFL": 1573
  }
 }
