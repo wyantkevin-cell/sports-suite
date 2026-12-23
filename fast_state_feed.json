@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-23T02:58:43.213483+00:00",
+ "generated_at": "2026-12-23T03:00:44.667310+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "6:31 - 2nd Quarter",
+   "detail": "5:06 - 2nd Quarter",
    "period": 2,
-   "clock": "6:31",
+   "clock": "5:06",
    "teams": [
     {
      "name": "Washington Huskies",
      "abbr": "WASH",
-     "score": 21,
+     "score": 28,
      "home_away": "home",
      "id": "264"
     },
@@ -25,29 +25,24 @@
      "id": "9"
     }
    ],
-   "possession": "Washington Huskies",
-   "down_distance": "1st & 10 at ASU 18",
-   "last_play": "(06:49) Shotgun #1 D.Williams Jr. pass complete deep left to #2 D.Roebuck caught at Ariz29, for 48 yards to the Ariz18 (#21 K.McDonald), 1ST DOWN",
-   "last_play_id": "401874411313",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8547,
-    "awayWinPercentage": 0.14529999999999998,
-    "secondsLeft": 2191
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(T. Robles KICK)",
+   "last_play_id": "-90050063",
+   "win_prob": {}
   },
   {
    "sport": "NBA",
    "espn_id": "401910170",
    "name": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "18.6 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "18.6",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 93,
+     "score": 95,
      "home_away": "home",
      "id": "25"
     },
@@ -61,42 +56,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Daniss Jenkins enters the game for Duncan Robinson",
-   "last_play_id": "401910170506",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910170517",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.097,
-    "awayWinPercentage": 0.903
+    "homeWinPercentage": 0.122,
+    "awayWinPercentage": 0.878
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T02:54:48.363189+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "8:09 - 2nd Quarter",
-   "possession": "Washington Huskies",
-   "last_play": "Timeout Arizona State, clock 08:45"
-  },
-  {
-   "ts": "2026-12-23T02:54:48.363220+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "team": "Oklahoma City Thunder",
-   "from": 86,
-   "to": 89,
-   "detail": "2:13 - 3rd Quarter",
-   "last_play": "Duncan Robinson enters the game for Isaiah Joe"
-  },
-  {
-   "ts": "2026-12-23T02:54:48.363227+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "2:13 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Duncan Robinson enters the game for Isaiah Joe"
-  },
   {
    "ts": "2026-12-23T02:56:44.541133+00:00",
    "type": "play",
@@ -158,6 +127,42 @@
    "detail": "18.6 - 3rd Quarter",
    "possession": null,
    "last_play": "Daniss Jenkins enters the game for Duncan Robinson"
+  },
+  {
+   "ts": "2026-12-23T03:00:44.101123+00:00",
+   "type": "score",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "team": "Washington Huskies",
+   "from": 21,
+   "to": 28,
+   "detail": "5:06 - 2nd Quarter",
+   "last_play": "(T. Robles KICK)"
+  },
+  {
+   "ts": "2026-12-23T03:00:44.101159+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "5:06 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(T. Robles KICK)"
+  },
+  {
+   "ts": "2026-12-23T03:00:44.101167+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "team": "Oklahoma City Thunder",
+   "from": 93,
+   "to": 95,
+   "detail": "End of 3rd Quarter",
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-23T03:00:44.101172+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
   }
  ],
  "price_velocity": [],
@@ -166,7 +171,7 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-marq-butl-2026-12-23",
-   "ts": "2026-12-23T02:58:42.552137+00:00",
+   "ts": "2026-12-23T03:00:44.126036+00:00",
    "best_bid": 0.74,
    "best_ask": 0.76,
    "spread": 0.02,
@@ -190,7 +195,7 @@
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 661,
+   "latency_ms": 540,
    "game": "Marquette Golden Eagles @ Butler Bulldogs",
    "side": "Butler Bulldogs",
    "sport": "basketball_ncaab",
@@ -205,9 +210,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1653,
-  "NCAAB": 1085,
-  "NBA": 925,
-  "NFL": 1154
+  "NCAAF": 1787,
+  "NCAAB": 1594,
+  "NBA": 1381,
+  "NFL": 2247
  }
 }
