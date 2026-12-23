@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T03:52:43.495784+00:00",
+ "generated_at": "2026-12-23T03:55:34.085136+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "10:25 - 3rd Quarter",
+   "detail": "9:35 - 3rd Quarter",
    "period": 3,
-   "clock": "10:25",
+   "clock": "9:35",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Washington Huskies",
-   "down_distance": "2nd & 10 at ASU 47",
-   "last_play": "(10:33) Shotgun #1 D.Williams Jr. pass incomplete deep right to #12 T.Davis thrown to Ariz19 broken up by #19 D.Dunn",
-   "last_play_id": "401874411480",
+   "down_distance": "1st & 10 at ASU 17",
+   "last_play": "(09:45) Shotgun #1 D.Williams Jr. rush middle for 11 yards gain to the Ariz32 (#7 M.Warren), 1ST DOWN, PENALTY Ariz Personal Foul (#7 M.Warren) 15 yards from Ariz32 to Ariz17, 1ST DOWN",
+   "last_play_id": "401874411488",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.967,
-    "awayWinPercentage": 0.03300000000000003,
-    "secondsLeft": 1525
+    "homeWinPercentage": 0.9762,
+    "awayWinPercentage": 0.023800000000000043,
+    "secondsLeft": 1475
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926775",
    "name": "Western Michigan Broncos at USC Trojans",
-   "detail": "4:10 - 1st Half",
+   "detail": "2:24 - 1st Half",
    "period": 1,
-   "clock": "4:10",
+   "clock": "2:24",
    "teams": [
     {
      "name": "USC Trojans",
@@ -54,110 +54,56 @@
     {
      "name": "Western Michigan Broncos",
      "abbr": "WMU",
-     "score": 17,
+     "score": 19,
      "home_away": "away",
      "id": "2711"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Jalen Cox.",
-   "last_play_id": "401926775123480845",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401926775123480952",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.987,
-    "awayWinPercentage": 0.013000000000000012
+    "homeWinPercentage": 0.982,
+    "awayWinPercentage": 0.018000000000000016
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910171",
    "name": "Dallas Mavericks at Golden State Warriors",
-   "detail": "7:52 - 1st Quarter",
+   "detail": "6:49 - 1st Quarter",
    "period": 1,
-   "clock": "7:52",
+   "clock": "6:49",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 11,
+     "score": 14,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 12,
+     "score": 17,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Brandin Podziemski makes free throw 2 of 2",
-   "last_play_id": "40191017147",
+   "last_play": "Warriors Full timeout",
+   "last_play_id": "40191017160",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.499,
-    "awayWinPercentage": 0.501
+    "homeWinPercentage": 0.394,
+    "awayWinPercentage": 0.606
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T03:48:45.789701+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "12:16 - 3rd Quarter",
-   "possession": "Washington Huskies",
-   "last_play": "(12:28) #31 K.Floyd punt 46 yards to the Wash17"
-  },
-  {
-   "ts": "2026-12-23T03:48:45.789766+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "Western Michigan Broncos",
-   "from": 17,
-   "to": 15,
-   "detail": "6:21 - 1st Half",
-   "last_play": "Darius Ratliff misses driving layup"
-  },
-  {
-   "ts": "2026-12-23T03:48:45.789787+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "6:21 - 1st Half",
-   "possession": null,
-   "last_play": "Darius Ratliff misses driving layup"
-  },
-  {
-   "ts": "2026-12-23T03:48:45.789793+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 0,
-   "to": 7,
-   "detail": "10:07 - 1st Quarter",
-   "last_play": "Daniel Gafford out of bounds bad pass turnover"
-  },
-  {
-   "ts": "2026-12-23T03:48:45.789799+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Dallas Mavericks",
-   "from": 0,
-   "to": 3,
-   "detail": "10:07 - 1st Quarter",
-   "last_play": "Daniel Gafford out of bounds bad pass turnover"
-  },
-  {
-   "ts": "2026-12-23T03:48:45.789804+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "detail": "10:07 - 1st Quarter",
-   "possession": null,
-   "last_play": "Daniel Gafford out of bounds bad pass turnover"
-  },
   {
    "ts": "2026-12-23T03:50:44.330275+00:00",
    "type": "play",
@@ -255,6 +201,60 @@
    "detail": "7:52 - 1st Quarter",
    "possession": null,
    "last_play": "Brandin Podziemski makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T03:55:33.200650+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "9:35 - 3rd Quarter",
+   "possession": "Washington Huskies",
+   "last_play": "(09:45) Shotgun #1 D.Williams Jr. rush middle for 11 yards gain to the Ariz32 (#7 M.Warren), 1ST DOWN, PENALTY Ariz Personal Foul (#7 M.Warren) 15 yards from Ariz32 to Ariz17, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-23T03:55:33.200675+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "Western Michigan Broncos",
+   "from": 17,
+   "to": 19,
+   "detail": "2:24 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T03:55:33.200680+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "2:24 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T03:55:33.200684+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 11,
+   "to": 14,
+   "detail": "6:49 - 1st Quarter",
+   "last_play": "Warriors Full timeout"
+  },
+  {
+   "ts": "2026-12-23T03:55:33.200686+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Dallas Mavericks",
+   "from": 12,
+   "to": 17,
+   "detail": "6:49 - 1st Quarter",
+   "last_play": "Warriors Full timeout"
+  },
+  {
+   "ts": "2026-12-23T03:55:33.200689+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "detail": "6:49 - 1st Quarter",
+   "possession": null,
+   "last_play": "Warriors Full timeout"
   }
  ],
  "price_velocity": [],
@@ -263,31 +263,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T03:52:42.833506+00:00",
+   "ts": "2026-12-23T03:55:33.213677+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7001.75,
-   "near_ask_usd": 230846.1,
-   "near_bid_qty": 28137.95,
-   "near_ask_qty": 326732.88,
+   "near_bid_usd": 7139.25,
+   "near_ask_usd": 230848.26,
+   "near_bid_qty": 28695.43,
+   "near_ask_qty": 326735.88,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 237847.85,
-   "bid_share": 0.0294,
+   "total_near_usd": 237987.51,
+   "bid_share": 0.03,
    "share_basis": "usd",
-   "bid_share_usd": 0.0294,
-   "bid_share_qty": 0.0793,
+   "bid_share_usd": 0.03,
+   "bid_share_qty": 0.0807,
    "dominant_side": "ask",
-   "side_share": 0.9706,
+   "side_share": 0.97,
    "one_sided": false,
-   "full_bid_share_usd": 0.1087,
-   "full_total_usd": 460609.88,
+   "full_bid_share_usd": 0.1088,
+   "full_total_usd": 461292.06,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 445,
+   "latency_ms": 433,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -296,38 +296,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0294,
+   "candidate_side_share": 0.03,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T03:52:42.834129+00:00",
+   "ts": "2026-12-23T03:55:33.214153+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 30185.16,
-   "near_ask_usd": 98111.34,
-   "near_bid_qty": 120541.33,
-   "near_ask_qty": 138021.33,
+   "near_bid_usd": 30178.41,
+   "near_ask_usd": 98109.18,
+   "near_bid_qty": 120516.33,
+   "near_ask_qty": 138018.33,
    "near_bid_levels": 5,
    "near_ask_levels": 6,
-   "total_near_usd": 128296.5,
-   "bid_share": 0.2353,
+   "total_near_usd": 128287.59,
+   "bid_share": 0.2352,
    "share_basis": "usd",
-   "bid_share_usd": 0.2353,
+   "bid_share_usd": 0.2352,
    "bid_share_qty": 0.4662,
    "dominant_side": "ask",
-   "side_share": 0.7647,
+   "side_share": 0.7648,
    "one_sided": false,
-   "full_bid_share_usd": 0.227,
-   "full_total_usd": 163913.1,
+   "full_bid_share_usd": 0.2269,
+   "full_total_usd": 163907.04,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 661,
+   "latency_ms": 867,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -337,14 +337,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2353,
+   "candidate_side_share": 0.2352,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1738,
-  "NCAAB": 1255,
-  "NBA": 1005,
-  "NFL": 1127
+  "NCAAF": 1445,
+  "NCAAB": 942,
+  "NBA": 807,
+  "NFL": 946
  }
 }
