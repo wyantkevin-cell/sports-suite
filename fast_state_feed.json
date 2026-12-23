@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T21:16:40.226733+00:00",
+ "generated_at": "2026-12-23T21:18:41.657882+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874412",
    "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "3:08 - 3rd Quarter",
+   "detail": "0:58 - 3rd Quarter",
    "period": 3,
-   "clock": "3:08",
+   "clock": "0:58",
    "teams": [
     {
      "name": "Jacksonville State Gamecocks",
@@ -20,49 +20,49 @@
     {
      "name": "Louisiana Ragin' Cajuns",
      "abbr": "UL",
-     "score": 24,
+     "score": 30,
      "home_away": "away",
      "id": "309"
     }
    ],
-   "possession": "Louisiana Ragin' Cajuns",
-   "down_distance": "2nd & 7 at JXST 22",
-   "last_play": "(03:14) Shotgun #24 S.Blanco rush right for 3 yards gain to the Jax St22 (#0 M.Butler)",
-   "last_play_id": "401874412531",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(01:04) Shotgun #21 K.Smith rush middle for 9 yards gain to the Jax St00 TOUCHDOWN, clock 00:58",
+   "last_play_id": "401874412543",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0292,
-    "awayWinPercentage": 0.9708,
-    "secondsLeft": 1088
+    "homeWinPercentage": 0.0085,
+    "awayWinPercentage": 0.9915,
+    "secondsLeft": 958
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "19:41 - 2nd Half",
+   "detail": "18:06 - 2nd Half",
    "period": 2,
-   "clock": "19:41",
+   "clock": "18:06",
    "teams": [
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 42,
+     "score": 48,
      "home_away": "home",
      "id": "41"
     },
     {
      "name": "Georgetown Hoyas",
      "abbr": "GTWN",
-     "score": 20,
+     "score": 26,
      "home_away": "away",
      "id": "46"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Colben Landrew makes free throw 1 of 2",
-   "last_play_id": "401920578123488523",
+   "last_play": "Vince Iwuchukwu makes 0-foot tip in layup",
+   "last_play_id": "401920578123488557",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.998,
@@ -71,14 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T21:12:39.786278+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "6:42 - 3rd Quarter",
-   "possession": "Louisiana Ragin' Cajuns",
-   "last_play": "(07:34) Shotgun #7 L.Winfield pass complete short left to #44 T.Gawlik caught at U of L35, for 11 yards to the U of L38 (#29 J.Allison), 1ST DOWN"
-  },
   {
    "ts": "2026-12-23T21:14:38.831482+00:00",
    "type": "play",
@@ -112,96 +104,60 @@
    "detail": "19:41 - 2nd Half",
    "possession": null,
    "last_play": "Colben Landrew makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-23T21:18:41.657275+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+   "team": "Louisiana Ragin' Cajuns",
+   "from": 24,
+   "to": 30,
+   "detail": "0:58 - 3rd Quarter",
+   "last_play": "(01:04) Shotgun #21 K.Smith rush middle for 9 yards gain to the Jax St00 TOUCHDOWN, clock 00:58"
+  },
+  {
+   "ts": "2026-12-23T21:18:41.657320+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+   "detail": "0:58 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(01:04) Shotgun #21 K.Smith rush middle for 9 yards gain to the Jax St00 TOUCHDOWN, clock 00:58"
+  },
+  {
+   "ts": "2026-12-23T21:18:41.657326+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "UConn Huskies",
+   "from": 42,
+   "to": 48,
+   "detail": "18:06 - 2nd Half",
+   "last_play": "Vince Iwuchukwu makes 0-foot tip in layup"
+  },
+  {
+   "ts": "2026-12-23T21:18:41.657329+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "Georgetown Hoyas",
+   "from": 20,
+   "to": 26,
+   "detail": "18:06 - 2nd Half",
+   "last_play": "Vince Iwuchukwu makes 0-foot tip in layup"
+  },
+  {
+   "ts": "2026-12-23T21:18:41.657332+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "18:06 - 2nd Half",
+   "possession": null,
+   "last_play": "Vince Iwuchukwu makes 0-foot tip in layup"
   }
  ],
  "price_velocity": [],
- "book_signals": [
-  {
-   "type": "orderbook_imbalance",
-   "venue": "kalshi",
-   "market_id": "KXNBAGAME-26DEC23DALSAC-SAC",
-   "ts": "2026-12-23T21:16:39.541331+00:00",
-   "best_bid": 0.28,
-   "best_ask": 0.29000000000000004,
-   "spread": 0.01,
-   "band": 0.05,
-   "near_bid_usd": 11279.57,
-   "near_ask_usd": 90969.09,
-   "near_bid_qty": 44008.89,
-   "near_ask_qty": 131753.85,
-   "near_bid_levels": 6,
-   "near_ask_levels": 6,
-   "total_near_usd": 102248.66,
-   "bid_share": 0.1103,
-   "share_basis": "usd",
-   "bid_share_usd": 0.1103,
-   "bid_share_qty": 0.2504,
-   "dominant_side": "ask",
-   "side_share": 0.8897,
-   "one_sided": false,
-   "full_bid_share_usd": 0.1813,
-   "full_total_usd": 403632.27,
-   "signal": true,
-   "min_notional": 50.0,
-   "threshold": 0.7,
-   "latency_ms": 662,
-   "game": "Dallas Mavericks @ Sacramento Kings",
-   "side": "Sacramento Kings",
-   "sport": "basketball_nba",
-   "commence_time": "2026-12-24T03:10:00Z",
-   "fair": 0.2936,
-   "source": "flag_feed",
-   "match": "matched_both_teams+side",
-   "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1103,
-   "favors_candidate": false
-  },
-  {
-   "type": "orderbook_imbalance",
-   "venue": "polymarket_us",
-   "market_id": "aec-nba-dal-sac-2026-12-23",
-   "ts": "2026-12-23T21:16:39.542389+00:00",
-   "best_bid": 0.7,
-   "best_ask": 0.71,
-   "spread": 0.01,
-   "band": 0.05,
-   "near_bid_usd": 26636.21,
-   "near_ask_usd": 38403.39,
-   "near_bid_qty": 39362.29,
-   "near_ask_qty": 143925.33,
-   "near_bid_levels": 6,
-   "near_ask_levels": 6,
-   "total_near_usd": 65039.6,
-   "bid_share": 0.4095,
-   "share_basis": "usd",
-   "bid_share_usd": 0.4095,
-   "bid_share_qty": 0.2148,
-   "dominant_side": "ask",
-   "side_share": 0.5905,
-   "one_sided": false,
-   "full_bid_share_usd": 0.4682,
-   "full_total_usd": 98784.32,
-   "signal": false,
-   "min_notional": 50.0,
-   "threshold": 0.7,
-   "latency_ms": 683,
-   "game": "Dallas Mavericks @ Sacramento Kings",
-   "side": "Sacramento Kings",
-   "sport": "basketball_nba",
-   "commence_time": "2026-12-24T03:10:00Z",
-   "fair": 0.2936,
-   "source": "flag_feed",
-   "match": "matched_search+moneyline",
-   "long_team": "Mavericks",
-   "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.5905,
-   "favors_candidate": false
-  }
- ],
+ "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1252,
-  "NCAAB": 513,
-  "NBA": 971,
-  "NFL": 796
+  "NCAAF": 1062,
+  "NCAAB": 900,
+  "NBA": 1104,
+  "NFL": 650
  }
 }
