@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T02:14:39.566519+00:00",
+ "generated_at": "2026-12-23T02:16:38.797253+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "6:01 - 1st Quarter",
+   "detail": "5:00 - 1st Quarter",
    "period": 1,
-   "clock": "6:01",
+   "clock": "5:00",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -25,11 +25,16 @@
      "id": "9"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(T. Robles KICK)",
-   "last_play_id": "-90049832",
-   "win_prob": {}
+   "possession": "Arizona State Sun Devils",
+   "down_distance": "3rd & 10 at ASU 42",
+   "last_play": "(05:02) No Huddle-Shotgun #2 J.Fette rush right for 2 yards gain to the Ariz42 (#48 J.Lane)",
+   "last_play_id": "401874411144",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.7602,
+    "awayWinPercentage": 0.2398,
+    "secondsLeft": 3001
+   }
   },
   {
    "sport": "NBA",
@@ -68,71 +73,37 @@
    "sport": "NBA",
    "espn_id": "401910170",
    "name": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "2:08 - 2nd Quarter",
+   "detail": "31.1 - 2nd Quarter",
    "period": 2,
-   "clock": "2:08",
+   "clock": "31.1",
    "teams": [
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 54,
+     "score": 60,
      "home_away": "home",
      "id": "25"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 60,
+     "score": 67,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Isaiah Joe makes 24-foot three point jumper (Daniss Jenkins assists)",
-   "last_play_id": "401910170335",
+   "last_play": "Paul Reed makes running dunk (Isaiah Joe assists)",
+   "last_play_id": "401910170359",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.327,
-    "awayWinPercentage": 0.673
+    "homeWinPercentage": 0.205,
+    "awayWinPercentage": 0.795
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T02:10:39.125024+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "7:15 - 1st Quarter",
-   "possession": "Washington Huskies",
-   "last_play": "(07:55) Shotgun #1 D.Williams Jr. pass complete short right to #2 D.Roebuck caught at Wash42, for 4 yards loss to the Wash44 (#8 M.Hughes)"
-  },
-  {
-   "ts": "2026-12-23T02:10:39.125060+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 78,
-   "to": 80,
-   "detail": "9:35 - 4th Quarter",
-   "last_play": "Kyshawn George offensive rebound"
-  },
-  {
-   "ts": "2026-12-23T02:10:39.125066+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Washington Wizards",
-   "detail": "9:35 - 4th Quarter",
-   "possession": null,
-   "last_play": "Kyshawn George offensive rebound"
-  },
-  {
-   "ts": "2026-12-23T02:10:39.125069+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "2:58 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Pistons Full timeout"
-  },
   {
    "ts": "2026-12-23T02:12:37.906807+00:00",
    "type": "play",
@@ -220,14 +191,50 @@
    "detail": "2:08 - 2nd Quarter",
    "possession": null,
    "last_play": "Isaiah Joe makes 24-foot three point jumper (Daniss Jenkins assists)"
+  },
+  {
+   "ts": "2026-12-23T02:16:38.796753+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "5:00 - 1st Quarter",
+   "possession": "Arizona State Sun Devils",
+   "last_play": "(05:02) No Huddle-Shotgun #2 J.Fette rush right for 2 yards gain to the Ariz42 (#48 J.Lane)"
+  },
+  {
+   "ts": "2026-12-23T02:16:38.796788+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "team": "Oklahoma City Thunder",
+   "from": 54,
+   "to": 60,
+   "detail": "31.1 - 2nd Quarter",
+   "last_play": "Paul Reed makes running dunk (Isaiah Joe assists)"
+  },
+  {
+   "ts": "2026-12-23T02:16:38.796792+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "team": "Detroit Pistons",
+   "from": 60,
+   "to": 67,
+   "detail": "31.1 - 2nd Quarter",
+   "last_play": "Paul Reed makes running dunk (Isaiah Joe assists)"
+  },
+  {
+   "ts": "2026-12-23T02:16:38.796794+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Oklahoma City Thunder",
+   "detail": "31.1 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Paul Reed makes running dunk (Isaiah Joe assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1179,
-  "NCAAB": 954,
-  "NBA": 861,
-  "NFL": 840
+  "NCAAF": 1066,
+  "NCAAB": 671,
+  "NBA": 937,
+  "NFL": 938
  }
 }
