@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:26:41.788120+00:00",
+ "generated_at": "2026-12-23T05:28:38.813656+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NBA",
    "espn_id": "401910171",
    "name": "Dallas Mavericks at Golden State Warriors",
-   "detail": "1:35 - 3rd Quarter",
+   "detail": "1:11 - 3rd Quarter",
    "period": 3,
-   "clock": "1:35",
+   "clock": "1:11",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -60,52 +60,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mavericks Full timeout",
-   "last_play_id": "401910171544",
+   "last_play": "Max Christie bad pass\nturnover",
+   "last_play_id": "401910171559",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.098,
-    "awayWinPercentage": 0.902
+    "homeWinPercentage": 0.117,
+    "awayWinPercentage": 0.883
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T05:22:39.169314+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "USC Trojans",
-   "from": 73,
-   "to": 76,
-   "detail": "0:42 - 2nd Half",
-   "last_play": "KJ Lewis makes 24-foot three point jumper (Darius Ratliff assists)"
-  },
-  {
-   "ts": "2026-12-23T05:22:39.169343+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "Western Michigan Broncos",
-   "from": 58,
-   "to": 60,
-   "detail": "0:42 - 2nd Half",
-   "last_play": "KJ Lewis makes 24-foot three point jumper (Darius Ratliff assists)"
-  },
-  {
-   "ts": "2026-12-23T05:22:39.169347+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "0:42 - 2nd Half",
-   "possession": null,
-   "last_play": "KJ Lewis makes 24-foot three point jumper (Darius Ratliff assists)"
-  },
-  {
-   "ts": "2026-12-23T05:22:39.169353+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "detail": "3:23 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Max Christie enters the game for Caleb Martin"
-  },
   {
    "ts": "2026-12-23T05:24:40.825966+00:00",
    "type": "score",
@@ -187,6 +151,14 @@
    "detail": "1:35 - 3rd Quarter",
    "possession": null,
    "last_play": "Mavericks Full timeout"
+  },
+  {
+   "ts": "2026-12-23T05:28:38.321597+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "detail": "1:11 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Max Christie bad pass\nturnover"
   }
  ],
  "price_velocity": [],
@@ -195,31 +167,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T05:26:41.099107+00:00",
+   "ts": "2026-12-23T05:28:38.338957+00:00",
    "best_bid": 0.26,
    "best_ask": 0.27,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 3849.63,
-   "near_ask_usd": 74185.65,
-   "near_bid_qty": 15803.34,
-   "near_ask_qty": 105010.37,
+   "near_bid_usd": 3832.88,
+   "near_ask_usd": 74188.72,
+   "near_bid_qty": 15736.34,
+   "near_ask_qty": 105013.37,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 78035.28,
-   "bid_share": 0.0493,
+   "total_near_usd": 78021.6,
+   "bid_share": 0.0491,
    "share_basis": "usd",
-   "bid_share_usd": 0.0493,
-   "bid_share_qty": 0.1308,
+   "bid_share_usd": 0.0491,
+   "bid_share_qty": 0.1303,
    "dominant_side": "ask",
-   "side_share": 0.9507,
+   "side_share": 0.9509,
    "one_sided": false,
-   "full_bid_share_usd": 0.1493,
-   "full_total_usd": 302143.67,
+   "full_bid_share_usd": 0.1492,
+   "full_total_usd": 302126.42,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 394,
+   "latency_ms": 403,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -228,25 +200,25 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0493,
+   "candidate_side_share": 0.0491,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T05:26:41.099563+00:00",
+   "ts": "2026-12-23T05:28:38.339565+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 20162.18,
+   "near_bid_usd": 20162.09,
    "near_ask_usd": 33185.64,
    "near_bid_qty": 82152.54,
    "near_ask_qty": 47034.5,
    "near_bid_levels": 5,
    "near_ask_levels": 5,
-   "total_near_usd": 53347.82,
+   "total_near_usd": 53347.73,
    "bid_share": 0.3779,
    "share_basis": "usd",
    "bid_share_usd": 0.3779,
@@ -255,11 +227,11 @@
    "side_share": 0.6221,
    "one_sided": false,
    "full_bid_share_usd": 0.3375,
-   "full_total_usd": 87840.83,
+   "full_total_usd": 87840.74,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 688,
+   "latency_ms": 473,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -274,9 +246,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1040,
-  "NCAAB": 636,
-  "NBA": 488,
-  "NFL": 585
+  "NCAAF": 1105,
+  "NCAAB": 747,
+  "NBA": 453,
+  "NFL": 577
  }
 }
