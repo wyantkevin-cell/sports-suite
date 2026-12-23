@@ -24,11 +24,11 @@
       "game": "Marquette Golden Eagles @ Butler Bulldogs",
       "gate_qualifies_pp": false,
       "id": "c728bc7c204b4262",
-      "last_flagged_at": "2026-12-23T02:47:37.228825+00:00",
+      "last_flagged_at": "2026-12-23T03:02:41.362985+00:00",
       "market": "h2h",
       "pinnacle_fair_prob": 0.2645,
-      "pinnacle_last_update": "2026-12-23T02:47:23Z",
-      "pinnacle_quote_age_secs": 14.2,
+      "pinnacle_last_update": "2026-12-23T03:02:22Z",
+      "pinnacle_quote_age_secs": 19.4,
       "point": null,
       "rank_score_pp": 0.569,
       "rank_venue": "prophetx_taker",
@@ -43,23 +43,65 @@
         "novig_taker",
         "prophetx_taker"
       ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "edge_pp": 0.72,
+      "edge_pp_shrunk": 0.36,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -1.0207,
+        "novig_taker": -0.2317,
+        "prophetx_taker": -0.1331
+      },
+      "ev_pct": 2.68,
+      "event_id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "25-35",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -2.43,
+        "novig_taker": 0.49,
+        "prophetx_taker": 0.86
+      },
+      "flagged_at": "2026-12-23T03:02:38.291946+00:00",
+      "game": "Utah Jazz @ New York Knicks",
+      "gate_qualifies_pp": false,
+      "id": "6a1db0ec32b81d00",
+      "last_flagged_at": "2026-12-23T03:02:38.291946+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2775,
+      "pinnacle_last_update": "2026-12-23T03:02:32Z",
+      "pinnacle_quote_age_secs": 6.3,
+      "point": null,
+      "rank_score_pp": -0.1331,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Utah Jazz",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2703,
+      "soft_price_american": 270,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
     }
   ],
-  "generated_at": "2026-12-23T02:47:41.663840+00:00",
+  "generated_at": "2026-12-23T03:02:45.508709+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {
-      "25-35": 1
+      "25-35": 2
     },
     "buckets_before_cap": {
       "20-25": 1,
-      "25-35": 1,
-      "<20": 5
+      "25-35": 2,
+      "<20": 4
     },
-    "dropped_lt25_fair": 6,
+    "dropped_lt25_fair": 5,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 1,
+    "flags_after_cap": 2,
     "flags_before_cap": 7,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
@@ -69,7 +111,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-23T02:47:37.990796+00:00",
+  "snapshot_generated_at": "2026-12-23T03:02:42.342074+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
