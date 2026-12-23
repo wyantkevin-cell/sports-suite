@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:42:48.388338+00:00",
+ "generated_at": "2026-12-23T03:44:42.971144+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,97 +26,51 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "End of Half.",
-   "last_play_id": "401874411428",
+   "down_distance": "1st & 10 at ASU 43",
+   "last_play": "(14:15) No Huddle-Shotgun #21 G.Rigdon rush middle for 2 yards gain to the Ariz43 (#0 T.Al-Uqdah; #33 D.Conley), 1ST DOWN",
+   "last_play_id": "401874411447",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9519,
-    "awayWinPercentage": 0.04810000000000003,
-    "secondsLeft": 1800
+    "homeWinPercentage": 0.9354,
+    "awayWinPercentage": 0.06459999999999999,
+    "secondsLeft": 1748
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926775",
    "name": "Western Michigan Broncos at USC Trojans",
-   "detail": "7:39 - 1st Half",
+   "detail": "7:11 - 1st Half",
    "period": 1,
-   "clock": "7:39",
+   "clock": "7:11",
    "teams": [
     {
      "name": "USC Trojans",
      "abbr": "USC",
-     "score": 25,
+     "score": 26,
      "home_away": "home",
      "id": "30"
     },
     {
      "name": "Western Michigan Broncos",
      "abbr": "WMU",
-     "score": 15,
+     "score": 17,
      "home_away": "away",
      "id": "2711"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401926775123480254",
+   "last_play": "Julien Gomez makes layup (Janis J\u00fcnemann assists)",
+   "last_play_id": "401926775123480492",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.985,
-    "awayWinPercentage": 0.015000000000000013
+    "homeWinPercentage": 0.981,
+    "awayWinPercentage": 0.019000000000000017
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T03:38:40.598806+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "USC Trojans",
-   "from": 22,
-   "to": 24,
-   "detail": "8:24 - 1st Half",
-   "last_play": "Foul on Mason Bendinger."
-  },
-  {
-   "ts": "2026-12-23T03:38:40.598841+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "8:24 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Mason Bendinger."
-  },
-  {
-   "ts": "2026-12-23T03:38:40.598849+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "team": "Oklahoma City Thunder",
-   "from": 114,
-   "to": 117,
-   "detail": "End of 4th Quarter",
-   "last_play": "End of Game"
-  },
-  {
-   "ts": "2026-12-23T03:38:40.598853+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "team": "Detroit Pistons",
-   "from": 124,
-   "to": 127,
-   "detail": "End of 4th Quarter",
-   "last_play": "End of Game"
-  },
-  {
-   "ts": "2026-12-23T03:38:40.598858+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "detail": "End of 4th Quarter",
-   "possession": null,
-   "last_play": "End of Game"
-  },
   {
    "ts": "2026-12-23T03:40:41.619875+00:00",
    "type": "score",
@@ -134,6 +88,42 @@
    "detail": "7:39 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T03:44:42.118388+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "(14:15) No Huddle-Shotgun #21 G.Rigdon rush middle for 2 yards gain to the Ariz43 (#0 T.Al-Uqdah; #33 D.Conley), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-23T03:44:42.118421+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "USC Trojans",
+   "from": 25,
+   "to": 26,
+   "detail": "7:11 - 1st Half",
+   "last_play": "Julien Gomez makes layup (Janis J\u00fcnemann assists)"
+  },
+  {
+   "ts": "2026-12-23T03:44:42.118428+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "Western Michigan Broncos",
+   "from": 15,
+   "to": 17,
+   "detail": "7:11 - 1st Half",
+   "last_play": "Julien Gomez makes layup (Janis J\u00fcnemann assists)"
+  },
+  {
+   "ts": "2026-12-23T03:44:42.118433+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "7:11 - 1st Half",
+   "possession": null,
+   "last_play": "Julien Gomez makes layup (Janis J\u00fcnemann assists)"
   }
  ],
  "price_velocity": [],
@@ -142,31 +132,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T03:42:47.552330+00:00",
+   "ts": "2026-12-23T03:44:42.157460+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7481.24,
-   "near_ask_usd": 233053.05,
-   "near_bid_qty": 30246.95,
-   "near_ask_qty": 329827.19,
+   "near_bid_usd": 7503.2,
+   "near_ask_usd": 233098.75,
+   "near_bid_qty": 30324.95,
+   "near_ask_qty": 329893.19,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 240534.29,
-   "bid_share": 0.0311,
+   "total_near_usd": 240601.95,
+   "bid_share": 0.0312,
    "share_basis": "usd",
-   "bid_share_usd": 0.0311,
-   "bid_share_qty": 0.084,
+   "bid_share_usd": 0.0312,
+   "bid_share_qty": 0.0842,
    "dominant_side": "ask",
-   "side_share": 0.9689,
+   "side_share": 0.9688,
    "one_sided": false,
    "full_bid_share_usd": 0.1046,
-   "full_total_usd": 467855.45,
+   "full_total_usd": 467936.47,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 835,
+   "latency_ms": 813,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -175,38 +165,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0311,
+   "candidate_side_share": 0.0312,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T03:42:47.553151+00:00",
+   "ts": "2026-12-23T03:44:42.158157+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 29671.44,
-   "near_ask_usd": 99080.0,
-   "near_bid_qty": 118419.29,
-   "near_ask_qty": 139495.72,
+   "near_bid_usd": 29640.48,
+   "near_ask_usd": 99082.83,
+   "near_bid_qty": 118281.55,
+   "near_ask_qty": 139499.77,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 128751.44,
-   "bid_share": 0.2305,
+   "total_near_usd": 128723.31,
+   "bid_share": 0.2303,
    "share_basis": "usd",
-   "bid_share_usd": 0.2305,
-   "bid_share_qty": 0.4591,
+   "bid_share_usd": 0.2303,
+   "bid_share_qty": 0.4588,
    "dominant_side": "ask",
-   "side_share": 0.7695,
+   "side_share": 0.7697,
    "one_sided": false,
-   "full_bid_share_usd": 0.2237,
-   "full_total_usd": 163498.4,
+   "full_bid_share_usd": 0.2235,
+   "full_total_usd": 163470.26,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 689,
+   "latency_ms": 795,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -216,14 +206,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2305,
+   "candidate_side_share": 0.2303,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2916,
-  "NCAAB": 2029,
-  "NBA": 3696,
-  "NFL": 1612
+  "NCAAF": 1426,
+  "NCAAB": 1272,
+  "NBA": 943,
+  "NFL": 1049
  }
 }
