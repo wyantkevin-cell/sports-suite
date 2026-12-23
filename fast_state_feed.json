@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:26:40.987810+00:00",
+ "generated_at": "2026-12-23T21:28:39.865799+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,14 +40,14 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "15:17 - 2nd Half",
+   "detail": "14:31 - 2nd Half",
    "period": 2,
-   "clock": "15:17",
+   "clock": "14:31",
    "teams": [
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 52,
+     "score": 54,
      "home_away": "home",
      "id": "41"
     },
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jayden Ross bad pass\nturnover",
-   "last_play_id": "401920578123488621",
+   "last_play": "Pedro Pastre subbing in for Georgetown",
+   "last_play_id": "401920578123488631",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -71,34 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T21:22:39.298610+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "UConn Huskies",
-   "from": 49,
-   "to": 52,
-   "detail": "16:23 - 2nd Half",
-   "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-23T21:22:39.298635+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "Georgetown Hoyas",
-   "from": 28,
-   "to": 29,
-   "detail": "16:23 - 2nd Half",
-   "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-23T21:22:39.298639+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "16:23 - 2nd Half",
-   "possession": null,
-   "last_play": "Vince Iwuchukwu makes free throw 2 of 2"
-  },
   {
    "ts": "2026-12-23T21:24:39.662798+00:00",
    "type": "play",
@@ -130,14 +102,32 @@
    "detail": "15:17 - 2nd Half",
    "possession": null,
    "last_play": "Jayden Ross bad pass\nturnover"
+  },
+  {
+   "ts": "2026-12-23T21:28:39.865138+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "UConn Huskies",
+   "from": 52,
+   "to": 54,
+   "detail": "14:31 - 2nd Half",
+   "last_play": "Pedro Pastre subbing in for Georgetown"
+  },
+  {
+   "ts": "2026-12-23T21:28:39.865164+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "14:31 - 2nd Half",
+   "possession": null,
+   "last_play": "Pedro Pastre subbing in for Georgetown"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1220,
-  "NCAAB": 811,
-  "NBA": 651,
-  "NFL": 664
+  "NCAAF": 1178,
+  "NCAAB": 536,
+  "NBA": 1201,
+  "NFL": 630
  }
 }
