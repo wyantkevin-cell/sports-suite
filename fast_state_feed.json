@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-23T05:10:42.228691+00:00",
+ "generated_at": "2026-12-23T05:12:40.279995+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401926775",
    "name": "Western Michigan Broncos at USC Trojans",
-   "detail": "4:04 - 2nd Half",
+   "detail": "2:44 - 2nd Half",
    "period": 2,
-   "clock": "4:04",
+   "clock": "2:44",
    "teams": [
     {
      "name": "USC Trojans",
      "abbr": "USC",
-     "score": 69,
+     "score": 71,
      "home_away": "home",
      "id": "30"
     },
@@ -27,113 +27,49 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Adonis Ratliff makes free throw 2 of 2",
-   "last_play_id": "401926775123482989",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401926775123483014",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.994,
-    "awayWinPercentage": 0.006000000000000005
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910171",
    "name": "Dallas Mavericks at Golden State Warriors",
-   "detail": "7:12 - 3rd Quarter",
+   "detail": "6:08 - 3rd Quarter",
    "period": 3,
-   "clock": "7:12",
+   "clock": "6:08",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 70,
+     "score": 73,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 84,
+     "score": 89,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zaccharie Risacher misses shot",
-   "last_play_id": "401910171449",
+   "last_play": "Zaccharie Risacher makes free throw 2 of 2",
+   "last_play_id": "401910171460",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.077,
-    "awayWinPercentage": 0.923
+    "homeWinPercentage": 0.052,
+    "awayWinPercentage": 0.948
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T05:06:37.706043+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "0:47 - 4th Quarter",
-   "possession": "Washington Huskies",
-   "last_play": "PENALTY Wash Personal Foul (#11 J.Clay) 5 yards from Wash11 to Wash06. NO PLAY"
-  },
-  {
-   "ts": "2026-12-23T05:06:37.706070+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "USC Trojans",
-   "from": 66,
-   "to": 67,
-   "detail": "5:46 - 2nd Half",
-   "last_play": "Tanner Hayhurst Steal."
-  },
-  {
-   "ts": "2026-12-23T05:06:37.706075+00:00",
-   "type": "score",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "team": "Western Michigan Broncos",
-   "from": 51,
-   "to": 53,
-   "detail": "5:46 - 2nd Half",
-   "last_play": "Tanner Hayhurst Steal."
-  },
-  {
-   "ts": "2026-12-23T05:06:37.706078+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "5:46 - 2nd Half",
-   "possession": null,
-   "last_play": "Tanner Hayhurst Steal."
-  },
-  {
-   "ts": "2026-12-23T05:06:37.706081+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 65,
-   "to": 67,
-   "detail": "7:48 - 3rd Quarter",
-   "last_play": "Warriors offensive team rebound"
-  },
-  {
-   "ts": "2026-12-23T05:06:37.706084+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Dallas Mavericks",
-   "from": 79,
-   "to": 82,
-   "detail": "7:48 - 3rd Quarter",
-   "last_play": "Warriors offensive team rebound"
-  },
-  {
-   "ts": "2026-12-23T05:06:37.706086+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "detail": "7:48 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Warriors offensive team rebound"
-  },
   {
    "ts": "2026-12-23T05:08:38.352040+00:00",
    "type": "play",
@@ -223,6 +159,52 @@
    "detail": "7:12 - 3rd Quarter",
    "possession": null,
    "last_play": "Zaccharie Risacher misses shot"
+  },
+  {
+   "ts": "2026-12-23T05:12:39.536673+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "USC Trojans",
+   "from": 69,
+   "to": 71,
+   "detail": "2:44 - 2nd Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T05:12:39.536702+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "2:44 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T05:12:39.536708+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 70,
+   "to": 73,
+   "detail": "6:08 - 3rd Quarter",
+   "last_play": "Zaccharie Risacher makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T05:12:39.536711+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "team": "Dallas Mavericks",
+   "from": 84,
+   "to": 89,
+   "detail": "6:08 - 3rd Quarter",
+   "last_play": "Zaccharie Risacher makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-23T05:12:39.536714+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "detail": "6:08 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Zaccharie Risacher makes free throw 2 of 2"
   }
  ],
  "price_velocity": [],
@@ -231,31 +213,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T05:10:41.555466+00:00",
+   "ts": "2026-12-23T05:12:39.549559+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7656.93,
-   "near_ask_usd": 101552.64,
-   "near_bid_qty": 30723.34,
-   "near_ask_qty": 143856.86,
+   "near_bid_usd": 7615.43,
+   "near_ask_usd": 101550.06,
+   "near_bid_qty": 30557.34,
+   "near_ask_qty": 143853.86,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 109209.57,
-   "bid_share": 0.0701,
+   "total_near_usd": 109165.49,
+   "bid_share": 0.0698,
    "share_basis": "usd",
-   "bid_share_usd": 0.0701,
-   "bid_share_qty": 0.176,
+   "bid_share_usd": 0.0698,
+   "bid_share_qty": 0.1752,
    "dominant_side": "ask",
-   "side_share": 0.9299,
+   "side_share": 0.9302,
    "one_sided": false,
-   "full_bid_share_usd": 0.1527,
-   "full_total_usd": 330464.17,
+   "full_bid_share_usd": 0.1526,
+   "full_total_usd": 330420.09,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 547,
+   "latency_ms": 662,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -264,38 +246,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0701,
+   "candidate_side_share": 0.0698,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T05:10:41.556102+00:00",
+   "ts": "2026-12-23T05:12:39.549999+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 27786.21,
-   "near_ask_usd": 96479.95,
-   "near_bid_qty": 110682.74,
-   "near_ask_qty": 135564.06,
+   "near_bid_usd": 27753.77,
+   "near_ask_usd": 89998.97,
+   "near_bid_qty": 110562.24,
+   "near_ask_qty": 126563.81,
    "near_bid_levels": 5,
    "near_ask_levels": 4,
-   "total_near_usd": 124266.16,
-   "bid_share": 0.2236,
+   "total_near_usd": 117752.75,
+   "bid_share": 0.2357,
    "share_basis": "usd",
-   "bid_share_usd": 0.2236,
-   "bid_share_qty": 0.4495,
+   "bid_share_usd": 0.2357,
+   "bid_share_qty": 0.4663,
    "dominant_side": "ask",
-   "side_share": 0.7764,
+   "side_share": 0.7643,
    "one_sided": false,
-   "full_bid_share_usd": 0.2162,
-   "full_total_usd": 154660.72,
+   "full_bid_share_usd": 0.2255,
+   "full_total_usd": 148147.3,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 672,
+   "latency_ms": 729,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -305,14 +287,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2236,
+   "candidate_side_share": 0.2357,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1040,
-  "NCAAB": 832,
-  "NBA": 593,
-  "NFL": 697
+  "NCAAF": 1296,
+  "NCAAB": 903,
+  "NBA": 747,
+  "NFL": 842
  }
 }
