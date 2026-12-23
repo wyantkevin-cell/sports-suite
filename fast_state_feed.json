@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T04:50:38.880920+00:00",
+ "generated_at": "2026-12-23T04:52:40.761134+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "6:03 - 4th Quarter",
+   "detail": "4:33 - 4th Quarter",
    "period": 4,
-   "clock": "6:03",
+   "clock": "4:33",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -26,47 +26,47 @@
     }
    ],
    "possession": "Washington Huskies",
-   "down_distance": null,
-   "last_play": "Timeout Arizona State, clock 06:03",
-   "last_play_id": "401874411710",
+   "down_distance": "2nd & 8 at ASU 18",
+   "last_play": "(05:21) #1 D.Williams Jr. pass complete short left to #11 J.Clay caught at Ariz22, for 2 yards to the Ariz18 (#19 D.Dunn)",
+   "last_play_id": "401874411714",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
     "awayWinPercentage": 0.0010000000000000009,
-    "secondsLeft": 363
+    "secondsLeft": 317
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401926775",
    "name": "Western Michigan Broncos at USC Trojans",
-   "detail": "11:16 - 2nd Half",
+   "detail": "10:20 - 2nd Half",
    "period": 2,
-   "clock": "11:16",
+   "clock": "10:20",
    "teams": [
     {
      "name": "USC Trojans",
      "abbr": "USC",
-     "score": 57,
+     "score": 61,
      "home_away": "home",
      "id": "30"
     },
     {
      "name": "Western Michigan Broncos",
      "abbr": "WMU",
-     "score": 41,
+     "score": 44,
      "home_away": "away",
      "id": "2711"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Julien Gomez subbing in for Western Michigan",
-   "last_play_id": "401926775123482592",
+   "last_play": "Jalen Cox makes 11-foot pullup jump shot (Jacob Cofie assists)",
+   "last_play_id": "401926775123482624",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.995,
-    "awayWinPercentage": 0.0050000000000000044
+    "homeWinPercentage": 0.996,
+    "awayWinPercentage": 0.0040000000000000036
    }
   },
   {
@@ -104,22 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T04:46:40.029367+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "6:35 - 4th Quarter",
-   "possession": "Arizona State Sun Devils",
-   "last_play": "(06:38) No Huddle-Shotgun #2 J.Fette pass incomplete deep right to #5 D.Eusebio thrown to Wash25 QB hurried by"
-  },
-  {
-   "ts": "2026-12-23T04:46:40.029397+00:00",
-   "type": "play",
-   "game": "Western Michigan Broncos at USC Trojans",
-   "detail": "11:59 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-23T04:48:38.949474+00:00",
    "type": "play",
@@ -161,6 +145,42 @@
    "detail": "11:16 - 2nd Half",
    "possession": null,
    "last_play": "Julien Gomez subbing in for Western Michigan"
+  },
+  {
+   "ts": "2026-12-23T04:52:40.195465+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "4:33 - 4th Quarter",
+   "possession": "Washington Huskies",
+   "last_play": "(05:21) #1 D.Williams Jr. pass complete short left to #11 J.Clay caught at Ariz22, for 2 yards to the Ariz18 (#19 D.Dunn)"
+  },
+  {
+   "ts": "2026-12-23T04:52:40.195493+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "USC Trojans",
+   "from": 57,
+   "to": 61,
+   "detail": "10:20 - 2nd Half",
+   "last_play": "Jalen Cox makes 11-foot pullup jump shot (Jacob Cofie assists)"
+  },
+  {
+   "ts": "2026-12-23T04:52:40.195497+00:00",
+   "type": "score",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "team": "Western Michigan Broncos",
+   "from": 41,
+   "to": 44,
+   "detail": "10:20 - 2nd Half",
+   "last_play": "Jalen Cox makes 11-foot pullup jump shot (Jacob Cofie assists)"
+  },
+  {
+   "ts": "2026-12-23T04:52:40.195501+00:00",
+   "type": "play",
+   "game": "Western Michigan Broncos at USC Trojans",
+   "detail": "10:20 - 2nd Half",
+   "possession": null,
+   "last_play": "Jalen Cox makes 11-foot pullup jump shot (Jacob Cofie assists)"
   }
  ],
  "price_velocity": [],
@@ -169,31 +189,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T04:50:38.163608+00:00",
+   "ts": "2026-12-23T04:52:40.211215+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 6977.44,
-   "near_ask_usd": 194651.27,
-   "near_bid_qty": 28137.1,
-   "near_ask_qty": 275657.38,
+   "near_bid_usd": 6753.8,
+   "near_ask_usd": 194443.37,
+   "near_bid_qty": 27219.23,
+   "near_ask_qty": 275360.38,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 201628.71,
-   "bid_share": 0.0346,
+   "total_near_usd": 201197.17,
+   "bid_share": 0.0336,
    "share_basis": "usd",
-   "bid_share_usd": 0.0346,
-   "bid_share_qty": 0.0926,
+   "bid_share_usd": 0.0336,
+   "bid_share_qty": 0.09,
    "dominant_side": "ask",
-   "side_share": 0.9654,
+   "side_share": 0.9664,
    "one_sided": false,
-   "full_bid_share_usd": 0.1182,
-   "full_total_usd": 422793.25,
+   "full_bid_share_usd": 0.1178,
+   "full_total_usd": 422361.71,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 285,
+   "latency_ms": 376,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -202,38 +222,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0346,
+   "candidate_side_share": 0.0336,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T04:50:38.164051+00:00",
+   "ts": "2026-12-23T04:52:40.211653+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 26557.89,
-   "near_ask_usd": 94142.78,
-   "near_bid_qty": 105725.31,
-   "near_ask_qty": 132200.68,
+   "near_bid_usd": 26516.98,
+   "near_ask_usd": 94138.58,
+   "near_bid_qty": 105592.31,
+   "near_ask_qty": 132194.68,
    "near_bid_levels": 5,
    "near_ask_levels": 4,
-   "total_near_usd": 120700.67,
-   "bid_share": 0.22,
+   "total_near_usd": 120655.56,
+   "bid_share": 0.2198,
    "share_basis": "usd",
-   "bid_share_usd": 0.22,
-   "bid_share_qty": 0.4444,
+   "bid_share_usd": 0.2198,
+   "bid_share_qty": 0.4441,
    "dominant_side": "ask",
-   "side_share": 0.78,
+   "side_share": 0.7802,
    "one_sided": false,
-   "full_bid_share_usd": 0.2141,
-   "full_total_usd": 150304.79,
+   "full_bid_share_usd": 0.2139,
+   "full_total_usd": 150259.68,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 716,
+   "latency_ms": 549,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -243,14 +263,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.22,
+   "candidate_side_share": 0.2198,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 812,
-  "NCAAB": 548,
-  "NBA": 692,
-  "NFL": 401
+  "NCAAF": 817,
+  "NCAAB": 487,
+  "NBA": 738,
+  "NFL": 580
  }
 }
