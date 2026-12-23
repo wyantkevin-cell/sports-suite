@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:04:39.993901+00:00",
+ "generated_at": "2026-12-23T01:06:41.573956+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,33 +40,33 @@
    "sport": "NCAAB",
    "espn_id": "401921813",
    "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "1:15 - 2nd Half",
+   "detail": "End of 2nd Half",
    "period": 2,
-   "clock": "1:15",
+   "clock": "0:00",
    "teams": [
     {
      "name": "LSU Tigers",
      "abbr": "LSU",
-     "score": 79,
+     "score": 83,
      "home_away": "home",
      "id": "99"
     },
     {
      "name": "Louisiana Ragin' Cajuns",
      "abbr": "UL",
-     "score": 58,
+     "score": 66,
      "home_away": "away",
      "id": "309"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Trent Middleton Jr. makes 26-foot three point jumper (Isaiah Wilks assists)",
-   "last_play_id": "401921813123463765",
+   "last_play": "End of 2nd half",
+   "last_play_id": "401921813123464005",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
+    "homeWinPercentage": 1.0,
+    "awayWinPercentage": 0.0
    }
   },
   {
@@ -102,9 +102,9 @@
    "sport": "NBA",
    "espn_id": "401910169",
    "name": "Toronto Raptors at Washington Wizards",
-   "detail": "5:09 - 2nd Quarter",
+   "detail": "4:28 - 2nd Quarter",
    "period": 2,
-   "clock": "5:09",
+   "clock": "4:28",
    "teams": [
     {
      "name": "Washington Wizards",
@@ -116,77 +116,23 @@
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 36,
+     "score": 39,
      "home_away": "away",
      "id": "28"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Allen Graves misses shot",
-   "last_play_id": "401910169286",
+   "last_play": "Immanuel Quickley makes free throw 1 of 1",
+   "last_play_id": "401910169302",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.666,
-    "awayWinPercentage": 0.33399999999999996
+    "homeWinPercentage": 0.584,
+    "awayWinPercentage": 0.41600000000000004
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T01:00:42.813947+00:00",
-   "type": "play",
-   "game": "Toledo Rockets at Georgia Southern Eagles",
-   "detail": "10:36 - 4th Quarter",
-   "possession": "Toledo Rockets",
-   "last_play": "(10:47) No Huddle-Shotgun #20 C.Smith rush middle for 6 yards gain to the TOL33 (#2 A.Sears)"
-  },
-  {
-   "ts": "2026-12-23T01:00:42.813979+00:00",
-   "type": "score",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "team": "LSU Tigers",
-   "from": 71,
-   "to": 77,
-   "detail": "2:21 - 2nd Half",
-   "last_play": "Skyy Clark makes 27-foot three point jumper (Donovan Dent assists)"
-  },
-  {
-   "ts": "2026-12-23T01:00:42.813985+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
-   "detail": "2:21 - 2nd Half",
-   "possession": null,
-   "last_play": "Skyy Clark makes 27-foot three point jumper (Donovan Dent assists)"
-  },
-  {
-   "ts": "2026-12-23T01:00:42.813990+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 36,
-   "to": 39,
-   "detail": "6:32 - 2nd Quarter",
-   "last_play": "Ja'Kobe Walter enters the game for Malachi Smith"
-  },
-  {
-   "ts": "2026-12-23T01:00:42.813991+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Washington Wizards",
-   "team": "Toronto Raptors",
-   "from": 32,
-   "to": 36,
-   "detail": "6:32 - 2nd Quarter",
-   "last_play": "Ja'Kobe Walter enters the game for Malachi Smith"
-  },
-  {
-   "ts": "2026-12-23T01:00:42.813994+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Washington Wizards",
-   "detail": "6:32 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Ja'Kobe Walter enters the game for Malachi Smith"
-  },
   {
    "ts": "2026-12-23T01:02:38.925430+00:00",
    "type": "play",
@@ -290,6 +236,52 @@
    "best_ask": 0.03,
    "favors_candidate": false,
    "candidate_side_share": 0.0057
+  },
+  {
+   "ts": "2026-12-23T01:06:41.282730+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "LSU Tigers",
+   "from": 79,
+   "to": 83,
+   "detail": "End of 2nd Half",
+   "last_play": "End of 2nd half"
+  },
+  {
+   "ts": "2026-12-23T01:06:41.282772+00:00",
+   "type": "score",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "team": "Louisiana Ragin' Cajuns",
+   "from": 58,
+   "to": 66,
+   "detail": "End of 2nd Half",
+   "last_play": "End of 2nd half"
+  },
+  {
+   "ts": "2026-12-23T01:06:41.282776+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "detail": "End of 2nd Half",
+   "possession": null,
+   "last_play": "End of 2nd half"
+  },
+  {
+   "ts": "2026-12-23T01:06:41.282782+00:00",
+   "type": "score",
+   "game": "Toronto Raptors at Washington Wizards",
+   "team": "Toronto Raptors",
+   "from": 36,
+   "to": 39,
+   "detail": "4:28 - 2nd Quarter",
+   "last_play": "Immanuel Quickley makes free throw 1 of 1"
+  },
+  {
+   "ts": "2026-12-23T01:06:41.282784+00:00",
+   "type": "play",
+   "game": "Toronto Raptors at Washington Wizards",
+   "detail": "4:28 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Immanuel Quickley makes free throw 1 of 1"
   }
  ],
  "price_velocity": [],
@@ -298,31 +290,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-wmich-usc-2026-12-22",
-   "ts": "2026-12-23T01:04:39.322317+00:00",
+   "ts": "2026-12-23T01:06:41.290055+00:00",
    "best_bid": 0.02,
    "best_ask": 0.03,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 299.3,
-   "near_ask_usd": 52347.82,
-   "near_bid_qty": 20916.06,
-   "near_ask_qty": 55215.69,
+   "near_bid_usd": 299.5,
+   "near_ask_usd": 55416.53,
+   "near_bid_qty": 20926.06,
+   "near_ask_qty": 58538.69,
    "near_bid_levels": 2,
    "near_ask_levels": 6,
-   "total_near_usd": 52647.13,
-   "bid_share": 0.0057,
+   "total_near_usd": 55716.04,
+   "bid_share": 0.0054,
    "share_basis": "usd",
-   "bid_share_usd": 0.0057,
-   "bid_share_qty": 0.2747,
+   "bid_share_usd": 0.0054,
+   "bid_share_qty": 0.2633,
    "dominant_side": "ask",
-   "side_share": 0.9943,
+   "side_share": 0.9946,
    "one_sided": false,
-   "full_bid_share_usd": 0.004,
-   "full_total_usd": 75199.26,
+   "full_bid_share_usd": 0.0036,
+   "full_total_usd": 82111.07,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 671,
+   "latency_ms": 283,
    "game": "Western Michigan Broncos @ USC Trojans",
    "side": "Western Michigan Broncos",
    "sport": "basketball_ncaab",
@@ -332,14 +324,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Broncos",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0057,
+   "candidate_side_share": 0.0054,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1378,
-  "NCAAB": 679,
-  "NBA": 604,
-  "NFL": 973
+  "NCAAF": 1470,
+  "NCAAB": 958,
+  "NBA": 815,
+  "NFL": 1006
  }
 }
