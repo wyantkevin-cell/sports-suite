@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T20:20:39.186822+00:00",
+ "generated_at": "2026-12-23T20:22:40.217988+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874412",
    "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "1:23 - 2nd Quarter",
+   "detail": "1:08 - 2nd Quarter",
    "period": 2,
-   "clock": "1:23",
+   "clock": "1:08",
    "teams": [
     {
      "name": "Jacksonville State Gamecocks",
@@ -25,70 +25,52 @@
      "id": "309"
     }
    ],
-   "possession": "Jacksonville State Gamecocks",
-   "down_distance": "2nd & 10 at UL 39",
-   "last_play": "(01:30) No Huddle-Shotgun #15 J.Moran pass incomplete short middle to #3 D.Cannon",
-   "last_play_id": "401874412379",
+   "possession": "Louisiana Ragin' Cajuns",
+   "down_distance": "2nd & 5 at UL 47",
+   "last_play": "(01:15) Shotgun #7 L.Winfield rush right for 5 yards gain to the U of L47 (), out of bounds",
+   "last_play_id": "401874412388",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4058,
-    "awayWinPercentage": 0.5942000000000001,
-    "secondsLeft": 1883
+    "homeWinPercentage": 0.3115,
+    "awayWinPercentage": 0.6885,
+    "secondsLeft": 1868
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "12:56 - 1st Half",
+   "detail": "11:50 - 1st Half",
    "period": 1,
-   "clock": "12:56",
+   "clock": "11:50",
    "teams": [
     {
      "name": "UConn Huskies",
      "abbr": "CONN",
-     "score": 17,
+     "score": 20,
      "home_away": "home",
      "id": "41"
     },
     {
      "name": "Georgetown Hoyas",
      "abbr": "GTWN",
-     "score": 2,
+     "score": 5,
      "home_away": "away",
      "id": "46"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jaland Lowe makes 24-foot three pointer",
-   "last_play_id": "401920578123487894",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401920578123487902",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.985,
-    "awayWinPercentage": 0.015000000000000013
+    "homeWinPercentage": 0.99,
+    "awayWinPercentage": 0.010000000000000009
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T20:16:38.650373+00:00",
-   "type": "score",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "team": "UConn Huskies",
-   "from": 9,
-   "to": 11,
-   "detail": "14:38 - 1st Half",
-   "last_play": "Foul on Chol Machot."
-  },
-  {
-   "ts": "2026-12-23T20:16:38.650401+00:00",
-   "type": "play",
-   "game": "Georgetown Hoyas at UConn Huskies",
-   "detail": "14:38 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Chol Machot."
-  },
   {
    "ts": "2026-12-23T20:18:48.478648+00:00",
    "type": "play",
@@ -140,14 +122,50 @@
    "detail": "12:56 - 1st Half",
    "possession": null,
    "last_play": "Jaland Lowe makes 24-foot three pointer"
+  },
+  {
+   "ts": "2026-12-23T20:22:40.207967+00:00",
+   "type": "play",
+   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+   "detail": "1:08 - 2nd Quarter",
+   "possession": "Louisiana Ragin' Cajuns",
+   "last_play": "(01:15) Shotgun #7 L.Winfield rush right for 5 yards gain to the U of L47 (), out of bounds"
+  },
+  {
+   "ts": "2026-12-23T20:22:40.207995+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "UConn Huskies",
+   "from": 17,
+   "to": 20,
+   "detail": "11:50 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T20:22:40.208000+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "Georgetown Hoyas",
+   "from": 2,
+   "to": 5,
+   "detail": "11:50 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-23T20:22:40.208003+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "11:50 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1212,
-  "NCAAB": 523,
-  "NBA": 655,
-  "NFL": 811
+  "NCAAF": 1098,
+  "NCAAB": 560,
+  "NBA": 1057,
+  "NFL": 736
  }
 }
