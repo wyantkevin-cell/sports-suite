@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:29:25.546566+00:00",
+ "generated_at": "2026-12-23T20:30:39.365348+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,9 +35,9 @@
    "sport": "NCAAB",
    "espn_id": "401920578",
    "name": "Georgetown Hoyas at UConn Huskies",
-   "detail": "10:32 - 1st Half",
+   "detail": "9:32 - 1st Half",
    "period": 1,
-   "clock": "10:32",
+   "clock": "9:32",
    "teams": [
     {
      "name": "UConn Huskies",
@@ -49,31 +49,23 @@
     {
      "name": "Georgetown Hoyas",
      "abbr": "GTWN",
-     "score": 8,
+     "score": 10,
      "home_away": "away",
      "id": "46"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Na'jai Hines makes 6-foot dunk (Colben Landrew assists)",
-   "last_play_id": "401920578123487963",
+   "last_play": "Na'jai Hines Defensive Rebound.",
+   "last_play_id": "401920578123487970",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.99,
-    "awayWinPercentage": 0.010000000000000009
+    "homeWinPercentage": 0.988,
+    "awayWinPercentage": 0.01200000000000001
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T20:24:38.398988+00:00",
-   "type": "play",
-   "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-   "detail": "1:00 - 2nd Quarter",
-   "possession": "Louisiana Ragin' Cajuns",
-   "last_play": "Timeout Louisiana, clock 01:00"
-  },
   {
    "ts": "2026-12-23T20:26:39.489147+00:00",
    "type": "play",
@@ -145,14 +137,32 @@
    "detail": "10:32 - 1st Half",
    "possession": null,
    "last_play": "Na'jai Hines makes 6-foot dunk (Colben Landrew assists)"
+  },
+  {
+   "ts": "2026-12-23T20:30:39.364825+00:00",
+   "type": "score",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "team": "Georgetown Hoyas",
+   "from": 8,
+   "to": 10,
+   "detail": "9:32 - 1st Half",
+   "last_play": "Na'jai Hines Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-23T20:30:39.364847+00:00",
+   "type": "play",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "detail": "9:32 - 1st Half",
+   "possession": null,
+   "last_play": "Na'jai Hines Defensive Rebound."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1283,
-  "NCAAB": 867,
-  "NBA": 757,
-  "NFL": 1114
+  "NCAAF": 1284,
+  "NCAAB": 474,
+  "NBA": 638,
+  "NFL": 761
  }
 }
