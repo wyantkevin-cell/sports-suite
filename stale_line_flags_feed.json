@@ -1,18 +1,18 @@
 {
   "favorite_pp_gate_pp_shrunk_net": 1.0,
   "flags": [],
-  "generated_at": "2026-12-23T16:47:40.563632+00:00",
+  "generated_at": "2026-12-23T17:02:38.136836+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {},
     "buckets_before_cap": {
-      "<20": 2
+      "20-25": 3
     },
-    "dropped_lt25_fair": 2,
+    "dropped_lt25_fair": 3,
     "favorites_gt50_kept": 0,
     "flags_after_cap": 0,
-    "flags_before_cap": 2,
+    "flags_before_cap": 3,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": null,
@@ -21,7 +21,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-23T16:47:37.197272+00:00",
+  "snapshot_generated_at": "2026-12-23T17:02:35.306614+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
