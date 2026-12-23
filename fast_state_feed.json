@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T04:14:39.208460+00:00",
+ "generated_at": "2026-12-23T04:16:40.582819+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874411",
    "name": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "2:45 - 3rd Quarter",
+   "detail": "2:39 - 3rd Quarter",
    "period": 3,
-   "clock": "2:45",
+   "clock": "2:39",
    "teams": [
     {
      "name": "Washington Huskies",
@@ -26,10 +26,15 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(Two-Point Conversion failed)",
-   "last_play_id": "-90050308",
-   "win_prob": {}
+   "down_distance": "1st & 10 at WASH 30",
+   "last_play": "(02:45) #32 C.Smith kickoff 62 yards to the Wash03 #17 E.Durr return 27 yards to the Wash30 (#56 C.Tisaby)",
+   "last_play_id": "401874411581",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9877,
+    "awayWinPercentage": 0.012299999999999978,
+    "secondsLeft": 1059
+   }
   },
   {
    "sport": "NCAAB",
@@ -85,52 +90,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Charles Bassey offensive rebound",
-   "last_play_id": "401910171185",
+   "last_play": "End of the 1st Quarter",
+   "last_play_id": "401910171195",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.394,
-    "awayWinPercentage": 0.606
+    "homeWinPercentage": 0.408,
+    "awayWinPercentage": 0.5920000000000001
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T04:10:38.815185+00:00",
-   "type": "play",
-   "game": "Arizona State Sun Devils at Washington Huskies",
-   "detail": "3:19 - 3rd Quarter",
-   "possession": "Arizona State Sun Devils",
-   "last_play": "Timeout Arizona State, clock 03:19"
-  },
-  {
-   "ts": "2026-12-23T04:10:38.815217+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 24,
-   "to": 26,
-   "detail": "1:40 - 1st Quarter",
-   "last_play": "Georges Niang makes 5-foot floating jump shot (Brandin Podziemski assists)"
-  },
-  {
-   "ts": "2026-12-23T04:10:38.815222+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "team": "Dallas Mavericks",
-   "from": 25,
-   "to": 31,
-   "detail": "1:40 - 1st Quarter",
-   "last_play": "Georges Niang makes 5-foot floating jump shot (Brandin Podziemski assists)"
-  },
-  {
-   "ts": "2026-12-23T04:10:38.815225+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Golden State Warriors",
-   "detail": "1:40 - 1st Quarter",
-   "possession": null,
-   "last_play": "Georges Niang makes 5-foot floating jump shot (Brandin Podziemski assists)"
-  },
   {
    "ts": "2026-12-23T04:12:37.505024+00:00",
    "type": "score",
@@ -194,6 +163,22 @@
    "detail": "End of 1st Quarter",
    "possession": null,
    "last_play": "Charles Bassey offensive rebound"
+  },
+  {
+   "ts": "2026-12-23T04:16:39.889730+00:00",
+   "type": "play",
+   "game": "Arizona State Sun Devils at Washington Huskies",
+   "detail": "2:39 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(02:45) #32 C.Smith kickoff 62 yards to the Wash03 #17 E.Durr return 27 yards to the Wash30 (#56 C.Tisaby)"
+  },
+  {
+   "ts": "2026-12-23T04:16:39.889762+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Golden State Warriors",
+   "detail": "End of 1st Quarter",
+   "possession": null,
+   "last_play": "End of the 1st Quarter"
   }
  ],
  "price_velocity": [],
@@ -202,31 +187,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23UTANYK-UTA",
-   "ts": "2026-12-23T04:14:38.581243+00:00",
+   "ts": "2026-12-23T04:16:39.906471+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 7674.06,
-   "near_ask_usd": 225266.71,
-   "near_bid_qty": 30825.95,
-   "near_ask_qty": 318730.48,
+   "near_bid_usd": 6844.92,
+   "near_ask_usd": 217037.51,
+   "near_bid_qty": 27605.95,
+   "near_ask_qty": 307070.48,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 232940.77,
-   "bid_share": 0.0329,
+   "total_near_usd": 223882.43,
+   "bid_share": 0.0306,
    "share_basis": "usd",
-   "bid_share_usd": 0.0329,
-   "bid_share_qty": 0.0882,
+   "bid_share_usd": 0.0306,
+   "bid_share_qty": 0.0825,
    "dominant_side": "ask",
-   "side_share": 0.9671,
+   "side_share": 0.9694,
    "one_sided": false,
-   "full_bid_share_usd": 0.1131,
-   "full_total_usd": 457219.55,
+   "full_bid_share_usd": 0.1111,
+   "full_total_usd": 448825.93,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 534,
+   "latency_ms": 630,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -235,38 +220,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0329,
+   "candidate_side_share": 0.0306,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-uta-ny-2026-12-23",
-   "ts": "2026-12-23T04:14:38.581736+00:00",
+   "ts": "2026-12-23T04:16:39.906930+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 28778.22,
-   "near_ask_usd": 98385.01,
-   "near_bid_qty": 114837.8,
-   "near_ask_qty": 138104.36,
+   "near_bid_usd": 27309.08,
+   "near_ask_usd": 98486.14,
+   "near_bid_qty": 108918.8,
+   "near_ask_qty": 138247.11,
    "near_bid_levels": 5,
    "near_ask_levels": 5,
-   "total_near_usd": 127163.23,
-   "bid_share": 0.2263,
+   "total_near_usd": 125795.22,
+   "bid_share": 0.2171,
    "share_basis": "usd",
-   "bid_share_usd": 0.2263,
-   "bid_share_qty": 0.454,
+   "bid_share_usd": 0.2171,
+   "bid_share_qty": 0.4407,
    "dominant_side": "ask",
-   "side_share": 0.7737,
+   "side_share": 0.7829,
    "one_sided": false,
-   "full_bid_share_usd": 0.1967,
-   "full_total_usd": 171701.23,
+   "full_bid_share_usd": 0.2053,
+   "full_total_usd": 164707.25,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 626,
+   "latency_ms": 675,
    "game": "Utah Jazz @ New York Knicks",
    "side": "Utah Jazz",
    "sport": "basketball_nba",
@@ -276,14 +261,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Jazz",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2263,
+   "candidate_side_share": 0.2171,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1163,
-  "NCAAB": 551,
-  "NBA": 415,
-  "NFL": 524
+  "NCAAF": 1178,
+  "NCAAB": 786,
+  "NBA": 752,
+  "NFL": 854
  }
 }
