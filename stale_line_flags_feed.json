@@ -1,119 +1,28 @@
 {
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-24T03:10:00Z",
-      "edge_pp": 2.16,
-      "edge_pp_shrunk": 1.08,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.5909,
-        "novig_taker": 0.3639,
-        "prophetx_taker": 0.4832
-      },
-      "ev_pct": 3.57,
-      "event_id": "1331ce0cfba4f97459eee111124cdf66",
-      "execution_tier": "taker_viable",
-      "fair_bucket": ">55",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": 0.81,
-        "novig_taker": 2.39,
-        "prophetx_taker": 2.59
-      },
-      "flagged_at": "2026-12-23T15:17:30.228215+00:00",
-      "game": "Denver Nuggets @ Los Angeles Lakers",
-      "gate_qualifies_pp": false,
-      "id": "b5bf70d7f18c8898",
-      "last_flagged_at": "2026-12-23T15:17:30.228215+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.6279,
-      "pinnacle_last_update": "2026-12-23T15:17:29Z",
-      "pinnacle_quote_age_secs": 1.2,
-      "point": null,
-      "rank_score_pp": 0.4832,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Los Angeles Lakers",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.6063,
-      "soft_price_american": -154,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "kalshi_taker",
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-24T03:10:00Z",
-      "edge_pp": 0.85,
-      "edge_pp_shrunk": 0.425,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -1.0739,
-        "novig_taker": -0.2174,
-        "prophetx_taker": -0.1103
-      },
-      "ev_pct": 2.74,
-      "event_id": "7ad4333a30fe80a84de777d5dd36bf15",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "25-35",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -2.09,
-        "novig_taker": 0.67,
-        "prophetx_taker": 1.02
-      },
-      "flagged_at": "2026-12-23T15:17:30.228215+00:00",
-      "game": "Dallas Mavericks @ Sacramento Kings",
-      "gate_qualifies_pp": false,
-      "id": "42e955e99d8a30bd",
-      "last_flagged_at": "2026-12-23T15:17:30.228215+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.3191,
-      "pinnacle_last_update": "2026-12-23T15:17:29Z",
-      "pinnacle_quote_age_secs": 1.2,
-      "point": null,
-      "rank_score_pp": -0.1103,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Sacramento Kings",
-      "soft_book": "draftkings",
-      "soft_implied_prob": 0.3106,
-      "soft_price_american": 222,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    }
-  ],
-  "generated_at": "2026-12-23T15:17:35.638357+00:00",
+  "flags": [],
+  "generated_at": "2026-12-23T15:32:40.255356+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {
-      "25-35": 1,
-      ">55": 1
-    },
+    "buckets_after_cap": {},
     "buckets_before_cap": {
       "20-25": 1,
-      "25-35": 1,
-      "<20": 2,
-      ">55": 1
+      "<20": 2
     },
     "dropped_lt25_fair": 3,
-    "favorites_gt50_kept": 1,
-    "flags_after_cap": 2,
-    "flags_before_cap": 5,
+    "favorites_gt50_kept": 0,
+    "flags_after_cap": 0,
+    "flags_before_cap": 3,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.0,
+    "lt25_frac_after_cap": null,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-23T15:17:33.395982+00:00",
+  "snapshot_generated_at": "2026-12-23T15:32:35.250854+00:00",
   "source": "stale_line_scanner",
   "threshold_ev_pct": 2.5
 }
