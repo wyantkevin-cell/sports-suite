@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-24T04:26:44.036878+00:00",
+ "generated_at": "2026-12-24T04:28:42.092513+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874414",
    "name": "Liberty Flames at New Mexico Lobos",
-   "detail": "3:35 - 3rd Quarter",
+   "detail": "3:13 - 3rd Quarter",
    "period": 3,
-   "clock": "3:35",
+   "clock": "3:13",
    "teams": [
     {
      "name": "New Mexico Lobos",
      "abbr": "UNM",
-     "score": 16,
+     "score": 24,
      "home_away": "home",
      "id": "167"
     },
@@ -25,48 +25,43 @@
      "id": "2335"
     }
    ],
-   "possession": "New Mexico Lobos",
-   "down_distance": "1st & 10 at LIB 24",
-   "last_play": "(03:53) Shotgun #21 K.Sibley rush left for 43 yards gain to the LIB24 (#23 M.Gunn), 1ST DOWN",
-   "last_play_id": "401874414531",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8598,
-    "awayWinPercentage": 0.1402,
-    "secondsLeft": 1124
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(L. Moga pass to C. Keith GOOD for Two-Point Conversion)",
+   "last_play_id": "-90053585",
+   "win_prob": {}
   },
   {
    "sport": "NBA",
    "espn_id": "401910184",
    "name": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0.0",
+   "detail": "10:32 - 3rd Quarter",
+   "period": 3,
+   "clock": "10:32",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 58,
+     "score": 63,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 71,
+     "score": 74,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 2nd Quarter",
-   "last_play_id": "401910184347",
+   "last_play": "Jake LaRavia defensive rebound",
+   "last_play_id": "401910184362",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.178,
-    "awayWinPercentage": 0.8220000000000001
+    "homeWinPercentage": 0.234,
+    "awayWinPercentage": 0.766
    }
   },
   {
@@ -106,65 +101,37 @@
    "sport": "NBA",
    "espn_id": "401910186",
    "name": "Golden State Warriors at LA Clippers",
-   "detail": "5:47 - 2nd Quarter",
+   "detail": "4:29 - 2nd Quarter",
    "period": 2,
-   "clock": "5:47",
+   "clock": "4:29",
    "teams": [
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 48,
+     "score": 51,
      "home_away": "home",
      "id": "12"
     },
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 25,
+     "score": 33,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "shot clock turnover ",
-   "last_play_id": "401910186262",
+   "last_play": "Clippers Full timeout",
+   "last_play_id": "401910186280",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.957,
-    "awayWinPercentage": 0.04300000000000004
+    "homeWinPercentage": 0.924,
+    "awayWinPercentage": 0.07599999999999996
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T04:22:42.347681+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "team": "Phoenix Suns",
-   "from": 81,
-   "to": 82,
-   "detail": "1:24 - 4th Quarter",
-   "last_play": "turnover"
-  },
-  {
-   "ts": "2026-12-24T04:22:42.347724+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "team": "Indiana Pacers",
-   "from": 106,
-   "to": 108,
-   "detail": "1:24 - 4th Quarter",
-   "last_play": "turnover"
-  },
-  {
-   "ts": "2026-12-24T04:22:42.347730+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "detail": "1:24 - 4th Quarter",
-   "possession": null,
-   "last_play": "turnover"
-  },
   {
    "ts": "2026-12-24T04:24:42.859696+00:00",
    "type": "play",
@@ -206,14 +173,88 @@
    "detail": "5:47 - 2nd Quarter",
    "possession": null,
    "last_play": "shot clock turnover "
+  },
+  {
+   "ts": "2026-12-24T04:28:42.086344+00:00",
+   "type": "score",
+   "game": "Liberty Flames at New Mexico Lobos",
+   "team": "New Mexico Lobos",
+   "from": 16,
+   "to": 24,
+   "detail": "3:13 - 3rd Quarter",
+   "last_play": "(L. Moga pass to C. Keith GOOD for Two-Point Conversion)"
+  },
+  {
+   "ts": "2026-12-24T04:28:42.086379+00:00",
+   "type": "play",
+   "game": "Liberty Flames at New Mexico Lobos",
+   "detail": "3:13 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(L. Moga pass to C. Keith GOOD for Two-Point Conversion)"
+  },
+  {
+   "ts": "2026-12-24T04:28:42.086387+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 58,
+   "to": 63,
+   "detail": "10:32 - 3rd Quarter",
+   "last_play": "Jake LaRavia defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T04:28:42.086392+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "team": "Denver Nuggets",
+   "from": 71,
+   "to": 74,
+   "detail": "10:32 - 3rd Quarter",
+   "last_play": "Jake LaRavia defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T04:28:42.086396+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "detail": "10:32 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Jake LaRavia defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T04:28:42.086404+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at LA Clippers",
+   "team": "LA Clippers",
+   "from": 48,
+   "to": 51,
+   "detail": "4:29 - 2nd Quarter",
+   "last_play": "Clippers Full timeout"
+  },
+  {
+   "ts": "2026-12-24T04:28:42.086407+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at LA Clippers",
+   "team": "Golden State Warriors",
+   "from": 25,
+   "to": 33,
+   "detail": "4:29 - 2nd Quarter",
+   "last_play": "Clippers Full timeout"
+  },
+  {
+   "ts": "2026-12-24T04:28:42.086411+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at LA Clippers",
+   "detail": "4:29 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Clippers Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1477,
-  "NCAAB": 2181,
-  "NBA": 2186,
-  "NFL": 2318
+  "NCAAF": 2737,
+  "NCAAB": 1280,
+  "NBA": 1364,
+  "NFL": 1640
  }
 }
