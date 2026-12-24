@@ -6,47 +6,48 @@
     {
       "admission": "ev",
       "commence_time": "2026-12-25T01:15:00Z",
-      "edge_pp": 0.89,
-      "edge_pp_shrunk": 0.445,
+      "edge_pp": 1.89,
+      "edge_pp_shrunk": 0.945,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9125,
-        "novig_taker": -0.1368,
-        "prophetx_taker": -0.0398
+        "kalshi_taker": -0.3786,
+        "novig_taker": 0.3777,
+        "prophetx_taker": 0.4723
       },
-      "ev_pct": 3.39,
+      "ev_pct": 7.48,
       "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -1.77,
-        "novig_taker": 1.18,
-        "prophetx_taker": 1.55
+        "kalshi_taker": 2.25,
+        "novig_taker": 5.24,
+        "prophetx_taker": 5.61
       },
-      "flagged_at": "2026-12-24T14:32:33.149538+00:00",
+      "flagged_at": "2026-12-24T15:02:30.885316+00:00",
       "game": "Houston Texans @ Philadelphia Eagles",
       "gate_qualifies_pp": false,
-      "id": "ee6b68d481b0546c",
-      "last_flagged_at": "2026-12-24T14:47:30.148825+00:00",
+      "id": "c793df8468934c02",
+      "last_flagged_at": "2026-12-24T15:02:30.885316+00:00",
       "market": "h2h",
       "pinnacle_fair_prob": 0.2721,
-      "pinnacle_last_update": "2026-12-24T14:47:14Z",
-      "pinnacle_quote_age_secs": 16.1,
+      "pinnacle_last_update": "2026-12-24T15:02:17Z",
+      "pinnacle_quote_age_secs": 13.9,
       "point": null,
-      "rank_score_pp": -0.0398,
+      "rank_score_pp": 0.4723,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
       "side": "Philadelphia Eagles",
       "soft_book": "fanduel",
-      "soft_implied_prob": 0.2632,
-      "soft_price_american": 280,
+      "soft_implied_prob": 0.2532,
+      "soft_price_american": 295,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
     }
   ],
-  "generated_at": "2026-12-24T14:47:36.328697+00:00",
+  "generated_at": "2026-12-24T15:02:37.040286+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -68,7 +69,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-24T14:47:32.021314+00:00",
+  "snapshot_generated_at": "2026-12-24T15:02:32.723993+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
