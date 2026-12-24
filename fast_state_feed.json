@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T04:58:41.411041+00:00",
+ "generated_at": "2026-12-24T05:00:39.834480+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874414",
    "name": "Liberty Flames at New Mexico Lobos",
-   "detail": "8:33 - 4th Quarter",
+   "detail": "8:24 - 4th Quarter",
    "period": 4,
-   "clock": "8:33",
+   "clock": "8:24",
    "teams": [
     {
      "name": "New Mexico Lobos",
@@ -40,9 +40,9 @@
    "sport": "NBA",
    "espn_id": "401910184",
    "name": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "45.8 - 3rd Quarter",
+   "detail": "33.0 - 3rd Quarter",
    "period": 3,
-   "clock": "45.8",
+   "clock": "33.0",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Lakers Full timeout",
-   "last_play_id": "401910184517",
+   "last_play": "Julian Strawther offensive foul turnover",
+   "last_play_id": "401910184525",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.001,
@@ -73,42 +73,42 @@
    "sport": "NBA",
    "espn_id": "401910185",
    "name": "Dallas Mavericks at Sacramento Kings",
-   "detail": "1:49 - 3rd Quarter",
+   "detail": "1:03 - 3rd Quarter",
    "period": 3,
-   "clock": "1:49",
+   "clock": "1:03",
    "teams": [
     {
      "name": "Sacramento Kings",
      "abbr": "SAC",
-     "score": 84,
+     "score": 87,
      "home_away": "home",
      "id": "23"
     },
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 83,
+     "score": 86,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Maxime Raynaud makes free throw 1 of 2",
-   "last_play_id": "401910185497",
+   "last_play": "Maxime Raynaud shooting foul",
+   "last_play_id": "401910185507",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.431,
-    "awayWinPercentage": 0.569
+    "homeWinPercentage": 0.378,
+    "awayWinPercentage": 0.622
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910186",
    "name": "Golden State Warriors at LA Clippers",
-   "detail": "8:55 - 3rd Quarter",
+   "detail": "8:27 - 3rd Quarter",
    "period": 3,
-   "clock": "8:55",
+   "clock": "8:27",
    "teams": [
     {
      "name": "LA Clippers",
@@ -120,95 +120,23 @@
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 51,
+     "score": 53,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Stephen Curry defensive rebound",
-   "last_play_id": "401910186377",
+   "last_play": "Yaxel Lendeborg defensive rebound",
+   "last_play_id": "401910186386",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.769,
-    "awayWinPercentage": 0.23099999999999998
+    "homeWinPercentage": 0.708,
+    "awayWinPercentage": 0.29200000000000004
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T04:54:44.341712+00:00",
-   "type": "score",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "team": "New Mexico Lobos",
-   "from": 24,
-   "to": 27,
-   "detail": "8:33 - 4th Quarter",
-   "last_play": "(08:33) #41 N.Romero field goal attempt from 35 yards GOOD (H: #19 M.Kern, LS: #50 L.Epstein), clock 08:33"
-  },
-  {
-   "ts": "2026-12-24T04:54:44.341756+00:00",
-   "type": "play",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "detail": "8:33 - 4th Quarter",
-   "possession": null,
-   "last_play": "(08:33) #41 N.Romero field goal attempt from 35 yards GOOD (H: #19 M.Kern, LS: #50 L.Epstein), clock 08:33"
-  },
-  {
-   "ts": "2026-12-24T04:54:44.341764+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 79,
-   "to": 80,
-   "detail": "2:31 - 3rd Quarter",
-   "last_play": "Nikola Jokic defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T04:54:44.341769+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Denver Nuggets",
-   "from": 95,
-   "to": 97,
-   "detail": "2:31 - 3rd Quarter",
-   "last_play": "Nikola Jokic defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T04:54:44.341773+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "2:31 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Nikola Jokic defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T04:54:44.341779+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "team": "Dallas Mavericks",
-   "from": 77,
-   "to": 81,
-   "detail": "2:45 - 3rd Quarter",
-   "last_play": "Zach LaVine defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T04:54:44.341783+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "detail": "2:45 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Zach LaVine defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T04:54:44.341787+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at LA Clippers",
-   "detail": "12:00 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Gui Santos enters the game for Georges Niang"
-  },
   {
    "ts": "2026-12-24T04:56:47.055343+00:00",
    "type": "score",
@@ -334,14 +262,68 @@
    "detail": "8:55 - 3rd Quarter",
    "possession": null,
    "last_play": "Stephen Curry defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T05:00:39.829823+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "detail": "33.0 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Julian Strawther offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-24T05:00:39.829856+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "team": "Sacramento Kings",
+   "from": 84,
+   "to": 87,
+   "detail": "1:03 - 3rd Quarter",
+   "last_play": "Maxime Raynaud shooting foul"
+  },
+  {
+   "ts": "2026-12-24T05:00:39.829863+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "team": "Dallas Mavericks",
+   "from": 83,
+   "to": 86,
+   "detail": "1:03 - 3rd Quarter",
+   "last_play": "Maxime Raynaud shooting foul"
+  },
+  {
+   "ts": "2026-12-24T05:00:39.829868+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "detail": "1:03 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Maxime Raynaud shooting foul"
+  },
+  {
+   "ts": "2026-12-24T05:00:39.829874+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at LA Clippers",
+   "team": "Golden State Warriors",
+   "from": 51,
+   "to": 53,
+   "detail": "8:27 - 3rd Quarter",
+   "last_play": "Yaxel Lendeborg defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T05:00:39.829878+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at LA Clippers",
+   "detail": "8:27 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Yaxel Lendeborg defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1868,
-  "NCAAB": 990,
-  "NBA": 980,
-  "NFL": 909
+  "NCAAF": 1559,
+  "NCAAB": 788,
+  "NBA": 1191,
+  "NFL": 1187
  }
 }
