@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:04:44.927450+00:00",
+ "generated_at": "2026-12-24T06:06:49.901297+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 113,
+     "score": 114,
      "home_away": "home",
      "id": "12"
     },
@@ -27,44 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Baba Miller defensive rebound",
-   "last_play_id": "401910186706",
+   "last_play": "Warriors Full timeout",
+   "last_play_id": "401910186714",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.975,
-    "awayWinPercentage": 0.025000000000000022
+    "homeWinPercentage": 0.973,
+    "awayWinPercentage": 0.027000000000000024
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T06:00:41.688816+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at LA Clippers",
-   "team": "LA Clippers",
-   "from": 109,
-   "to": 110,
-   "detail": "1:24 - 4th Quarter",
-   "last_play": "Gui Santos enters the game for Gary Payton II"
-  },
-  {
-   "ts": "2026-12-24T06:00:41.688863+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at LA Clippers",
-   "team": "Golden State Warriors",
-   "from": 102,
-   "to": 104,
-   "detail": "1:24 - 4th Quarter",
-   "last_play": "Gui Santos enters the game for Gary Payton II"
-  },
-  {
-   "ts": "2026-12-24T06:00:41.688870+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at LA Clippers",
-   "detail": "1:24 - 4th Quarter",
-   "possession": null,
-   "last_play": "Gui Santos enters the game for Gary Payton II"
-  },
   {
    "ts": "2026-12-24T06:02:40.280142+00:00",
    "type": "score",
@@ -120,14 +92,32 @@
    "detail": "6.5 - 4th Quarter",
    "possession": null,
    "last_play": "Baba Miller defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T06:06:49.898095+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at LA Clippers",
+   "team": "LA Clippers",
+   "from": 113,
+   "to": 114,
+   "detail": "6.5 - 4th Quarter",
+   "last_play": "Warriors Full timeout"
+  },
+  {
+   "ts": "2026-12-24T06:06:49.898121+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at LA Clippers",
+   "detail": "6.5 - 4th Quarter",
+   "possession": null,
+   "last_play": "Warriors Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1294,
-  "NCAAB": 963,
-  "NBA": 1637,
-  "NFL": 6279
+  "NCAAF": 1523,
+  "NCAAB": 869,
+  "NBA": 1115,
+  "NFL": 1050
  }
 }
