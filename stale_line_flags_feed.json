@@ -2,29 +2,75 @@
   "armed_families": [],
   "entries_note": "STRICT PULSE PAUSE: armed NONE, no new entries; flags are shadow-logging only",
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [],
-  "generated_at": "2026-12-23T23:47:39.192926+00:00",
+  "flags": [
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "edge_pp": 0.83,
+      "edge_pp_shrunk": 0.415,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.8975,
+        "novig_taker": -0.1475,
+        "prophetx_taker": -0.0538
+      },
+      "ev_pct": 3.33,
+      "event_id": "affeb76a197c29ca2f630ff87615cc1b",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "25-35",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.92,
+        "novig_taker": 1.08,
+        "prophetx_taker": 1.46
+      },
+      "flagged_at": "2026-12-24T00:02:28.449522+00:00",
+      "game": "Chicago Bulls @ Miami Heat",
+      "gate_qualifies_pp": false,
+      "id": "a93fe40bead60aba",
+      "last_flagged_at": "2026-12-24T00:02:28.449522+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2583,
+      "pinnacle_last_update": "2026-12-24T00:02:20Z",
+      "pinnacle_quote_age_secs": 8.4,
+      "point": null,
+      "rank_score_pp": -0.0538,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Chicago Bulls",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.25,
+      "soft_price_american": 300,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-24T00:02:33.839215+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {},
+    "buckets_after_cap": {
+      "25-35": 1
+    },
     "buckets_before_cap": {
       "20-25": 3,
+      "25-35": 1,
       "<20": 1
     },
     "dropped_lt25_fair": 4,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 0,
-    "flags_before_cap": 4,
+    "flags_after_cap": 1,
+    "flags_before_cap": 5,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": null,
+    "lt25_frac_after_cap": 0.0,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-23T23:47:32.066578+00:00",
+  "snapshot_generated_at": "2026-12-24T00:02:31.266967+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
