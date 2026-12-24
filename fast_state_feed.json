@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:56:47.064145+00:00",
+ "generated_at": "2026-12-24T04:58:41.411041+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,13 +26,13 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(08:33) #41 N.Romero field goal attempt from 35 yards GOOD (H: #19 M.Kern, LS: #50 L.Epstein), clock 08:33",
-   "last_play_id": "401874414645",
+   "down_distance": "1st & 10 at LIB 25",
+   "last_play": "(08:33) #31 G.Glasgow kickoff 65 yards to the LIB00, Touchback",
+   "last_play_id": "401874414648",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9961,
-    "awayWinPercentage": 0.0039000000000000146,
+    "homeWinPercentage": 0.9956,
+    "awayWinPercentage": 0.0043999999999999595,
     "secondsLeft": 513
    }
   },
@@ -40,9 +40,9 @@
    "sport": "NBA",
    "espn_id": "401910184",
    "name": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "1:18 - 3rd Quarter",
+   "detail": "45.8 - 3rd Quarter",
    "period": 3,
-   "clock": "1:18",
+   "clock": "45.8",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -54,61 +54,61 @@
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 102,
+     "score": 105,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nikola Jokic out of bounds bad pass turnover",
-   "last_play_id": "401910184504",
+   "last_play": "Lakers Full timeout",
+   "last_play_id": "401910184517",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.008,
-    "awayWinPercentage": 0.992
+    "homeWinPercentage": 0.001,
+    "awayWinPercentage": 0.999
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910185",
    "name": "Dallas Mavericks at Sacramento Kings",
-   "detail": "2:10 - 3rd Quarter",
+   "detail": "1:49 - 3rd Quarter",
    "period": 3,
-   "clock": "2:10",
+   "clock": "1:49",
    "teams": [
     {
      "name": "Sacramento Kings",
      "abbr": "SAC",
-     "score": 82,
+     "score": 84,
      "home_away": "home",
      "id": "23"
     },
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 81,
+     "score": 83,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Emanuel Sharp foul",
-   "last_play_id": "401910185491",
+   "last_play": "Maxime Raynaud makes free throw 1 of 2",
+   "last_play_id": "401910185497",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.393,
-    "awayWinPercentage": 0.607
+    "homeWinPercentage": 0.431,
+    "awayWinPercentage": 0.569
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910186",
    "name": "Golden State Warriors at LA Clippers",
-   "detail": "10:28 - 3rd Quarter",
+   "detail": "8:55 - 3rd Quarter",
    "period": 3,
-   "clock": "10:28",
+   "clock": "8:55",
    "teams": [
     {
      "name": "LA Clippers",
@@ -128,79 +128,15 @@
    "possession": null,
    "down_distance": null,
    "last_play": "Stephen Curry defensive rebound",
-   "last_play_id": "401910186357",
+   "last_play_id": "401910186377",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.839,
-    "awayWinPercentage": 0.16100000000000003
+    "homeWinPercentage": 0.769,
+    "awayWinPercentage": 0.23099999999999998
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T04:52:42.110387+00:00",
-   "type": "play",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "detail": "9:17 - 4th Quarter",
-   "possession": "New Mexico Lobos",
-   "last_play": "(09:22) Shotgun #8 D.Buchanan rush right for 1 yard loss to the LIB18 (#97 M.Jarvis)"
-  },
-  {
-   "ts": "2026-12-24T04:52:42.110415+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 76,
-   "to": 79,
-   "detail": "3:01 - 3rd Quarter",
-   "last_play": "Kris Dunn makes driving layup"
-  },
-  {
-   "ts": "2026-12-24T04:52:42.110422+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Denver Nuggets",
-   "from": 93,
-   "to": 95,
-   "detail": "3:01 - 3rd Quarter",
-   "last_play": "Kris Dunn makes driving layup"
-  },
-  {
-   "ts": "2026-12-24T04:52:42.110427+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "3:01 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Kris Dunn makes driving layup"
-  },
-  {
-   "ts": "2026-12-24T04:52:42.110432+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "team": "Sacramento Kings",
-   "from": 69,
-   "to": 80,
-   "detail": "4:08 - 3rd Quarter",
-   "last_play": "Daniel Gafford turnover"
-  },
-  {
-   "ts": "2026-12-24T04:52:42.110437+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "team": "Dallas Mavericks",
-   "from": 74,
-   "to": 77,
-   "detail": "4:08 - 3rd Quarter",
-   "last_play": "Daniel Gafford turnover"
-  },
-  {
-   "ts": "2026-12-24T04:52:42.110440+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "detail": "4:08 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Daniel Gafford turnover"
-  },
   {
    "ts": "2026-12-24T04:54:44.341712+00:00",
    "type": "score",
@@ -336,14 +272,76 @@
    "detail": "10:28 - 3rd Quarter",
    "possession": null,
    "last_play": "Stephen Curry defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T04:58:41.410266+00:00",
+   "type": "play",
+   "game": "Liberty Flames at New Mexico Lobos",
+   "detail": "8:33 - 4th Quarter",
+   "possession": null,
+   "last_play": "(08:33) #31 G.Glasgow kickoff 65 yards to the LIB00, Touchback"
+  },
+  {
+   "ts": "2026-12-24T04:58:41.410299+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "team": "Denver Nuggets",
+   "from": 102,
+   "to": 105,
+   "detail": "45.8 - 3rd Quarter",
+   "last_play": "Lakers Full timeout"
+  },
+  {
+   "ts": "2026-12-24T04:58:41.410305+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "detail": "45.8 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Lakers Full timeout"
+  },
+  {
+   "ts": "2026-12-24T04:58:41.410310+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "team": "Sacramento Kings",
+   "from": 82,
+   "to": 84,
+   "detail": "1:49 - 3rd Quarter",
+   "last_play": "Maxime Raynaud makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-24T04:58:41.410314+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "team": "Dallas Mavericks",
+   "from": 81,
+   "to": 83,
+   "detail": "1:49 - 3rd Quarter",
+   "last_play": "Maxime Raynaud makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-24T04:58:41.410318+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "detail": "1:49 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Maxime Raynaud makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-24T04:58:41.410324+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at LA Clippers",
+   "detail": "8:55 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Stephen Curry defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 3181,
-  "NCAAB": 1284,
-  "NBA": 1225,
-  "NFL": 1390
+  "NCAAF": 1868,
+  "NCAAB": 990,
+  "NBA": 980,
+  "NFL": 909
  }
 }
