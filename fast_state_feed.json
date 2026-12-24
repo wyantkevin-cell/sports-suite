@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T03:36:40.022712+00:00",
+ "generated_at": "2026-12-24T03:38:39.867826+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915245",
    "name": "Stanford Cardinal at Oregon State Beavers",
-   "detail": "8:32 - 4th Quarter",
+   "detail": "8:28 - 4th Quarter",
    "period": 4,
-   "clock": "8:32",
+   "clock": "8:28",
    "teams": [
     {
      "name": "Oregon State Beavers",
@@ -25,15 +25,15 @@
      "id": "24"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at ORST 25",
-   "last_play": "(08:48) #13 E.Kenney kickoff 65 yards to the OSU00, Touchback",
-   "last_play_id": "401915245652",
+   "possession": "Oregon State Beavers",
+   "down_distance": "2nd & 7 at ORST 28",
+   "last_play": "(08:46) Shotgun #6 M.Murphy pass complete short middle to #1 A.McDaniel caught at OSU21, for 3 yards to the OSU28 (#10 S.Mattingly)",
+   "last_play_id": "401915245655",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.002,
-    "awayWinPercentage": 0.998,
-    "secondsLeft": 528
+    "homeWinPercentage": 0.0017,
+    "awayWinPercentage": 0.9983,
+    "secondsLeft": 512
    }
   },
   {
@@ -69,47 +69,47 @@
    "sport": "NBA",
    "espn_id": "401910183",
    "name": "Indiana Pacers at Phoenix Suns",
-   "detail": "8:59 - 3rd Quarter",
+   "detail": "7:13 - 3rd Quarter",
    "period": 3,
-   "clock": "8:59",
+   "clock": "7:13",
    "teams": [
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 53,
+     "score": 56,
      "home_away": "home",
      "id": "21"
     },
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 63,
+     "score": 67,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jordan Goodwin enters the game for Ryan Dunn",
-   "last_play_id": "401910183396",
+   "last_play": "Pascal Siakam defensive rebound",
+   "last_play_id": "401910183410",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.238,
-    "awayWinPercentage": 0.762
+    "homeWinPercentage": 0.166,
+    "awayWinPercentage": 0.834
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910184",
    "name": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "2:00 - 1st Quarter",
+   "detail": "38.0 - 1st Quarter",
    "period": 1,
-   "clock": "2:00",
+   "clock": "38.0",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 29,
+     "score": 35,
      "home_away": "home",
      "id": "13"
     },
@@ -123,137 +123,49 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Julian Strawther enters the game for Jamal Murray",
-   "last_play_id": "401910184135",
+   "last_play": "Luka Doncic makes 29-foot running pullup jump shot",
+   "last_play_id": "401910184153",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.503,
-    "awayWinPercentage": 0.497
+    "homeWinPercentage": 0.666,
+    "awayWinPercentage": 0.33399999999999996
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910185",
    "name": "Dallas Mavericks at Sacramento Kings",
-   "detail": "1:44 - 1st Quarter",
+   "detail": "10.1 - 1st Quarter",
    "period": 1,
-   "clock": "1:44",
+   "clock": "10.1",
    "teams": [
     {
      "name": "Sacramento Kings",
      "abbr": "SAC",
-     "score": 14,
+     "score": 21,
      "home_away": "home",
      "id": "23"
     },
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 26,
+     "score": 31,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Kings offensive team rebound",
-   "last_play_id": "401910185152",
+   "last_play": "Zach LaVine makes 14-foot two point shot",
+   "last_play_id": "401910185162",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1,
-    "awayWinPercentage": 0.9
+    "homeWinPercentage": 0.151,
+    "awayWinPercentage": 0.849
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T03:32:39.268204+00:00",
-   "type": "play",
-   "game": "Stanford Cardinal at Oregon State Beavers",
-   "detail": "8:52 - 4th Quarter",
-   "possession": "Stanford Cardinal",
-   "last_play": "(08:54) No Huddle-Shotgun #8 D.Warren pass incomplete short left to #11 J.Hall thrown to OSU00 broken up by #28 B.Thompson"
-  },
-  {
-   "ts": "2026-12-24T03:32:39.268228+00:00",
-   "type": "play",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "detail": "0:01 - 2nd Quarter",
-   "possession": "New Mexico Lobos",
-   "last_play": "Timeout Liberty, clock 00:03"
-  },
-  {
-   "ts": "2026-12-24T03:32:39.268232+00:00",
-   "type": "score",
-   "game": "Minnesota Timberwolves at Milwaukee Bucks",
-   "team": "Minnesota Timberwolves",
-   "from": 102,
-   "to": 104,
-   "detail": "10.0 - 4th Quarter",
-   "last_play": "Ayo Dosunmu defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T03:32:39.268236+00:00",
-   "type": "play",
-   "game": "Minnesota Timberwolves at Milwaukee Bucks",
-   "detail": "10.0 - 4th Quarter",
-   "possession": null,
-   "last_play": "Ayo Dosunmu defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T03:32:39.268239+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "team": "Phoenix Suns",
-   "from": 51,
-   "to": 53,
-   "detail": "9:48 - 3rd Quarter",
-   "last_play": "Pascal Siakam defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T03:32:39.268242+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "team": "Indiana Pacers",
-   "from": 58,
-   "to": 59,
-   "detail": "9:48 - 3rd Quarter",
-   "last_play": "Pascal Siakam defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T03:32:39.268244+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "detail": "9:48 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Pascal Siakam defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T03:32:39.268247+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Denver Nuggets",
-   "from": 22,
-   "to": 25,
-   "detail": "4:36 - 1st Quarter",
-   "last_play": "Sandro Mamukelashvili bad pass\nturnover (Kris Dunn steals)"
-  },
-  {
-   "ts": "2026-12-24T03:32:39.268249+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "4:36 - 1st Quarter",
-   "possession": null,
-   "last_play": "Sandro Mamukelashvili bad pass\nturnover (Kris Dunn steals)"
-  },
-  {
-   "ts": "2026-12-24T03:32:39.268253+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "detail": "2:13 - 1st Quarter",
-   "possession": null,
-   "last_play": "Mavericks Full timeout"
-  },
   {
    "ts": "2026-12-24T03:34:39.628040+00:00",
    "type": "score",
@@ -405,14 +317,96 @@
    "detail": "1:44 - 1st Quarter",
    "possession": null,
    "last_play": "Kings offensive team rebound"
+  },
+  {
+   "ts": "2026-12-24T03:38:39.859087+00:00",
+   "type": "play",
+   "game": "Stanford Cardinal at Oregon State Beavers",
+   "detail": "8:28 - 4th Quarter",
+   "possession": "Oregon State Beavers",
+   "last_play": "(08:46) Shotgun #6 M.Murphy pass complete short middle to #1 A.McDaniel caught at OSU21, for 3 yards to the OSU28 (#10 S.Mattingly)"
+  },
+  {
+   "ts": "2026-12-24T03:38:39.859115+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "team": "Phoenix Suns",
+   "from": 53,
+   "to": 56,
+   "detail": "7:13 - 3rd Quarter",
+   "last_play": "Pascal Siakam defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T03:38:39.859119+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "team": "Indiana Pacers",
+   "from": 63,
+   "to": 67,
+   "detail": "7:13 - 3rd Quarter",
+   "last_play": "Pascal Siakam defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T03:38:39.859122+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "detail": "7:13 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Pascal Siakam defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T03:38:39.859124+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 29,
+   "to": 35,
+   "detail": "38.0 - 1st Quarter",
+   "last_play": "Luka Doncic makes 29-foot running pullup jump shot"
+  },
+  {
+   "ts": "2026-12-24T03:38:39.859128+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "detail": "38.0 - 1st Quarter",
+   "possession": null,
+   "last_play": "Luka Doncic makes 29-foot running pullup jump shot"
+  },
+  {
+   "ts": "2026-12-24T03:38:39.859130+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "team": "Sacramento Kings",
+   "from": 14,
+   "to": 21,
+   "detail": "10.1 - 1st Quarter",
+   "last_play": "Zach LaVine makes 14-foot two point shot"
+  },
+  {
+   "ts": "2026-12-24T03:38:39.859132+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "team": "Dallas Mavericks",
+   "from": 26,
+   "to": 31,
+   "detail": "10.1 - 1st Quarter",
+   "last_play": "Zach LaVine makes 14-foot two point shot"
+  },
+  {
+   "ts": "2026-12-24T03:38:39.859134+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "detail": "10.1 - 1st Quarter",
+   "possession": null,
+   "last_play": "Zach LaVine makes 14-foot two point shot"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 969,
-  "NCAAB": 629,
-  "NBA": 948,
-  "NFL": 928
+  "NCAAF": 1404,
+  "NCAAB": 818,
+  "NBA": 810,
+  "NFL": 543
  }
 }
