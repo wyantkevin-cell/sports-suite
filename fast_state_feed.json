@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T00:38:38.184662+00:00",
+ "generated_at": "2026-12-24T00:40:43.516479+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "8:04 - 3rd Quarter",
+   "detail": "5:47 - 3rd Quarter",
    "period": 3,
-   "clock": "8:04",
+   "clock": "5:47",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -26,47 +26,47 @@
     }
    ],
    "possession": "Air Force Falcons",
-   "down_distance": "2nd & 12 at AF 34",
-   "last_play": "(08:07) No Huddle-Shotgun #28 G.LaDue rush middle for 2 yards loss to the AFA34 (#6 J.Sampleton)",
-   "last_play_id": "401874413431",
+   "down_distance": "2nd & 7 at UTSA 36",
+   "last_play": "(05:50) No Huddle #28 G.LaDue rush left for 3 yards gain to the UTSA36 (#14 J.Rogers)",
+   "last_play_id": "401874413446",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9972,
-    "awayWinPercentage": 0.0028000000000000247,
-    "secondsLeft": 1384
+    "homeWinPercentage": 0.9987,
+    "awayWinPercentage": 0.0012999999999999678,
+    "secondsLeft": 1247
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910172",
    "name": "Detroit Pistons at Atlanta Hawks",
-   "detail": "10:47 - 2nd Quarter",
+   "detail": "9:15 - 2nd Quarter",
    "period": 2,
-   "clock": "10:47",
+   "clock": "9:15",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 44,
+     "score": 50,
      "home_away": "home",
      "id": "1"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 41,
+     "score": 43,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Corey Kispert makes 25-foot running jump shot (RayJ Dennis assists)",
-   "last_play_id": "401910172158",
+   "last_play": "Corey Kispert defensive rebound",
+   "last_play_id": "401910172180",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.688,
-    "awayWinPercentage": 0.31200000000000006
+    "homeWinPercentage": 0.692,
+    "awayWinPercentage": 0.30800000000000005
    }
   },
   {
@@ -87,7 +87,7 @@
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 31,
+     "score": 34,
      "home_away": "away",
      "id": "30"
     }
@@ -106,14 +106,14 @@
    "sport": "NBA",
    "espn_id": "401910174",
    "name": "Cleveland Cavaliers at Washington Wizards",
-   "detail": "End of 1st Quarter",
-   "period": 1,
-   "clock": "0.0",
+   "detail": "11:41 - 2nd Quarter",
+   "period": 2,
+   "clock": "11:41",
    "teams": [
     {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "score": 25,
+     "score": 28,
      "home_away": "home",
      "id": "27"
     },
@@ -127,108 +127,49 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 1st Quarter",
-   "last_play_id": "401910174171",
+   "last_play": "Donovan Mitchell enters the game for Meleek Thomas",
+   "last_play_id": "401910174180",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.069,
     "awayWinPercentage": 0.931
    }
+  },
+  {
+   "sport": "NBA",
+   "espn_id": "401910175",
+   "name": "Portland Trail Blazers at Boston Celtics",
+   "detail": "11:54 - 1st Quarter",
+   "period": 1,
+   "clock": "11:54",
+   "teams": [
+    {
+     "name": "Boston Celtics",
+     "abbr": "BOS",
+     "score": 0,
+     "home_away": "home",
+     "id": "2"
+    },
+    {
+     "name": "Portland Trail Blazers",
+     "abbr": "POR",
+     "score": 0,
+     "home_away": "away",
+     "id": "22"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Donovan Clingan vs. Neemias Queta (Derrick White gains possession)",
+   "last_play_id": "4019101754",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.761,
+    "awayWinPercentage": 0.239
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T00:34:37.793086+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "10:52 - 3rd Quarter",
-   "possession": "Air Force Falcons",
-   "last_play": "(10:52) No Huddle-Shotgun #2 O.McCown pass incomplete short to #21 J.Solitaire broken up by #2 K.Johnson, TURNOVER ON DOWNS. AFA is challenging the ruling on the field - \"\""
-  },
-  {
-   "ts": "2026-12-24T00:34:37.793113+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 34,
-   "to": 39,
-   "detail": "End of 1st Quarter",
-   "last_play": "End of the 1st Quarter"
-  },
-  {
-   "ts": "2026-12-24T00:34:37.793117+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "team": "Detroit Pistons",
-   "from": 34,
-   "to": 36,
-   "detail": "End of 1st Quarter",
-   "last_play": "End of the 1st Quarter"
-  },
-  {
-   "ts": "2026-12-24T00:34:37.793120+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "detail": "End of 1st Quarter",
-   "possession": null,
-   "last_play": "End of the 1st Quarter"
-  },
-  {
-   "ts": "2026-12-24T00:34:37.793124+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "team": "Orlando Magic",
-   "from": 28,
-   "to": 30,
-   "detail": "30.0 - 1st Quarter",
-   "last_play": "Anthony Black defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:34:37.793126+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "team": "Charlotte Hornets",
-   "from": 25,
-   "to": 28,
-   "detail": "30.0 - 1st Quarter",
-   "last_play": "Anthony Black defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:34:37.793128+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "detail": "30.0 - 1st Quarter",
-   "possession": null,
-   "last_play": "Anthony Black defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:34:37.793131+00:00",
-   "type": "score",
-   "game": "Cleveland Cavaliers at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 17,
-   "to": 20,
-   "detail": "1:34 - 1st Quarter",
-   "last_play": "Bub Carrington shooting foul"
-  },
-  {
-   "ts": "2026-12-24T00:34:37.793133+00:00",
-   "type": "score",
-   "game": "Cleveland Cavaliers at Washington Wizards",
-   "team": "Cleveland Cavaliers",
-   "from": 33,
-   "to": 38,
-   "detail": "1:34 - 1st Quarter",
-   "last_play": "Bub Carrington shooting foul"
-  },
-  {
-   "ts": "2026-12-24T00:34:37.793135+00:00",
-   "type": "play",
-   "game": "Cleveland Cavaliers at Washington Wizards",
-   "detail": "1:34 - 1st Quarter",
-   "possession": null,
-   "last_play": "Bub Carrington shooting foul"
-  },
   {
    "ts": "2026-12-24T00:36:38.371563+00:00",
    "type": "play",
@@ -368,6 +309,86 @@
    "detail": "End of 1st Quarter",
    "possession": null,
    "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-24T00:40:42.865313+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "5:47 - 3rd Quarter",
+   "possession": "Air Force Falcons",
+   "last_play": "(05:50) No Huddle #28 G.LaDue rush left for 3 yards gain to the UTSA36 (#14 J.Rogers)"
+  },
+  {
+   "ts": "2026-12-24T00:40:42.865339+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 44,
+   "to": 50,
+   "detail": "9:15 - 2nd Quarter",
+   "last_play": "Corey Kispert defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T00:40:42.865343+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "team": "Detroit Pistons",
+   "from": 41,
+   "to": 43,
+   "detail": "9:15 - 2nd Quarter",
+   "last_play": "Corey Kispert defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T00:40:42.865346+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "detail": "9:15 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Corey Kispert defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T00:40:42.865350+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Orlando Magic",
+   "team": "Charlotte Hornets",
+   "from": 31,
+   "to": 34,
+   "detail": "0.1 - 1st Quarter",
+   "last_play": "Grayson Allen enters the game for Dennis Schroder"
+  },
+  {
+   "ts": "2026-12-24T00:40:42.865353+00:00",
+   "type": "score",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "team": "Washington Wizards",
+   "from": 25,
+   "to": 28,
+   "detail": "11:41 - 2nd Quarter",
+   "last_play": "Donovan Mitchell enters the game for Meleek Thomas"
+  },
+  {
+   "ts": "2026-12-24T00:40:42.865356+00:00",
+   "type": "play",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "detail": "11:41 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Donovan Mitchell enters the game for Meleek Thomas"
+  },
+  {
+   "ts": "2026-12-24T00:40:43.516461+00:00",
+   "type": "orderbook_imbalance",
+   "venue": "kalshi",
+   "market_id": "KXNBAGAME-26DEC23CHIMIA-CHI",
+   "game": "Chicago Bulls @ Miami Heat",
+   "side": "Chicago Bulls",
+   "dominant_side": "ask",
+   "side_share": 0.8019,
+   "bid_share": 0.1981,
+   "total_near_usd": 103117.17,
+   "best_bid": 0.24,
+   "best_ask": 0.25,
+   "favors_candidate": false,
+   "candidate_side_share": 0.1981
   }
  ],
  "price_velocity": [],
@@ -376,31 +397,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC23CHIMIA-CHI",
-   "ts": "2026-12-24T00:38:37.640570+00:00",
+   "ts": "2026-12-24T00:40:42.887941+00:00",
    "best_bid": 0.24,
-   "best_ask": 0.26,
-   "spread": 0.02,
+   "best_ask": 0.25,
+   "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 25343.82,
-   "near_ask_usd": 434744.49,
-   "near_bid_qty": 113734.32,
-   "near_ask_qty": 595762.48,
+   "near_bid_usd": 20427.83,
+   "near_ask_usd": 82689.34,
+   "near_bid_qty": 95359.71,
+   "near_ask_qty": 115147.36,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 460088.31,
-   "bid_share": 0.0551,
+   "total_near_usd": 103117.17,
+   "bid_share": 0.1981,
    "share_basis": "usd",
-   "bid_share_usd": 0.0551,
-   "bid_share_qty": 0.1603,
+   "bid_share_usd": 0.1981,
+   "bid_share_qty": 0.453,
    "dominant_side": "ask",
-   "side_share": 0.9449,
+   "side_share": 0.8019,
    "one_sided": false,
-   "full_bid_share_usd": 0.1011,
-   "full_total_usd": 680247.39,
+   "full_bid_share_usd": 0.1507,
+   "full_total_usd": 424988.26,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 353,
+   "latency_ms": 628,
    "game": "Chicago Bulls @ Miami Heat",
    "side": "Chicago Bulls",
    "sport": "basketball_nba",
@@ -409,38 +430,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0551,
+   "candidate_side_share": 0.1981,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-chi-mia-2026-12-23",
-   "ts": "2026-12-24T00:38:37.641013+00:00",
+   "ts": "2026-12-24T00:40:42.888405+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 54167.22,
-   "near_ask_usd": 138882.93,
-   "near_bid_qty": 234459.26,
-   "near_ask_qty": 189250.2,
+   "near_bid_usd": 23512.3,
+   "near_ask_usd": 71018.64,
+   "near_bid_qty": 105389.45,
+   "near_ask_qty": 97882.59,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 193050.14,
-   "bid_share": 0.2806,
+   "total_near_usd": 94530.94,
+   "bid_share": 0.2487,
    "share_basis": "usd",
-   "bid_share_usd": 0.2806,
-   "bid_share_qty": 0.5533,
+   "bid_share_usd": 0.2487,
+   "bid_share_qty": 0.5185,
    "dominant_side": "ask",
-   "side_share": 0.7194,
+   "side_share": 0.7513,
    "one_sided": false,
-   "full_bid_share_usd": 0.23,
-   "full_total_usd": 363475.05,
+   "full_bid_share_usd": 0.2331,
+   "full_total_usd": 202741.94,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 543,
+   "latency_ms": 406,
    "game": "Chicago Bulls @ Miami Heat",
    "side": "Chicago Bulls",
    "sport": "basketball_nba",
@@ -450,14 +471,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bulls",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2806,
+   "candidate_side_share": 0.2487,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 774,
-  "NCAAB": 739,
-  "NBA": 554,
-  "NFL": 680
+  "NCAAF": 876,
+  "NCAAB": 419,
+  "NBA": 486,
+  "NFL": 629
  }
 }
