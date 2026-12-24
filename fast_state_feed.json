@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:50:43.437440+00:00",
+ "generated_at": "2026-12-24T20:52:45.153456+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "1:55 - 2nd Quarter",
+   "detail": "1:25 - 2nd Quarter",
    "period": 2,
-   "clock": "1:55",
+   "clock": "1:25",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Wyoming Cowboys",
-   "down_distance": null,
-   "last_play": "Timeout Tulane, clock 01:55",
-   "last_play_id": "401874415345",
+   "down_distance": "3rd & 13 at WYO 41",
+   "last_play": "(01:25) Shotgun #14 L.Sims pass incomplete short right to #2 E.Richardson thrown to TUL47",
+   "last_play_id": "401874415351",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1951,
-    "awayWinPercentage": 0.8049,
-    "secondsLeft": 1915
+    "homeWinPercentage": 0.1932,
+    "awayWinPercentage": 0.8068,
+    "secondsLeft": 1885
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T20:46:44.694646+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "3:08 - 2nd Quarter",
-   "possession": "Tulane Green Wave",
-   "last_play": "(03:12) No Huddle-Shotgun #12 J.Lucas rush right for 5 yards gain to the TUL20 (#42 E.Stuhlsatz)"
-  },
   {
    "ts": "2026-12-24T20:48:40.432770+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "1:55 - 2nd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "Timeout Tulane, clock 01:55"
+  },
+  {
+   "ts": "2026-12-24T20:52:45.147270+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "1:25 - 2nd Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(01:25) Shotgun #14 L.Sims pass incomplete short right to #2 E.Richardson thrown to TUL47"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2022,
-  "NCAAB": 775,
-  "NBA": 1358,
-  "NFL": 1940
+  "NCAAF": 1209,
+  "NCAAB": 1202,
+  "NBA": 1226,
+  "NFL": 1162
  }
 }
