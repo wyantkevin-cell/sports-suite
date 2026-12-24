@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:44:42.254795+00:00",
+ "generated_at": "2026-12-24T21:46:47.057124+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "4:27 - 3rd Quarter",
+   "detail": "3:20 - 3rd Quarter",
    "period": 3,
-   "clock": "4:27",
+   "clock": "3:20",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Tulane Green Wave",
-   "down_distance": "2nd & 10 at WYO 35",
-   "last_play": "(04:32) No Huddle-Shotgun #11 T.Johnson pass incomplete deep middle to #1 Z.Lewis Jr. thrown to WYO02",
-   "last_play_id": "401874415514",
+   "down_distance": "4th & 10 at WYO 35",
+   "last_play": "PENALTY TUL False Start (#87 C.Roberts) 5 yards from WYO30 to WYO35. NO PLAY",
+   "last_play_id": "401874415528",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0606,
-    "awayWinPercentage": 0.9394,
-    "secondsLeft": 1167
+    "homeWinPercentage": 0.0324,
+    "awayWinPercentage": 0.9676,
+    "secondsLeft": 1100
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "4:27 - 3rd Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "(04:32) No Huddle-Shotgun #11 T.Johnson pass incomplete deep middle to #1 Z.Lewis Jr. thrown to WYO02"
+  },
+  {
+   "ts": "2026-12-24T21:46:47.049823+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "3:20 - 3rd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "PENALTY TUL False Start (#87 C.Roberts) 5 yards from WYO30 to WYO35. NO PLAY"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2358,
-  "NCAAB": 427,
-  "NBA": 864,
-  "NFL": 1486
+  "NCAAF": 4638,
+  "NCAAB": 910,
+  "NBA": 1311,
+  "NFL": 2184
  }
 }
