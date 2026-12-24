@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T04:24:42.867177+00:00",
+ "generated_at": "2026-12-24T04:26:44.036878+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874414",
    "name": "Liberty Flames at New Mexico Lobos",
-   "detail": "4:27 - 3rd Quarter",
+   "detail": "3:35 - 3rd Quarter",
    "period": 3,
-   "clock": "4:27",
+   "clock": "3:35",
    "teams": [
     {
      "name": "New Mexico Lobos",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "New Mexico Lobos",
-   "down_distance": "2nd & 7 at UNM 33",
-   "last_play": "(04:32) Shotgun #21 K.Sibley rush middle for 3 yards gain to the UNM33 (#88 K.Cullins)",
-   "last_play_id": "401874414527",
+   "down_distance": "1st & 10 at LIB 24",
+   "last_play": "(03:53) Shotgun #21 K.Sibley rush left for 43 yards gain to the LIB24 (#23 M.Gunn), 1ST DOWN",
+   "last_play_id": "401874414531",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7867,
-    "awayWinPercentage": 0.21330000000000005,
-    "secondsLeft": 1167
+    "homeWinPercentage": 0.8598,
+    "awayWinPercentage": 0.1402,
+    "secondsLeft": 1124
    }
   },
   {
@@ -106,14 +106,14 @@
    "sport": "NBA",
    "espn_id": "401910186",
    "name": "Golden State Warriors at LA Clippers",
-   "detail": "6:41 - 2nd Quarter",
+   "detail": "5:47 - 2nd Quarter",
    "period": 2,
-   "clock": "6:41",
+   "clock": "5:47",
    "teams": [
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 46,
+     "score": 48,
      "home_away": "home",
      "id": "12"
     },
@@ -127,60 +127,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Will Richard personal foul",
-   "last_play_id": "401910186253",
+   "last_play": "shot clock turnover ",
+   "last_play_id": "401910186262",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.947,
-    "awayWinPercentage": 0.05300000000000005
+    "homeWinPercentage": 0.957,
+    "awayWinPercentage": 0.04300000000000004
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T04:20:41.637760+00:00",
-   "type": "play",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "detail": "6:00 - 3rd Quarter",
-   "possession": "New Mexico Lobos",
-   "last_play": "(06:10) #49 S.Crossan punt 51 yards to the UNM14 #16 M.Beltran, Jr. return 4 yards to the UNM18 (#0 D.Hopkins)"
-  },
-  {
-   "ts": "2026-12-24T04:20:41.637816+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "team": "Phoenix Suns",
-   "from": 79,
-   "to": 81,
-   "detail": "2:26 - 4th Quarter",
-   "last_play": "Pacers Full timeout"
-  },
-  {
-   "ts": "2026-12-24T04:20:41.637823+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "detail": "2:26 - 4th Quarter",
-   "possession": null,
-   "last_play": "Pacers Full timeout"
-  },
-  {
-   "ts": "2026-12-24T04:20:41.637833+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at LA Clippers",
-   "team": "LA Clippers",
-   "from": 42,
-   "to": 46,
-   "detail": "7:22 - 2nd Quarter",
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-24T04:20:41.637837+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at LA Clippers",
-   "detail": "7:22 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Warriors Full timeout"
-  },
   {
    "ts": "2026-12-24T04:22:42.347681+00:00",
    "type": "score",
@@ -224,14 +180,40 @@
    "detail": "6:41 - 2nd Quarter",
    "possession": null,
    "last_play": "Will Richard personal foul"
+  },
+  {
+   "ts": "2026-12-24T04:26:44.030742+00:00",
+   "type": "play",
+   "game": "Liberty Flames at New Mexico Lobos",
+   "detail": "3:35 - 3rd Quarter",
+   "possession": "New Mexico Lobos",
+   "last_play": "(03:53) Shotgun #21 K.Sibley rush left for 43 yards gain to the LIB24 (#23 M.Gunn), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-24T04:26:44.030775+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at LA Clippers",
+   "team": "LA Clippers",
+   "from": 46,
+   "to": 48,
+   "detail": "5:47 - 2nd Quarter",
+   "last_play": "shot clock turnover "
+  },
+  {
+   "ts": "2026-12-24T04:26:44.030781+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at LA Clippers",
+   "detail": "5:47 - 2nd Quarter",
+   "possession": null,
+   "last_play": "shot clock turnover "
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1622,
-  "NCAAB": 1072,
-  "NBA": 1104,
-  "NFL": 1331
+  "NCAAF": 1477,
+  "NCAAB": 2181,
+  "NBA": 2186,
+  "NFL": 2318
  }
 }
