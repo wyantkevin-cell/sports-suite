@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T00:28:47.844575+00:00",
+ "generated_at": "2026-12-24T00:30:48.018827+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "11:08 - 3rd Quarter",
+   "detail": "10:52 - 3rd Quarter",
    "period": 3,
-   "clock": "11:08",
+   "clock": "10:52",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -26,61 +26,61 @@
     }
    ],
    "possession": "UTSA Roadrunners",
-   "down_distance": null,
-   "last_play": "Timeout UTSA, clock 11:08",
-   "last_play_id": "401874413401",
+   "down_distance": "4th & 1 at AF 7",
+   "last_play": "(11:03) No Huddle-Shotgun #2 O.McCown pass incomplete short right to #86 I.Butler-Tanner thrown to AFA00 broken up by #10 J.Drain",
+   "last_play_id": "401874413399",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9857,
-    "awayWinPercentage": 0.01429999999999998,
-    "secondsLeft": 1568
+    "homeWinPercentage": 0.9956,
+    "awayWinPercentage": 0.0043999999999999595,
+    "secondsLeft": 1563
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910172",
    "name": "Detroit Pistons at Atlanta Hawks",
-   "detail": "2:47 - 1st Quarter",
+   "detail": "2:11 - 1st Quarter",
    "period": 1,
-   "clock": "2:47",
+   "clock": "2:11",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 32,
+     "score": 34,
      "home_away": "home",
      "id": "1"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 29,
+     "score": 31,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Hawks Full timeout",
-   "last_play_id": "401910172116",
+   "last_play": "Onyeka Okongwu makes 5-foot driving floating jump shot (RayJ Dennis assists)",
+   "last_play_id": "401910172119",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.632,
-    "awayWinPercentage": 0.368
+    "homeWinPercentage": 0.657,
+    "awayWinPercentage": 0.34299999999999997
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910173",
    "name": "Charlotte Hornets at Orlando Magic",
-   "detail": "3:03 - 1st Quarter",
+   "detail": "1:20 - 1st Quarter",
    "period": 1,
-   "clock": "3:03",
+   "clock": "1:20",
    "teams": [
     {
      "name": "Orlando Magic",
      "abbr": "ORL",
-     "score": 22,
+     "score": 28,
      "home_away": "home",
      "id": "19"
     },
@@ -94,21 +94,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Kevin Porter Jr. offensive rebound",
-   "last_play_id": "401910173122",
+   "last_play": "Hornets offensive team rebound",
+   "last_play_id": "401910173136",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.549,
-    "awayWinPercentage": 0.45099999999999996
+    "homeWinPercentage": 0.679,
+    "awayWinPercentage": 0.32099999999999995
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910174",
    "name": "Cleveland Cavaliers at Washington Wizards",
-   "detail": "4:39 - 1st Quarter",
+   "detail": "3:16 - 1st Quarter",
    "period": 1,
-   "clock": "4:39",
+   "clock": "3:16",
    "teams": [
     {
      "name": "Washington Wizards",
@@ -120,87 +120,23 @@
     {
      "name": "Cleveland Cavaliers",
      "abbr": "CLE",
-     "score": 26,
+     "score": 33,
      "home_away": "away",
      "id": "5"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cavaliers offensive team rebound",
-   "last_play_id": "40191017495",
+   "last_play": "Wizards Full timeout",
+   "last_play_id": "401910174115",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.159,
-    "awayWinPercentage": 0.841
+    "homeWinPercentage": 0.068,
+    "awayWinPercentage": 0.9319999999999999
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T00:24:42.357481+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "15:00 - 3rd Quarter",
-   "possession": "UTSA Roadrunners",
-   "last_play": "No Huddle-Shotgun #2 O.McCown pass complete short left to #81 M.Campbell caught at UTSA33, for 10 yards to the UTSA35 (#33 B.Bujnoch), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-24T00:24:42.357507+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 22,
-   "to": 27,
-   "detail": "4:05 - 1st Quarter",
-   "last_play": "Paul Reed defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:24:42.357511+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "team": "Detroit Pistons",
-   "from": 17,
-   "to": 22,
-   "detail": "4:05 - 1st Quarter",
-   "last_play": "Paul Reed defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:24:42.357514+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "detail": "4:05 - 1st Quarter",
-   "possession": null,
-   "last_play": "Paul Reed defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:24:42.357517+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "team": "Orlando Magic",
-   "from": 12,
-   "to": 15,
-   "detail": "5:34 - 1st Quarter",
-   "last_play": "Wendell Carter Jr. makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-24T00:24:42.357519+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "team": "Charlotte Hornets",
-   "from": 16,
-   "to": 19,
-   "detail": "5:34 - 1st Quarter",
-   "last_play": "Wendell Carter Jr. makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-24T00:24:42.357522+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "detail": "5:34 - 1st Quarter",
-   "possession": null,
-   "last_play": "Wendell Carter Jr. makes free throw 1 of 2"
-  },
   {
    "ts": "2026-12-24T00:26:44.308482+00:00",
    "type": "play",
@@ -364,6 +300,78 @@
    "detail": "4:39 - 1st Quarter",
    "possession": null,
    "last_play": "Cavaliers offensive team rebound"
+  },
+  {
+   "ts": "2026-12-24T00:30:47.279164+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "10:52 - 3rd Quarter",
+   "possession": "UTSA Roadrunners",
+   "last_play": "(11:03) No Huddle-Shotgun #2 O.McCown pass incomplete short right to #86 I.Butler-Tanner thrown to AFA00 broken up by #10 J.Drain"
+  },
+  {
+   "ts": "2026-12-24T00:30:47.279208+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 32,
+   "to": 34,
+   "detail": "2:11 - 1st Quarter",
+   "last_play": "Onyeka Okongwu makes 5-foot driving floating jump shot (RayJ Dennis assists)"
+  },
+  {
+   "ts": "2026-12-24T00:30:47.279212+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "team": "Detroit Pistons",
+   "from": 29,
+   "to": 31,
+   "detail": "2:11 - 1st Quarter",
+   "last_play": "Onyeka Okongwu makes 5-foot driving floating jump shot (RayJ Dennis assists)"
+  },
+  {
+   "ts": "2026-12-24T00:30:47.279215+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "detail": "2:11 - 1st Quarter",
+   "possession": null,
+   "last_play": "Onyeka Okongwu makes 5-foot driving floating jump shot (RayJ Dennis assists)"
+  },
+  {
+   "ts": "2026-12-24T00:30:47.279218+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Orlando Magic",
+   "team": "Orlando Magic",
+   "from": 22,
+   "to": 28,
+   "detail": "1:20 - 1st Quarter",
+   "last_play": "Hornets offensive team rebound"
+  },
+  {
+   "ts": "2026-12-24T00:30:47.279221+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Orlando Magic",
+   "detail": "1:20 - 1st Quarter",
+   "possession": null,
+   "last_play": "Hornets offensive team rebound"
+  },
+  {
+   "ts": "2026-12-24T00:30:47.279225+00:00",
+   "type": "score",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "team": "Cleveland Cavaliers",
+   "from": 26,
+   "to": 33,
+   "detail": "3:16 - 1st Quarter",
+   "last_play": "Wizards Full timeout"
+  },
+  {
+   "ts": "2026-12-24T00:30:47.279227+00:00",
+   "type": "play",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "detail": "3:16 - 1st Quarter",
+   "possession": null,
+   "last_play": "Wizards Full timeout"
   }
  ],
  "price_velocity": [],
@@ -372,31 +380,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-chi-mia-2026-12-23",
-   "ts": "2026-12-24T00:28:47.177936+00:00",
+   "ts": "2026-12-24T00:30:47.318933+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 74761.47,
-   "near_ask_usd": 223433.17,
-   "near_bid_qty": 324892.54,
-   "near_ask_qty": 303735.64,
+   "near_bid_usd": 40680.54,
+   "near_ask_usd": 111190.22,
+   "near_bid_qty": 177661.14,
+   "near_ask_qty": 151638.21,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 298194.64,
-   "bid_share": 0.2507,
+   "total_near_usd": 151870.76,
+   "bid_share": 0.2679,
    "share_basis": "usd",
-   "bid_share_usd": 0.2507,
-   "bid_share_qty": 0.5168,
+   "bid_share_usd": 0.2679,
+   "bid_share_qty": 0.5395,
    "dominant_side": "ask",
-   "side_share": 0.7493,
+   "side_share": 0.7321,
    "one_sided": false,
-   "full_bid_share_usd": 0.2167,
-   "full_total_usd": 511616.99,
+   "full_bid_share_usd": 0.2054,
+   "full_total_usd": 341297.63,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 666,
+   "latency_ms": 699,
    "game": "Chicago Bulls @ Miami Heat",
    "side": "Chicago Bulls",
    "sport": "basketball_nba",
@@ -406,14 +414,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bulls",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2507,
+   "candidate_side_share": 0.2679,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2280,
-  "NCAAB": 1299,
-  "NBA": 1999,
-  "NFL": 2512
+  "NCAAF": 1463,
+  "NCAAB": 1792,
+  "NBA": 2930,
+  "NFL": 2482
  }
 }
