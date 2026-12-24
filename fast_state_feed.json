@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:10:42.315031+00:00",
+ "generated_at": "2026-12-24T20:12:39.900638+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "0:38 - 1st Quarter",
-   "period": 1,
-   "clock": "0:38",
+   "detail": "15:00 - 2nd Quarter",
+   "period": 2,
+   "clock": "15:00",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,36 +26,18 @@
     }
    ],
    "possession": "Tulane Green Wave",
-   "down_distance": "2nd & 10 at TULN 37",
-   "last_play": "(00:41) No Huddle-Shotgun #11 T.Johnson pass incomplete short left to #2 D.Hill thrown to TUL46",
-   "last_play_id": "401874415164",
+   "down_distance": "3rd & 10 at TULN 43",
+   "last_play": "End of 1st quarter.",
+   "last_play_id": "401874415174",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4448,
-    "awayWinPercentage": 0.5552,
-    "secondsLeft": 2738
+    "homeWinPercentage": 0.4487,
+    "awayWinPercentage": 0.5513,
+    "secondsLeft": 2700
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T20:06:42.962121+00:00",
-   "type": "score",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "team": "Wyoming Cowboys",
-   "from": 7,
-   "to": 10,
-   "detail": "2:36 - 1st Quarter",
-   "last_play": "(02:39) #47 E.Sandvik field goal attempt from 38 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 02:36"
-  },
-  {
-   "ts": "2026-12-24T20:06:42.962153+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "2:36 - 1st Quarter",
-   "possession": null,
-   "last_play": "(02:39) #47 E.Sandvik field goal attempt from 38 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 02:36"
-  },
   {
    "ts": "2026-12-24T20:08:45.624183+00:00",
    "type": "play",
@@ -71,14 +53,22 @@
    "detail": "0:38 - 1st Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "(00:41) No Huddle-Shotgun #11 T.Johnson pass incomplete short left to #2 D.Hill thrown to TUL46"
+  },
+  {
+   "ts": "2026-12-24T20:12:39.899958+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "15:00 - 2nd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "End of 1st quarter."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1039,
-  "NCAAB": 1127,
-  "NBA": 1062,
-  "NFL": 934
+  "NCAAF": 1101,
+  "NCAAB": 1097,
+  "NBA": 1219,
+  "NFL": 1299
  }
 }
