@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:46:47.057124+00:00",
+ "generated_at": "2026-12-24T21:48:41.142344+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "3:20 - 3rd Quarter",
+   "detail": "2:58 - 3rd Quarter",
    "period": 3,
-   "clock": "3:20",
+   "clock": "2:58",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,27 +25,19 @@
      "id": "2751"
     }
    ],
-   "possession": "Tulane Green Wave",
-   "down_distance": "4th & 10 at WYO 35",
-   "last_play": "PENALTY TUL False Start (#87 C.Roberts) 5 yards from WYO30 to WYO35. NO PLAY",
-   "last_play_id": "401874415528",
+   "possession": "Wyoming Cowboys",
+   "down_distance": "1st & 10 at WYO 47",
+   "last_play": "(02:58) No Huddle-Shotgun #11 T.Johnson sacked for loss of 12 yards to the WYO47 (#21 J.Dunkley), TURNOVER ON DOWNS",
+   "last_play_id": "401874415531",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0324,
-    "awayWinPercentage": 0.9676,
-    "secondsLeft": 1100
+    "homeWinPercentage": 0.0201,
+    "awayWinPercentage": 0.9799,
+    "secondsLeft": 1078
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T21:42:43.235340+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "6:06 - 3rd Quarter",
-   "possession": "Tulane Green Wave",
-   "last_play": "(06:14) No Huddle-Shotgun #11 T.Johnson rush left for 12 yards gain to the TUL29, out of bounds at TUL29, 1ST DOWN"
-  },
   {
    "ts": "2026-12-24T21:44:42.254030+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "3:20 - 3rd Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "PENALTY TUL False Start (#87 C.Roberts) 5 yards from WYO30 to WYO35. NO PLAY"
+  },
+  {
+   "ts": "2026-12-24T21:48:41.141746+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "2:58 - 3rd Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(02:58) No Huddle-Shotgun #11 T.Johnson sacked for loss of 12 yards to the WYO47 (#21 J.Dunkley), TURNOVER ON DOWNS"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 4638,
-  "NCAAB": 910,
-  "NBA": 1311,
-  "NFL": 2184
+  "NCAAF": 1480,
+  "NCAAB": 1485,
+  "NBA": 1286,
+  "NFL": 1564
  }
 }
