@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T19:38:43.318841+00:00",
+ "generated_at": "2026-12-24T19:40:39.154738+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "13:50 - 1st Quarter",
+   "detail": "13:21 - 1st Quarter",
    "period": 1,
-   "clock": "13:50",
+   "clock": "13:21",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Wyoming Cowboys",
-   "down_distance": "2nd & 4 at 50",
-   "last_play": "(14:01) Shotgun #89 J.Wilson rush middle for 6 yards gain to the WYO50 (#42 M.Williams)",
-   "last_play_id": "40187441521",
+   "down_distance": "3rd & 8 at WYO 46",
+   "last_play": "(13:32) Shotgun #14 L.Sims rush middle for 4 yards loss to the WYO46 (#10 G.Henderson)",
+   "last_play_id": "40187441527",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.463,
-    "awayWinPercentage": 0.5369999999999999,
-    "secondsLeft": 3531
+    "homeWinPercentage": 0.4901,
+    "awayWinPercentage": 0.5099,
+    "secondsLeft": 3501
    }
   }
  ],
@@ -45,14 +45,22 @@
    "detail": "13:50 - 1st Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(14:01) Shotgun #89 J.Wilson rush middle for 6 yards gain to the WYO50 (#42 M.Williams)"
+  },
+  {
+   "ts": "2026-12-24T19:40:39.141966+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "13:21 - 1st Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(13:32) Shotgun #14 L.Sims rush middle for 4 yards loss to the WYO46 (#10 G.Henderson)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1416,
-  "NCAAB": 1206,
-  "NBA": 1034,
-  "NFL": 1380
+  "NCAAF": 1306,
+  "NCAAB": 827,
+  "NBA": 997,
+  "NFL": 917
  }
 }
