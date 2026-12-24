@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:24:38.802095+00:00",
+ "generated_at": "2026-12-24T20:26:40.220850+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "12:02 - 2nd Quarter",
+   "detail": "10:11 - 2nd Quarter",
    "period": 2,
-   "clock": "12:02",
+   "clock": "10:11",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,39 +25,34 @@
      "id": "2751"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(E. Sandvik KICK)",
-   "last_play_id": "-90054123",
-   "win_prob": {}
+   "possession": "Tulane Green Wave",
+   "down_distance": "2nd & 9 at TULN 35",
+   "last_play": "(10:44) No Huddle-Shotgun #0 M.Turner rush left for 1 yard gain to the TUL35 (#34 S.Perez; #42 E.Stuhlsatz)",
+   "last_play_id": "401874415231",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.2506,
+    "awayWinPercentage": 0.7494000000000001,
+    "secondsLeft": 2438
+   }
   }
  ],
  "events": [
   {
-   "ts": "2026-12-24T20:20:43.709233+00:00",
-   "type": "score",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "team": "Wyoming Cowboys",
-   "from": 10,
-   "to": 17,
-   "detail": "12:16 - 2nd Quarter",
-   "last_play": "(E. Sandvik KICK)"
-  },
-  {
-   "ts": "2026-12-24T20:20:43.709257+00:00",
+   "ts": "2026-12-24T20:26:40.214601+00:00",
    "type": "play",
    "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "12:16 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(E. Sandvik KICK)"
+   "detail": "10:11 - 2nd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(10:44) No Huddle-Shotgun #0 M.Turner rush left for 1 yard gain to the TUL35 (#34 S.Perez; #42 E.Stuhlsatz)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1198,
-  "NCAAB": 661,
-  "NBA": 971,
-  "NFL": 1046
+  "NCAAF": 1518,
+  "NCAAB": 1059,
+  "NBA": 841,
+  "NFL": 996
  }
 }
