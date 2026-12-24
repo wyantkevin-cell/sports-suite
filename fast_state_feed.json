@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:50:43.778951+00:00",
+ "generated_at": "2026-12-24T21:52:44.807970+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "2:58 - 3rd Quarter",
+   "detail": "2:40 - 3rd Quarter",
    "period": 3,
-   "clock": "2:58",
+   "clock": "2:40",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Wyoming Cowboys",
-   "down_distance": "1st & 10 at WYO 47",
-   "last_play": "(02:58) No Huddle-Shotgun #11 T.Johnson sacked for loss of 12 yards to the WYO47 (#21 J.Dunkley), TURNOVER ON DOWNS",
-   "last_play_id": "401874415531",
+   "down_distance": "3rd & 6 at TULN 49",
+   "last_play": "(02:49) Shotgun #89 J.Wilson rush middle for 4 yards gain to the TUL49 (#2 D.Agu; #6 J.Sims)",
+   "last_play_id": "401874415539",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0201,
-    "awayWinPercentage": 0.9799,
-    "secondsLeft": 1078
+    "homeWinPercentage": 0.0248,
+    "awayWinPercentage": 0.9752,
+    "secondsLeft": 1060
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T21:46:47.049823+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "3:20 - 3rd Quarter",
-   "possession": "Tulane Green Wave",
-   "last_play": "PENALTY TUL False Start (#87 C.Roberts) 5 yards from WYO30 to WYO35. NO PLAY"
-  },
   {
    "ts": "2026-12-24T21:48:41.141746+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "2:58 - 3rd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(02:58) No Huddle-Shotgun #11 T.Johnson sacked for loss of 12 yards to the WYO47 (#21 J.Dunkley), TURNOVER ON DOWNS"
+  },
+  {
+   "ts": "2026-12-24T21:52:44.804553+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "2:40 - 3rd Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(02:49) Shotgun #89 J.Wilson rush middle for 4 yards gain to the TUL49 (#2 D.Agu; #6 J.Sims)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1207,
-  "NCAAB": 504,
-  "NBA": 937,
-  "NFL": 1241
+  "NCAAF": 3162,
+  "NCAAB": 1426,
+  "NBA": 1870,
+  "NFL": 1919
  }
 }
