@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T19:42:45.138926+00:00",
+ "generated_at": "2026-12-24T19:44:42.058617+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "11:52 - 1st Quarter",
+   "detail": "10:32 - 1st Quarter",
    "period": 1,
-   "clock": "11:52",
+   "clock": "10:32",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -20,21 +20,16 @@
     {
      "name": "Wyoming Cowboys",
      "abbr": "WYO",
-     "score": 0,
+     "score": 6,
      "home_away": "away",
      "id": "2751"
     }
    ],
-   "possession": "Wyoming Cowboys",
-   "down_distance": "1st & 10 at TULN 15",
-   "last_play": "(12:42) Shotgun #14 L.Sims pass complete short right to #2 E.Richardson caught at TUL40, for 24 yards to the TUL15 (#42 M.Williams), out of bounds, 1ST DOWN",
-   "last_play_id": "40187441537",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3993,
-    "awayWinPercentage": 0.6007,
-    "secondsLeft": 3456
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(E. Sandvik KICK)",
+   "last_play_id": "-90053938",
+   "win_prob": {}
   }
  ],
  "events": [
@@ -53,14 +48,32 @@
    "detail": "11:52 - 1st Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(12:42) Shotgun #14 L.Sims pass complete short right to #2 E.Richardson caught at TUL40, for 24 yards to the TUL15 (#42 M.Williams), out of bounds, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-24T19:44:42.055277+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Wyoming Cowboys",
+   "from": 0,
+   "to": 6,
+   "detail": "10:32 - 1st Quarter",
+   "last_play": "(E. Sandvik KICK)"
+  },
+  {
+   "ts": "2026-12-24T19:44:42.055305+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "10:32 - 1st Quarter",
+   "possession": null,
+   "last_play": "(E. Sandvik KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2448,
-  "NCAAB": 1390,
-  "NBA": 1271,
-  "NFL": 1342
+  "NCAAF": 1384,
+  "NCAAB": 977,
+  "NBA": 809,
+  "NFL": 969
  }
 }
