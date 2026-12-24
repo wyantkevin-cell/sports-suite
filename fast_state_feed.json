@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:06:42.962822+00:00",
+ "generated_at": "2026-12-24T20:08:45.626340+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "2:36 - 1st Quarter",
+   "detail": "2:30 - 1st Quarter",
    "period": 1,
-   "clock": "2:36",
+   "clock": "2:30",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(02:39) #47 E.Sandvik field goal attempt from 38 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 02:36",
-   "last_play_id": "401874415141",
+   "down_distance": "1st & 10 at TULN 20",
+   "last_play": "(02:36) #47 E.Sandvik kickoff 54 yards to the TUL11 #3 T.Smith return 25 yards to the TUL36 (#27 N.Watson; #24 D.Jackson) PENALTY TUL Holding (#6 J.Sims) 10 yards from TUL30 to TUL20",
+   "last_play_id": "401874415144",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.442,
-    "awayWinPercentage": 0.558,
-    "secondsLeft": 2856
+    "homeWinPercentage": 0.4411,
+    "awayWinPercentage": 0.5589,
+    "secondsLeft": 2850
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T20:02:42.039204+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "5:47 - 1st Quarter",
-   "possession": "Wyoming Cowboys",
-   "last_play": "(05:50) Shotgun #14 L.Sims rush left for 7 yards gain to the WYO38, End Of Play, 1ST DOWN"
-  },
   {
    "ts": "2026-12-24T20:04:47.911280+00:00",
    "type": "play",
@@ -71,14 +63,22 @@
    "detail": "2:36 - 1st Quarter",
    "possession": null,
    "last_play": "(02:39) #47 E.Sandvik field goal attempt from 38 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 02:36"
+  },
+  {
+   "ts": "2026-12-24T20:08:45.624183+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "2:30 - 1st Quarter",
+   "possession": null,
+   "last_play": "(02:36) #47 E.Sandvik kickoff 54 yards to the TUL11 #3 T.Smith return 25 yards to the TUL36 (#27 N.Watson; #24 D.Jackson) PENALTY TUL Holding (#6 J.Sims) 10 yards from TUL30 to TUL20"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2271,
-  "NCAAB": 1087,
-  "NBA": 1110,
-  "NFL": 1171
+  "NCAAF": 1155,
+  "NCAAB": 2464,
+  "NBA": 1848,
+  "NFL": 2288
  }
 }
