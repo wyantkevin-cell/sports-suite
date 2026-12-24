@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-24T19:54:44.747318+00:00",
+ "generated_at": "2026-12-24T19:56:40.244291+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "7:10 - 1st Quarter",
+   "detail": "6:37 - 1st Quarter",
    "period": 1,
-   "clock": "7:10",
+   "clock": "6:37",
    "teams": [
     {
      "name": "Tulane Green Wave",
      "abbr": "TULN",
-     "score": 0,
+     "score": 6,
      "home_away": "home",
      "id": "2655"
     },
@@ -25,27 +25,19 @@
      "id": "2751"
     }
    ],
-   "possession": "Tulane Green Wave",
-   "down_distance": "2nd & 12 at WYO 44",
-   "last_play": "(07:38) No Huddle-Shotgun #6 J.Daniels rush left for 2 yards loss to the WYO44 (#4 J.Vincent)",
-   "last_play_id": "40187441589",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(06:41) No Huddle #14 D.Bruno rush left for 33 yards gain to the WYO00 TOUCHDOWN, clock 06:37, 1ST DOWN",
+   "last_play_id": "401874415100",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3707,
-    "awayWinPercentage": 0.6293,
-    "secondsLeft": 3153
+    "homeWinPercentage": 0.4876,
+    "awayWinPercentage": 0.5124,
+    "secondsLeft": 3097
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T19:50:43.153451+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "9:18 - 1st Quarter",
-   "possession": "Tulane Green Wave",
-   "last_play": "(09:55) No Huddle-Shotgun #6 J.Daniels rush middle for 8 yards gain to the TUL40 (#34 S.Perez)"
-  },
   {
    "ts": "2026-12-24T19:52:43.486313+00:00",
    "type": "play",
@@ -61,14 +53,32 @@
    "detail": "7:10 - 1st Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "(07:38) No Huddle-Shotgun #6 J.Daniels rush left for 2 yards loss to the WYO44 (#4 J.Vincent)"
+  },
+  {
+   "ts": "2026-12-24T19:56:40.238394+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Tulane Green Wave",
+   "from": 0,
+   "to": 6,
+   "detail": "6:37 - 1st Quarter",
+   "last_play": "(06:41) No Huddle #14 D.Bruno rush left for 33 yards gain to the WYO00 TOUCHDOWN, clock 06:37, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-24T19:56:40.238429+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "6:37 - 1st Quarter",
+   "possession": null,
+   "last_play": "(06:41) No Huddle #14 D.Bruno rush left for 33 yards gain to the WYO00 TOUCHDOWN, clock 06:37, 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 3393,
-  "NCAAB": 1156,
-  "NBA": 1201,
-  "NFL": 1422
+  "NCAAF": 1480,
+  "NCAAB": 981,
+  "NBA": 598,
+  "NFL": 1033
  }
 }
