@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:56:46.114906+00:00",
+ "generated_at": "2026-12-24T20:58:51.449261+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "0:29 - 2nd Quarter",
+   "detail": "0:08 - 2nd Quarter",
    "period": 2,
-   "clock": "0:29",
+   "clock": "0:08",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -20,32 +20,19 @@
     {
      "name": "Wyoming Cowboys",
      "abbr": "WYO",
-     "score": 20,
+     "score": 27,
      "home_away": "away",
      "id": "2751"
     }
    ],
-   "possession": "Wyoming Cowboys",
-   "down_distance": "1st & 10 at TULN 14",
-   "last_play": "(00:35) Shotgun #14 L.Sims pass complete short middle to #2 E.Richardson caught at TUL26, for 17 yards to the TUL14 (#8 J.Moore), out of bounds, 1ST DOWN",
-   "last_play_id": "401874415377",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1393,
-    "awayWinPercentage": 0.8607,
-    "secondsLeft": 1829
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(E. Sandvik KICK)",
+   "last_play_id": "-90054352",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T20:52:45.147270+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "1:25 - 2nd Quarter",
-   "possession": "Wyoming Cowboys",
-   "last_play": "(01:25) Shotgun #14 L.Sims pass incomplete short right to #2 E.Richardson thrown to TUL47"
-  },
   {
    "ts": "2026-12-24T20:54:42.756145+00:00",
    "type": "play",
@@ -61,14 +48,32 @@
    "detail": "0:29 - 2nd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(00:35) Shotgun #14 L.Sims pass complete short middle to #2 E.Richardson caught at TUL26, for 17 yards to the TUL14 (#8 J.Moore), out of bounds, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-24T20:58:51.446421+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Wyoming Cowboys",
+   "from": 20,
+   "to": 27,
+   "detail": "0:08 - 2nd Quarter",
+   "last_play": "(E. Sandvik KICK)"
+  },
+  {
+   "ts": "2026-12-24T20:58:51.446450+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "0:08 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(E. Sandvik KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1839,
-  "NCAAB": 1771,
-  "NBA": 1705,
-  "NFL": 2027
+  "NCAAF": 2448,
+  "NCAAB": 1441,
+  "NBA": 1624,
+  "NFL": 1740
  }
 }
