@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:28:43.688739+00:00",
+ "generated_at": "2026-12-24T21:30:45.574385+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "11:19 - 3rd Quarter",
+   "detail": "10:45 - 3rd Quarter",
    "period": 3,
-   "clock": "11:19",
+   "clock": "10:45",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,27 +25,19 @@
      "id": "2751"
     }
    ],
-   "possession": "Tulane Green Wave",
-   "down_distance": "4th & 6 at TULN 47",
-   "last_play": "(11:26) No Huddle-Shotgun #11 T.Johnson pass complete short left to #87 C.Roberts caught at TUL39, for 7 yards to the TUL47 (#23 J.Thomas)",
-   "last_play_id": "401874415449",
+   "possession": "Wyoming Cowboys",
+   "down_distance": "1st & 10 at WYO 21",
+   "last_play": "(10:47) #33 B.Moore punt 32 yards to the WYO21, out of bounds at WYO21",
+   "last_play_id": "401874415454",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0567,
-    "awayWinPercentage": 0.9433,
-    "secondsLeft": 1579
+    "homeWinPercentage": 0.0535,
+    "awayWinPercentage": 0.9465,
+    "secondsLeft": 1545
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T21:24:41.362722+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "(14:44) Shotgun #0 M.Turner rush left for 6 yards gain to the TUL27 (#23 J.Thomas; #42 E.Stuhlsatz)"
-  },
   {
    "ts": "2026-12-24T21:26:49.717042+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "11:19 - 3rd Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "(11:26) No Huddle-Shotgun #11 T.Johnson pass complete short left to #87 C.Roberts caught at TUL39, for 7 yards to the TUL47 (#23 J.Thomas)"
+  },
+  {
+   "ts": "2026-12-24T21:30:45.567574+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "10:45 - 3rd Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(10:47) #33 B.Moore punt 32 yards to the WYO21, out of bounds at WYO21"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1366,
-  "NCAAB": 790,
-  "NBA": 1875,
-  "NFL": 1379
+  "NCAAF": 3573,
+  "NCAAB": 2271,
+  "NBA": 2324,
+  "NFL": 1079
  }
 }
