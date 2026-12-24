@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T00:00:46.566108+00:00",
+ "generated_at": "2026-12-24T00:02:42.036860+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "0:09 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0:09",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -25,27 +25,19 @@
      "id": "2636"
     }
    ],
-   "possession": "Air Force Falcons",
-   "down_distance": "2nd & 12 at AF 18",
-   "last_play": "Kneel down by #5 E.Medders at AFA18 for loss of 2 yards",
-   "last_play_id": "401874413341",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "End of Half.",
+   "last_play_id": "401874413346",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9931,
-    "awayWinPercentage": 0.006900000000000017,
-    "secondsLeft": 1815
+    "homeWinPercentage": 0.9919,
+    "awayWinPercentage": 0.008099999999999996,
+    "secondsLeft": 1800
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-23T23:56:42.745738+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "0:18 - 2nd Quarter",
-   "possession": "UTSA Roadrunners",
-   "last_play": "Timeout UTSA, clock 00:28"
-  },
   {
    "ts": "2026-12-23T23:58:42.594442+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "0:09 - 2nd Quarter",
    "possession": "Air Force Falcons",
    "last_play": "Kneel down by #5 E.Medders at AFA18 for loss of 2 yards"
+  },
+  {
+   "ts": "2026-12-24T00:02:42.036295+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of Half."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2019,
-  "NCAAB": 1616,
-  "NBA": 2066,
-  "NFL": 2416
+  "NCAAF": 2897,
+  "NCAAB": 1270,
+  "NBA": 1321,
+  "NFL": 1222
  }
 }
