@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:42:43.236070+00:00",
+ "generated_at": "2026-12-24T21:44:42.254795+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "6:06 - 3rd Quarter",
+   "detail": "4:27 - 3rd Quarter",
    "period": 3,
-   "clock": "6:06",
+   "clock": "4:27",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Tulane Green Wave",
-   "down_distance": "1st & 10 at TULN 29",
-   "last_play": "(06:14) No Huddle-Shotgun #11 T.Johnson rush left for 12 yards gain to the TUL29, out of bounds at TUL29, 1ST DOWN",
-   "last_play_id": "401874415497",
+   "down_distance": "2nd & 10 at WYO 35",
+   "last_play": "(04:32) No Huddle-Shotgun #11 T.Johnson pass incomplete deep middle to #1 Z.Lewis Jr. thrown to WYO02",
+   "last_play_id": "401874415514",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0496,
-    "awayWinPercentage": 0.9504,
-    "secondsLeft": 1266
+    "homeWinPercentage": 0.0606,
+    "awayWinPercentage": 0.9394,
+    "secondsLeft": 1167
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T21:38:43.481409+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "6:16 - 3rd Quarter",
-   "possession": "Tulane Green Wave",
-   "last_play": "(06:31) #18 B.Edmiston, Jr. punt 46 yards to the TUL16 muffed by #28 S.Gale at TUL16 recovered by TUL #28 S.Gale at TUL17, End Of Play"
-  },
   {
    "ts": "2026-12-24T21:42:43.235340+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "6:06 - 3rd Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "(06:14) No Huddle-Shotgun #11 T.Johnson rush left for 12 yards gain to the TUL29, out of bounds at TUL29, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-24T21:44:42.254030+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "4:27 - 3rd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(04:32) No Huddle-Shotgun #11 T.Johnson pass incomplete deep middle to #1 Z.Lewis Jr. thrown to WYO02"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2163,
-  "NCAAB": 1553,
-  "NBA": 1468,
-  "NFL": 1747
+  "NCAAF": 2358,
+  "NCAAB": 427,
+  "NBA": 864,
+  "NFL": 1486
  }
 }
