@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:58:41.015064+00:00",
+ "generated_at": "2026-12-24T20:00:47.076627+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,21 +26,18 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(C. Helmke KICK)",
-   "last_play_id": "-90054000",
-   "win_prob": {}
+   "down_distance": "1st & 10 at WYO 25",
+   "last_play": "(06:37) #35 C.Helmke kickoff 65 yards to the WYO00, Touchback",
+   "last_play_id": "401874415107",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.4877,
+    "awayWinPercentage": 0.5123,
+    "secondsLeft": 3097
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T19:54:44.740491+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "7:10 - 1st Quarter",
-   "possession": "Tulane Green Wave",
-   "last_play": "(07:38) No Huddle-Shotgun #6 J.Daniels rush left for 2 yards loss to the WYO44 (#4 J.Vincent)"
-  },
   {
    "ts": "2026-12-24T19:56:40.238394+00:00",
    "type": "score",
@@ -76,14 +73,22 @@
    "detail": "6:37 - 1st Quarter",
    "possession": null,
    "last_play": "(C. Helmke KICK)"
+  },
+  {
+   "ts": "2026-12-24T20:00:47.070922+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "6:37 - 1st Quarter",
+   "possession": null,
+   "last_play": "(06:37) #35 C.Helmke kickoff 65 yards to the WYO00, Touchback"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1218,
-  "NCAAB": 1185,
-  "NBA": 978,
-  "NFL": 1169
+  "NCAAF": 2463,
+  "NCAAB": 1569,
+  "NBA": 1517,
+  "NFL": 1755
  }
 }
