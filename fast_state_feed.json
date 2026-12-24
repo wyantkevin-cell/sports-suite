@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:44:40.931275+00:00",
+ "generated_at": "2026-12-24T20:46:44.695281+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "3:41 - 2nd Quarter",
+   "detail": "3:08 - 2nd Quarter",
    "period": 2,
-   "clock": "3:41",
+   "clock": "3:08",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,27 +25,19 @@
      "id": "2751"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(03:54) #47 E.Sandvik field goal attempt from 47 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 03:49",
-   "last_play_id": "401874415309",
+   "possession": "Tulane Green Wave",
+   "down_distance": "3rd & 1 at TULN 20",
+   "last_play": "(03:12) No Huddle-Shotgun #12 J.Lucas rush right for 5 yards gain to the TUL20 (#42 E.Stuhlsatz)",
+   "last_play_id": "401874415331",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2271,
-    "awayWinPercentage": 0.7729,
-    "secondsLeft": 2029
+    "homeWinPercentage": 0.2073,
+    "awayWinPercentage": 0.7927,
+    "secondsLeft": 1988
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T20:40:42.081808+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "3:54 - 2nd Quarter",
-   "possession": "Wyoming Cowboys",
-   "last_play": "(03:58) Shotgun #14 L.Sims pass incomplete short right"
-  },
   {
    "ts": "2026-12-24T20:42:43.351733+00:00",
    "type": "score",
@@ -63,14 +55,22 @@
    "detail": "3:49 - 2nd Quarter",
    "possession": null,
    "last_play": "(03:54) #47 E.Sandvik field goal attempt from 47 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 03:49"
+  },
+  {
+   "ts": "2026-12-24T20:46:44.694646+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "3:08 - 2nd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(03:12) No Huddle-Shotgun #12 J.Lucas rush right for 5 yards gain to the TUL20 (#42 E.Stuhlsatz)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1715,
-  "NCAAB": 1011,
-  "NBA": 1051,
-  "NFL": 843
+  "NCAAF": 2800,
+  "NCAAB": 768,
+  "NBA": 821,
+  "NFL": 1120
  }
 }
