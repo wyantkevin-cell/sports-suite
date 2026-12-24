@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T04:46:41.544827+00:00",
+ "generated_at": "2026-12-24T04:48:42.317595+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874414",
    "name": "Liberty Flames at New Mexico Lobos",
-   "detail": "12:57 - 4th Quarter",
+   "detail": "10:55 - 4th Quarter",
    "period": 4,
-   "clock": "12:57",
+   "clock": "10:55",
    "teams": [
     {
      "name": "New Mexico Lobos",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "New Mexico Lobos",
-   "down_distance": "1st & 10 at LIB 49",
-   "last_play": "(13:09) Shotgun #10 L.Moga pass complete short left to #7 T.Walsh caught at UNM38, for 19 yards to the LIB49 (#23 M.Gunn), 1ST DOWN",
-   "last_play_id": "401874414606",
+   "down_distance": "2nd & 10 at LIB 29",
+   "last_play": "(11:02) Shotgun #10 L.Moga pass incomplete deep right to #88 C.Keith thrown to LIB08",
+   "last_play_id": "401874414620",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9807,
-    "awayWinPercentage": 0.019299999999999984,
-    "secondsLeft": 777
+    "homeWinPercentage": 0.987,
+    "awayWinPercentage": 0.013000000000000012,
+    "secondsLeft": 655
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910184",
    "name": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "5:05 - 3rd Quarter",
+   "detail": "4:28 - 3rd Quarter",
    "period": 3,
-   "clock": "5:05",
+   "clock": "4:28",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -54,28 +54,28 @@
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 91,
+     "score": 93,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Adou Thiero makes tip shot",
-   "last_play_id": "401910184436",
+   "last_play": "Nikola Jokic offensive foul turnover",
+   "last_play_id": "401910184452",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.047,
-    "awayWinPercentage": 0.953
+    "homeWinPercentage": 0.033,
+    "awayWinPercentage": 0.967
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910185",
    "name": "Dallas Mavericks at Sacramento Kings",
-   "detail": "7:27 - 3rd Quarter",
+   "detail": "6:05 - 3rd Quarter",
    "period": 3,
-   "clock": "7:27",
+   "clock": "6:05",
    "teams": [
     {
      "name": "Sacramento Kings",
@@ -87,19 +87,19 @@
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 68,
+     "score": 72,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Santi Aldama enters the game for Morez Johnson Jr.",
-   "last_play_id": "401910185428",
+   "last_play": "Cooper Flagg defensive rebound",
+   "last_play_id": "401910185441",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.406,
-    "awayWinPercentage": 0.594
+    "homeWinPercentage": 0.236,
+    "awayWinPercentage": 0.764
    }
   },
   {
@@ -137,40 +137,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T04:42:40.352924+00:00",
-   "type": "play",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "detail": "13:15 - 4th Quarter",
-   "possession": "Liberty Flames",
-   "last_play": "(13:20) Shotgun #5 D.Purdie pass incomplete short right to #0 J.Coleman thrown to UNM02"
-  },
-  {
-   "ts": "2026-12-24T04:42:40.352976+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "6:01 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Lakers Full timeout"
-  },
-  {
-   "ts": "2026-12-24T04:42:40.352984+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "team": "Sacramento Kings",
-   "from": 66,
-   "to": 69,
-   "detail": "7:47 - 3rd Quarter",
-   "last_play": "Darius Acuff Jr. misses shot"
-  },
-  {
-   "ts": "2026-12-24T04:42:40.352989+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "detail": "7:47 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Darius Acuff Jr. misses shot"
-  },
   {
    "ts": "2026-12-24T04:44:44.230421+00:00",
    "type": "play",
@@ -230,14 +196,58 @@
    "detail": "7:27 - 3rd Quarter",
    "possession": null,
    "last_play": "Santi Aldama enters the game for Morez Johnson Jr."
+  },
+  {
+   "ts": "2026-12-24T04:48:42.316890+00:00",
+   "type": "play",
+   "game": "Liberty Flames at New Mexico Lobos",
+   "detail": "10:55 - 4th Quarter",
+   "possession": "New Mexico Lobos",
+   "last_play": "(11:02) Shotgun #10 L.Moga pass incomplete deep right to #88 C.Keith thrown to LIB08"
+  },
+  {
+   "ts": "2026-12-24T04:48:42.316922+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "team": "Denver Nuggets",
+   "from": 91,
+   "to": 93,
+   "detail": "4:28 - 3rd Quarter",
+   "last_play": "Nikola Jokic offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-24T04:48:42.316929+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "detail": "4:28 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Nikola Jokic offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-24T04:48:42.316935+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "team": "Dallas Mavericks",
+   "from": 68,
+   "to": 72,
+   "detail": "6:05 - 3rd Quarter",
+   "last_play": "Cooper Flagg defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T04:48:42.316940+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "detail": "6:05 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Cooper Flagg defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1617,
-  "NCAAB": 951,
-  "NBA": 1319,
-  "NFL": 1531
+  "NCAAF": 1661,
+  "NCAAB": 658,
+  "NBA": 1331,
+  "NFL": 899
  }
 }
