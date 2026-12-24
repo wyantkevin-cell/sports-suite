@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:38:39.867826+00:00",
+ "generated_at": "2026-12-24T03:40:38.255105+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -69,9 +69,9 @@
    "sport": "NBA",
    "espn_id": "401910183",
    "name": "Indiana Pacers at Phoenix Suns",
-   "detail": "7:13 - 3rd Quarter",
+   "detail": "6:44 - 3rd Quarter",
    "period": 3,
-   "clock": "7:13",
+   "clock": "6:44",
    "teams": [
     {
      "name": "Phoenix Suns",
@@ -83,61 +83,61 @@
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 67,
+     "score": 71,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Pascal Siakam defensive rebound",
-   "last_play_id": "401910183410",
+   "last_play": "Jamaree Bouyea enters the game for Dejounte Murray",
+   "last_play_id": "401910183421",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.166,
-    "awayWinPercentage": 0.834
+    "homeWinPercentage": 0.069,
+    "awayWinPercentage": 0.931
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910184",
    "name": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "38.0 - 1st Quarter",
+   "detail": "2.1 - 1st Quarter",
    "period": 1,
-   "clock": "38.0",
+   "clock": "2.1",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 35,
+     "score": 37,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 33,
+     "score": 37,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Luka Doncic makes 29-foot running pullup jump shot",
-   "last_play_id": "401910184153",
+   "last_play": "Matisse Thybulle enters the game for Luka Doncic",
+   "last_play_id": "401910184168",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.666,
-    "awayWinPercentage": 0.33399999999999996
+    "homeWinPercentage": 0.609,
+    "awayWinPercentage": 0.391
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910185",
    "name": "Dallas Mavericks at Sacramento Kings",
-   "detail": "10.1 - 1st Quarter",
+   "detail": "End of 1st Quarter",
    "period": 1,
-   "clock": "10.1",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Sacramento Kings",
@@ -156,106 +156,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zach LaVine makes 14-foot two point shot",
-   "last_play_id": "401910185162",
+   "last_play": "End of the 1st Quarter",
+   "last_play_id": "401910185165",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.151,
-    "awayWinPercentage": 0.849
+    "homeWinPercentage": 0.119,
+    "awayWinPercentage": 0.881
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T03:34:39.628040+00:00",
-   "type": "score",
-   "game": "Stanford Cardinal at Oregon State Beavers",
-   "team": "Stanford Cardinal",
-   "from": 40,
-   "to": 43,
-   "detail": "8:48 - 4th Quarter",
-   "last_play": "(08:51) #13 E.Kenney field goal attempt from 34 yards GOOD (H: #37 A.Flintoft, LS: #47 A.Chavez), clock 08:48"
-  },
-  {
-   "ts": "2026-12-24T03:34:39.628067+00:00",
-   "type": "play",
-   "game": "Stanford Cardinal at Oregon State Beavers",
-   "detail": "8:48 - 4th Quarter",
-   "possession": null,
-   "last_play": "(08:51) #13 E.Kenney field goal attempt from 34 yards GOOD (H: #37 A.Flintoft, LS: #47 A.Chavez), clock 08:48"
-  },
-  {
-   "ts": "2026-12-24T03:34:39.628073+00:00",
-   "type": "score",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "team": "New Mexico Lobos",
-   "from": 13,
-   "to": 16,
-   "detail": "Halftime",
-   "last_play": "End of Half."
-  },
-  {
-   "ts": "2026-12-24T03:34:39.628076+00:00",
-   "type": "play",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "End of Half."
-  },
-  {
-   "ts": "2026-12-24T03:34:39.628080+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "team": "Indiana Pacers",
-   "from": 59,
-   "to": 63,
-   "detail": "8:59 - 3rd Quarter",
-   "last_play": "Suns Full timeout"
-  },
-  {
-   "ts": "2026-12-24T03:34:39.628082+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "detail": "8:59 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Suns Full timeout"
-  },
-  {
-   "ts": "2026-12-24T03:34:39.628085+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 18,
-   "to": 23,
-   "detail": "3:32 - 1st Quarter",
-   "last_play": "Jarred Vanderbilt enters the game for Walker Kessler"
-  },
-  {
-   "ts": "2026-12-24T03:34:39.628087+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Denver Nuggets",
-   "from": 25,
-   "to": 30,
-   "detail": "3:32 - 1st Quarter",
-   "last_play": "Jarred Vanderbilt enters the game for Walker Kessler"
-  },
-  {
-   "ts": "2026-12-24T03:34:39.628089+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "3:32 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jarred Vanderbilt enters the game for Walker Kessler"
-  },
-  {
-   "ts": "2026-12-24T03:34:39.628092+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "detail": "2:05 - 1st Quarter",
-   "possession": null,
-   "last_play": "Caleb Martin offensive rebound"
-  },
   {
    "ts": "2026-12-24T03:36:40.017037+00:00",
    "type": "play",
@@ -399,14 +309,68 @@
    "detail": "10.1 - 1st Quarter",
    "possession": null,
    "last_play": "Zach LaVine makes 14-foot two point shot"
+  },
+  {
+   "ts": "2026-12-24T03:40:38.254381+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "team": "Indiana Pacers",
+   "from": 67,
+   "to": 71,
+   "detail": "6:44 - 3rd Quarter",
+   "last_play": "Jamaree Bouyea enters the game for Dejounte Murray"
+  },
+  {
+   "ts": "2026-12-24T03:40:38.254405+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "detail": "6:44 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Jamaree Bouyea enters the game for Dejounte Murray"
+  },
+  {
+   "ts": "2026-12-24T03:40:38.254410+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 35,
+   "to": 37,
+   "detail": "2.1 - 1st Quarter",
+   "last_play": "Matisse Thybulle enters the game for Luka Doncic"
+  },
+  {
+   "ts": "2026-12-24T03:40:38.254413+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "team": "Denver Nuggets",
+   "from": 33,
+   "to": 37,
+   "detail": "2.1 - 1st Quarter",
+   "last_play": "Matisse Thybulle enters the game for Luka Doncic"
+  },
+  {
+   "ts": "2026-12-24T03:40:38.254416+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "detail": "2.1 - 1st Quarter",
+   "possession": null,
+   "last_play": "Matisse Thybulle enters the game for Luka Doncic"
+  },
+  {
+   "ts": "2026-12-24T03:40:38.254419+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "detail": "End of 1st Quarter",
+   "possession": null,
+   "last_play": "End of the 1st Quarter"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1404,
-  "NCAAB": 818,
-  "NBA": 810,
-  "NFL": 543
+  "NCAAF": 1062,
+  "NCAAB": 692,
+  "NBA": 577,
+  "NFL": 656
  }
 }
