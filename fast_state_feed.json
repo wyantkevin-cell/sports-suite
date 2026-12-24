@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:36:42.529835+00:00",
+ "generated_at": "2026-12-24T21:38:43.482132+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "7:40 - 3rd Quarter",
+   "detail": "6:16 - 3rd Quarter",
    "period": 3,
-   "clock": "7:40",
+   "clock": "6:16",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,15 +25,15 @@
      "id": "2751"
     }
    ],
-   "possession": "Wyoming Cowboys",
-   "down_distance": "3rd & 4 at WYO 37",
-   "last_play": "(07:49) Shotgun #14 L.Sims pass complete short left to #81 J.Styles caught at WYO36, for 4 yards to the WYO37 (#12 A.Rogers), out of bounds",
-   "last_play_id": "401874415480",
+   "possession": "Tulane Green Wave",
+   "down_distance": "1st & 10 at TULN 17",
+   "last_play": "(06:31) #18 B.Edmiston, Jr. punt 46 yards to the TUL16 muffed by #28 S.Gale at TUL16 recovered by TUL #28 S.Gale at TUL17, End Of Play",
+   "last_play_id": "401874415489",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.043,
-    "awayWinPercentage": 0.957,
-    "secondsLeft": 1360
+    "homeWinPercentage": 0.045,
+    "awayWinPercentage": 0.955,
+    "secondsLeft": 1276
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "7:40 - 3rd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(07:49) Shotgun #14 L.Sims pass complete short left to #81 J.Styles caught at WYO36, for 4 yards to the WYO37 (#12 A.Rogers), out of bounds"
+  },
+  {
+   "ts": "2026-12-24T21:38:43.481409+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "6:16 - 3rd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(06:31) #18 B.Edmiston, Jr. punt 46 yards to the TUL16 muffed by #28 S.Gale at TUL16 recovered by TUL #28 S.Gale at TUL17, End Of Play"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 3641,
-  "NCAAB": 870,
-  "NBA": 916,
-  "NFL": 1113
+  "NCAAF": 1730,
+  "NCAAB": 1672,
+  "NBA": 1647,
+  "NFL": 1921
  }
 }
