@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T04:30:41.426822+00:00",
+ "generated_at": "2026-12-24T04:32:40.904656+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874414",
    "name": "Liberty Flames at New Mexico Lobos",
-   "detail": "2:57 - 3rd Quarter",
+   "detail": "2:22 - 3rd Quarter",
    "period": 3,
-   "clock": "2:57",
+   "clock": "2:22",
    "teams": [
     {
      "name": "New Mexico Lobos",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Liberty Flames",
-   "down_distance": "2nd & 4 at LIB 31",
-   "last_play": "(03:13) Shotgun #0 J.Coleman rush right for 6 yards gain to the LIB31 (#92 B.Booker; #0 A.Brawley)",
-   "last_play_id": "401874414552",
+   "down_distance": "1st & 10 at LIB 31",
+   "last_play": "(02:24) Shotgun #5 D.Purdie sacked for loss of 6 yards to the LIB10 (#3 C.McBean) PENALTY UNM Personal Foul (#94 J.Mciver) 15 yards from LIB16 to LIB31, 1ST DOWN. NO PLAY",
+   "last_play_id": "401874414557",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.94,
-    "awayWinPercentage": 0.06000000000000005,
-    "secondsLeft": 1086
+    "homeWinPercentage": 0.9412,
+    "awayWinPercentage": 0.05879999999999996,
+    "secondsLeft": 1044
    }
   },
   {
@@ -73,9 +73,9 @@
    "sport": "NBA",
    "espn_id": "401910185",
    "name": "Dallas Mavericks at Sacramento Kings",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0.0",
+   "detail": "11:57 - 3rd Quarter",
+   "period": 3,
+   "clock": "11:57",
    "teams": [
     {
      "name": "Sacramento Kings",
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 2nd Quarter",
-   "last_play_id": "401910185364",
+   "last_play": "Caleb Martin enters the game for Walter Clayton Jr.",
+   "last_play_id": "401910185371",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.251,
@@ -106,14 +106,14 @@
    "sport": "NBA",
    "espn_id": "401910186",
    "name": "Golden State Warriors at LA Clippers",
-   "detail": "4:02 - 2nd Quarter",
+   "detail": "3:06 - 2nd Quarter",
    "period": 2,
-   "clock": "4:02",
+   "clock": "3:06",
    "teams": [
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 51,
+     "score": 53,
      "home_away": "home",
      "id": "12"
     },
@@ -127,42 +127,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Baba Miller defensive rebound",
-   "last_play_id": "401910186289",
+   "last_play": "Brandon Ingram foul",
+   "last_play_id": "401910186305",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.925,
-    "awayWinPercentage": 0.07499999999999996
+    "homeWinPercentage": 0.94,
+    "awayWinPercentage": 0.06000000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T04:26:44.030742+00:00",
-   "type": "play",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "detail": "3:35 - 3rd Quarter",
-   "possession": "New Mexico Lobos",
-   "last_play": "(03:53) Shotgun #21 K.Sibley rush left for 43 yards gain to the LIB24 (#23 M.Gunn), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-24T04:26:44.030775+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at LA Clippers",
-   "team": "LA Clippers",
-   "from": 46,
-   "to": 48,
-   "detail": "5:47 - 2nd Quarter",
-   "last_play": "shot clock turnover "
-  },
-  {
-   "ts": "2026-12-24T04:26:44.030781+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at LA Clippers",
-   "detail": "5:47 - 2nd Quarter",
-   "possession": null,
-   "last_play": "shot clock turnover "
-  },
   {
    "ts": "2026-12-24T04:28:42.086344+00:00",
    "type": "score",
@@ -280,14 +254,48 @@
    "detail": "4:02 - 2nd Quarter",
    "possession": null,
    "last_play": "Baba Miller defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T04:32:40.896993+00:00",
+   "type": "play",
+   "game": "Liberty Flames at New Mexico Lobos",
+   "detail": "2:22 - 3rd Quarter",
+   "possession": "Liberty Flames",
+   "last_play": "(02:24) Shotgun #5 D.Purdie sacked for loss of 6 yards to the LIB10 (#3 C.McBean) PENALTY UNM Personal Foul (#94 J.Mciver) 15 yards from LIB16 to LIB31, 1ST DOWN. NO PLAY"
+  },
+  {
+   "ts": "2026-12-24T04:32:40.897030+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "detail": "11:57 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Caleb Martin enters the game for Walter Clayton Jr."
+  },
+  {
+   "ts": "2026-12-24T04:32:40.897037+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at LA Clippers",
+   "team": "LA Clippers",
+   "from": 51,
+   "to": 53,
+   "detail": "3:06 - 2nd Quarter",
+   "last_play": "Brandon Ingram foul"
+  },
+  {
+   "ts": "2026-12-24T04:32:40.897043+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at LA Clippers",
+   "detail": "3:06 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Brandon Ingram foul"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1919,
-  "NCAAB": 1367,
-  "NBA": 1558,
-  "NFL": 1585
+  "NCAAF": 1866,
+  "NCAAB": 833,
+  "NBA": 1316,
+  "NFL": 1181
  }
 }
