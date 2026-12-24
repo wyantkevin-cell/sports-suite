@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:08:42.776321+00:00",
+ "generated_at": "2026-12-24T00:10:46.558124+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -37,55 +37,38 @@
    }
   }
  ],
- "events": [
-  {
-   "ts": "2026-12-24T00:04:49.961036+00:00",
-   "type": "orderbook_imbalance",
-   "venue": "polymarket_us",
-   "market_id": "aec-nba-chi-mia-2026-12-23",
-   "game": "Chicago Bulls @ Miami Heat",
-   "side": "Chicago Bulls",
-   "dominant_side": "ask",
-   "side_share": 0.7795,
-   "bid_share": 0.2205,
-   "total_near_usd": 301089.17,
-   "best_bid": 0.24,
-   "best_ask": 0.25,
-   "favors_candidate": false,
-   "candidate_side_share": 0.2205
-  }
- ],
+ "events": [],
  "price_velocity": [],
  "book_signals": [
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-chi-mia-2026-12-23",
-   "ts": "2026-12-24T00:08:42.301457+00:00",
+   "ts": "2026-12-24T00:10:45.820924+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 68845.84,
-   "near_ask_usd": 247681.38,
-   "near_bid_qty": 298651.01,
-   "near_ask_qty": 338421.08,
+   "near_bid_usd": 73275.19,
+   "near_ask_usd": 223304.3,
+   "near_bid_qty": 317623.06,
+   "near_ask_qty": 303403.36,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 316527.22,
-   "bid_share": 0.2175,
+   "total_near_usd": 296579.5,
+   "bid_share": 0.2471,
    "share_basis": "usd",
-   "bid_share_usd": 0.2175,
-   "bid_share_qty": 0.4688,
+   "bid_share_usd": 0.2471,
+   "bid_share_qty": 0.5114,
    "dominant_side": "ask",
-   "side_share": 0.7825,
+   "side_share": 0.7529,
    "one_sided": false,
-   "full_bid_share_usd": 0.201,
-   "full_total_usd": 502204.38,
+   "full_bid_share_usd": 0.2173,
+   "full_total_usd": 502228.13,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 474,
+   "latency_ms": 736,
    "game": "Chicago Bulls @ Miami Heat",
    "side": "Chicago Bulls",
    "sport": "basketball_nba",
@@ -95,14 +78,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bulls",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2175,
+   "candidate_side_share": 0.2471,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1173,
-  "NCAAB": 1139,
-  "NBA": 1307,
-  "NFL": 1479
+  "NCAAF": 2732,
+  "NCAAB": 1770,
+  "NBA": 2827,
+  "NFL": 2543
  }
 }
