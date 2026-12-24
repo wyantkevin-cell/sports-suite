@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:04:49.961057+00:00",
+ "generated_at": "2026-12-24T00:06:46.026466+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,14 +39,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-24T00:00:46.552862+00:00",
-   "type": "play",
-   "game": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "0:09 - 2nd Quarter",
-   "possession": "Air Force Falcons",
-   "last_play": "Kneel down by #5 E.Medders at AFA18 for loss of 2 yards"
-  },
-  {
    "ts": "2026-12-24T00:02:42.036295+00:00",
    "type": "play",
    "game": "UTSA Roadrunners at Air Force Falcons",
@@ -77,31 +69,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-chi-mia-2026-12-23",
-   "ts": "2026-12-24T00:04:49.198987+00:00",
+   "ts": "2026-12-24T00:06:45.649096+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 66377.33,
-   "near_ask_usd": 234711.84,
-   "near_bid_qty": 287715.54,
-   "near_ask_qty": 320862.0,
+   "near_bid_usd": 69506.05,
+   "near_ask_usd": 244831.15,
+   "near_bid_qty": 300720.14,
+   "near_ask_qty": 334542.61,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 301089.17,
-   "bid_share": 0.2205,
+   "total_near_usd": 314337.2,
+   "bid_share": 0.2211,
    "share_basis": "usd",
-   "bid_share_usd": 0.2205,
-   "bid_share_qty": 0.4728,
+   "bid_share_usd": 0.2211,
+   "bid_share_qty": 0.4734,
    "dominant_side": "ask",
-   "side_share": 0.7795,
+   "side_share": 0.7789,
    "one_sided": false,
-   "full_bid_share_usd": 0.1889,
-   "full_total_usd": 521329.58,
+   "full_bid_share_usd": 0.1902,
+   "full_total_usd": 533555.28,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 761,
+   "latency_ms": 376,
    "game": "Chicago Bulls @ Miami Heat",
    "side": "Chicago Bulls",
    "sport": "basketball_nba",
@@ -111,14 +103,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bulls",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2205,
+   "candidate_side_share": 0.2211,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2548,
-  "NCAAB": 1113,
-  "NBA": 1438,
-  "NFL": 2623
+  "NCAAF": 3528,
+  "NCAAB": 1261,
+  "NBA": 2062,
+  "NFL": 2071
  }
 }
