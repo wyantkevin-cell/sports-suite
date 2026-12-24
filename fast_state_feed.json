@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:22:45.531613+00:00",
+ "generated_at": "2026-12-24T21:24:41.369846+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,24 +26,33 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "End of Half.",
-   "last_play_id": "401874415405",
+   "down_distance": "3rd & 4 at TULN 27",
+   "last_play": "(14:44) Shotgun #0 M.Turner rush left for 6 yards gain to the TUL27 (#23 J.Thomas; #42 E.Stuhlsatz)",
+   "last_play_id": "401874415420",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0805,
-    "awayWinPercentage": 0.9195,
-    "secondsLeft": 1800
+    "homeWinPercentage": 0.0711,
+    "awayWinPercentage": 0.9289000000000001,
+    "secondsLeft": 1782
    }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "ts": "2026-12-24T21:24:41.362722+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "(14:44) Shotgun #0 M.Turner rush left for 6 yards gain to the TUL27 (#23 J.Thomas; #42 E.Stuhlsatz)"
+  }
+ ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2379,
-  "NCAAB": 1699,
-  "NBA": 1894,
-  "NFL": 2863
+  "NCAAF": 962,
+  "NCAAB": 987,
+  "NBA": 1276,
+  "NFL": 1435
  }
 }
