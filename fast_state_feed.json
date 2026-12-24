@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-24T20:30:39.624148+00:00",
+ "generated_at": "2026-12-24T20:32:44.404815+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "7:32 - 2nd Quarter",
+   "detail": "6:41 - 2nd Quarter",
    "period": 2,
-   "clock": "7:32",
+   "clock": "6:41",
    "teams": [
     {
      "name": "Tulane Green Wave",
      "abbr": "TULN",
-     "score": 7,
+     "score": 10,
      "home_away": "home",
      "id": "2655"
     },
@@ -25,27 +25,19 @@
      "id": "2751"
     }
    ],
-   "possession": "Tulane Green Wave",
-   "down_distance": "3rd & 14 at WYO 34",
-   "last_play": "(07:36) No Huddle-Shotgun #11 T.Johnson pass incomplete short left to #1 Z.Lewis Jr.",
-   "last_play_id": "401874415260",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(06:46) #35 C.Helmke field goal attempt from 40 yards GOOD (H: #34 W.Hudlow, LS: #57 J.Arredondo), clock 06:41",
+   "last_play_id": "401874415268",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2575,
-    "awayWinPercentage": 0.7424999999999999,
-    "secondsLeft": 2252
+    "homeWinPercentage": 0.2829,
+    "awayWinPercentage": 0.7171000000000001,
+    "secondsLeft": 2201
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T20:26:40.214601+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "10:11 - 2nd Quarter",
-   "possession": "Tulane Green Wave",
-   "last_play": "(10:44) No Huddle-Shotgun #0 M.Turner rush left for 1 yard gain to the TUL35 (#34 S.Perez; #42 E.Stuhlsatz)"
-  },
   {
    "ts": "2026-12-24T20:28:42.497636+00:00",
    "type": "play",
@@ -61,14 +53,32 @@
    "detail": "7:32 - 2nd Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "(07:36) No Huddle-Shotgun #11 T.Johnson pass incomplete short left to #1 Z.Lewis Jr."
+  },
+  {
+   "ts": "2026-12-24T20:32:44.398034+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Tulane Green Wave",
+   "from": 7,
+   "to": 10,
+   "detail": "6:41 - 2nd Quarter",
+   "last_play": "(06:46) #35 C.Helmke field goal attempt from 40 yards GOOD (H: #34 W.Hudlow, LS: #57 J.Arredondo), clock 06:41"
+  },
+  {
+   "ts": "2026-12-24T20:32:44.398074+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "6:41 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(06:46) #35 C.Helmke field goal attempt from 40 yards GOOD (H: #34 W.Hudlow, LS: #57 J.Arredondo), clock 06:41"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1298,
-  "NCAAB": 677,
-  "NBA": 1013,
-  "NFL": 825
+  "NCAAF": 1317,
+  "NCAAB": 2359,
+  "NBA": 2555,
+  "NFL": 2508
  }
 }
