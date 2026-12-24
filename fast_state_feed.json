@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:24:41.369846+00:00",
+ "generated_at": "2026-12-24T21:26:49.723241+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "13:01 - 3rd Quarter",
+   "period": 3,
+   "clock": "13:01",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,15 +25,15 @@
      "id": "2751"
     }
    ],
-   "possession": null,
-   "down_distance": "3rd & 4 at TULN 27",
-   "last_play": "(14:44) Shotgun #0 M.Turner rush left for 6 yards gain to the TUL27 (#23 J.Thomas; #42 E.Stuhlsatz)",
-   "last_play_id": "401874415420",
+   "possession": "Tulane Green Wave",
+   "down_distance": "1st & 10 at TULN 43",
+   "last_play": "(13:13) No Huddle-Shotgun #11 T.Johnson pass complete short middle to #5 A.Brown-Stephens caught at TUL43, for 11 yards to the TUL43 (#23 J.Thomas), 1ST DOWN",
+   "last_play_id": "401874415435",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0711,
-    "awayWinPercentage": 0.9289000000000001,
-    "secondsLeft": 1782
+    "homeWinPercentage": 0.0869,
+    "awayWinPercentage": 0.9131,
+    "secondsLeft": 1681
    }
   }
  ],
@@ -45,14 +45,22 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "(14:44) Shotgun #0 M.Turner rush left for 6 yards gain to the TUL27 (#23 J.Thomas; #42 E.Stuhlsatz)"
+  },
+  {
+   "ts": "2026-12-24T21:26:49.717042+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "13:01 - 3rd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(13:13) No Huddle-Shotgun #11 T.Johnson pass complete short middle to #5 A.Brown-Stephens caught at TUL43, for 11 yards to the TUL43 (#23 J.Thomas), 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 962,
-  "NCAAB": 987,
-  "NBA": 1276,
-  "NFL": 1435
+  "NCAAF": 1752,
+  "NCAAB": 1176,
+  "NBA": 1764,
+  "NFL": 2293
  }
 }
