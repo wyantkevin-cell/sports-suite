@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T22:18:41.671652+00:00",
+ "generated_at": "2026-12-24T22:20:40.673364+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "11:50 - 4th Quarter",
+   "detail": "11:40 - 4th Quarter",
    "period": 4,
-   "clock": "11:50",
+   "clock": "11:40",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,15 +25,15 @@
      "id": "2751"
     }
    ],
-   "possession": "Wyoming Cowboys",
-   "down_distance": "4th & 3 at TULN 38",
-   "last_play": "(11:53) Shotgun #14 L.Sims pass incomplete short left to #80 T.Siddons thrown to TUL36 QB hurried by #45 E.Smith IV",
-   "last_play_id": "401874415637",
+   "possession": "Tulane Green Wave",
+   "down_distance": "1st & 10 at TULN 1",
+   "last_play": "(11:48) #18 B.Edmiston, Jr. punt 37 yards to the TUL01",
+   "last_play_id": "401874415640",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0152,
-    "awayWinPercentage": 0.9848,
-    "secondsLeft": 710
+    "homeWinPercentage": 0.0127,
+    "awayWinPercentage": 0.9873,
+    "secondsLeft": 700
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "11:50 - 4th Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(11:53) Shotgun #14 L.Sims pass incomplete short left to #80 T.Siddons thrown to TUL36 QB hurried by #45 E.Smith IV"
+  },
+  {
+   "ts": "2026-12-24T22:20:40.670998+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "11:40 - 4th Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(11:48) #18 B.Edmiston, Jr. punt 37 yards to the TUL01"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1143,
-  "NCAAB": 564,
-  "NBA": 957,
-  "NFL": 1064
+  "NCAAF": 952,
+  "NCAAB": 533,
+  "NBA": 583,
+  "NFL": 626
  }
 }
