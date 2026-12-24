@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:34:43.912715+00:00",
+ "generated_at": "2026-12-24T21:36:42.529835+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "9:42 - 3rd Quarter",
+   "detail": "7:40 - 3rd Quarter",
    "period": 3,
-   "clock": "9:42",
+   "clock": "7:40",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Wyoming Cowboys",
-   "down_distance": "3rd & 7 at WYO 24",
-   "last_play": "(09:48) Shotgun #2 E.Richardson rush right for 1 yard loss to the WYO24 ()",
-   "last_play_id": "401874415467",
+   "down_distance": "3rd & 4 at WYO 37",
+   "last_play": "(07:49) Shotgun #14 L.Sims pass complete short left to #81 J.Styles caught at WYO36, for 4 yards to the WYO37 (#12 A.Rogers), out of bounds",
+   "last_play_id": "401874415480",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0597,
-    "awayWinPercentage": 0.9403,
-    "secondsLeft": 1482
+    "homeWinPercentage": 0.043,
+    "awayWinPercentage": 0.957,
+    "secondsLeft": 1360
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T21:30:45.567574+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "10:45 - 3rd Quarter",
-   "possession": "Wyoming Cowboys",
-   "last_play": "(10:47) #33 B.Moore punt 32 yards to the WYO21, out of bounds at WYO21"
-  },
   {
    "ts": "2026-12-24T21:34:43.906479+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "9:42 - 3rd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(09:48) Shotgun #2 E.Richardson rush right for 1 yard loss to the WYO24 ()"
+  },
+  {
+   "ts": "2026-12-24T21:36:42.519547+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "7:40 - 3rd Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(07:49) Shotgun #14 L.Sims pass complete short left to #81 J.Styles caught at WYO36, for 4 yards to the WYO37 (#12 A.Rogers), out of bounds"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1165,
-  "NCAAB": 1759,
-  "NBA": 2299,
-  "NFL": 1482
+  "NCAAF": 3641,
+  "NCAAB": 870,
+  "NBA": 916,
+  "NFL": 1113
  }
 }
