@@ -26,11 +26,11 @@
       "game": "Houston Texans @ Philadelphia Eagles",
       "gate_qualifies_pp": false,
       "id": "93c7bfa416759280",
-      "last_flagged_at": "2026-12-24T02:17:45.426475+00:00",
+      "last_flagged_at": "2026-12-24T02:32:32.310625+00:00",
       "market": "h2h",
       "pinnacle_fair_prob": 0.254,
-      "pinnacle_last_update": "2026-12-24T02:17:31Z",
-      "pinnacle_quote_age_secs": 14.4,
+      "pinnacle_last_update": "2026-12-24T02:32:17Z",
+      "pinnacle_quote_age_secs": 15.3,
       "point": null,
       "rank_score_pp": 0.044,
       "rank_venue": "prophetx_taker",
@@ -44,22 +44,66 @@
         "novig_taker",
         "prophetx_taker"
       ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-24T03:40:00Z",
+      "edge_pp": 1.24,
+      "edge_pp_shrunk": 0.62,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -1.0752,
+        "novig_taker": -0.1065,
+        "prophetx_taker": 0.0146
+      },
+      "ev_pct": 3.01,
+      "event_id": "869555c0d043b4f1e82dd6bba2a02ee4",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "35-55",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.11,
+        "novig_taker": 1.24,
+        "prophetx_taker": 1.54
+      },
+      "flagged_at": "2026-12-24T02:32:31.553710+00:00",
+      "game": "Golden State Warriors @ Los Angeles Clippers",
+      "gate_qualifies_pp": false,
+      "id": "50e03592f450c3a7",
+      "last_flagged_at": "2026-12-24T02:32:31.553710+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.4239,
+      "pinnacle_last_update": "2026-12-24T02:32:24Z",
+      "pinnacle_quote_age_secs": 7.6,
+      "point": null,
+      "rank_score_pp": 0.0146,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Los Angeles Clippers",
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.4115,
+      "soft_price_american": 143,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
     }
   ],
-  "generated_at": "2026-12-24T02:17:57.234287+00:00",
+  "generated_at": "2026-12-24T02:32:39.185347+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {
-      "25-35": 1
+      "25-35": 1,
+      "35-55": 1
     },
     "buckets_before_cap": {
-      "25-35": 1
+      "25-35": 1,
+      "35-55": 1
     },
     "dropped_lt25_fair": 0,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 1,
-    "flags_before_cap": 1,
+    "flags_after_cap": 2,
+    "flags_before_cap": 2,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": 0.0,
@@ -68,7 +112,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-24T02:17:46.947712+00:00",
+  "snapshot_generated_at": "2026-12-24T02:32:34.647651+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
