@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:38:40.831295+00:00",
+ "generated_at": "2026-12-24T22:40:42.236185+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -25,10 +25,10 @@
      "id": "2751"
     }
    ],
-   "possession": "Tulane Green Wave",
+   "possession": null,
    "down_distance": null,
-   "last_play": "Timeout Wyoming, clock 06:01",
-   "last_play_id": "401874415724",
+   "last_play": "(T. Johnson pass to B. Richardson GOOD for Two-Point Conversion)",
+   "last_play_id": "-90054733",
    "win_prob": {}
   }
  ],
@@ -68,14 +68,22 @@
    "detail": "6:01 - 4th Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "Timeout Wyoming, clock 06:01"
+  },
+  {
+   "ts": "2026-12-24T22:40:42.230521+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "6:01 - 4th Quarter",
+   "possession": null,
+   "last_play": "(T. Johnson pass to B. Richardson GOOD for Two-Point Conversion)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1430,
-  "NCAAB": 752,
-  "NBA": 797,
-  "NFL": 1169
+  "NCAAF": 1412,
+  "NCAAB": 637,
+  "NBA": 757,
+  "NFL": 692
  }
 }
