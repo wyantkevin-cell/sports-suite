@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T22:46:40.330917+00:00",
+ "generated_at": "2026-12-24T22:48:40.561362+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "2:10 - 4th Quarter",
+   "detail": "2:00 - 4th Quarter",
    "period": 4,
-   "clock": "2:10",
+   "clock": "2:00",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Wyoming Cowboys",
-   "down_distance": "4th & 1 at TULN 46",
-   "last_play": "(02:17) Shotgun #20 J.Lawrence rush middle for 3 yards gain to the TUL46 (#42 M.Williams)",
-   "last_play_id": "401874415751",
+   "down_distance": "1st & 10 at TULN 45",
+   "last_play": "(02:12) Shotgun #6 T.Hughes rush middle for 1 yard gain to the TUL45 (#2 D.Agu; #44 J.Joseph III), 1ST DOWN",
+   "last_play_id": "401874415755",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.017,
-    "awayWinPercentage": 0.983,
-    "secondsLeft": 130
+    "homeWinPercentage": 0.0042,
+    "awayWinPercentage": 0.9958,
+    "secondsLeft": 125
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T22:42:38.982997+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "5:48 - 4th Quarter",
-   "possession": "Wyoming Cowboys",
-   "last_play": "(05:56) #20 J.Lawrence rush left for 5 yards gain to the WYO30 (#2 D.Agu)"
-  },
   {
    "ts": "2026-12-24T22:44:39.816287+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "2:10 - 4th Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(02:17) Shotgun #20 J.Lawrence rush middle for 3 yards gain to the TUL46 (#42 M.Williams)"
+  },
+  {
+   "ts": "2026-12-24T22:48:40.554904+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "2:00 - 4th Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(02:12) Shotgun #6 T.Hughes rush middle for 1 yard gain to the TUL45 (#2 D.Agu; #44 J.Joseph III), 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 873,
-  "NCAAB": 738,
-  "NBA": 489,
-  "NFL": 849
+  "NCAAF": 1198,
+  "NCAAB": 587,
+  "NBA": 657,
+  "NFL": 713
  }
 }
