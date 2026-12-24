@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T02:38:41.335268+00:00",
+ "generated_at": "2026-12-24T02:40:38.443027+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915245",
    "name": "Stanford Cardinal at Oregon State Beavers",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "15:00 - 3rd Quarter",
+   "period": 3,
+   "clock": "15:00",
    "teams": [
     {
      "name": "Oregon State Beavers",
@@ -25,7 +25,7 @@
      "id": "24"
     }
    ],
-   "possession": null,
+   "possession": "Stanford Cardinal",
    "down_distance": null,
    "last_play": "End of Half.",
    "last_play_id": "401915245419",
@@ -35,9 +35,9 @@
    "sport": "NCAAF",
    "espn_id": "401874414",
    "name": "Liberty Flames at New Mexico Lobos",
-   "detail": "1:14 - 1st Quarter",
+   "detail": "End of 1st Quarter",
    "period": 1,
-   "clock": "1:14",
+   "clock": "0:00",
    "teams": [
     {
      "name": "New Mexico Lobos",
@@ -55,14 +55,14 @@
     }
    ],
    "possession": "Liberty Flames",
-   "down_distance": "2nd & 10 at LIB 25",
-   "last_play": "(01:45) PENALTY LIB False Start (#66 E.Anthony, Jr.) 5 yards from LIB30 to LIB25. NO PLAY",
-   "last_play_id": "401874414149",
+   "down_distance": "2nd & 10 at LIB 40",
+   "last_play": "End of 1st quarter.",
+   "last_play_id": "401874414166",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7207,
-    "awayWinPercentage": 0.2793,
-    "secondsLeft": 2804
+    "homeWinPercentage": 0.7022,
+    "awayWinPercentage": 0.29779999999999995,
+    "secondsLeft": 2700
    }
   },
   {
@@ -102,9 +102,9 @@
    "sport": "NBA",
    "espn_id": "401910175",
    "name": "Portland Trail Blazers at Boston Celtics",
-   "detail": "4:37 - 4th Quarter",
+   "detail": "3:43 - 4th Quarter",
    "period": 4,
-   "clock": "4:37",
+   "clock": "3:43",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -123,26 +123,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jrue Holiday defensive rebound",
-   "last_play_id": "401910175675",
+   "last_play": "Celtics Full timeout",
+   "last_play_id": "401910175682",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.473,
-    "awayWinPercentage": 0.527
+    "homeWinPercentage": 0.539,
+    "awayWinPercentage": 0.46099999999999997
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910176",
    "name": "San Antonio Spurs at Brooklyn Nets",
-   "detail": "9:58 - 4th Quarter",
+   "detail": "9:40 - 4th Quarter",
    "period": 4,
-   "clock": "9:58",
+   "clock": "9:40",
    "teams": [
     {
      "name": "Brooklyn Nets",
      "abbr": "BKN",
-     "score": 65,
+     "score": 66,
      "home_away": "home",
      "id": "17"
     },
@@ -156,41 +156,41 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Julius Randle makes 10-foot pullup jump shot",
-   "last_play_id": "401910176585",
+   "last_play": "Day'Ron Sharpe misses free throw 2 of 2",
+   "last_play_id": "401910176604",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.064,
-    "awayWinPercentage": 0.9359999999999999
+    "homeWinPercentage": 0.041,
+    "awayWinPercentage": 0.959
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910177",
    "name": "Chicago Bulls at Miami Heat",
-   "detail": "7:35 - 4th Quarter",
+   "detail": "6:32 - 4th Quarter",
    "period": 4,
-   "clock": "7:35",
+   "clock": "6:32",
    "teams": [
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 87,
+     "score": 95,
      "home_away": "home",
      "id": "14"
     },
     {
      "name": "Chicago Bulls",
      "abbr": "CHI",
-     "score": 120,
+     "score": 122,
      "home_away": "away",
      "id": "4"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bulls offensive team rebound",
-   "last_play_id": "401910177583",
+   "last_play": "Bulls Full timeout",
+   "last_play_id": "401910177602",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.001,
@@ -201,9 +201,9 @@
    "sport": "NBA",
    "espn_id": "401910178",
    "name": "Utah Jazz at New York Knicks",
-   "detail": "6:23 - 4th Quarter",
+   "detail": "5:34 - 4th Quarter",
    "period": 4,
-   "clock": "6:23",
+   "clock": "5:34",
    "teams": [
     {
      "name": "New York Knicks",
@@ -215,19 +215,19 @@
     {
      "name": "Utah Jazz",
      "abbr": "UTAH",
-     "score": 109,
+     "score": 110,
      "home_away": "away",
      "id": "26"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "OG Anunoby enters the game for Pacome Dadiet",
-   "last_play_id": "401910178572",
+   "last_play": "Jazz Full timeout",
+   "last_play_id": "401910178587",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.059,
-    "awayWinPercentage": 0.9410000000000001
+    "homeWinPercentage": 0.043,
+    "awayWinPercentage": 0.957
    }
   },
   {
@@ -267,9 +267,9 @@
    "sport": "NBA",
    "espn_id": "401910180",
    "name": "Toronto Raptors at Memphis Grizzlies",
-   "detail": "8:35 - 3rd Quarter",
+   "detail": "7:55 - 3rd Quarter",
    "period": 3,
-   "clock": "8:35",
+   "clock": "7:55",
    "teams": [
     {
      "name": "Memphis Grizzlies",
@@ -281,19 +281,19 @@
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 58,
+     "score": 62,
      "home_away": "away",
      "id": "28"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cedric Coward makes 24-foot shot",
-   "last_play_id": "401910180409",
+   "last_play": "Isaiah Stewart enters the game for Zach Edey",
+   "last_play_id": "401910180423",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.995,
-    "awayWinPercentage": 0.0050000000000000044
+    "homeWinPercentage": 0.986,
+    "awayWinPercentage": 0.014000000000000012
    }
   },
   {
@@ -307,334 +307,96 @@
     {
      "name": "Milwaukee Bucks",
      "abbr": "MIL",
-     "score": 63,
+     "score": 66,
      "home_away": "home",
      "id": "15"
     },
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 75,
+     "score": 76,
      "home_away": "away",
      "id": "16"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bones Hyland misses shot",
-   "last_play_id": "401910181436",
+   "last_play": "Jonathan Kuminga makes free throw 2 of 2",
+   "last_play_id": "401910181448",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.036,
-    "awayWinPercentage": 0.964
+    "homeWinPercentage": 0.055,
+    "awayWinPercentage": 0.945
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910182",
    "name": "Oklahoma City Thunder at New Orleans Pelicans",
-   "detail": "4:28 - 3rd Quarter",
+   "detail": "3:57 - 3rd Quarter",
    "period": 3,
-   "clock": "4:28",
+   "clock": "3:57",
    "teams": [
     {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "score": 68,
+     "score": 70,
      "home_away": "home",
      "id": "3"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 77,
+     "score": 80,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jalen Green out of bounds bad pass turnover",
-   "last_play_id": "401910182414",
+   "last_play": "Thunder Full timeout",
+   "last_play_id": "401910182422",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.085,
-    "awayWinPercentage": 0.915
+    "homeWinPercentage": 0.07,
+    "awayWinPercentage": 0.9299999999999999
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910183",
    "name": "Indiana Pacers at Phoenix Suns",
-   "detail": "33.5 - 1st Quarter",
+   "detail": "End of 1st Quarter",
    "period": 1,
-   "clock": "33.5",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 32,
+     "score": 35,
      "home_away": "home",
      "id": "21"
     },
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 17,
+     "score": 20,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Andrew Nembhard defensive rebound",
-   "last_play_id": "401910183156",
+   "last_play": "End of the 1st Quarter",
+   "last_play_id": "401910183163",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.92,
-    "awayWinPercentage": 0.07999999999999996
+    "homeWinPercentage": 0.903,
+    "awayWinPercentage": 0.09699999999999998
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T02:34:39.219306+00:00",
-   "type": "play",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "detail": "3:06 - 1st Quarter",
-   "possession": "New Mexico Lobos",
-   "last_play": "(03:10) Shotgun #21 K.Sibley rush middle for 3 yards loss to the LIB25 (#4 M.Pollard)"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219328+00:00",
-   "type": "score",
-   "game": "St. John's Red Storm at Seton Hall Pirates",
-   "team": "Seton Hall Pirates",
-   "from": 36,
-   "to": 40,
-   "detail": "13:43 - 2nd Half",
-   "last_play": "Trey Parker makes 12-foot jumper"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219333+00:00",
-   "type": "score",
-   "game": "St. John's Red Storm at Seton Hall Pirates",
-   "team": "St. John's Red Storm",
-   "from": 53,
-   "to": 55,
-   "detail": "13:43 - 2nd Half",
-   "last_play": "Trey Parker makes 12-foot jumper"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219336+00:00",
-   "type": "play",
-   "game": "St. John's Red Storm at Seton Hall Pirates",
-   "detail": "13:43 - 2nd Half",
-   "possession": null,
-   "last_play": "Trey Parker makes 12-foot jumper"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219339+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 79,
-   "to": 82,
-   "detail": "7:04 - 4th Quarter",
-   "last_play": "Toumani Camara makes 23-foot three point jumper (Deni Avdija assists)"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219342+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Boston Celtics",
-   "team": "Portland Trail Blazers",
-   "from": 74,
-   "to": 80,
-   "detail": "7:04 - 4th Quarter",
-   "last_play": "Toumani Camara makes 23-foot three point jumper (Deni Avdija assists)"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219345+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Boston Celtics",
-   "detail": "7:04 - 4th Quarter",
-   "possession": null,
-   "last_play": "Toumani Camara makes 23-foot three point jumper (Deni Avdija assists)"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219351+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at Brooklyn Nets",
-   "team": "San Antonio Spurs",
-   "from": 68,
-   "to": 70,
-   "detail": "11:22 - 4th Quarter",
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219354+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at Brooklyn Nets",
-   "detail": "11:22 - 4th Quarter",
-   "possession": null,
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219359+00:00",
-   "type": "score",
-   "game": "Chicago Bulls at Miami Heat",
-   "team": "Chicago Bulls",
-   "from": 116,
-   "to": 119,
-   "detail": "8:47 - 4th Quarter",
-   "last_play": "Leonard Miller defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219362+00:00",
-   "type": "play",
-   "game": "Chicago Bulls at Miami Heat",
-   "detail": "8:47 - 4th Quarter",
-   "possession": null,
-   "last_play": "Leonard Miller defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219367+00:00",
-   "type": "score",
-   "game": "Utah Jazz at New York Knicks",
-   "team": "Utah Jazz",
-   "from": 105,
-   "to": 107,
-   "detail": "7:35 - 4th Quarter",
-   "last_play": "Knicks Full timeout"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219370+00:00",
-   "type": "play",
-   "game": "Utah Jazz at New York Knicks",
-   "detail": "7:35 - 4th Quarter",
-   "possession": null,
-   "last_play": "Knicks Full timeout"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219375+00:00",
-   "type": "score",
-   "game": "Houston Rockets at Philadelphia 76ers",
-   "team": "Houston Rockets",
-   "from": 90,
-   "to": 91,
-   "detail": "1:16 - 3rd Quarter",
-   "last_play": "Steven Adams makes free throw flagrant 1 of 2"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219378+00:00",
-   "type": "play",
-   "game": "Houston Rockets at Philadelphia 76ers",
-   "detail": "1:16 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Steven Adams makes free throw flagrant 1 of 2"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219382+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Memphis Grizzlies",
-   "team": "Memphis Grizzlies",
-   "from": 75,
-   "to": 78,
-   "detail": "11:03 - 3rd Quarter",
-   "last_play": "Grizzlies defensive team rebound"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219386+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Memphis Grizzlies",
-   "team": "Toronto Raptors",
-   "from": 52,
-   "to": 56,
-   "detail": "11:03 - 3rd Quarter",
-   "last_play": "Grizzlies defensive team rebound"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219390+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Memphis Grizzlies",
-   "detail": "11:03 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Grizzlies defensive team rebound"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219395+00:00",
-   "type": "score",
-   "game": "Minnesota Timberwolves at Milwaukee Bucks",
-   "team": "Milwaukee Bucks",
-   "from": 53,
-   "to": 55,
-   "detail": "11:48 - 3rd Quarter",
-   "last_play": "Kel'el Ware makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219397+00:00",
-   "type": "score",
-   "game": "Minnesota Timberwolves at Milwaukee Bucks",
-   "team": "Minnesota Timberwolves",
-   "from": 62,
-   "to": 66,
-   "detail": "11:48 - 3rd Quarter",
-   "last_play": "Kel'el Ware makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219399+00:00",
-   "type": "play",
-   "game": "Minnesota Timberwolves at Milwaukee Bucks",
-   "detail": "11:48 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Kel'el Ware makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219402+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at New Orleans Pelicans",
-   "team": "New Orleans Pelicans",
-   "from": 61,
-   "to": 66,
-   "detail": "6:16 - 3rd Quarter",
-   "last_play": "Bennett Stirtz loose ball foul"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219404+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at New Orleans Pelicans",
-   "team": "Oklahoma City Thunder",
-   "from": 72,
-   "to": 75,
-   "detail": "6:16 - 3rd Quarter",
-   "last_play": "Bennett Stirtz loose ball foul"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219406+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at New Orleans Pelicans",
-   "detail": "6:16 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Bennett Stirtz loose ball foul"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219408+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "team": "Phoenix Suns",
-   "from": 23,
-   "to": 25,
-   "detail": "1:43 - 1st Quarter",
-   "last_play": "Oso Ighodaro defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T02:34:39.219411+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "detail": "1:43 - 1st Quarter",
-   "possession": null,
-   "last_play": "Oso Ighodaro defensive rebound"
-  },
   {
    "ts": "2026-12-24T02:36:43.558959+00:00",
    "type": "score",
@@ -1092,6 +854,188 @@
    "detail": "33.5 - 1st Quarter",
    "possession": null,
    "last_play": "Andrew Nembhard defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647248+00:00",
+   "type": "play",
+   "game": "Liberty Flames at New Mexico Lobos",
+   "detail": "End of 1st Quarter",
+   "possession": "Liberty Flames",
+   "last_play": "End of 1st quarter."
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647274+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Boston Celtics",
+   "detail": "3:43 - 4th Quarter",
+   "possession": null,
+   "last_play": "Celtics Full timeout"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647279+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at Brooklyn Nets",
+   "team": "Brooklyn Nets",
+   "from": 65,
+   "to": 66,
+   "detail": "9:40 - 4th Quarter",
+   "last_play": "Day'Ron Sharpe misses free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647282+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at Brooklyn Nets",
+   "detail": "9:40 - 4th Quarter",
+   "possession": null,
+   "last_play": "Day'Ron Sharpe misses free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647285+00:00",
+   "type": "score",
+   "game": "Chicago Bulls at Miami Heat",
+   "team": "Miami Heat",
+   "from": 87,
+   "to": 95,
+   "detail": "6:32 - 4th Quarter",
+   "last_play": "Bulls Full timeout"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647288+00:00",
+   "type": "score",
+   "game": "Chicago Bulls at Miami Heat",
+   "team": "Chicago Bulls",
+   "from": 120,
+   "to": 122,
+   "detail": "6:32 - 4th Quarter",
+   "last_play": "Bulls Full timeout"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647290+00:00",
+   "type": "play",
+   "game": "Chicago Bulls at Miami Heat",
+   "detail": "6:32 - 4th Quarter",
+   "possession": null,
+   "last_play": "Bulls Full timeout"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647293+00:00",
+   "type": "score",
+   "game": "Utah Jazz at New York Knicks",
+   "team": "Utah Jazz",
+   "from": 109,
+   "to": 110,
+   "detail": "5:34 - 4th Quarter",
+   "last_play": "Jazz Full timeout"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647295+00:00",
+   "type": "play",
+   "game": "Utah Jazz at New York Knicks",
+   "detail": "5:34 - 4th Quarter",
+   "possession": null,
+   "last_play": "Jazz Full timeout"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647300+00:00",
+   "type": "score",
+   "game": "Toronto Raptors at Memphis Grizzlies",
+   "team": "Toronto Raptors",
+   "from": 58,
+   "to": 62,
+   "detail": "7:55 - 3rd Quarter",
+   "last_play": "Isaiah Stewart enters the game for Zach Edey"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647302+00:00",
+   "type": "play",
+   "game": "Toronto Raptors at Memphis Grizzlies",
+   "detail": "7:55 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Isaiah Stewart enters the game for Zach Edey"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647304+00:00",
+   "type": "score",
+   "game": "Minnesota Timberwolves at Milwaukee Bucks",
+   "team": "Milwaukee Bucks",
+   "from": 63,
+   "to": 66,
+   "detail": "11:48 - 3rd Quarter",
+   "last_play": "Jonathan Kuminga makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647307+00:00",
+   "type": "score",
+   "game": "Minnesota Timberwolves at Milwaukee Bucks",
+   "team": "Minnesota Timberwolves",
+   "from": 75,
+   "to": 76,
+   "detail": "11:48 - 3rd Quarter",
+   "last_play": "Jonathan Kuminga makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647309+00:00",
+   "type": "play",
+   "game": "Minnesota Timberwolves at Milwaukee Bucks",
+   "detail": "11:48 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Jonathan Kuminga makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647311+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at New Orleans Pelicans",
+   "team": "New Orleans Pelicans",
+   "from": 68,
+   "to": 70,
+   "detail": "3:57 - 3rd Quarter",
+   "last_play": "Thunder Full timeout"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647313+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at New Orleans Pelicans",
+   "team": "Oklahoma City Thunder",
+   "from": 77,
+   "to": 80,
+   "detail": "3:57 - 3rd Quarter",
+   "last_play": "Thunder Full timeout"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647315+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at New Orleans Pelicans",
+   "detail": "3:57 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Thunder Full timeout"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647318+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "team": "Phoenix Suns",
+   "from": 32,
+   "to": 35,
+   "detail": "End of 1st Quarter",
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647320+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "team": "Indiana Pacers",
+   "from": 17,
+   "to": 20,
+   "detail": "End of 1st Quarter",
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-24T02:40:37.647322+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "detail": "End of 1st Quarter",
+   "possession": null,
+   "last_play": "End of the 1st Quarter"
   }
  ],
  "price_velocity": [],
@@ -1100,31 +1044,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC24HOUPHI-PHI",
-   "ts": "2026-12-24T02:38:40.800409+00:00",
+   "ts": "2026-12-24T02:40:37.664976+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 161527.26,
-   "near_ask_usd": 4910239.34,
-   "near_bid_qty": 712913.57,
-   "near_ask_qty": 6634678.42,
+   "near_bid_usd": 163338.67,
+   "near_ask_usd": 4903244.99,
+   "near_bid_qty": 723062.55,
+   "near_ask_qty": 6624740.22,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 5071766.61,
-   "bid_share": 0.0318,
+   "total_near_usd": 5066583.66,
+   "bid_share": 0.0322,
    "share_basis": "usd",
-   "bid_share_usd": 0.0318,
-   "bid_share_qty": 0.097,
+   "bid_share_usd": 0.0322,
+   "bid_share_qty": 0.0984,
    "dominant_side": "ask",
-   "side_share": 0.9682,
+   "side_share": 0.9678,
    "one_sided": false,
-   "full_bid_share_usd": 0.0487,
-   "full_total_usd": 5425847.33,
+   "full_bid_share_usd": 0.049,
+   "full_total_usd": 5420662.36,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 421,
+   "latency_ms": 777,
    "game": "Houston Texans @ Philadelphia Eagles",
    "side": "Philadelphia Eagles",
    "sport": "americanfootball_nfl",
@@ -1133,38 +1077,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0318,
+   "candidate_side_share": 0.0322,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-hou-phi-2026-12-24",
-   "ts": "2026-12-24T02:38:40.800971+00:00",
+   "ts": "2026-12-24T02:40:37.665389+00:00",
    "best_bid": 0.7575,
    "best_ask": 0.76,
    "spread": 0.0025,
    "band": 0.05,
-   "near_bid_usd": 1778441.1,
-   "near_ask_usd": 543775.52,
-   "near_bid_qty": 2369326.69,
-   "near_ask_qty": 2295174.15,
+   "near_bid_usd": 1778440.35,
+   "near_ask_usd": 538082.1,
+   "near_bid_qty": 2369325.69,
+   "near_ask_qty": 2270289.52,
    "near_bid_levels": 17,
-   "near_ask_levels": 18,
-   "total_near_usd": 2322216.62,
-   "bid_share": 0.7658,
+   "near_ask_levels": 17,
+   "total_near_usd": 2316522.45,
+   "bid_share": 0.7677,
    "share_basis": "usd",
-   "bid_share_usd": 0.7658,
-   "bid_share_qty": 0.5079,
+   "bid_share_usd": 0.7677,
+   "bid_share_qty": 0.5107,
    "dominant_side": "bid",
-   "side_share": 0.7658,
+   "side_share": 0.7677,
    "one_sided": false,
-   "full_bid_share_usd": 0.7588,
-   "full_total_usd": 2443805.72,
+   "full_bid_share_usd": 0.7606,
+   "full_total_usd": 2438111.55,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 533,
+   "latency_ms": 428,
    "game": "Houston Texans @ Philadelphia Eagles",
    "side": "Philadelphia Eagles",
    "sport": "americanfootball_nfl",
@@ -1174,14 +1118,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Texans",
    "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.2342,
+   "candidate_side_share": 0.2323,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 846,
-  "NCAAB": 675,
-  "NBA": 876,
-  "NFL": 737
+  "NCAAF": 987,
+  "NCAAB": 631,
+  "NBA": 956,
+  "NFL": 624
  }
 }
