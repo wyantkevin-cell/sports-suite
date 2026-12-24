@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:04:47.917607+00:00",
+ "generated_at": "2026-12-24T20:06:42.962822+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "3:25 - 1st Quarter",
+   "detail": "2:36 - 1st Quarter",
    "period": 1,
-   "clock": "3:25",
+   "clock": "2:36",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -20,32 +20,24 @@
     {
      "name": "Wyoming Cowboys",
      "abbr": "WYO",
-     "score": 7,
+     "score": 10,
      "home_away": "away",
      "id": "2751"
     }
    ],
-   "possession": "Wyoming Cowboys",
-   "down_distance": "3rd & 5 at TULN 20",
-   "last_play": "(03:30) Shotgun #20 J.Lawrence rush right for 2 yards gain to the TUL20 (#2 D.Agu; #96 G.Guidry)",
-   "last_play_id": "401874415134",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(02:39) #47 E.Sandvik field goal attempt from 38 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 02:36",
+   "last_play_id": "401874415141",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4227,
-    "awayWinPercentage": 0.5772999999999999,
-    "secondsLeft": 2905
+    "homeWinPercentage": 0.442,
+    "awayWinPercentage": 0.558,
+    "secondsLeft": 2856
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T20:00:47.070922+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "6:37 - 1st Quarter",
-   "possession": null,
-   "last_play": "(06:37) #35 C.Helmke kickoff 65 yards to the WYO00, Touchback"
-  },
   {
    "ts": "2026-12-24T20:02:42.039204+00:00",
    "type": "play",
@@ -61,14 +53,32 @@
    "detail": "3:25 - 1st Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(03:30) Shotgun #20 J.Lawrence rush right for 2 yards gain to the TUL20 (#2 D.Agu; #96 G.Guidry)"
+  },
+  {
+   "ts": "2026-12-24T20:06:42.962121+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Wyoming Cowboys",
+   "from": 7,
+   "to": 10,
+   "detail": "2:36 - 1st Quarter",
+   "last_play": "(02:39) #47 E.Sandvik field goal attempt from 38 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 02:36"
+  },
+  {
+   "ts": "2026-12-24T20:06:42.962153+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "2:36 - 1st Quarter",
+   "possession": null,
+   "last_play": "(02:39) #47 E.Sandvik field goal attempt from 38 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 02:36"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2388,
-  "NCAAB": 2853,
-  "NBA": 1912,
-  "NFL": 3329
+  "NCAAF": 2271,
+  "NCAAB": 1087,
+  "NBA": 1110,
+  "NFL": 1171
  }
 }
