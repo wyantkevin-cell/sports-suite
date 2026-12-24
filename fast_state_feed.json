@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:54:42.767611+00:00",
+ "generated_at": "2026-12-24T20:56:46.114906+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "0:45 - 2nd Quarter",
+   "detail": "0:29 - 2nd Quarter",
    "period": 2,
-   "clock": "0:45",
+   "clock": "0:29",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Wyoming Cowboys",
-   "down_distance": null,
-   "last_play": "Timeout Wyoming, clock 01:16",
-   "last_play_id": "401874415367",
+   "down_distance": "1st & 10 at TULN 14",
+   "last_play": "(00:35) Shotgun #14 L.Sims pass complete short middle to #2 E.Richardson caught at TUL26, for 17 yards to the TUL14 (#8 J.Moore), out of bounds, 1ST DOWN",
+   "last_play_id": "401874415377",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1592,
-    "awayWinPercentage": 0.8408,
-    "secondsLeft": 1876
+    "homeWinPercentage": 0.1393,
+    "awayWinPercentage": 0.8607,
+    "secondsLeft": 1829
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "0:45 - 2nd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "Timeout Wyoming, clock 01:16"
+  },
+  {
+   "ts": "2026-12-24T20:56:46.107569+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "0:29 - 2nd Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(00:35) Shotgun #14 L.Sims pass complete short middle to #2 E.Richardson caught at TUL26, for 17 yards to the TUL14 (#8 J.Moore), out of bounds, 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1355,
-  "NCAAB": 1142,
-  "NBA": 1485,
-  "NFL": 1369
+  "NCAAF": 1839,
+  "NCAAB": 1771,
+  "NBA": 1705,
+  "NFL": 2027
  }
 }
