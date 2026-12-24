@@ -6,33 +6,33 @@
     {
       "admission": "ev",
       "commence_time": "2026-12-25T01:15:00Z",
-      "edge_pp": 0.75,
-      "edge_pp_shrunk": 0.375,
+      "edge_pp": 1.01,
+      "edge_pp_shrunk": 0.505,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9159,
-        "novig_taker": -0.1782,
-        "prophetx_taker": -0.086
+        "kalshi_taker": -0.7859,
+        "novig_taker": -0.0482,
+        "prophetx_taker": 0.044
       },
-      "ev_pct": 3.09,
+      "ev_pct": 4.16,
       "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -2.2,
-        "novig_taker": 0.82,
-        "prophetx_taker": 1.2
+        "kalshi_taker": -1.13,
+        "novig_taker": 1.89,
+        "prophetx_taker": 2.27
       },
       "flagged_at": "2026-12-23T18:17:31.453494+00:00",
       "game": "Houston Texans @ Philadelphia Eagles",
       "gate_qualifies_pp": false,
-      "id": "cfbd3ea6b5abaee6",
-      "last_flagged_at": "2026-12-24T02:02:31.800826+00:00",
+      "id": "93c7bfa416759280",
+      "last_flagged_at": "2026-12-24T02:17:45.426475+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.2514,
-      "pinnacle_last_update": "2026-12-24T02:02:24Z",
-      "pinnacle_quote_age_secs": 7.8,
+      "pinnacle_fair_prob": 0.254,
+      "pinnacle_last_update": "2026-12-24T02:17:31Z",
+      "pinnacle_quote_age_secs": 14.4,
       "point": null,
-      "rank_score_pp": -0.086,
+      "rank_score_pp": 0.044,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
       "side": "Philadelphia Eagles",
@@ -46,7 +46,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-24T02:02:38.289253+00:00",
+  "generated_at": "2026-12-24T02:17:57.234287+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -68,7 +68,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-24T02:02:33.963977+00:00",
+  "snapshot_generated_at": "2026-12-24T02:17:46.947712+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
