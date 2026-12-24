@@ -1,41 +1,7 @@
 {
- "generated_at": "2026-12-24T05:36:54.784846+00:00",
+ "generated_at": "2026-12-24T05:38:47.396067+00:00",
  "source": "fast_state_espn",
  "live_games": [
-  {
-   "sport": "NCAAF",
-   "espn_id": "401874414",
-   "name": "Liberty Flames at New Mexico Lobos",
-   "detail": "0:30 - 4th Quarter",
-   "period": 4,
-   "clock": "0:30",
-   "teams": [
-    {
-     "name": "New Mexico Lobos",
-     "abbr": "UNM",
-     "score": 34,
-     "home_away": "home",
-     "id": "167"
-    },
-    {
-     "name": "Liberty Flames",
-     "abbr": "LIB",
-     "score": 20,
-     "home_away": "away",
-     "id": "2335"
-    }
-   ],
-   "possession": "New Mexico Lobos",
-   "down_distance": "3rd & 13 at UNM 44",
-   "last_play": "(00:34) Kneel down by #10 L.Moga at UNM44 for loss of 2 yards",
-   "last_play_id": "401874414809",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009,
-    "secondsLeft": 30
-   }
-  },
   {
    "sport": "NBA",
    "espn_id": "401910185",
@@ -54,28 +20,28 @@
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 116,
+     "score": 117,
      "home_away": "away",
      "id": "6"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Caleb Martin makes free throw 1 of 2",
-   "last_play_id": "401910185682",
+   "last_play": "Kings Full timeout",
+   "last_play_id": "401910185686",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.016,
-    "awayWinPercentage": 0.984
+    "homeWinPercentage": 0.029,
+    "awayWinPercentage": 0.971
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910186",
    "name": "Golden State Warriors at LA Clippers",
-   "detail": "8:20 - 4th Quarter",
+   "detail": "7:36 - 4th Quarter",
    "period": 4,
-   "clock": "8:20",
+   "clock": "7:36",
    "teams": [
     {
      "name": "LA Clippers",
@@ -94,60 +60,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Clippers Full timeout",
-   "last_play_id": "401910186560",
+   "last_play": "Brook Lopez defensive rebound",
+   "last_play_id": "401910186571",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.935,
-    "awayWinPercentage": 0.06499999999999995
+    "homeWinPercentage": 0.94,
+    "awayWinPercentage": 0.06000000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T05:32:47.640596+00:00",
-   "type": "play",
-   "game": "Liberty Flames at New Mexico Lobos",
-   "detail": "1:18 - 4th Quarter",
-   "possession": "Liberty Flames",
-   "last_play": "(01:22) No Huddle-Shotgun #18 J.Davis pass incomplete short left thrown to UNM22 QB hurried by #2 M.Swaim and #10 D.Agu"
-  },
-  {
-   "ts": "2026-12-24T05:32:47.640628+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 104,
-   "to": 110,
-   "detail": "2.4 - 4th Quarter",
-   "last_play": "End of the 4th Quarter"
-  },
-  {
-   "ts": "2026-12-24T05:32:47.640637+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "2.4 - 4th Quarter",
-   "possession": null,
-   "last_play": "End of the 4th Quarter"
-  },
-  {
-   "ts": "2026-12-24T05:32:47.640642+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "team": "Sacramento Kings",
-   "from": 105,
-   "to": 109,
-   "detail": "1:12 - 4th Quarter",
-   "last_play": "Mavericks Full timeout"
-  },
-  {
-   "ts": "2026-12-24T05:32:47.640648+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "detail": "1:12 - 4th Quarter",
-   "possession": null,
-   "last_play": "Mavericks Full timeout"
-  },
   {
    "ts": "2026-12-24T05:34:40.811311+00:00",
    "type": "score",
@@ -265,14 +187,40 @@
    "detail": "8:20 - 4th Quarter",
    "possession": null,
    "last_play": "Clippers Full timeout"
+  },
+  {
+   "ts": "2026-12-24T05:38:47.385669+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "team": "Dallas Mavericks",
+   "from": 116,
+   "to": 117,
+   "detail": "19.8 - 4th Quarter",
+   "last_play": "Kings Full timeout"
+  },
+  {
+   "ts": "2026-12-24T05:38:47.385700+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "detail": "19.8 - 4th Quarter",
+   "possession": null,
+   "last_play": "Kings Full timeout"
+  },
+  {
+   "ts": "2026-12-24T05:38:47.385710+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at LA Clippers",
+   "detail": "7:36 - 4th Quarter",
+   "possession": null,
+   "last_play": "Brook Lopez defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1511,
-  "NCAAB": 757,
-  "NBA": 995,
-  "NFL": 927
+  "NCAAF": 2330,
+  "NCAAB": 957,
+  "NBA": 1324,
+  "NFL": 1022
  }
 }
