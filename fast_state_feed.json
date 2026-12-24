@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T03:50:41.856672+00:00",
+ "generated_at": "2026-12-24T03:52:42.250660+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915245",
    "name": "Stanford Cardinal at Oregon State Beavers",
-   "detail": "3:30 - 4th Quarter",
+   "detail": "3:25 - 4th Quarter",
    "period": 4,
-   "clock": "3:30",
+   "clock": "3:25",
    "teams": [
     {
      "name": "Oregon State Beavers",
@@ -27,22 +27,22 @@
    ],
    "possession": "Stanford Cardinal",
    "down_distance": null,
-   "last_play": "Timeout Oregon State, clock 03:30",
-   "last_play_id": "401915245718",
+   "last_play": "Timeout Oregon State, clock 03:25",
+   "last_play_id": "401915245723",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0019,
-    "awayWinPercentage": 0.9981,
-    "secondsLeft": 210
+    "homeWinPercentage": 0.002,
+    "awayWinPercentage": 0.998,
+    "secondsLeft": 205
    }
   },
   {
    "sport": "NCAAF",
    "espn_id": "401874414",
    "name": "Liberty Flames at New Mexico Lobos",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "15:00 - 3rd Quarter",
+   "period": 3,
+   "clock": "15:00",
    "teams": [
     {
      "name": "New Mexico Lobos",
@@ -59,7 +59,7 @@
      "id": "2335"
     }
    ],
-   "possession": null,
+   "possession": "New Mexico Lobos",
    "down_distance": null,
    "last_play": "End of Half.",
    "last_play_id": "401874414401",
@@ -69,80 +69,80 @@
    "sport": "NBA",
    "espn_id": "401910183",
    "name": "Indiana Pacers at Phoenix Suns",
-   "detail": "2:38 - 3rd Quarter",
+   "detail": "2:02 - 3rd Quarter",
    "period": 3,
-   "clock": "2:38",
+   "clock": "2:02",
    "teams": [
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 58,
+     "score": 61,
      "home_away": "home",
      "id": "21"
     },
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 80,
+     "score": 85,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Pacers Full timeout",
-   "last_play_id": "401910183476",
+   "last_play": "Luke Kennard shooting foul",
+   "last_play_id": "401910183490",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.007,
-    "awayWinPercentage": 0.993
+    "homeWinPercentage": 0.003,
+    "awayWinPercentage": 0.997
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910184",
    "name": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "7:49 - 2nd Quarter",
+   "detail": "6:42 - 2nd Quarter",
    "period": 2,
-   "clock": "7:49",
+   "clock": "6:42",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 46,
+     "score": 48,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 48,
+     "score": 53,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Adou Thiero defensive rebound",
-   "last_play_id": "401910184236",
+   "last_play": "Jamal Murray defensive rebound",
+   "last_play_id": "401910184251",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.574,
-    "awayWinPercentage": 0.42600000000000005
+    "homeWinPercentage": 0.442,
+    "awayWinPercentage": 0.558
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910185",
    "name": "Dallas Mavericks at Sacramento Kings",
-   "detail": "8:54 - 2nd Quarter",
+   "detail": "8:20 - 2nd Quarter",
    "period": 2,
-   "clock": "8:54",
+   "clock": "8:20",
    "teams": [
     {
      "name": "Sacramento Kings",
      "abbr": "SAC",
-     "score": 27,
+     "score": 29,
      "home_away": "home",
      "id": "23"
     },
@@ -156,12 +156,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Maxime Raynaud personal foul",
-   "last_play_id": "401910185209",
+   "last_play": "Cooper Flagg misses shot",
+   "last_play_id": "401910185224",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.122,
-    "awayWinPercentage": 0.878
+    "homeWinPercentage": 0.164,
+    "awayWinPercentage": 0.836
    }
   },
   {
@@ -199,106 +199,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T03:46:49.080545+00:00",
-   "type": "score",
-   "game": "Stanford Cardinal at Oregon State Beavers",
-   "team": "Oregon State Beavers",
-   "from": 27,
-   "to": 28,
-   "detail": "5:56 - 4th Quarter",
-   "last_play": "(C. Ojeda KICK)"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080570+00:00",
-   "type": "play",
-   "game": "Stanford Cardinal at Oregon State Beavers",
-   "detail": "5:56 - 4th Quarter",
-   "possession": null,
-   "last_play": "(C. Ojeda KICK)"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080578+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Phoenix Suns",
-   "detail": "4:26 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Devin Booker defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080581+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 37,
-   "to": 40,
-   "detail": "10:24 - 2nd Quarter",
-   "last_play": "Austin Reaves defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080584+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "team": "Denver Nuggets",
-   "from": 41,
-   "to": 44,
-   "detail": "10:24 - 2nd Quarter",
-   "last_play": "Austin Reaves defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080586+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Los Angeles Lakers",
-   "detail": "10:24 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Austin Reaves defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080589+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "team": "Sacramento Kings",
-   "from": 21,
-   "to": 25,
-   "detail": "10:28 - 2nd Quarter",
-   "last_play": "Maxime Raynaud makes 6-foot pullup jump shot (Malik Monk assists)"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080591+00:00",
-   "type": "score",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "team": "Dallas Mavericks",
-   "from": 31,
-   "to": 36,
-   "detail": "10:28 - 2nd Quarter",
-   "last_play": "Maxime Raynaud makes 6-foot pullup jump shot (Malik Monk assists)"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080593+00:00",
-   "type": "play",
-   "game": "Dallas Mavericks at Sacramento Kings",
-   "detail": "10:28 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Maxime Raynaud makes 6-foot pullup jump shot (Malik Monk assists)"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080595+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at LA Clippers",
-   "team": "LA Clippers",
-   "from": 6,
-   "to": 8,
-   "detail": "8:28 - 1st Quarter",
-   "last_play": "Baba Miller makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-24T03:46:49.080598+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at LA Clippers",
-   "detail": "8:28 - 1st Quarter",
-   "possession": null,
-   "last_play": "Baba Miller makes free throw 2 of 2"
-  },
   {
    "ts": "2026-12-24T03:48:40.190251+00:00",
    "type": "play",
@@ -458,14 +358,96 @@
    "detail": "6:26 - 1st Quarter",
    "possession": null,
    "last_play": "Clippers Full timeout"
+  },
+  {
+   "ts": "2026-12-24T03:52:42.246263+00:00",
+   "type": "play",
+   "game": "Stanford Cardinal at Oregon State Beavers",
+   "detail": "3:25 - 4th Quarter",
+   "possession": "Stanford Cardinal",
+   "last_play": "Timeout Oregon State, clock 03:25"
+  },
+  {
+   "ts": "2026-12-24T03:52:42.246289+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "team": "Phoenix Suns",
+   "from": 58,
+   "to": 61,
+   "detail": "2:02 - 3rd Quarter",
+   "last_play": "Luke Kennard shooting foul"
+  },
+  {
+   "ts": "2026-12-24T03:52:42.246294+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "team": "Indiana Pacers",
+   "from": 80,
+   "to": 85,
+   "detail": "2:02 - 3rd Quarter",
+   "last_play": "Luke Kennard shooting foul"
+  },
+  {
+   "ts": "2026-12-24T03:52:42.246296+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Phoenix Suns",
+   "detail": "2:02 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Luke Kennard shooting foul"
+  },
+  {
+   "ts": "2026-12-24T03:52:42.246300+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 46,
+   "to": 48,
+   "detail": "6:42 - 2nd Quarter",
+   "last_play": "Jamal Murray defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T03:52:42.246303+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "team": "Denver Nuggets",
+   "from": 48,
+   "to": 53,
+   "detail": "6:42 - 2nd Quarter",
+   "last_play": "Jamal Murray defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T03:52:42.246305+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Los Angeles Lakers",
+   "detail": "6:42 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Jamal Murray defensive rebound"
+  },
+  {
+   "ts": "2026-12-24T03:52:42.246308+00:00",
+   "type": "score",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "team": "Sacramento Kings",
+   "from": 27,
+   "to": 29,
+   "detail": "8:20 - 2nd Quarter",
+   "last_play": "Cooper Flagg misses shot"
+  },
+  {
+   "ts": "2026-12-24T03:52:42.246310+00:00",
+   "type": "play",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "detail": "8:20 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Cooper Flagg misses shot"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1182,
-  "NCAAB": 780,
-  "NBA": 704,
-  "NFL": 769
+  "NCAAF": 1187,
+  "NCAAB": 954,
+  "NBA": 1102,
+  "NFL": 604
  }
 }
