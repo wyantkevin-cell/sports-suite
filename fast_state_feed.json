@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:54:44.852011+00:00",
+ "generated_at": "2026-12-24T21:56:43.053998+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "2:12 - 3rd Quarter",
+   "detail": "1:21 - 3rd Quarter",
    "period": 3,
-   "clock": "2:12",
+   "clock": "1:21",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Tulane Green Wave",
-   "down_distance": "1st & 10 at TULN 2",
-   "last_play": "(02:19) #18 B.Edmiston, Jr. punt 47 yards to the TUL02, out of bounds at TUL02",
-   "last_play_id": "401874415546",
+   "down_distance": "3rd & 2 at TULN 10",
+   "last_play": "(01:33) No Huddle-Shotgun #11 T.Johnson pass complete short left to #17 O.Mitchell Jr. caught at TUL10, for 8 yards to the TUL10 (#12 K.Griffin), out of bounds",
+   "last_play_id": "401874415556",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0258,
-    "awayWinPercentage": 0.9742,
-    "secondsLeft": 1032
+    "homeWinPercentage": 0.0215,
+    "awayWinPercentage": 0.9785,
+    "secondsLeft": 981
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "2:12 - 3rd Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "(02:19) #18 B.Edmiston, Jr. punt 47 yards to the TUL02, out of bounds at TUL02"
+  },
+  {
+   "ts": "2026-12-24T21:56:43.053427+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "1:21 - 3rd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(01:33) No Huddle-Shotgun #11 T.Johnson pass complete short left to #17 O.Mitchell Jr. caught at TUL10, for 8 yards to the TUL10 (#12 K.Griffin), out of bounds"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2996,
-  "NCAAB": 2613,
-  "NBA": 1997,
-  "NFL": 2818
+  "NCAAF": 1665,
+  "NCAAB": 1552,
+  "NBA": 1133,
+  "NFL": 2002
  }
 }
