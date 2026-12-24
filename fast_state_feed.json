@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:36:39.781522+00:00",
+ "generated_at": "2026-12-24T20:38:42.834556+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "6:41 - 2nd Quarter",
+   "detail": "5:12 - 2nd Quarter",
    "period": 2,
-   "clock": "6:41",
+   "clock": "5:12",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,44 +25,34 @@
      "id": "2751"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(06:46) #35 C.Helmke field goal attempt from 40 yards GOOD (H: #34 W.Hudlow, LS: #57 J.Arredondo), clock 06:41",
-   "last_play_id": "401874415268",
+   "possession": "Wyoming Cowboys",
+   "down_distance": "1st & 10 at WYO 40",
+   "last_play": "(06:00) Shotgun #14 L.Sims pass complete short right to #83 K.Frendt caught at WYO31, for 13 yards to the WYO40 (#10 G.Henderson), out of bounds, 1ST DOWN",
+   "last_play_id": "401874415284",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2829,
-    "awayWinPercentage": 0.7171000000000001,
-    "secondsLeft": 2201
+    "homeWinPercentage": 0.2628,
+    "awayWinPercentage": 0.7372000000000001,
+    "secondsLeft": 2150
    }
   }
  ],
  "events": [
   {
-   "ts": "2026-12-24T20:32:44.398034+00:00",
-   "type": "score",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "team": "Tulane Green Wave",
-   "from": 7,
-   "to": 10,
-   "detail": "6:41 - 2nd Quarter",
-   "last_play": "(06:46) #35 C.Helmke field goal attempt from 40 yards GOOD (H: #34 W.Hudlow, LS: #57 J.Arredondo), clock 06:41"
-  },
-  {
-   "ts": "2026-12-24T20:32:44.398074+00:00",
+   "ts": "2026-12-24T20:38:42.828714+00:00",
    "type": "play",
    "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "6:41 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(06:46) #35 C.Helmke field goal attempt from 40 yards GOOD (H: #34 W.Hudlow, LS: #57 J.Arredondo), clock 06:41"
+   "detail": "5:12 - 2nd Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(06:00) Shotgun #14 L.Sims pass complete short right to #83 K.Frendt caught at WYO31, for 13 yards to the WYO40 (#10 G.Henderson), out of bounds, 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1250,
-  "NCAAB": 847,
-  "NBA": 1123,
-  "NFL": 1320
+  "NCAAF": 2071,
+  "NCAAB": 1287,
+  "NBA": 1415,
+  "NFL": 1563
  }
 }
