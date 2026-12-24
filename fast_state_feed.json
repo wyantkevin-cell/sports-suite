@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:32:47.308412+00:00",
+ "generated_at": "2026-12-24T21:34:43.912715+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "10:38 - 3rd Quarter",
+   "detail": "9:42 - 3rd Quarter",
    "period": 3,
-   "clock": "10:38",
+   "clock": "9:42",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Wyoming Cowboys",
-   "down_distance": "1st & 10 at WYO 21",
-   "last_play": "(10:47) #33 B.Moore punt 32 yards to the WYO21, out of bounds at WYO21",
-   "last_play_id": "401874415454",
+   "down_distance": "3rd & 7 at WYO 24",
+   "last_play": "(09:48) Shotgun #2 E.Richardson rush right for 1 yard loss to the WYO24 ()",
+   "last_play_id": "401874415467",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0535,
-    "awayWinPercentage": 0.9465,
-    "secondsLeft": 1545
+    "homeWinPercentage": 0.0597,
+    "awayWinPercentage": 0.9403,
+    "secondsLeft": 1482
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T21:28:43.688154+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "11:19 - 3rd Quarter",
-   "possession": "Tulane Green Wave",
-   "last_play": "(11:26) No Huddle-Shotgun #11 T.Johnson pass complete short left to #87 C.Roberts caught at TUL39, for 7 yards to the TUL47 (#23 J.Thomas)"
-  },
   {
    "ts": "2026-12-24T21:30:45.567574+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "10:45 - 3rd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(10:47) #33 B.Moore punt 32 yards to the WYO21, out of bounds at WYO21"
+  },
+  {
+   "ts": "2026-12-24T21:34:43.906479+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "9:42 - 3rd Quarter",
+   "possession": "Wyoming Cowboys",
+   "last_play": "(09:48) Shotgun #2 E.Richardson rush right for 1 yard loss to the WYO24 ()"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2179,
-  "NCAAB": 993,
-  "NBA": 1157,
-  "NFL": 1040
+  "NCAAF": 1165,
+  "NCAAB": 1759,
+  "NBA": 2299,
+  "NFL": 1482
  }
 }
