@@ -2,73 +2,26 @@
   "armed_families": [],
   "entries_note": "STRICT PULSE PAUSE: armed NONE, no new entries; flags are shadow-logging only",
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-24T19:30:00Z",
-      "edge_pp": 1.53,
-      "edge_pp_shrunk": 0.77,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9774,
-        "novig_taker": 0.0211,
-        "prophetx_taker": 0.1459
-      },
-      "ev_pct": 2.95,
-      "event_id": "1d8ed3ff037e6fa3ff36d672ef0468ee",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "35-55",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -0.42,
-        "novig_taker": 1.51,
-        "prophetx_taker": 1.75
-      },
-      "flagged_at": "2026-12-24T03:17:35.944239+00:00",
-      "game": "Wyoming Cowboys @ Tulane Green Wave",
-      "gate_qualifies_pp": false,
-      "id": "f0fd8c8c52af1e58",
-      "last_flagged_at": "2026-12-24T03:17:35.944239+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.5346,
-      "pinnacle_last_update": "2026-12-24T03:17:21Z",
-      "pinnacle_quote_age_secs": 14.9,
-      "point": null,
-      "rank_score_pp": 0.1459,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Wyoming Cowboys",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.5192,
-      "soft_price_american": -108,
-      "sport": "americanfootball_ncaaf",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    }
-  ],
-  "generated_at": "2026-12-24T03:17:38.375134+00:00",
+  "flags": [],
+  "generated_at": "2026-12-24T03:32:37.110852+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {
-      "35-55": 1
-    },
-    "buckets_before_cap": {
-      "35-55": 1
-    },
+    "buckets_after_cap": {},
+    "buckets_before_cap": {},
     "dropped_lt25_fair": 0,
-    "favorites_gt50_kept": 1,
-    "flags_after_cap": 1,
-    "flags_before_cap": 1,
+    "favorites_gt50_kept": 0,
+    "flags_after_cap": 0,
+    "flags_before_cap": 0,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.0,
+    "lt25_frac_after_cap": null,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-24T03:17:35.948127+00:00",
+  "snapshot_generated_at": "2026-12-24T03:32:32.417238+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
