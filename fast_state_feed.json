@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:56:40.244291+00:00",
+ "generated_at": "2026-12-24T19:58:41.015064+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "Tulane Green Wave",
      "abbr": "TULN",
-     "score": 6,
+     "score": 7,
      "home_away": "home",
      "id": "2655"
     },
@@ -27,25 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(06:41) No Huddle #14 D.Bruno rush left for 33 yards gain to the WYO00 TOUCHDOWN, clock 06:37, 1ST DOWN",
-   "last_play_id": "401874415100",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4876,
-    "awayWinPercentage": 0.5124,
-    "secondsLeft": 3097
-   }
+   "last_play": "(C. Helmke KICK)",
+   "last_play_id": "-90054000",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T19:52:43.486313+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "7:41 - 1st Quarter",
-   "possession": "Tulane Green Wave",
-   "last_play": "Timeout Wyoming, clock 07:41"
-  },
   {
    "ts": "2026-12-24T19:54:44.740491+00:00",
    "type": "play",
@@ -71,14 +58,32 @@
    "detail": "6:37 - 1st Quarter",
    "possession": null,
    "last_play": "(06:41) No Huddle #14 D.Bruno rush left for 33 yards gain to the WYO00 TOUCHDOWN, clock 06:37, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-24T19:58:41.007382+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Tulane Green Wave",
+   "from": 6,
+   "to": 7,
+   "detail": "6:37 - 1st Quarter",
+   "last_play": "(C. Helmke KICK)"
+  },
+  {
+   "ts": "2026-12-24T19:58:41.007411+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "6:37 - 1st Quarter",
+   "possession": null,
+   "last_play": "(C. Helmke KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1480,
-  "NCAAB": 981,
-  "NBA": 598,
-  "NFL": 1033
+  "NCAAF": 1218,
+  "NCAAB": 1185,
+  "NBA": 978,
+  "NFL": 1169
  }
 }
