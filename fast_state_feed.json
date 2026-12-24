@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:44:42.058617+00:00",
+ "generated_at": "2026-12-24T19:46:39.669978+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -20,7 +20,7 @@
     {
      "name": "Wyoming Cowboys",
      "abbr": "WYO",
-     "score": 6,
+     "score": 7,
      "home_away": "away",
      "id": "2751"
     }
@@ -33,14 +33,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T19:40:39.141966+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "13:21 - 1st Quarter",
-   "possession": "Wyoming Cowboys",
-   "last_play": "(13:32) Shotgun #14 L.Sims rush middle for 4 yards loss to the WYO46 (#10 G.Henderson)"
-  },
   {
    "ts": "2026-12-24T19:42:45.133594+00:00",
    "type": "play",
@@ -66,14 +58,24 @@
    "detail": "10:32 - 1st Quarter",
    "possession": null,
    "last_play": "(E. Sandvik KICK)"
+  },
+  {
+   "ts": "2026-12-24T19:46:39.663901+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Wyoming Cowboys",
+   "from": 6,
+   "to": 7,
+   "detail": "10:32 - 1st Quarter",
+   "last_play": "(E. Sandvik KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1384,
-  "NCAAB": 977,
-  "NBA": 809,
-  "NFL": 969
+  "NCAAF": 1054,
+  "NCAAB": 774,
+  "NBA": 726,
+  "NFL": 531
  }
 }
