@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T05:54:41.037108+00:00",
+ "generated_at": "2026-12-24T05:56:46.188821+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 107,
+     "score": 108,
      "home_away": "home",
      "id": "12"
     },
@@ -27,24 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Warriors Full timeout",
-   "last_play_id": "401910186665",
+   "last_play": "Gui Santos enters the game for Gary Payton II",
+   "last_play_id": "401910186668",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.954,
-    "awayWinPercentage": 0.04600000000000004
+    "homeWinPercentage": 0.859,
+    "awayWinPercentage": 0.14100000000000001
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T05:50:43.494842+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at LA Clippers",
-   "detail": "3:27 - 4th Quarter",
-   "possession": null,
-   "last_play": "Warriors Full timeout"
-  },
   {
    "ts": "2026-12-24T05:52:45.197801+00:00",
    "type": "score",
@@ -90,14 +82,32 @@
    "detail": "1:37 - 4th Quarter",
    "possession": null,
    "last_play": "Warriors Full timeout"
+  },
+  {
+   "ts": "2026-12-24T05:56:46.185443+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at LA Clippers",
+   "team": "LA Clippers",
+   "from": 107,
+   "to": 108,
+   "detail": "1:37 - 4th Quarter",
+   "last_play": "Gui Santos enters the game for Gary Payton II"
+  },
+  {
+   "ts": "2026-12-24T05:56:46.185478+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at LA Clippers",
+   "detail": "1:37 - 4th Quarter",
+   "possession": null,
+   "last_play": "Gui Santos enters the game for Gary Payton II"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1187,
-  "NCAAB": 1224,
-  "NBA": 1480,
-  "NFL": 1300
+  "NCAAF": 1826,
+  "NCAAB": 2858,
+  "NBA": 3255,
+  "NFL": 2083
  }
 }
