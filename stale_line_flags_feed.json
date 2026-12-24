@@ -2,28 +2,75 @@
   "armed_families": [],
   "entries_note": "STRICT PULSE PAUSE: armed NONE, no new entries; flags are shadow-logging only",
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [],
-  "generated_at": "2026-12-24T00:47:47.760152+00:00",
+  "flags": [
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-24T01:10:00Z",
+      "edge_pp": 1.6,
+      "edge_pp_shrunk": 0.8,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.7169,
+        "novig_taker": 0.1499,
+        "prophetx_taker": 0.2583
+      },
+      "ev_pct": 5.04,
+      "event_id": "f566c9b3cf70295263ff224411c34bfb",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "25-35",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": 0.26,
+        "novig_taker": 2.99,
+        "prophetx_taker": 3.33
+      },
+      "flagged_at": "2026-12-24T01:02:29.649833+00:00",
+      "game": "Toronto Raptors @ Memphis Grizzlies",
+      "gate_qualifies_pp": false,
+      "id": "0fc8e325f838d30c",
+      "last_flagged_at": "2026-12-24T01:02:29.649833+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.3335,
+      "pinnacle_last_update": "2026-12-24T01:02:23Z",
+      "pinnacle_quote_age_secs": 6.6,
+      "point": null,
+      "rank_score_pp": 0.2583,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Toronto Raptors",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.3175,
+      "soft_price_american": 215,
+      "sport": "basketball_nba",
+      "taker_viable_venues": [
+        "kalshi_taker",
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-24T01:02:38.662009+00:00",
   "paused": false,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {},
+    "buckets_after_cap": {
+      "25-35": 1
+    },
     "buckets_before_cap": {
+      "25-35": 1,
       "<20": 1
     },
     "dropped_lt25_fair": 1,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 0,
-    "flags_before_cap": 1,
+    "flags_after_cap": 1,
+    "flags_before_cap": 2,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": null,
+    "lt25_frac_after_cap": 0.0,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-24T00:47:42.436039+00:00",
+  "snapshot_generated_at": "2026-12-24T01:02:32.627443+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
