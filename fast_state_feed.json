@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T21:52:44.807970+00:00",
+ "generated_at": "2026-12-24T21:54:44.852011+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "2:40 - 3rd Quarter",
+   "detail": "2:12 - 3rd Quarter",
    "period": 3,
-   "clock": "2:40",
+   "clock": "2:12",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,27 +25,19 @@
      "id": "2751"
     }
    ],
-   "possession": "Wyoming Cowboys",
-   "down_distance": "3rd & 6 at TULN 49",
-   "last_play": "(02:49) Shotgun #89 J.Wilson rush middle for 4 yards gain to the TUL49 (#2 D.Agu; #6 J.Sims)",
-   "last_play_id": "401874415539",
+   "possession": "Tulane Green Wave",
+   "down_distance": "1st & 10 at TULN 2",
+   "last_play": "(02:19) #18 B.Edmiston, Jr. punt 47 yards to the TUL02, out of bounds at TUL02",
+   "last_play_id": "401874415546",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0248,
-    "awayWinPercentage": 0.9752,
-    "secondsLeft": 1060
+    "homeWinPercentage": 0.0258,
+    "awayWinPercentage": 0.9742,
+    "secondsLeft": 1032
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T21:48:41.141746+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "2:58 - 3rd Quarter",
-   "possession": "Wyoming Cowboys",
-   "last_play": "(02:58) No Huddle-Shotgun #11 T.Johnson sacked for loss of 12 yards to the WYO47 (#21 J.Dunkley), TURNOVER ON DOWNS"
-  },
   {
    "ts": "2026-12-24T21:52:44.804553+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "2:40 - 3rd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(02:49) Shotgun #89 J.Wilson rush middle for 4 yards gain to the TUL49 (#2 D.Agu; #6 J.Sims)"
+  },
+  {
+   "ts": "2026-12-24T21:54:44.849651+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "2:12 - 3rd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(02:19) #18 B.Edmiston, Jr. punt 47 yards to the TUL02, out of bounds at TUL02"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 3162,
-  "NCAAB": 1426,
-  "NBA": 1870,
-  "NFL": 1919
+  "NCAAF": 2996,
+  "NCAAB": 2613,
+  "NBA": 1997,
+  "NFL": 2818
  }
 }
