@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:40:42.082414+00:00",
+ "generated_at": "2026-12-24T20:42:43.357121+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "3:54 - 2nd Quarter",
+   "detail": "3:49 - 2nd Quarter",
    "period": 2,
-   "clock": "3:54",
+   "clock": "3:49",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -20,20 +20,20 @@
     {
      "name": "Wyoming Cowboys",
      "abbr": "WYO",
-     "score": 17,
+     "score": 20,
      "home_away": "away",
      "id": "2751"
     }
    ],
-   "possession": "Wyoming Cowboys",
-   "down_distance": "4th & 7 at TULN 29",
-   "last_play": "(03:58) Shotgun #14 L.Sims pass incomplete short right",
-   "last_play_id": "401874415306",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(03:54) #47 E.Sandvik field goal attempt from 47 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 03:49",
+   "last_play_id": "401874415309",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2629,
-    "awayWinPercentage": 0.7371,
-    "secondsLeft": 2034
+    "homeWinPercentage": 0.2271,
+    "awayWinPercentage": 0.7729,
+    "secondsLeft": 2029
    }
   }
  ],
@@ -53,14 +53,32 @@
    "detail": "3:54 - 2nd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(03:58) Shotgun #14 L.Sims pass incomplete short right"
+  },
+  {
+   "ts": "2026-12-24T20:42:43.351733+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Wyoming Cowboys",
+   "from": 17,
+   "to": 20,
+   "detail": "3:49 - 2nd Quarter",
+   "last_play": "(03:54) #47 E.Sandvik field goal attempt from 47 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 03:49"
+  },
+  {
+   "ts": "2026-12-24T20:42:43.351763+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "3:49 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(03:54) #47 E.Sandvik field goal attempt from 47 yards GOOD (H: #43 G.Helm, LS: #49 N.Curry), clock 03:49"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1293,
-  "NCAAB": 1516,
-  "NBA": 976,
-  "NFL": 1328
+  "NCAAF": 1515,
+  "NCAAB": 1316,
+  "NBA": 1759,
+  "NFL": 2023
  }
 }
