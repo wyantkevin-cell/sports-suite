@@ -1,14 +1,49 @@
 {
- "generated_at": "2026-12-24T19:32:43.323132+00:00",
+ "generated_at": "2026-12-24T19:34:41.272898+00:00",
  "source": "fast_state_espn",
- "live_games": [],
+ "live_games": [
+  {
+   "sport": "NCAAF",
+   "espn_id": "401874415",
+   "name": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "14:18 - 1st Quarter",
+   "period": 1,
+   "clock": "14:18",
+   "teams": [
+    {
+     "name": "Tulane Green Wave",
+     "abbr": "TULN",
+     "score": 0,
+     "home_away": "home",
+     "id": "2655"
+    },
+    {
+     "name": "Wyoming Cowboys",
+     "abbr": "WYO",
+     "score": 0,
+     "home_away": "away",
+     "id": "2751"
+    }
+   ],
+   "possession": "Wyoming Cowboys",
+   "down_distance": "2nd & 10 at WYO 25",
+   "last_play": "(14:58) Shotgun #2 E.Richardson rush middle for 0 yards to the WYO25 (#98 P.Drammeh)",
+   "last_play_id": "40187441512",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.5055,
+    "awayWinPercentage": 0.49450000000000005,
+    "secondsLeft": 3589
+   }
+  }
+ ],
  "events": [],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1642,
-  "NCAAB": 1010,
-  "NBA": 1036,
-  "NFL": 865
+  "NCAAF": 1428,
+  "NCAAB": 1285,
+  "NBA": 1199,
+  "NFL": 1250
  }
 }
