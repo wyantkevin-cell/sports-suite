@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:18:55.914260+00:00",
+ "generated_at": "2026-12-24T20:20:43.709778+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "13:33 - 2nd Quarter",
+   "detail": "12:16 - 2nd Quarter",
    "period": 2,
-   "clock": "13:33",
+   "clock": "12:16",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -20,21 +20,16 @@
     {
      "name": "Wyoming Cowboys",
      "abbr": "WYO",
-     "score": 10,
+     "score": 17,
      "home_away": "away",
      "id": "2751"
     }
    ],
-   "possession": "Wyoming Cowboys",
-   "down_distance": "1st & 10 at TULN 35",
-   "last_play": "(13:39) Shotgun #20 J.Lawrence rush right for 3 yards gain to the TUL35 (#90 J.Crites), 1ST DOWN",
-   "last_play_id": "401874415197",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3523,
-    "awayWinPercentage": 0.6476999999999999,
-    "secondsLeft": 2613
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(E. Sandvik KICK)",
+   "last_play_id": "-90054123",
+   "win_prob": {}
   }
  ],
  "events": [
@@ -53,14 +48,32 @@
    "detail": "13:33 - 2nd Quarter",
    "possession": "Wyoming Cowboys",
    "last_play": "(13:39) Shotgun #20 J.Lawrence rush right for 3 yards gain to the TUL35 (#90 J.Crites), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-24T20:20:43.709233+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Wyoming Cowboys",
+   "from": 10,
+   "to": 17,
+   "detail": "12:16 - 2nd Quarter",
+   "last_play": "(E. Sandvik KICK)"
+  },
+  {
+   "ts": "2026-12-24T20:20:43.709257+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "12:16 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(E. Sandvik KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1538,
-  "NCAAB": 768,
-  "NBA": 864,
-  "NFL": 1167
+  "NCAAF": 1640,
+  "NCAAB": 1224,
+  "NBA": 1198,
+  "NFL": 1201
  }
 }
