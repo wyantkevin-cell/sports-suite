@@ -2,73 +2,26 @@
   "armed_families": [],
   "entries_note": "STRICT PULSE PAUSE: armed NONE, no new entries; flags are shadow-logging only",
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-25T01:15:00Z",
-      "edge_pp": 0.75,
-      "edge_pp_shrunk": 0.375,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -1.0057,
-        "novig_taker": -0.2167,
-        "prophetx_taker": -0.1181
-      },
-      "ev_pct": 2.77,
-      "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "25-35",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -2.34,
-        "novig_taker": 0.58,
-        "prophetx_taker": 0.95
-      },
-      "flagged_at": "2026-12-24T16:32:33.460783+00:00",
-      "game": "Houston Texans @ Philadelphia Eagles",
-      "gate_qualifies_pp": false,
-      "id": "d80101acf186e070",
-      "last_flagged_at": "2026-12-24T16:32:33.460783+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.2778,
-      "pinnacle_last_update": "2026-12-24T16:32:22Z",
-      "pinnacle_quote_age_secs": 11.5,
-      "point": null,
-      "rank_score_pp": -0.1181,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Philadelphia Eagles",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.2703,
-      "soft_price_american": 270,
-      "sport": "americanfootball_nfl",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    }
-  ],
-  "generated_at": "2026-12-24T16:32:39.815387+00:00",
+  "flags": [],
+  "generated_at": "2026-12-24T16:47:35.253016+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {
-      "25-35": 1
-    },
-    "buckets_before_cap": {
-      "25-35": 1
-    },
+    "buckets_after_cap": {},
+    "buckets_before_cap": {},
     "dropped_lt25_fair": 0,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 1,
-    "flags_before_cap": 1,
+    "flags_after_cap": 0,
+    "flags_before_cap": 0,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.0,
+    "lt25_frac_after_cap": null,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-24T16:32:36.198199+00:00",
+  "snapshot_generated_at": "2026-12-24T16:47:31.308115+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
