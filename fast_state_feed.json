@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:10:38.413479+00:00",
+ "generated_at": "2026-12-24T22:12:39.120888+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "Tulane Green Wave",
      "abbr": "TULN",
-     "score": 16,
+     "score": 18,
      "home_away": "home",
      "id": "2655"
     },
@@ -27,14 +27,9 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(13:25) No Huddle #9 Z.Chriss-Gremillion rush middle for 1 yard gain to the WYO00 TOUCHDOWN, clock 13:19",
-   "last_play_id": "401874415609",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0129,
-    "awayWinPercentage": 0.9871,
-    "secondsLeft": 799
-   }
+   "last_play": "(T. Johnson pass to O. Mitchell Jr. GOOD for Two-Point Conversion)",
+   "last_play_id": "-90054595",
+   "win_prob": {}
   }
  ],
  "events": [
@@ -63,14 +58,32 @@
    "detail": "13:19 - 4th Quarter",
    "possession": null,
    "last_play": "(13:25) No Huddle #9 Z.Chriss-Gremillion rush middle for 1 yard gain to the WYO00 TOUCHDOWN, clock 13:19"
+  },
+  {
+   "ts": "2026-12-24T22:12:39.114978+00:00",
+   "type": "score",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "team": "Tulane Green Wave",
+   "from": 16,
+   "to": 18,
+   "detail": "13:19 - 4th Quarter",
+   "last_play": "(T. Johnson pass to O. Mitchell Jr. GOOD for Two-Point Conversion)"
+  },
+  {
+   "ts": "2026-12-24T22:12:39.115004+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "13:19 - 4th Quarter",
+   "possession": null,
+   "last_play": "(T. Johnson pass to O. Mitchell Jr. GOOD for Two-Point Conversion)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1178,
-  "NCAAB": 746,
-  "NBA": 537,
-  "NFL": 741
+  "NCAAF": 958,
+  "NCAAB": 633,
+  "NBA": 785,
+  "NFL": 1006
  }
 }
