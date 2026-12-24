@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T19:52:43.493467+00:00",
+ "generated_at": "2026-12-24T19:54:44.747318+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "7:41 - 1st Quarter",
+   "detail": "7:10 - 1st Quarter",
    "period": 1,
-   "clock": "7:41",
+   "clock": "7:10",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Tulane Green Wave",
-   "down_distance": null,
-   "last_play": "Timeout Wyoming, clock 07:41",
-   "last_play_id": "40187441587",
+   "down_distance": "2nd & 12 at WYO 44",
+   "last_play": "(07:38) No Huddle-Shotgun #6 J.Daniels rush left for 2 yards loss to the WYO44 (#4 J.Vincent)",
+   "last_play_id": "40187441589",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.372,
-    "awayWinPercentage": 0.628,
-    "secondsLeft": 3161
+    "homeWinPercentage": 0.3707,
+    "awayWinPercentage": 0.6293,
+    "secondsLeft": 3153
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "7:41 - 1st Quarter",
    "possession": "Tulane Green Wave",
    "last_play": "Timeout Wyoming, clock 07:41"
+  },
+  {
+   "ts": "2026-12-24T19:54:44.740491+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "7:10 - 1st Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(07:38) No Huddle-Shotgun #6 J.Daniels rush left for 2 yards loss to the WYO44 (#4 J.Vincent)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1586,
-  "NCAAB": 1183,
-  "NBA": 1288,
-  "NFL": 1325
+  "NCAAF": 3393,
+  "NCAAB": 1156,
+  "NBA": 1201,
+  "NFL": 1422
  }
 }
