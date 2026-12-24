@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:58:51.449261+00:00",
+ "generated_at": "2026-12-24T21:00:43.910280+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "0:08 - 2nd Quarter",
+   "detail": "End of 2nd Quarter",
    "period": 2,
-   "clock": "0:08",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,22 +25,19 @@
      "id": "2751"
     }
    ],
-   "possession": null,
+   "possession": "Tulane Green Wave",
    "down_distance": null,
-   "last_play": "(E. Sandvik KICK)",
-   "last_play_id": "-90054352",
-   "win_prob": {}
+   "last_play": "End of Half.",
+   "last_play_id": "401874415405",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.0805,
+    "awayWinPercentage": 0.9195,
+    "secondsLeft": 1800
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T20:54:42.756145+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "0:45 - 2nd Quarter",
-   "possession": "Wyoming Cowboys",
-   "last_play": "Timeout Wyoming, clock 01:16"
-  },
   {
    "ts": "2026-12-24T20:56:46.107569+00:00",
    "type": "play",
@@ -66,14 +63,22 @@
    "detail": "0:08 - 2nd Quarter",
    "possession": null,
    "last_play": "(E. Sandvik KICK)"
+  },
+  {
+   "ts": "2026-12-24T21:00:43.903318+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "End of 2nd Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "End of Half."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2448,
-  "NCAAB": 1441,
-  "NBA": 1624,
-  "NFL": 1740
+  "NCAAF": 1809,
+  "NCAAB": 771,
+  "NBA": 821,
+  "NFL": 999
  }
 }
