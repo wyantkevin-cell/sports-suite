@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T20:08:45.626340+00:00",
+ "generated_at": "2026-12-24T20:10:42.315031+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874415",
    "name": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "2:30 - 1st Quarter",
+   "detail": "0:38 - 1st Quarter",
    "period": 1,
-   "clock": "2:30",
+   "clock": "0:38",
    "teams": [
     {
      "name": "Tulane Green Wave",
@@ -25,27 +25,19 @@
      "id": "2751"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at TULN 20",
-   "last_play": "(02:36) #47 E.Sandvik kickoff 54 yards to the TUL11 #3 T.Smith return 25 yards to the TUL36 (#27 N.Watson; #24 D.Jackson) PENALTY TUL Holding (#6 J.Sims) 10 yards from TUL30 to TUL20",
-   "last_play_id": "401874415144",
+   "possession": "Tulane Green Wave",
+   "down_distance": "2nd & 10 at TULN 37",
+   "last_play": "(00:41) No Huddle-Shotgun #11 T.Johnson pass incomplete short left to #2 D.Hill thrown to TUL46",
+   "last_play_id": "401874415164",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4411,
-    "awayWinPercentage": 0.5589,
-    "secondsLeft": 2850
+    "homeWinPercentage": 0.4448,
+    "awayWinPercentage": 0.5552,
+    "secondsLeft": 2738
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T20:04:47.911280+00:00",
-   "type": "play",
-   "game": "Wyoming Cowboys at Tulane Green Wave",
-   "detail": "3:25 - 1st Quarter",
-   "possession": "Wyoming Cowboys",
-   "last_play": "(03:30) Shotgun #20 J.Lawrence rush right for 2 yards gain to the TUL20 (#2 D.Agu; #96 G.Guidry)"
-  },
   {
    "ts": "2026-12-24T20:06:42.962121+00:00",
    "type": "score",
@@ -71,14 +63,22 @@
    "detail": "2:30 - 1st Quarter",
    "possession": null,
    "last_play": "(02:36) #47 E.Sandvik kickoff 54 yards to the TUL11 #3 T.Smith return 25 yards to the TUL36 (#27 N.Watson; #24 D.Jackson) PENALTY TUL Holding (#6 J.Sims) 10 yards from TUL30 to TUL20"
+  },
+  {
+   "ts": "2026-12-24T20:10:42.301137+00:00",
+   "type": "play",
+   "game": "Wyoming Cowboys at Tulane Green Wave",
+   "detail": "0:38 - 1st Quarter",
+   "possession": "Tulane Green Wave",
+   "last_play": "(00:41) No Huddle-Shotgun #11 T.Johnson pass incomplete short left to #2 D.Hill thrown to TUL46"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1155,
-  "NCAAB": 2464,
-  "NBA": 1848,
-  "NFL": 2288
+  "NCAAF": 1039,
+  "NCAAB": 1127,
+  "NBA": 1062,
+  "NFL": 934
  }
 }
