@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T00:26:45.003634+00:00",
+ "generated_at": "2026-12-24T00:28:47.844575+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874413",
    "name": "UTSA Roadrunners at Air Force Falcons",
-   "detail": "15:00 - 3rd Quarter",
+   "detail": "11:08 - 3rd Quarter",
    "period": 3,
-   "clock": "15:00",
+   "clock": "11:08",
    "teams": [
     {
      "name": "Air Force Falcons",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "UTSA Roadrunners",
-   "down_distance": "1st & 10 at AF 16",
-   "last_play": "No Huddle-Shotgun #2 O.McCown pass complete short left to #13 J.Hardy caught at AFA16, for 7 yards to the AFA16 (#2 K.Johnson), 1ST DOWN",
-   "last_play_id": "401874413386",
+   "down_distance": null,
+   "last_play": "Timeout UTSA, clock 11:08",
+   "last_play_id": "401874413401",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9826,
-    "awayWinPercentage": 0.01739999999999997,
-    "secondsLeft": 1800
+    "homeWinPercentage": 0.9857,
+    "awayWinPercentage": 0.01429999999999998,
+    "secondsLeft": 1568
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910172",
    "name": "Detroit Pistons at Atlanta Hawks",
-   "detail": "3:07 - 1st Quarter",
+   "detail": "2:47 - 1st Quarter",
    "period": 1,
-   "clock": "3:07",
+   "clock": "2:47",
    "teams": [
     {
      "name": "Atlanta Hawks",
@@ -54,173 +54,89 @@
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 26,
+     "score": 29,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Corey Kispert makes free throw 1 of 2",
-   "last_play_id": "401910172112",
+   "last_play": "Hawks Full timeout",
+   "last_play_id": "401910172116",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.702,
-    "awayWinPercentage": 0.29800000000000004
+    "homeWinPercentage": 0.632,
+    "awayWinPercentage": 0.368
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910173",
    "name": "Charlotte Hornets at Orlando Magic",
-   "detail": "4:11 - 1st Quarter",
+   "detail": "3:03 - 1st Quarter",
    "period": 1,
-   "clock": "4:11",
+   "clock": "3:03",
    "teams": [
     {
      "name": "Orlando Magic",
      "abbr": "ORL",
-     "score": 20,
+     "score": 22,
      "home_away": "home",
      "id": "19"
     },
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 23,
+     "score": 25,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tristan da Silva makes 5-foot floating jump shot",
-   "last_play_id": "40191017398",
+   "last_play": "Kevin Porter Jr. offensive rebound",
+   "last_play_id": "401910173122",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.582,
-    "awayWinPercentage": 0.41800000000000004
+    "homeWinPercentage": 0.549,
+    "awayWinPercentage": 0.45099999999999996
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910174",
    "name": "Cleveland Cavaliers at Washington Wizards",
-   "detail": "5:53 - 1st Quarter",
+   "detail": "4:39 - 1st Quarter",
    "period": 1,
-   "clock": "5:53",
+   "clock": "4:39",
    "teams": [
     {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "score": 13,
+     "score": 17,
      "home_away": "home",
      "id": "27"
     },
     {
      "name": "Cleveland Cavaliers",
      "abbr": "CLE",
-     "score": 24,
+     "score": 26,
      "home_away": "away",
      "id": "5"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Trae Young makes free throw 3 of 3",
-   "last_play_id": "40191017481",
+   "last_play": "Cavaliers offensive team rebound",
+   "last_play_id": "40191017495",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.108,
-    "awayWinPercentage": 0.892
+    "homeWinPercentage": 0.159,
+    "awayWinPercentage": 0.841
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T00:22:41.465679+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 20,
-   "to": 22,
-   "detail": "5:58 - 1st Quarter",
-   "last_play": "Daniss Jenkins defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:22:41.465705+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "team": "Detroit Pistons",
-   "from": 10,
-   "to": 17,
-   "detail": "5:58 - 1st Quarter",
-   "last_play": "Daniss Jenkins defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:22:41.465709+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "detail": "5:58 - 1st Quarter",
-   "possession": null,
-   "last_play": "Daniss Jenkins defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:22:41.465713+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "team": "Orlando Magic",
-   "from": 11,
-   "to": 12,
-   "detail": "6:27 - 1st Quarter",
-   "last_play": "Coby White shooting foul"
-  },
-  {
-   "ts": "2026-12-24T00:22:41.465716+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "team": "Charlotte Hornets",
-   "from": 13,
-   "to": 16,
-   "detail": "6:27 - 1st Quarter",
-   "last_play": "Coby White shooting foul"
-  },
-  {
-   "ts": "2026-12-24T00:22:41.465718+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "detail": "6:27 - 1st Quarter",
-   "possession": null,
-   "last_play": "Coby White shooting foul"
-  },
-  {
-   "ts": "2026-12-24T00:22:41.465721+00:00",
-   "type": "score",
-   "game": "Cleveland Cavaliers at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 5,
-   "to": 10,
-   "detail": "6:06 - 1st Quarter",
-   "last_play": "Wizards Full timeout"
-  },
-  {
-   "ts": "2026-12-24T00:22:41.465723+00:00",
-   "type": "score",
-   "game": "Cleveland Cavaliers at Washington Wizards",
-   "team": "Cleveland Cavaliers",
-   "from": 19,
-   "to": 24,
-   "detail": "6:06 - 1st Quarter",
-   "last_play": "Wizards Full timeout"
-  },
-  {
-   "ts": "2026-12-24T00:22:41.465725+00:00",
-   "type": "play",
-   "game": "Cleveland Cavaliers at Washington Wizards",
-   "detail": "6:06 - 1st Quarter",
-   "possession": null,
-   "last_play": "Wizards Full timeout"
-  },
   {
    "ts": "2026-12-24T00:24:42.357481+00:00",
    "type": "play",
@@ -366,6 +282,88 @@
    "detail": "5:53 - 1st Quarter",
    "possession": null,
    "last_play": "Trae Young makes free throw 3 of 3"
+  },
+  {
+   "ts": "2026-12-24T00:28:47.157082+00:00",
+   "type": "play",
+   "game": "UTSA Roadrunners at Air Force Falcons",
+   "detail": "11:08 - 3rd Quarter",
+   "possession": "UTSA Roadrunners",
+   "last_play": "Timeout UTSA, clock 11:08"
+  },
+  {
+   "ts": "2026-12-24T00:28:47.157114+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "team": "Detroit Pistons",
+   "from": 26,
+   "to": 29,
+   "detail": "2:47 - 1st Quarter",
+   "last_play": "Hawks Full timeout"
+  },
+  {
+   "ts": "2026-12-24T00:28:47.157120+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "detail": "2:47 - 1st Quarter",
+   "possession": null,
+   "last_play": "Hawks Full timeout"
+  },
+  {
+   "ts": "2026-12-24T00:28:47.157124+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Orlando Magic",
+   "team": "Orlando Magic",
+   "from": 20,
+   "to": 22,
+   "detail": "3:03 - 1st Quarter",
+   "last_play": "Kevin Porter Jr. offensive rebound"
+  },
+  {
+   "ts": "2026-12-24T00:28:47.157202+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Orlando Magic",
+   "team": "Charlotte Hornets",
+   "from": 23,
+   "to": 25,
+   "detail": "3:03 - 1st Quarter",
+   "last_play": "Kevin Porter Jr. offensive rebound"
+  },
+  {
+   "ts": "2026-12-24T00:28:47.157205+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Orlando Magic",
+   "detail": "3:03 - 1st Quarter",
+   "possession": null,
+   "last_play": "Kevin Porter Jr. offensive rebound"
+  },
+  {
+   "ts": "2026-12-24T00:28:47.157209+00:00",
+   "type": "score",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "team": "Washington Wizards",
+   "from": 13,
+   "to": 17,
+   "detail": "4:39 - 1st Quarter",
+   "last_play": "Cavaliers offensive team rebound"
+  },
+  {
+   "ts": "2026-12-24T00:28:47.157211+00:00",
+   "type": "score",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "team": "Cleveland Cavaliers",
+   "from": 24,
+   "to": 26,
+   "detail": "4:39 - 1st Quarter",
+   "last_play": "Cavaliers offensive team rebound"
+  },
+  {
+   "ts": "2026-12-24T00:28:47.157213+00:00",
+   "type": "play",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "detail": "4:39 - 1st Quarter",
+   "possession": null,
+   "last_play": "Cavaliers offensive team rebound"
   }
  ],
  "price_velocity": [],
@@ -374,31 +372,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-chi-mia-2026-12-23",
-   "ts": "2026-12-24T00:26:44.329498+00:00",
+   "ts": "2026-12-24T00:28:47.177936+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 76537.98,
-   "near_ask_usd": 237677.03,
-   "near_bid_qty": 333532.26,
-   "near_ask_qty": 322765.45,
+   "near_bid_usd": 74761.47,
+   "near_ask_usd": 223433.17,
+   "near_bid_qty": 324892.54,
+   "near_ask_qty": 303735.64,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 314215.01,
-   "bid_share": 0.2436,
+   "total_near_usd": 298194.64,
+   "bid_share": 0.2507,
    "share_basis": "usd",
-   "bid_share_usd": 0.2436,
-   "bid_share_qty": 0.5082,
+   "bid_share_usd": 0.2507,
+   "bid_share_qty": 0.5168,
    "dominant_side": "ask",
-   "side_share": 0.7564,
+   "side_share": 0.7493,
    "one_sided": false,
-   "full_bid_share_usd": 0.2135,
-   "full_total_usd": 527698.08,
+   "full_bid_share_usd": 0.2167,
+   "full_total_usd": 511616.99,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 673,
+   "latency_ms": 666,
    "game": "Chicago Bulls @ Miami Heat",
    "side": "Chicago Bulls",
    "sport": "basketball_nba",
@@ -408,14 +406,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bulls",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2436,
+   "candidate_side_share": 0.2507,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1166,
-  "NCAAB": 1527,
-  "NBA": 1552,
-  "NFL": 1787
+  "NCAAF": 2280,
+  "NCAAB": 1299,
+  "NBA": 1999,
+  "NFL": 2512
  }
 }
