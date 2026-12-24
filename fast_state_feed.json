@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:18:44.642074+00:00",
+ "generated_at": "2026-12-24T00:20:46.770668+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,33 +40,33 @@
    "sport": "NBA",
    "espn_id": "401910172",
    "name": "Detroit Pistons at Atlanta Hawks",
-   "detail": "7:48 - 1st Quarter",
+   "detail": "7:16 - 1st Quarter",
    "period": 1,
-   "clock": "7:48",
+   "clock": "7:16",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 17,
+     "score": 20,
      "home_away": "home",
      "id": "1"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 8,
+     "score": 10,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nickeil Alexander-Walker makes free throw 1 of 2",
-   "last_play_id": "40191017241",
+   "last_play": "Nickeil Alexander-Walker makes free throw 2 of 2",
+   "last_play_id": "40191017251",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.779,
-    "awayWinPercentage": 0.22099999999999997
+    "homeWinPercentage": 0.764,
+    "awayWinPercentage": 0.236
    }
   },
   {
@@ -94,93 +94,49 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Hornets Full timeout",
-   "last_play_id": "40191017354",
+   "last_play": "(07:40) [Hornets] REF-INITIATED REVIEW (REPLAY SUPPORTS CALL)",
+   "last_play_id": "40191017355",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.562,
-    "awayWinPercentage": 0.43799999999999994
+    "homeWinPercentage": 0.575,
+    "awayWinPercentage": 0.42500000000000004
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910174",
    "name": "Cleveland Cavaliers at Washington Wizards",
-   "detail": "8:40 - 1st Quarter",
+   "detail": "7:24 - 1st Quarter",
    "period": 1,
-   "clock": "8:40",
+   "clock": "7:24",
    "teams": [
     {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "score": 3,
+     "score": 5,
      "home_away": "home",
      "id": "27"
     },
     {
      "name": "Cleveland Cavaliers",
      "abbr": "CLE",
-     "score": 11,
+     "score": 19,
      "home_away": "away",
      "id": "5"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Kyshawn George makes 28-foot three point jumper (AJ Dybantsa assists)",
-   "last_play_id": "40191017441",
+   "last_play": "Deandre Ayton offensive rebound",
+   "last_play_id": "40191017454",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.146,
-    "awayWinPercentage": 0.854
+    "homeWinPercentage": 0.088,
+    "awayWinPercentage": 0.912
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T00:14:43.182728+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Atlanta Hawks",
-   "detail": "10:24 - 1st Quarter",
-   "possession": null,
-   "last_play": "Pistons Full timeout"
-  },
-  {
-   "ts": "2026-12-24T00:14:43.182756+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "team": "Charlotte Hornets",
-   "from": 2,
-   "to": 6,
-   "detail": "10:03 - 1st Quarter",
-   "last_play": "Coby White defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:14:43.182761+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Orlando Magic",
-   "detail": "10:03 - 1st Quarter",
-   "possession": null,
-   "last_play": "Coby White defensive rebound"
-  },
-  {
-   "ts": "2026-12-24T00:14:43.182765+00:00",
-   "type": "score",
-   "game": "Cleveland Cavaliers at Washington Wizards",
-   "team": "Cleveland Cavaliers",
-   "from": 4,
-   "to": 7,
-   "detail": "10:30 - 1st Quarter",
-   "last_play": "Wizards Full timeout"
-  },
-  {
-   "ts": "2026-12-24T00:14:43.182768+00:00",
-   "type": "play",
-   "game": "Cleveland Cavaliers at Washington Wizards",
-   "detail": "10:30 - 1st Quarter",
-   "possession": null,
-   "last_play": "Wizards Full timeout"
-  },
   {
    "ts": "2026-12-24T00:16:41.030546+00:00",
    "type": "score",
@@ -328,6 +284,70 @@
    "detail": "8:40 - 1st Quarter",
    "possession": null,
    "last_play": "Kyshawn George makes 28-foot three point jumper (AJ Dybantsa assists)"
+  },
+  {
+   "ts": "2026-12-24T00:20:45.986877+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 17,
+   "to": 20,
+   "detail": "7:16 - 1st Quarter",
+   "last_play": "Nickeil Alexander-Walker makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-24T00:20:45.986928+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "team": "Detroit Pistons",
+   "from": 8,
+   "to": 10,
+   "detail": "7:16 - 1st Quarter",
+   "last_play": "Nickeil Alexander-Walker makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-24T00:20:45.986932+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Atlanta Hawks",
+   "detail": "7:16 - 1st Quarter",
+   "possession": null,
+   "last_play": "Nickeil Alexander-Walker makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-24T00:20:45.986937+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Orlando Magic",
+   "detail": "7:40 - 1st Quarter",
+   "possession": null,
+   "last_play": "(07:40) [Hornets] REF-INITIATED REVIEW (REPLAY SUPPORTS CALL)"
+  },
+  {
+   "ts": "2026-12-24T00:20:45.986940+00:00",
+   "type": "score",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "team": "Washington Wizards",
+   "from": 3,
+   "to": 5,
+   "detail": "7:24 - 1st Quarter",
+   "last_play": "Deandre Ayton offensive rebound"
+  },
+  {
+   "ts": "2026-12-24T00:20:45.986942+00:00",
+   "type": "score",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "team": "Cleveland Cavaliers",
+   "from": 11,
+   "to": 19,
+   "detail": "7:24 - 1st Quarter",
+   "last_play": "Deandre Ayton offensive rebound"
+  },
+  {
+   "ts": "2026-12-24T00:20:45.986944+00:00",
+   "type": "play",
+   "game": "Cleveland Cavaliers at Washington Wizards",
+   "detail": "7:24 - 1st Quarter",
+   "possession": null,
+   "last_play": "Deandre Ayton offensive rebound"
   }
  ],
  "price_velocity": [],
@@ -336,31 +356,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-chi-mia-2026-12-23",
-   "ts": "2026-12-24T00:18:44.209606+00:00",
+   "ts": "2026-12-24T00:20:46.024065+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 70928.0,
-   "near_ask_usd": 206205.83,
-   "near_bid_qty": 307848.51,
-   "near_ask_qty": 280018.26,
+   "near_bid_usd": 74011.24,
+   "near_ask_usd": 235712.31,
+   "near_bid_qty": 322009.81,
+   "near_ask_qty": 320356.92,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 277133.83,
-   "bid_share": 0.2559,
+   "total_near_usd": 309723.55,
+   "bid_share": 0.239,
    "share_basis": "usd",
-   "bid_share_usd": 0.2559,
-   "bid_share_qty": 0.5237,
+   "bid_share_usd": 0.239,
+   "bid_share_qty": 0.5013,
    "dominant_side": "ask",
-   "side_share": 0.7441,
+   "side_share": 0.761,
    "one_sided": false,
-   "full_bid_share_usd": 0.2024,
-   "full_total_usd": 528504.68,
+   "full_bid_share_usd": 0.204,
+   "full_total_usd": 538902.53,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 432,
+   "latency_ms": 746,
    "game": "Chicago Bulls @ Miami Heat",
    "side": "Chicago Bulls",
    "sport": "basketball_nba",
@@ -370,14 +390,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Bulls",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2559,
+   "candidate_side_share": 0.239,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2146,
-  "NCAAB": 1639,
-  "NBA": 1800,
-  "NFL": 1568
+  "NCAAF": 2487,
+  "NCAAB": 2630,
+  "NBA": 2741,
+  "NFL": 2761
  }
 }
