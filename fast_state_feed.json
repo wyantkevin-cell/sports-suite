@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-25T23:12:41.587027+00:00",
+ "generated_at": "2026-12-25T23:14:40.775842+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "4:29 - 2nd Quarter",
+   "detail": "3:33 - 2nd Quarter",
    "period": 2,
-   "clock": "4:29",
+   "clock": "3:33",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 49,
+     "score": 51,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 47,
+     "score": 53,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Sandro Mamukelashvili foul",
-   "last_play_id": "401909099318",
+   "last_play": "Ziaire Williams shooting foul",
+   "last_play_id": "401909099332",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.559,
-    "awayWinPercentage": 0.44099999999999995
+    "homeWinPercentage": 0.425,
+    "awayWinPercentage": 0.575
    }
   },
   {
@@ -72,42 +72,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-25T23:08:42.473528+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 46,
-   "to": 49,
-   "detail": "5:23 - 2nd Quarter",
-   "last_play": "Sandro Mamukelashvili defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T23:08:42.473557+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 43,
-   "to": 45,
-   "detail": "5:23 - 2nd Quarter",
-   "last_play": "Sandro Mamukelashvili defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T23:08:42.473562+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "5:23 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Sandro Mamukelashvili defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T23:08:42.473567+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
-  {
    "ts": "2026-12-25T23:10:42.858868+00:00",
    "type": "play",
    "game": "Philadelphia 76ers at Los Angeles Lakers",
@@ -132,14 +96,42 @@
    "detail": "4:29 - 2nd Quarter",
    "possession": null,
    "last_play": "Sandro Mamukelashvili foul"
+  },
+  {
+   "ts": "2026-12-25T23:14:40.767185+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 49,
+   "to": 51,
+   "detail": "3:33 - 2nd Quarter",
+   "last_play": "Ziaire Williams shooting foul"
+  },
+  {
+   "ts": "2026-12-25T23:14:40.767212+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 47,
+   "to": 53,
+   "detail": "3:33 - 2nd Quarter",
+   "last_play": "Ziaire Williams shooting foul"
+  },
+  {
+   "ts": "2026-12-25T23:14:40.767217+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "3:33 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Ziaire Williams shooting foul"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1458,
-  "NCAAB": 648,
-  "NBA": 685,
-  "NFL": 938
+  "NCAAF": 1491,
+  "NCAAB": 499,
+  "NBA": 1177,
+  "NFL": 801
  }
 }
