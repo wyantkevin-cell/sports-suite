@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T01:10:41.396230+00:00",
+ "generated_at": "2026-12-25T01:12:42.581768+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "8:05 - 2nd Quarter",
+   "detail": "7:15 - 2nd Quarter",
    "period": 2,
-   "clock": "8:05",
+   "clock": "7:15",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "UNLV Rebels",
-   "down_distance": "2nd & 11 at UNLV 24",
-   "last_play": "(08:48) Shotgun #11 J.Arnold rush middle for 1 yard loss to the UNLV24 (#44 N.Henrich)",
-   "last_play_id": "401874416309",
+   "down_distance": "4th & 6 at UNLV 45",
+   "last_play": "(07:15) Shotgun #11 J.Arnold pass incomplete short middle",
+   "last_play_id": "401874416326",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.318,
-    "awayWinPercentage": 0.6819999999999999,
-    "secondsLeft": 2319
+    "homeWinPercentage": 0.3049,
+    "awayWinPercentage": 0.6951,
+    "secondsLeft": 2236
    }
   }
  ],
@@ -45,14 +45,22 @@
    "detail": "8:05 - 2nd Quarter",
    "possession": "UNLV Rebels",
    "last_play": "(08:48) Shotgun #11 J.Arnold rush middle for 1 yard loss to the UNLV24 (#44 N.Henrich)"
+  },
+  {
+   "ts": "2026-12-25T01:12:42.581069+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "7:15 - 2nd Quarter",
+   "possession": "UNLV Rebels",
+   "last_play": "(07:15) Shotgun #11 J.Arnold pass incomplete short middle"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 956,
-  "NCAAB": 529,
-  "NBA": 998,
-  "NFL": 731
+  "NCAAF": 1072,
+  "NCAAB": 2523,
+  "NBA": 399,
+  "NFL": 611
  }
 }
