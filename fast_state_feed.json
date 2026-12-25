@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:38:44.223360+00:00",
+ "generated_at": "2026-12-25T03:40:40.347572+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Houston Texans",
-   "down_distance": "1st & 10 at HOU 10",
-   "last_play": "Official Timeout at 12:48.",
-   "last_play_id": "4018731403282",
+   "down_distance": "2nd & 9 at HOU 11",
+   "last_play": " W.Marks right guard to HST 11 for 1 yard (M.Ojomo).",
+   "last_play_id": "4018731403291",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4051,
-    "awayWinPercentage": 0.5949,
+    "homeWinPercentage": 0.4254,
+    "awayWinPercentage": 0.5746,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T03:34:41.381333+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "15:00 - 4th Quarter",
-   "possession": "Houston Texans",
-   "last_play": " (Shotgun) E.Demercado left guard to PHI 35 for 1 yard (C.DeJean; S.Mondon)."
-  },
   {
    "ts": "2026-12-25T03:36:42.239409+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "12:48 - 4th Quarter",
    "possession": "Houston Texans",
    "last_play": "Official Timeout at 12:48."
+  },
+  {
+   "ts": "2026-12-25T03:40:40.342001+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "12:48 - 4th Quarter",
+   "possession": "Houston Texans",
+   "last_play": " W.Marks right guard to HST 11 for 1 yard (M.Ojomo)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1582,
-  "NCAAB": 848,
-  "NBA": 743,
-  "NFL": 1154
+  "NCAAF": 1051,
+  "NCAAB": 903,
+  "NBA": 877,
+  "NFL": 1001
  }
 }
