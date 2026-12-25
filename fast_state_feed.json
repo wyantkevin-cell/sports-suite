@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:58:43.275964+00:00",
+ "generated_at": "2026-12-25T02:00:41.834602+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "12:08 - 2nd Quarter",
+   "detail": "10:43 - 2nd Quarter",
    "period": 2,
-   "clock": "12:08",
+   "clock": "10:43",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,27 +59,19 @@
      "id": "34"
     }
    ],
-   "possession": "Houston Texans",
-   "down_distance": "4th & 8 at HOU 18",
-   "last_play": " (Shotgun) C.Stroud pass short right to N.Collins to HST 18 for 3 yards (C.DeJean; S.Mondon).",
-   "last_play_id": "4018731401082",
+   "possession": "Philadelphia Eagles",
+   "down_distance": "3rd & 8 at PHI 34",
+   "last_play": " (Shotgun) E.Moore left end pushed ob at PHI 34 for -2 yards (K.Lassiter).",
+   "last_play_id": "4018731401155",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1773,
-    "awayWinPercentage": 0.8227,
+    "homeWinPercentage": 0.1557,
+    "awayWinPercentage": 0.8443,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:54:38.992748+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "12:56 - 2nd Quarter",
-   "possession": "Houston Texans",
-   "last_play": "W.Marks up the middle to HST 18 for 2 yards (A.Epenesa; K.James-Newby)."
-  },
   {
    "ts": "2026-12-25T01:56:41.049295+00:00",
    "type": "play",
@@ -95,14 +87,22 @@
    "detail": "12:08 - 2nd Quarter",
    "possession": "Houston Texans",
    "last_play": " (Shotgun) C.Stroud pass short right to N.Collins to HST 18 for 3 yards (C.DeJean; S.Mondon)."
+  },
+  {
+   "ts": "2026-12-25T02:00:41.833402+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "10:43 - 2nd Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": " (Shotgun) E.Moore left end pushed ob at PHI 34 for -2 yards (K.Lassiter)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 876,
-  "NCAAB": 578,
-  "NBA": 631,
-  "NFL": 827
+  "NCAAF": 865,
+  "NCAAB": 529,
+  "NBA": 745,
+  "NFL": 1031
  }
 }
