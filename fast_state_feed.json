@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T20:02:38.897009+00:00",
+ "generated_at": "2026-12-25T20:04:40.924463+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "4:54 - 1st Quarter",
+   "detail": "3:44 - 1st Quarter",
    "period": 1,
-   "clock": "4:54",
+   "clock": "3:44",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -20,19 +20,19 @@
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 11,
+     "score": 14,
      "home_away": "away",
      "id": "14"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Sam Hauser defensive rebound",
-   "last_play_id": "401909098102",
+   "last_play": "Bobby Portis defensive rebound",
+   "last_play_id": "401909098114",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.855,
-    "awayWinPercentage": 0.14500000000000002
+    "homeWinPercentage": 0.79,
+    "awayWinPercentage": 0.20999999999999996
    }
   },
   {
@@ -71,16 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T19:58:38.747593+00:00",
-   "type": "score",
-   "game": "Green Bay Packers at Chicago Bears",
-   "team": "Chicago Bears",
-   "from": 10,
-   "to": 7,
-   "detail": "6:54 - 3rd Quarter",
-   "last_play": "C.Santos 26 yard field goal is GOOD, NULLIFIED by Penalty, Center-S.Daly, Holder-T.Taylor. PENALTY on GB-E.Williams, Defensive Offside, 4 yards, enforced at GB 8 - No Play."
-  },
   {
    "ts": "2026-12-25T20:00:39.497134+00:00",
    "type": "score",
@@ -152,14 +142,32 @@
    "detail": "3:58 - 3rd Quarter",
    "possession": "Chicago Bears",
    "last_play": "Official Timeout at 03:58."
+  },
+  {
+   "ts": "2026-12-25T20:04:40.923690+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Miami Heat",
+   "from": 11,
+   "to": 14,
+   "detail": "3:44 - 1st Quarter",
+   "last_play": "Bobby Portis defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T20:04:40.923719+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "3:44 - 1st Quarter",
+   "possession": null,
+   "last_play": "Bobby Portis defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 934,
-  "NCAAB": 560,
-  "NBA": 584,
-  "NFL": 518
+  "NCAAF": 1024,
+  "NCAAB": 760,
+  "NBA": 910,
+  "NFL": 1021
  }
 }
