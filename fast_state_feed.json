@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T17:44:39.317242+00:00",
+ "generated_at": "2026-12-25T17:46:50.307830+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "10:22 - 2nd Quarter",
+   "detail": "9:48 - 2nd Quarter",
    "period": 2,
-   "clock": "10:22",
+   "clock": "9:48",
    "teams": [
     {
      "name": "New York Knicks",
@@ -20,19 +20,19 @@
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 26,
+     "score": 27,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "foul",
-   "last_play_id": "401909097178",
+   "last_play": "OG Anunoby out of bounds bad pass turnover",
+   "last_play_id": "401909097183",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.29,
-    "awayWinPercentage": 0.71
+    "homeWinPercentage": 0.266,
+    "awayWinPercentage": 0.734
    }
   }
  ],
@@ -72,14 +72,32 @@
    "detail": "10:22 - 2nd Quarter",
    "possession": null,
    "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-25T17:46:50.295488+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "San Antonio Spurs",
+   "from": 26,
+   "to": 27,
+   "detail": "9:48 - 2nd Quarter",
+   "last_play": "OG Anunoby out of bounds bad pass turnover"
+  },
+  {
+   "ts": "2026-12-25T17:46:50.295521+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "9:48 - 2nd Quarter",
+   "possession": null,
+   "last_play": "OG Anunoby out of bounds bad pass turnover"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1207,
-  "NCAAB": 637,
-  "NBA": 909,
-  "NFL": 1097
+  "NCAAF": 841,
+  "NCAAB": 511,
+  "NBA": 837,
+  "NFL": 601
  }
 }
