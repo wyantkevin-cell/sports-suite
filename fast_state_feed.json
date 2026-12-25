@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T00:38:39.955198+00:00",
+ "generated_at": "2026-12-25T00:40:40.315665+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "2:02 - 1st Quarter",
+   "detail": "0:30 - 1st Quarter",
    "period": 1,
-   "clock": "2:02",
+   "clock": "0:30",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -26,36 +26,18 @@
     }
    ],
    "possession": "San Diego State Aztecs",
-   "down_distance": "3rd & 4 at SDSU 27",
-   "last_play": "(02:14) Shotgun #7 L.Sutton rush middle for 0 yards to the SDSU27 (#8 K.Ka'aihue)",
-   "last_play_id": "401874416181",
+   "down_distance": "4th & 3 at UNLV 36",
+   "last_play": "(00:35) Shotgun #7 L.Sutton rush middle for 3 yards gain to the UNLV36 (#4 T.Nkuba)",
+   "last_play_id": "401874416197",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7298,
-    "awayWinPercentage": 0.2702,
-    "secondsLeft": 2822
+    "homeWinPercentage": 0.7363,
+    "awayWinPercentage": 0.26370000000000005,
+    "secondsLeft": 2730
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:34:38.786769+00:00",
-   "type": "score",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "team": "UNLV Rebels",
-   "from": 7,
-   "to": 13,
-   "detail": "2:59 - 1st Quarter",
-   "last_play": "(03:04) Shotgun #11 J.Arnold pass complete deep right to #2 T.Reddicks caught at SDSU00, for 24 yards to the SDSU00 TOUCHDOWN, clock 02:59, 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-25T00:34:38.786798+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "2:59 - 1st Quarter",
-   "possession": null,
-   "last_play": "(03:04) Shotgun #11 J.Arnold pass complete deep right to #2 T.Reddicks caught at SDSU00, for 24 yards to the SDSU00 TOUCHDOWN, clock 02:59, 1ST DOWN"
-  },
   {
    "ts": "2026-12-25T00:36:38.743061+00:00",
    "type": "score",
@@ -81,14 +63,22 @@
    "detail": "2:02 - 1st Quarter",
    "possession": "San Diego State Aztecs",
    "last_play": "(02:14) Shotgun #7 L.Sutton rush middle for 0 yards to the SDSU27 (#8 K.Ka'aihue)"
+  },
+  {
+   "ts": "2026-12-25T00:40:40.308983+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "0:30 - 1st Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "(00:35) Shotgun #7 L.Sutton rush middle for 3 yards gain to the UNLV36 (#4 T.Nkuba)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1284,
-  "NCAAB": 629,
-  "NBA": 683,
-  "NFL": 638
+  "NCAAF": 1174,
+  "NCAAB": 760,
+  "NBA": 738,
+  "NFL": 677
  }
 }
