@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T23:54:44.346279+00:00",
+ "generated_at": "2026-12-25T23:56:46.423938+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "6:00 - 3rd Quarter",
+   "detail": "4:34 - 3rd Quarter",
    "period": 3,
-   "clock": "6:00",
+   "clock": "4:34",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -20,19 +20,19 @@
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 77,
+     "score": 82,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tyrese Maxey makes free throw 1 of 1",
-   "last_play_id": "401909099477",
+   "last_play": "Adem Bona defensive rebound",
+   "last_play_id": "401909099496",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.607,
-    "awayWinPercentage": 0.393
+    "homeWinPercentage": 0.442,
+    "awayWinPercentage": 0.558
    }
   },
   {
@@ -71,14 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:50:50.003790+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "6:51 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Lakers Full timeout"
-  },
   {
    "ts": "2026-12-25T23:52:45.932358+00:00",
    "type": "score",
@@ -130,14 +122,32 @@
    "detail": "12:58 - 4th Quarter",
    "possession": "Denver Broncos",
    "last_play": "Official Timeout at 12:58."
+  },
+  {
+   "ts": "2026-12-25T23:56:46.410028+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 77,
+   "to": 82,
+   "detail": "4:34 - 3rd Quarter",
+   "last_play": "Adem Bona defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T23:56:46.410060+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "4:34 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Adem Bona defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2575,
-  "NCAAB": 1068,
-  "NBA": 1655,
-  "NFL": 1703
+  "NCAAF": 2493,
+  "NCAAB": 2365,
+  "NBA": 2646,
+  "NFL": 2555
  }
 }
