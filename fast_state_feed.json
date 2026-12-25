@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-25T18:42:37.902686+00:00",
+ "generated_at": "2026-12-25T18:44:38.700410+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "7:14 - 3rd Quarter",
+   "detail": "5:28 - 3rd Quarter",
    "period": 3,
-   "clock": "7:14",
+   "clock": "5:28",
    "teams": [
     {
      "name": "New York Knicks",
      "abbr": "NY",
-     "score": 51,
+     "score": 54,
      "home_away": "home",
      "id": "18"
     },
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 59,
+     "score": 61,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jose Alvarado enters the game for Josh Hart",
-   "last_play_id": "401909097400",
+   "last_play": "Karl-Anthony Towns offensive rebound",
+   "last_play_id": "401909097416",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.205,
-    "awayWinPercentage": 0.795
+    "homeWinPercentage": 0.131,
+    "awayWinPercentage": 0.869
    }
   },
   {
@@ -59,44 +59,18 @@
     }
    ],
    "possession": "Green Bay Packers",
-   "down_distance": "1st & 18 at CHI 28",
-   "last_play": "END QUARTER 1",
-   "last_play_id": "4018731411092",
+   "down_distance": "1st & 23 at CHI 33",
+   "last_play": " (Shotgun) PENALTY on GB-M.Redman, False Start, 5 yards, enforced at CHI 28 - No Play.",
+   "last_play_id": "4018731411112",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6885,
-    "awayWinPercentage": 0.3115,
+    "homeWinPercentage": 0.6968,
+    "awayWinPercentage": 0.3032,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T18:38:37.809339+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 54,
-   "to": 57,
-   "detail": "9:10 - 3rd Quarter",
-   "last_play": "Julian Champagnie makes 22-foot shot (Devin Vassell assists)"
-  },
-  {
-   "ts": "2026-12-25T18:38:37.809375+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "9:10 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Julian Champagnie makes 22-foot shot (Devin Vassell assists)"
-  },
-  {
-   "ts": "2026-12-25T18:38:37.809383+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "1:18 - 1st Quarter",
-   "possession": "Green Bay Packers",
-   "last_play": "Timeout #2 by GB at 01:18."
-  },
   {
    "ts": "2026-12-25T18:40:39.724592+00:00",
    "type": "score",
@@ -148,6 +122,42 @@
    "detail": "15:00 - 2nd Quarter",
    "possession": "Green Bay Packers",
    "last_play": "END QUARTER 1"
+  },
+  {
+   "ts": "2026-12-25T18:44:38.135104+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "New York Knicks",
+   "from": 51,
+   "to": 54,
+   "detail": "5:28 - 3rd Quarter",
+   "last_play": "Karl-Anthony Towns offensive rebound"
+  },
+  {
+   "ts": "2026-12-25T18:44:38.135136+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "San Antonio Spurs",
+   "from": 59,
+   "to": 61,
+   "detail": "5:28 - 3rd Quarter",
+   "last_play": "Karl-Anthony Towns offensive rebound"
+  },
+  {
+   "ts": "2026-12-25T18:44:38.135141+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "5:28 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Karl-Anthony Towns offensive rebound"
+  },
+  {
+   "ts": "2026-12-25T18:44:38.135146+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "15:00 - 2nd Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": " (Shotgun) PENALTY on GB-M.Redman, False Start, 5 yards, enforced at CHI 28 - No Play."
   }
  ],
  "price_velocity": [],
@@ -156,31 +166,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC25MIABOS-MIA",
-   "ts": "2026-12-25T18:42:37.404130+00:00",
+   "ts": "2026-12-25T18:44:38.155145+00:00",
    "best_bid": 0.32,
    "best_ask": 0.32999999999999996,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 48589.02,
-   "near_ask_usd": 906224.02,
-   "near_bid_qty": 158727.28,
-   "near_ask_qty": 1372947.39,
+   "near_bid_usd": 38836.24,
+   "near_ask_usd": 896010.42,
+   "near_bid_qty": 126543.22,
+   "near_ask_qty": 1358104.45,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 954813.04,
-   "bid_share": 0.0509,
+   "total_near_usd": 934846.66,
+   "bid_share": 0.0415,
    "share_basis": "usd",
-   "bid_share_usd": 0.0509,
-   "bid_share_qty": 0.1036,
+   "bid_share_usd": 0.0415,
+   "bid_share_qty": 0.0852,
    "dominant_side": "ask",
-   "side_share": 0.9491,
+   "side_share": 0.9585,
    "one_sided": false,
-   "full_bid_share_usd": 0.1174,
-   "full_total_usd": 1189451.48,
+   "full_bid_share_usd": 0.1111,
+   "full_total_usd": 1169571.51,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 498,
+   "latency_ms": 518,
    "game": "Miami Heat @ Boston Celtics",
    "side": "Miami Heat",
    "sport": "basketball_nba",
@@ -189,38 +199,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0509,
+   "candidate_side_share": 0.0415,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-mia-bos-2026-12-25-v2",
-   "ts": "2026-12-25T18:42:37.404582+00:00",
+   "ts": "2026-12-25T18:44:38.155589+00:00",
    "best_bid": 0.327,
    "best_ask": 0.328,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 58646.04,
-   "near_ask_usd": 131212.73,
-   "near_bid_qty": 190246.88,
-   "near_ask_qty": 198571.49,
-   "near_bid_levels": 36,
+   "near_bid_usd": 58227.74,
+   "near_ask_usd": 131619.6,
+   "near_bid_qty": 188922.57,
+   "near_ask_qty": 199106.89,
+   "near_bid_levels": 35,
    "near_ask_levels": 31,
-   "total_near_usd": 189858.77,
-   "bid_share": 0.3089,
+   "total_near_usd": 189847.34,
+   "bid_share": 0.3067,
    "share_basis": "usd",
-   "bid_share_usd": 0.3089,
-   "bid_share_qty": 0.4893,
+   "bid_share_usd": 0.3067,
+   "bid_share_qty": 0.4869,
    "dominant_side": "ask",
-   "side_share": 0.6911,
+   "side_share": 0.6933,
    "one_sided": false,
-   "full_bid_share_usd": 0.2757,
-   "full_total_usd": 406604.1,
+   "full_bid_share_usd": 0.2748,
+   "full_total_usd": 406492.66,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 383,
+   "latency_ms": 544,
    "game": "Miami Heat @ Boston Celtics",
    "side": "Miami Heat",
    "sport": "basketball_nba",
@@ -230,14 +240,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Heat",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3089,
+   "candidate_side_share": 0.3067,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1214,
-  "NCAAB": 873,
-  "NBA": 599,
-  "NFL": 984
+  "NCAAF": 1521,
+  "NCAAB": 1018,
+  "NBA": 346,
+  "NFL": 452
  }
 }
