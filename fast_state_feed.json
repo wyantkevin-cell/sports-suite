@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T00:36:38.746268+00:00",
+ "generated_at": "2026-12-25T00:38:39.955198+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "2:59 - 1st Quarter",
+   "detail": "2:02 - 1st Quarter",
    "period": 1,
-   "clock": "2:59",
+   "clock": "2:02",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,22 +25,19 @@
      "id": "21"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(R. Villela KICK)",
-   "last_play_id": "-90054999",
-   "win_prob": {}
+   "possession": "San Diego State Aztecs",
+   "down_distance": "3rd & 4 at SDSU 27",
+   "last_play": "(02:14) Shotgun #7 L.Sutton rush middle for 0 yards to the SDSU27 (#8 K.Ka'aihue)",
+   "last_play_id": "401874416181",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.7298,
+    "awayWinPercentage": 0.2702,
+    "secondsLeft": 2822
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:32:40.051527+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "4:23 - 1st Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "(04:28) Shotgun #0 J.Glover rush middle for 6 yards gain to the SDSU28 (#14 I.Green)"
-  },
   {
    "ts": "2026-12-25T00:34:38.786769+00:00",
    "type": "score",
@@ -76,14 +73,22 @@
    "detail": "2:59 - 1st Quarter",
    "possession": null,
    "last_play": "(R. Villela KICK)"
+  },
+  {
+   "ts": "2026-12-25T00:38:39.940246+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "2:02 - 1st Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "(02:14) Shotgun #7 L.Sutton rush middle for 0 yards to the SDSU27 (#8 K.Ka'aihue)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 833,
-  "NCAAB": 478,
-  "NBA": 678,
-  "NFL": 1023
+  "NCAAF": 1284,
+  "NCAAB": 629,
+  "NBA": 683,
+  "NFL": 638
  }
 }
