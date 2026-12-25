@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T21:18:41.914997+00:00",
+ "generated_at": "2026-12-25T21:20:40.251347+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "6:57 - 3rd Quarter",
+   "detail": "6:50 - 3rd Quarter",
    "period": 3,
-   "clock": "6:57",
+   "clock": "6:50",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 73,
+     "score": 76,
      "home_away": "home",
      "id": "2"
     },
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Celtics offensive team rebound",
-   "last_play_id": "401909098407",
+   "last_play": "Heat Full timeout",
+   "last_play_id": "401909098419",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -72,14 +72,32 @@
    "detail": "6:57 - 3rd Quarter",
    "possession": null,
    "last_play": "Celtics offensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T21:20:40.246011+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 73,
+   "to": 76,
+   "detail": "6:50 - 3rd Quarter",
+   "last_play": "Heat Full timeout"
+  },
+  {
+   "ts": "2026-12-25T21:20:40.246039+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "6:50 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Heat Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1184,
-  "NCAAB": 638,
-  "NBA": 570,
-  "NFL": 812
+  "NCAAF": 1480,
+  "NCAAB": 544,
+  "NBA": 585,
+  "NFL": 768
  }
 }
