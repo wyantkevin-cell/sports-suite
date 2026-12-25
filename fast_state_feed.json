@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T22:56:39.423994+00:00",
+ "generated_at": "2026-12-25T22:58:40.363938+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "9:19 - 2nd Quarter",
+   "detail": "9:09 - 2nd Quarter",
    "period": 2,
-   "clock": "9:19",
+   "clock": "9:09",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Lakers Full timeout",
-   "last_play_id": "401909099235",
+   "last_play": "Adou Thiero offensive foul turnover",
+   "last_play_id": "401909099238",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.721,
-    "awayWinPercentage": 0.279
+    "homeWinPercentage": 0.696,
+    "awayWinPercentage": 0.30400000000000005
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "1:17 - 2nd Quarter",
+   "detail": "0:58 - 2nd Quarter",
    "period": 2,
-   "clock": "1:17",
+   "clock": "0:58",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Denver Broncos",
-   "down_distance": "1st & 10 at BUF 36",
-   "last_play": "(Shotgun) B.Nix pass incomplete deep left to T.Franklin (D.Igbinosun). The Replay Official reviewed the incomplete pass ruling, and the play was REVERSED. (Shotgun) B.Nix pass deep left to T.Franklin pushed ob at BUF 36 for 27 yards (D.Igbinosun).",
-   "last_play_id": "4018731421864",
+   "down_distance": "3rd & 5 at BUF 9",
+   "last_play": "Timeout #1 by DEN at 00:58.",
+   "last_play_id": "4018731422012",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2339,
-    "awayWinPercentage": 0.7661,
+    "homeWinPercentage": 0.3335,
+    "awayWinPercentage": 0.6665,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:52:39.787281+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 41,
-   "to": 44,
-   "detail": "9:55 - 2nd Quarter",
-   "last_play": "Adou Thiero personal foul"
-  },
-  {
-   "ts": "2026-12-25T22:52:39.787315+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 26,
-   "to": 32,
-   "detail": "9:55 - 2nd Quarter",
-   "last_play": "Adou Thiero personal foul"
-  },
-  {
-   "ts": "2026-12-25T22:52:39.787320+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "9:55 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Adou Thiero personal foul"
-  },
-  {
-   "ts": "2026-12-25T22:52:39.787326+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "1:29 - 2nd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": "(Shotgun) PENALTY on DEN-G.Bolles, False Start, 5 yards, enforced at DEN 42 - No Play."
-  },
   {
    "ts": "2026-12-25T22:54:40.376352+00:00",
    "type": "score",
@@ -132,14 +96,30 @@
    "detail": "1:17 - 2nd Quarter",
    "possession": "Denver Broncos",
    "last_play": "(Shotgun) B.Nix pass incomplete deep left to T.Franklin (D.Igbinosun)."
+  },
+  {
+   "ts": "2026-12-25T22:58:40.356164+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "9:09 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Adou Thiero offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-25T22:58:40.356199+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "0:58 - 2nd Quarter",
+   "possession": "Denver Broncos",
+   "last_play": "Timeout #1 by DEN at 00:58."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 979,
-  "NCAAB": 723,
-  "NBA": 601,
-  "NFL": 910
+  "NCAAF": 1207,
+  "NCAAB": 846,
+  "NBA": 471,
+  "NFL": 590
  }
 }
