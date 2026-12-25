@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:46:39.946697+00:00",
+ "generated_at": "2026-12-25T01:48:40.295827+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "0:41 - 1st Quarter",
-   "period": 1,
-   "clock": "0:41",
+   "detail": "15:00 - 2nd Quarter",
+   "period": 2,
+   "clock": "15:00",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,35 +59,19 @@
      "id": "34"
     }
    ],
-   "possession": "Houston Texans",
-   "down_distance": "4th & 5 at HOU 29",
-   "last_play": " (Shotgun) C.Stroud pass incomplete deep right to X.Hutchinson.",
-   "last_play_id": "401873140825",
+   "possession": "Philadelphia Eagles",
+   "down_distance": "2nd & 5 at PHI 31",
+   "last_play": "END QUARTER 1",
+   "last_play_id": "401873140902",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.167,
-    "awayWinPercentage": 0.833,
+    "homeWinPercentage": 0.1642,
+    "awayWinPercentage": 0.8358,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:42:41.129855+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "End of 2nd Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "End of Half."
-  },
-  {
-   "ts": "2026-12-25T01:42:41.129882+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "2:45 - 1st Quarter",
-   "possession": "Houston Texans",
-   "last_play": "Official Timeout at 02:45."
-  },
   {
    "ts": "2026-12-25T01:44:39.319971+00:00",
    "type": "play",
@@ -103,14 +87,22 @@
    "detail": "0:41 - 1st Quarter",
    "possession": "Houston Texans",
    "last_play": " (Shotgun) C.Stroud pass incomplete deep right to X.Hutchinson."
+  },
+  {
+   "ts": "2026-12-25T01:48:40.290024+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "15:00 - 2nd Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": "END QUARTER 1"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1334,
-  "NCAAB": 625,
-  "NBA": 674,
-  "NFL": 785
+  "NCAAF": 1236,
+  "NCAAB": 862,
+  "NBA": 595,
+  "NFL": 591
  }
 }
