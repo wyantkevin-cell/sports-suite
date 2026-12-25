@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T23:44:47.877572+00:00",
+ "generated_at": "2026-12-25T23:46:43.569957+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "8:38 - 3rd Quarter",
+   "detail": "8:08 - 3rd Quarter",
    "period": 3,
-   "clock": "8:38",
+   "clock": "8:08",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 70,
+     "score": 72,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 68,
+     "score": 70,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tyrese Maxey makes 19-foot jumper (Adem Bona assists)",
-   "last_play_id": "401909099433",
+   "last_play": "LeBron James makes free throw 1 of 2",
+   "last_play_id": "401909099445",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.602,
-    "awayWinPercentage": 0.398
+    "homeWinPercentage": 0.573,
+    "awayWinPercentage": 0.42700000000000005
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "3:18 - 3rd Quarter",
+   "detail": "2:03 - 3rd Quarter",
    "period": 3,
-   "clock": "3:18",
+   "clock": "2:03",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -58,45 +58,19 @@
      "id": "2"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at DEN 49",
-   "last_play": "W.Lutz kicks 59 yards from DEN 35 to BUF 6. G.Dortch to DEN 49 for 45 yards (T.Anderson).",
-   "last_play_id": "4018731422925",
+   "possession": "Buffalo Bills",
+   "down_distance": "4th & 1 at DEN 40",
+   "last_play": " (Shotgun) J.Allen pass short right to K.Coleman to DEN 40 for 12 yards (P.Surtain).",
+   "last_play_id": "4018731423019",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3258,
-    "awayWinPercentage": 0.6742,
+    "homeWinPercentage": 0.3982,
+    "awayWinPercentage": 0.6018,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:40:44.681034+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 61,
-   "to": 66,
-   "detail": "10:50 - 3rd Quarter",
-   "last_play": "LeBron James turnover"
-  },
-  {
-   "ts": "2026-12-25T23:40:44.681064+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "10:50 - 3rd Quarter",
-   "possession": null,
-   "last_play": "LeBron James turnover"
-  },
-  {
-   "ts": "2026-12-25T23:40:44.681074+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "3:42 - 3rd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " (Run formation) PENALTY on DEN, Delay of Game, 5 yards, enforced at BUF 21 - No Play."
-  },
   {
    "ts": "2026-12-25T23:42:47.834620+00:00",
    "type": "score",
@@ -178,14 +152,50 @@
    "detail": "3:18 - 3rd Quarter",
    "possession": null,
    "last_play": "W.Lutz kicks 59 yards from DEN 35 to BUF 6. G.Dortch to DEN 49 for 45 yards (T.Anderson)."
+  },
+  {
+   "ts": "2026-12-25T23:46:43.569361+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 70,
+   "to": 72,
+   "detail": "8:08 - 3rd Quarter",
+   "last_play": "LeBron James makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-25T23:46:43.569392+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 68,
+   "to": 70,
+   "detail": "8:08 - 3rd Quarter",
+   "last_play": "LeBron James makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-25T23:46:43.569398+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "8:08 - 3rd Quarter",
+   "possession": null,
+   "last_play": "LeBron James makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-25T23:46:43.569405+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "2:03 - 3rd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " (Shotgun) J.Allen pass short right to K.Coleman to DEN 40 for 12 yards (P.Surtain)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2668,
-  "NCAAB": 2815,
-  "NBA": 2966,
-  "NFL": 2804
+  "NCAAF": 2645,
+  "NCAAB": 1137,
+  "NBA": 1403,
+  "NFL": 1751
  }
 }
