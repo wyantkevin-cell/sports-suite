@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:04:41.802063+00:00",
+ "generated_at": "2026-12-25T02:06:38.438285+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,14 +26,14 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "End of Half.",
-   "last_play_id": "401874416462",
+   "down_distance": "2nd & 10 at UNLV 46",
+   "last_play": "(14:20) Shotgun #11 J.Arnold pass incomplete short right to #81 V.Carner thrown to SDSU49",
+   "last_play_id": "401874416479",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5842,
-    "awayWinPercentage": 0.41579999999999995,
-    "secondsLeft": 1800
+    "homeWinPercentage": 0.6199,
+    "awayWinPercentage": 0.3801,
+    "secondsLeft": 1755
    }
   },
   {
@@ -73,14 +73,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-25T02:00:41.833402+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "10:43 - 2nd Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": " (Shotgun) E.Moore left end pushed ob at PHI 34 for -2 yards (K.Lassiter)."
-  },
-  {
    "ts": "2026-12-25T02:02:40.145630+00:00",
    "type": "play",
    "game": "Houston Texans at Philadelphia Eagles",
@@ -105,14 +97,22 @@
    "detail": "8:36 - 2nd Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": "Official Timeout at 08:36."
+  },
+  {
+   "ts": "2026-12-25T02:06:38.425799+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "(14:20) Shotgun #11 J.Arnold pass incomplete short right to #81 V.Carner thrown to SDSU49"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 918,
-  "NCAAB": 505,
-  "NBA": 811,
-  "NFL": 847
+  "NCAAF": 1433,
+  "NCAAB": 567,
+  "NBA": 667,
+  "NFL": 702
  }
 }
