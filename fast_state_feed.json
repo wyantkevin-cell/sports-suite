@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:20:57.357351+00:00",
+ "generated_at": "2026-12-25T19:22:43.726080+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jordan Clarkson defensive rebound",
-   "last_play_id": "401909097615",
+   "last_play": "Spurs Full timeout",
+   "last_play_id": "401909097617",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.102,
-    "awayWinPercentage": 0.898
+    "homeWinPercentage": 0.13,
+    "awayWinPercentage": 0.87
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "2:11 - 2nd Quarter",
+   "detail": "2:00 - 2nd Quarter",
    "period": 2,
-   "clock": "2:11",
+   "clock": "2:00",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -59,26 +59,18 @@
     }
    ],
    "possession": "Green Bay Packers",
-   "down_distance": "2nd & 7 at CHI 46",
-   "last_play": " (Shotgun) J.Jacobs left guard to CHI 46 for 3 yards (G.Jarrett).",
-   "last_play_id": "4018731411946",
+   "down_distance": "3rd & 2 at CHI 41",
+   "last_play": "Two-Minute Warning",
+   "last_play_id": "4018731411979",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5299,
-    "awayWinPercentage": 0.47009999999999996,
+    "homeWinPercentage": 0.5118,
+    "awayWinPercentage": 0.48819999999999997,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T19:16:38.125810+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "4:07 - 2nd Quarter",
-   "possession": "Chicago Bears",
-   "last_play": "Timeout #1 by CHI at 04:07."
-  },
   {
    "ts": "2026-12-25T19:18:38.746605+00:00",
    "type": "score",
@@ -150,14 +142,30 @@
    "detail": "2:11 - 2nd Quarter",
    "possession": "Green Bay Packers",
    "last_play": " (Shotgun) J.Jacobs left guard to CHI 46 for 3 yards (G.Jarrett)."
+  },
+  {
+   "ts": "2026-12-25T19:22:43.725354+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "5:29 - 4th Quarter",
+   "possession": null,
+   "last_play": "Spurs Full timeout"
+  },
+  {
+   "ts": "2026-12-25T19:22:43.725381+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": "Two-Minute Warning"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1541,
-  "NCAAB": 702,
-  "NBA": 799,
-  "NFL": 934
+  "NCAAF": 1267,
+  "NCAAB": 604,
+  "NBA": 943,
+  "NFL": 905
  }
 }
