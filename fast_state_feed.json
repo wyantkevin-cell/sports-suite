@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:52:40.205899+00:00",
+ "generated_at": "2026-12-25T02:54:48.893694+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "UNLV Rebels",
-   "down_distance": "1st & 10 at UNLV 8",
-   "last_play": "(11:37) #89 T.Dorje punt 37 yards to the UNLV08",
-   "last_play_id": "401874416677",
+   "down_distance": null,
+   "last_play": "Timeout San Diego State, clock 11:29",
+   "last_play_id": "401874416683",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9802,
-    "awayWinPercentage": 0.01980000000000004,
+    "homeWinPercentage": 0.981,
+    "awayWinPercentage": 0.019000000000000017,
     "secondsLeft": 689
    }
   },
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "14:19 - 3rd Quarter",
+   "period": 3,
+   "clock": "14:19",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,27 +59,19 @@
      "id": "34"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "END QUARTER 2",
-   "last_play_id": "4018731402135",
+   "possession": "Houston Texans",
+   "down_distance": "2nd & 8 at HOU 46",
+   "last_play": " E.Demercado right guard to HST 46 for 2 yards (J.Carter). HST-B.Smith was injured during the play.",
+   "last_play_id": "4018731402222",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2404,
-    "awayWinPercentage": 0.7596,
+    "homeWinPercentage": 0.2153,
+    "awayWinPercentage": 0.7847,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:48:46.112026+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "12:44 - 4th Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "(13:03) No Huddle-Shotgun #11 S.Saunders pass complete short left to #82 C.Diehl caught at SDSU50, for 7 yards to the UNLV40 (#4 T.Nkuba), 1ST DOWN"
-  },
   {
    "ts": "2026-12-25T02:50:40.431442+00:00",
    "type": "play",
@@ -95,14 +87,30 @@
    "detail": "11:29 - 4th Quarter",
    "possession": "UNLV Rebels",
    "last_play": "(11:37) #89 T.Dorje punt 37 yards to the UNLV08"
+  },
+  {
+   "ts": "2026-12-25T02:54:48.888211+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "11:29 - 4th Quarter",
+   "possession": "UNLV Rebels",
+   "last_play": "Timeout San Diego State, clock 11:29"
+  },
+  {
+   "ts": "2026-12-25T02:54:48.888248+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "14:19 - 3rd Quarter",
+   "possession": "Houston Texans",
+   "last_play": " E.Demercado right guard to HST 46 for 2 yards (J.Carter). HST-B.Smith was injured during the play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1030,
-  "NCAAB": 697,
-  "NBA": 701,
-  "NFL": 1043
+  "NCAAF": 1319,
+  "NCAAB": 696,
+  "NBA": 946,
+  "NFL": 703
  }
 }
