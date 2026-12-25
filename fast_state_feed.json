@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T17:16:41.856694+00:00",
+ "generated_at": "2026-12-25T17:18:41.984770+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "9:58 - 1st Quarter",
+   "detail": "8:55 - 1st Quarter",
    "period": 1,
-   "clock": "9:58",
+   "clock": "8:55",
    "teams": [
     {
      "name": "New York Knicks",
@@ -20,19 +20,19 @@
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 0,
+     "score": 3,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mikal Bridges offensive foul turnover",
-   "last_play_id": "40190909724",
+   "last_play": "Josh Hart defensive rebound",
+   "last_play_id": "40190909734",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.486,
-    "awayWinPercentage": 0.514
+    "homeWinPercentage": 0.441,
+    "awayWinPercentage": 0.5589999999999999
    }
   }
  ],
@@ -52,14 +52,32 @@
    "detail": "9:58 - 1st Quarter",
    "possession": null,
    "last_play": "Mikal Bridges offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-25T17:18:41.984255+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "San Antonio Spurs",
+   "from": 0,
+   "to": 3,
+   "detail": "8:55 - 1st Quarter",
+   "last_play": "Josh Hart defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T17:18:41.984285+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "8:55 - 1st Quarter",
+   "possession": null,
+   "last_play": "Josh Hart defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1073,
-  "NCAAB": 633,
-  "NBA": 727,
-  "NFL": 1250
+  "NCAAF": 1022,
+  "NCAAB": 626,
+  "NBA": 738,
+  "NFL": 848
  }
 }
