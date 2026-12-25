@@ -1,50 +1,42 @@
 {
- "generated_at": "2026-12-25T17:36:39.180444+00:00",
+ "generated_at": "2026-12-25T17:38:38.964262+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "50.1 - 1st Quarter",
+   "detail": "End of 1st Quarter",
    "period": 1,
-   "clock": "50.1",
+   "clock": "0.0",
    "teams": [
     {
      "name": "New York Knicks",
      "abbr": "NY",
-     "score": 16,
+     "score": 18,
      "home_away": "home",
      "id": "18"
     },
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 20,
+     "score": 21,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Karl-Anthony Towns enters the game for James Wiseman",
-   "last_play_id": "401909097137",
+   "last_play": "End of the 1st Quarter",
+   "last_play_id": "401909097150",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.275,
-    "awayWinPercentage": 0.725
+    "homeWinPercentage": 0.331,
+    "awayWinPercentage": 0.669
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T17:32:39.835037+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "2:31 - 1st Quarter",
-   "possession": null,
-   "last_play": "OG Anunoby loose ball foul"
-  },
   {
    "ts": "2026-12-25T17:34:41.397508+00:00",
    "type": "score",
@@ -100,14 +92,42 @@
    "detail": "50.1 - 1st Quarter",
    "possession": null,
    "last_play": "Karl-Anthony Towns enters the game for James Wiseman"
+  },
+  {
+   "ts": "2026-12-25T17:38:38.958789+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "New York Knicks",
+   "from": 16,
+   "to": 18,
+   "detail": "End of 1st Quarter",
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-25T17:38:38.958821+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "San Antonio Spurs",
+   "from": 20,
+   "to": 21,
+   "detail": "End of 1st Quarter",
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-25T17:38:38.958826+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "End of 1st Quarter",
+   "possession": null,
+   "last_play": "End of the 1st Quarter"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1238,
-  "NCAAB": 689,
-  "NBA": 970,
-  "NFL": 512
+  "NCAAF": 1654,
+  "NCAAB": 344,
+  "NBA": 449,
+  "NFL": 547
  }
 }
