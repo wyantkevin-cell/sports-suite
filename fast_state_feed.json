@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:04:41.548786+00:00",
+ "generated_at": "2026-12-25T23:06:41.209179+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "76ers Full timeout",
-   "last_play_id": "401909099276",
+   "last_play": "VJ Edgecombe enters the game for Dominick Barlow",
+   "last_play_id": "401909099287",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.661,
-    "awayWinPercentage": 0.33899999999999997
+    "homeWinPercentage": 0.585,
+    "awayWinPercentage": 0.41500000000000004
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "0:15 - 2nd Quarter",
+   "detail": "0:06 - 2nd Quarter",
    "period": 2,
-   "clock": "0:15",
+   "clock": "0:06",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Buffalo Bills",
-   "down_distance": "1st & 10 at BUF 46",
-   "last_play": " T.Doman punts 37 yards to DEN 22, Center-R.Ferguson, fair catch by M.Mims.\nPENALTY on DEN-J.Jackson, Running Into the Kicker, 5 yards, enforced at BUF 41 - No Play.",
-   "last_play_id": "4018731422159",
+   "down_distance": "2nd & 17 at BUF 39",
+   "last_play": " (Shotgun) J.Allen pass incomplete short middle.\nPENALTY on BUF-A.Anderson, Offensive Holding, 10 yards, enforced at BUF 49 - No Play.",
+   "last_play_id": "4018731422219",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2868,
-    "awayWinPercentage": 0.7132000000000001,
+    "homeWinPercentage": 0.3075,
+    "awayWinPercentage": 0.6925,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:00:43.807277+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 37,
-   "to": 39,
-   "detail": "7:47 - 2nd Quarter",
-   "last_play": "Lakers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-25T23:00:43.807306+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "7:47 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Lakers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-25T23:00:43.807312+00:00",
-   "type": "score",
-   "game": "Buffalo Bills at Denver Broncos",
-   "team": "Denver Broncos",
-   "from": 3,
-   "to": 6,
-   "detail": "0:47 - 2nd Quarter",
-   "last_play": " W.Lutz 27 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw."
-  },
-  {
-   "ts": "2026-12-25T23:00:43.807316+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "0:47 - 2nd Quarter",
-   "possession": null,
-   "last_play": " W.Lutz 27 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw."
-  },
   {
    "ts": "2026-12-25T23:02:41.893015+00:00",
    "type": "score",
@@ -158,14 +122,30 @@
    "detail": "0:15 - 2nd Quarter",
    "possession": "Buffalo Bills",
    "last_play": " T.Doman punts 37 yards to DEN 22, Center-R.Ferguson, fair catch by M.Mims.\nPENALTY on DEN-J.Jackson, Running Into the Kicker, 5 yards, enforced at BUF 41 - No Play."
+  },
+  {
+   "ts": "2026-12-25T23:06:41.202959+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "6:09 - 2nd Quarter",
+   "possession": null,
+   "last_play": "VJ Edgecombe enters the game for Dominick Barlow"
+  },
+  {
+   "ts": "2026-12-25T23:06:41.202991+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "0:06 - 2nd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " (Shotgun) J.Allen pass incomplete short middle.\nPENALTY on BUF-A.Anderson, Offensive Holding, 10 yards, enforced at BUF 49 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 828,
-  "NCAAB": 1025,
-  "NBA": 725,
-  "NFL": 533
+  "NCAAF": 820,
+  "NCAAB": 655,
+  "NBA": 843,
+  "NFL": 939
  }
 }
