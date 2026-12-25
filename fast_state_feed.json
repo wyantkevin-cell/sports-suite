@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:34:38.787391+00:00",
+ "generated_at": "2026-12-25T00:36:38.746268+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "UNLV Rebels",
      "abbr": "UNLV",
-     "score": 13,
+     "score": 14,
      "home_away": "home",
      "id": "2439"
     },
@@ -27,25 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(03:04) Shotgun #11 J.Arnold pass complete deep right to #2 T.Reddicks caught at SDSU00, for 24 yards to the SDSU00 TOUCHDOWN, clock 02:59, 1ST DOWN",
-   "last_play_id": "401874416164",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7188,
-    "awayWinPercentage": 0.2812,
-    "secondsLeft": 2879
-   }
+   "last_play": "(R. Villela KICK)",
+   "last_play_id": "-90054999",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:30:39.268965+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "6:11 - 1st Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "(06:42) Shotgun #0 J.Glover rush right for 9 yards gain to the UNLV36 (#14 I.Green), 1ST DOWN"
-  },
   {
    "ts": "2026-12-25T00:32:40.051527+00:00",
    "type": "play",
@@ -71,14 +58,32 @@
    "detail": "2:59 - 1st Quarter",
    "possession": null,
    "last_play": "(03:04) Shotgun #11 J.Arnold pass complete deep right to #2 T.Reddicks caught at SDSU00, for 24 yards to the SDSU00 TOUCHDOWN, clock 02:59, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-25T00:36:38.743061+00:00",
+   "type": "score",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "team": "UNLV Rebels",
+   "from": 13,
+   "to": 14,
+   "detail": "2:59 - 1st Quarter",
+   "last_play": "(R. Villela KICK)"
+  },
+  {
+   "ts": "2026-12-25T00:36:38.743090+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "2:59 - 1st Quarter",
+   "possession": null,
+   "last_play": "(R. Villela KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1336,
-  "NCAAB": 667,
-  "NBA": 768,
-  "NFL": 980
+  "NCAAF": 833,
+  "NCAAB": 478,
+  "NBA": 678,
+  "NFL": 1023
  }
 }
