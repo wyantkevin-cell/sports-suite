@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T18:00:38.364300+00:00",
+ "generated_at": "2026-12-25T18:02:37.980485+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "3:18 - 2nd Quarter",
+   "detail": "2:54 - 2nd Quarter",
    "period": 2,
-   "clock": "3:18",
+   "clock": "2:54",
    "teams": [
     {
      "name": "New York Knicks",
@@ -27,34 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Victor Wembanyama enters the game for Stephon Castle",
-   "last_play_id": "401909097280",
+   "last_play": "Knicks Full timeout",
+   "last_play_id": "401909097283",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.13,
-    "awayWinPercentage": 0.87
+    "homeWinPercentage": 0.111,
+    "awayWinPercentage": 0.889
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T17:56:40.183825+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 35,
-   "to": 37,
-   "detail": "5:36 - 2nd Quarter",
-   "last_play": "Knicks offensive team rebound"
-  },
-  {
-   "ts": "2026-12-25T17:56:40.183857+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "5:36 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Knicks offensive team rebound"
-  },
   {
    "ts": "2026-12-25T17:58:38.748630+00:00",
    "type": "score",
@@ -110,14 +92,22 @@
    "detail": "3:18 - 2nd Quarter",
    "possession": null,
    "last_play": "Victor Wembanyama enters the game for Stephon Castle"
+  },
+  {
+   "ts": "2026-12-25T18:02:37.973099+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "2:54 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Knicks Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1444,
-  "NCAAB": 469,
-  "NBA": 911,
-  "NFL": 688
+  "NCAAF": 887,
+  "NCAAB": 678,
+  "NBA": 726,
+  "NFL": 823
  }
 }
