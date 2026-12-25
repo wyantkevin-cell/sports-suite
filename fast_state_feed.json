@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T20:04:40.924463+00:00",
+ "generated_at": "2026-12-25T20:06:40.950730+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "3:44 - 1st Quarter",
+   "detail": "2:16 - 1st Quarter",
    "period": 1,
-   "clock": "3:44",
+   "clock": "2:16",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 18,
+     "score": 27,
      "home_away": "home",
      "id": "2"
     },
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 14,
+     "score": 18,
      "home_away": "away",
      "id": "14"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bobby Portis defensive rebound",
-   "last_play_id": "401909098114",
+   "last_play": "foul",
+   "last_play_id": "401909098127",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.79,
-    "awayWinPercentage": 0.20999999999999996
+    "homeWinPercentage": 0.868,
+    "awayWinPercentage": 0.132
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "3:58 - 3rd Quarter",
+   "detail": "3:52 - 3rd Quarter",
    "period": 3,
-   "clock": "3:58",
+   "clock": "3:52",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -58,45 +58,19 @@
      "id": "9"
     }
    ],
-   "possession": "Chicago Bears",
-   "down_distance": null,
-   "last_play": "Official Timeout at 03:58.",
-   "last_play_id": "4018731412830",
+   "possession": "Green Bay Packers",
+   "down_distance": "1st & 10 at GB 37",
+   "last_play": " (Shotgun) J.Love pass short middle to M.Golden to GB 37 for 17 yards (C.Lewis).",
+   "last_play_id": "4018731412884",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6995,
-    "awayWinPercentage": 0.3005,
+    "homeWinPercentage": 0.6727,
+    "awayWinPercentage": 0.32730000000000004,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T20:00:39.497134+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 14,
-   "to": 16,
-   "detail": "6:24 - 1st Quarter",
-   "last_play": "Jayson Tatum defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T20:00:39.497163+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "6:24 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jayson Tatum defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T20:00:39.497170+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "5:30 - 3rd Quarter",
-   "possession": "Chicago Bears",
-   "last_play": " D.Swift right guard to GB 3 for 3 yards (Z.Franklin; C.McClellan)."
-  },
   {
    "ts": "2026-12-25T20:02:38.893800+00:00",
    "type": "score",
@@ -160,14 +134,50 @@
    "detail": "3:44 - 1st Quarter",
    "possession": null,
    "last_play": "Bobby Portis defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T20:06:40.944764+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 18,
+   "to": 27,
+   "detail": "2:16 - 1st Quarter",
+   "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-25T20:06:40.944792+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Miami Heat",
+   "from": 14,
+   "to": 18,
+   "detail": "2:16 - 1st Quarter",
+   "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-25T20:06:40.944796+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "2:16 - 1st Quarter",
+   "possession": null,
+   "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-25T20:06:40.944802+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "3:52 - 3rd Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": " (Shotgun) J.Love pass short middle to M.Golden to GB 37 for 17 yards (C.Lewis)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1024,
-  "NCAAB": 760,
-  "NBA": 910,
-  "NFL": 1021
+  "NCAAF": 817,
+  "NCAAB": 700,
+  "NBA": 821,
+  "NFL": 686
  }
 }
