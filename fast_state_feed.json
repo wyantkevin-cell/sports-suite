@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:24:40.248870+00:00",
+ "generated_at": "2026-12-25T02:26:40.863285+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,9 +35,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "2:00 - 2nd Quarter",
+   "detail": "1:48 - 2nd Quarter",
    "period": 2,
-   "clock": "2:00",
+   "clock": "1:48",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -55,34 +55,18 @@
     }
    ],
    "possession": "Houston Texans",
-   "down_distance": "1st & 20 at PHI 44",
-   "last_play": "Two-Minute Warning",
-   "last_play_id": "4018731401706",
+   "down_distance": "4th & 15 at PHI 39",
+   "last_play": " (Shotgun) C.Stroud scrambles right tackle to PHI 39 for 2 yards (A.Ebiketie).",
+   "last_play_id": "4018731401782",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2905,
-    "awayWinPercentage": 0.7095,
+    "homeWinPercentage": 0.3183,
+    "awayWinPercentage": 0.6817,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:20:40.878237+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "5:56 - 3rd Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "(06:06) Shotgun #0 J.Glover rush middle for 2 yards gain to the SDSU04 (#33 B.Nassar), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-25T02:20:40.878266+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "2:56 - 2nd Quarter",
-   "possession": "Houston Texans",
-   "last_play": " W.Marks left tackle to PHI 49 for no gain (C.DeJean).\nPENALTY on PHI-J.Campbell, Face Mask, 15 yards, enforced at PHI 49 - No Play."
-  },
   {
    "ts": "2026-12-25T02:22:43.023731+00:00",
    "type": "score",
@@ -126,14 +110,22 @@
    "detail": "5:01 - 3rd Quarter",
    "possession": null,
    "last_play": "(R. Villela KICK)"
+  },
+  {
+   "ts": "2026-12-25T02:26:40.857250+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "1:48 - 2nd Quarter",
+   "possession": "Houston Texans",
+   "last_play": " (Shotgun) C.Stroud scrambles right tackle to PHI 39 for 2 yards (A.Ebiketie)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1145,
-  "NCAAB": 600,
-  "NBA": 663,
-  "NFL": 888
+  "NCAAF": 774,
+  "NCAAB": 1006,
+  "NBA": 507,
+  "NFL": 856
  }
 }
