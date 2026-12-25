@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:48:42.388961+00:00",
+ "generated_at": "2026-12-25T23:50:50.004628+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Austin Reaves defensive rebound",
-   "last_play_id": "401909099459",
+   "last_play": "Lakers Full timeout",
+   "last_play_id": "401909099462",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.713,
-    "awayWinPercentage": 0.28700000000000003
+    "homeWinPercentage": 0.763,
+    "awayWinPercentage": 0.237
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "0:17 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "0:17",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -71,42 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:44:47.876795+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 69,
-   "to": 70,
-   "detail": "8:38 - 3rd Quarter",
-   "last_play": "Tyrese Maxey makes 19-foot jumper (Adem Bona assists)"
-  },
-  {
-   "ts": "2026-12-25T23:44:47.876836+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 66,
-   "to": 68,
-   "detail": "8:38 - 3rd Quarter",
-   "last_play": "Tyrese Maxey makes 19-foot jumper (Adem Bona assists)"
-  },
-  {
-   "ts": "2026-12-25T23:44:47.876842+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "8:38 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Tyrese Maxey makes 19-foot jumper (Adem Bona assists)"
-  },
-  {
-   "ts": "2026-12-25T23:44:47.876850+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "3:18 - 3rd Quarter",
-   "possession": null,
-   "last_play": "W.Lutz kicks 59 yards from DEN 35 to BUF 6. G.Dortch to DEN 49 for 45 yards (T.Anderson)."
-  },
   {
    "ts": "2026-12-25T23:46:43.569361+00:00",
    "type": "score",
@@ -178,14 +142,22 @@
    "detail": "0:17 - 3rd Quarter",
    "possession": "Buffalo Bills",
    "last_play": "END QUARTER 3"
+  },
+  {
+   "ts": "2026-12-25T23:50:50.003790+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "6:51 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Lakers Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2471,
-  "NCAAB": 1154,
-  "NBA": 1101,
-  "NFL": 1271
+  "NCAAF": 3086,
+  "NCAAB": 1414,
+  "NBA": 1917,
+  "NFL": 1895
  }
 }
