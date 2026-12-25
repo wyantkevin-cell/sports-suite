@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T00:32:40.057291+00:00",
+ "generated_at": "2026-12-25T00:34:38.787391+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "4:23 - 1st Quarter",
+   "detail": "2:59 - 1st Quarter",
    "period": 1,
-   "clock": "4:23",
+   "clock": "2:59",
    "teams": [
     {
      "name": "UNLV Rebels",
      "abbr": "UNLV",
-     "score": 7,
+     "score": 13,
      "home_away": "home",
      "id": "2439"
     },
@@ -25,15 +25,15 @@
      "id": "21"
     }
    ],
-   "possession": "UNLV Rebels",
-   "down_distance": "2nd & 4 at SDSU 28",
-   "last_play": "(04:28) Shotgun #0 J.Glover rush middle for 6 yards gain to the SDSU28 (#14 I.Green)",
-   "last_play_id": "401874416153",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(03:04) Shotgun #11 J.Arnold pass complete deep right to #2 T.Reddicks caught at SDSU00, for 24 yards to the SDSU00 TOUCHDOWN, clock 02:59, 1ST DOWN",
+   "last_play_id": "401874416164",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6468,
-    "awayWinPercentage": 0.35319999999999996,
-    "secondsLeft": 2963
+    "homeWinPercentage": 0.7188,
+    "awayWinPercentage": 0.2812,
+    "secondsLeft": 2879
    }
   }
  ],
@@ -53,14 +53,32 @@
    "detail": "4:23 - 1st Quarter",
    "possession": "UNLV Rebels",
    "last_play": "(04:28) Shotgun #0 J.Glover rush middle for 6 yards gain to the SDSU28 (#14 I.Green)"
+  },
+  {
+   "ts": "2026-12-25T00:34:38.786769+00:00",
+   "type": "score",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "team": "UNLV Rebels",
+   "from": 7,
+   "to": 13,
+   "detail": "2:59 - 1st Quarter",
+   "last_play": "(03:04) Shotgun #11 J.Arnold pass complete deep right to #2 T.Reddicks caught at SDSU00, for 24 yards to the SDSU00 TOUCHDOWN, clock 02:59, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-25T00:34:38.786798+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "2:59 - 1st Quarter",
+   "possession": null,
+   "last_play": "(03:04) Shotgun #11 J.Arnold pass complete deep right to #2 T.Reddicks caught at SDSU00, for 24 yards to the SDSU00 TOUCHDOWN, clock 02:59, 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 948,
-  "NCAAB": 790,
-  "NBA": 674,
-  "NFL": 919
+  "NCAAF": 1336,
+  "NCAAB": 667,
+  "NBA": 768,
+  "NFL": 980
  }
 }
