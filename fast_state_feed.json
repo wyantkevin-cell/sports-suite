@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:02:40.148561+00:00",
+ "generated_at": "2026-12-25T02:04:41.802063+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,14 +40,14 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "9:38 - 2nd Quarter",
+   "detail": "8:36 - 2nd Quarter",
    "period": 2,
-   "clock": "9:38",
+   "clock": "8:36",
    "teams": [
     {
      "name": "Philadelphia Eagles",
      "abbr": "PHI",
-     "score": 0,
+     "score": 7,
      "home_away": "home",
      "id": "21"
     },
@@ -60,26 +60,18 @@
     }
    ],
    "possession": "Philadelphia Eagles",
-   "down_distance": "1st & 10 at HOU 30",
-   "last_play": " (No Huddle, Shotgun) T.McKee pass short left to A.Dillon to HST 45 for 12 yards (W.Woodaz).\nPENALTY on HST-W.Woodaz, Horse Collar Tackle, 15 yards, enforced at HST 45.",
-   "last_play_id": "4018731401212",
+   "down_distance": null,
+   "last_play": "Official Timeout at 08:36.",
+   "last_play_id": "4018731401301",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2102,
-    "awayWinPercentage": 0.7898000000000001,
+    "homeWinPercentage": 0.2866,
+    "awayWinPercentage": 0.7134,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:58:43.269253+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "12:08 - 2nd Quarter",
-   "possession": "Houston Texans",
-   "last_play": " (Shotgun) C.Stroud pass short right to N.Collins to HST 18 for 3 yards (C.DeJean; S.Mondon)."
-  },
   {
    "ts": "2026-12-25T02:00:41.833402+00:00",
    "type": "play",
@@ -95,14 +87,32 @@
    "detail": "9:38 - 2nd Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": " (No Huddle, Shotgun) T.McKee pass short left to A.Dillon to HST 45 for 12 yards (W.Woodaz).\nPENALTY on HST-W.Woodaz, Horse Collar Tackle, 15 yards, enforced at HST 45."
+  },
+  {
+   "ts": "2026-12-25T02:04:41.791405+00:00",
+   "type": "score",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "team": "Philadelphia Eagles",
+   "from": 0,
+   "to": 7,
+   "detail": "8:36 - 2nd Quarter",
+   "last_play": "Official Timeout at 08:36."
+  },
+  {
+   "ts": "2026-12-25T02:04:41.791435+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "8:36 - 2nd Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": "Official Timeout at 08:36."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1282,
-  "NCAAB": 715,
-  "NBA": 1178,
-  "NFL": 972
+  "NCAAF": 918,
+  "NCAAB": 505,
+  "NBA": 811,
+  "NFL": 847
  }
 }
