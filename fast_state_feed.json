@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T02:28:39.627470+00:00",
+ "generated_at": "2026-12-25T02:30:39.767618+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "4:55 - 3rd Quarter",
+   "detail": "4:35 - 3rd Quarter",
    "period": 3,
-   "clock": "4:55",
+   "clock": "4:35",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "1:31 - 2nd Quarter",
+   "detail": "1:26 - 2nd Quarter",
    "period": 2,
-   "clock": "1:31",
+   "clock": "1:26",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -60,36 +60,18 @@
     }
    ],
    "possession": "Philadelphia Eagles",
-   "down_distance": "1st & 10 at PHI 6",
-   "last_play": "Official Timeout at 01:31.",
-   "last_play_id": "4018731401818",
+   "down_distance": "2nd & 6 at PHI 10",
+   "last_play": "Timeout #1 by HST at 01:26.",
+   "last_play_id": "4018731401846",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3037,
-    "awayWinPercentage": 0.6962999999999999,
+    "homeWinPercentage": 0.2979,
+    "awayWinPercentage": 0.7021,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:24:40.246899+00:00",
-   "type": "score",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "team": "UNLV Rebels",
-   "from": 32,
-   "to": 33,
-   "detail": "5:01 - 3rd Quarter",
-   "last_play": "(R. Villela KICK)"
-  },
-  {
-   "ts": "2026-12-25T02:24:40.246928+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "5:01 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(R. Villela KICK)"
-  },
   {
    "ts": "2026-12-25T02:26:40.857250+00:00",
    "type": "play",
@@ -113,14 +95,22 @@
    "detail": "1:31 - 2nd Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": "Official Timeout at 01:31."
+  },
+  {
+   "ts": "2026-12-25T02:30:39.766442+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "1:26 - 2nd Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": "Timeout #1 by HST at 01:26."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1151,
-  "NCAAB": 869,
-  "NBA": 433,
-  "NFL": 543
+  "NCAAF": 1291,
+  "NCAAB": 418,
+  "NBA": 418,
+  "NFL": 855
  }
 }
