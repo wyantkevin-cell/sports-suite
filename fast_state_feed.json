@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T01:14:39.225754+00:00",
+ "generated_at": "2026-12-25T01:16:40.411326+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "6:59 - 2nd Quarter",
+   "detail": "6:16 - 2nd Quarter",
    "period": 2,
-   "clock": "6:59",
+   "clock": "6:16",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "San Diego State Aztecs",
-   "down_distance": "2nd & 10 at SDSU 15",
-   "last_play": "(07:04) No Huddle-Shotgun #11 S.Saunders pass incomplete short left to #3 N.Acevedo thrown to SDSU25 QB hurried by #7 J.Pope",
-   "last_play_id": "401874416335",
+   "down_distance": "2nd & Goal at UNLV 2",
+   "last_play": "(06:21) No Huddle-Shotgun #7 L.Sutton rush middle for 5 yards gain to the UNLV02 (#7 J.Pope)",
+   "last_play_id": "401874416343",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.326,
-    "awayWinPercentage": 0.6739999999999999,
-    "secondsLeft": 2219
+    "homeWinPercentage": 0.1857,
+    "awayWinPercentage": 0.8143,
+    "secondsLeft": 2176
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:10:41.395475+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "8:05 - 2nd Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "(08:48) Shotgun #11 J.Arnold rush middle for 1 yard loss to the UNLV24 (#44 N.Henrich)"
-  },
   {
    "ts": "2026-12-25T01:12:42.581069+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "6:59 - 2nd Quarter",
    "possession": "San Diego State Aztecs",
    "last_play": "(07:04) No Huddle-Shotgun #11 S.Saunders pass incomplete short left to #3 N.Acevedo thrown to SDSU25 QB hurried by #7 J.Pope"
+  },
+  {
+   "ts": "2026-12-25T01:16:40.403765+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "6:16 - 2nd Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "(06:21) No Huddle-Shotgun #7 L.Sutton rush middle for 5 yards gain to the UNLV02 (#7 J.Pope)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 675,
-  "NCAAB": 324,
-  "NBA": 1173,
-  "NFL": 876
+  "NCAAF": 1016,
+  "NCAAB": 871,
+  "NBA": 607,
+  "NFL": 684
  }
 }
