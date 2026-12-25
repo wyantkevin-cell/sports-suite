@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T02:16:44.365746+00:00",
+ "generated_at": "2026-12-25T02:18:38.805009+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "9:22 - 3rd Quarter",
+   "detail": "7:46 - 3rd Quarter",
    "period": 3,
-   "clock": "9:22",
+   "clock": "7:46",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "UNLV Rebels",
-   "down_distance": "2nd & 7 at UNLV 30",
-   "last_play": "(10:07) Shotgun #0 J.Glover rush right for 3 yards gain to the UNLV30 (#13 P.Williams)",
-   "last_play_id": "401874416521",
+   "down_distance": "2nd & 1 at UNLV 46",
+   "last_play": "(07:55) Shotgun #11 J.Arnold pass complete short right to #84 K.Burnett caught at UNLV46, for 9 yards to the UNLV46 (#23 C.Mamaril)",
+   "last_play_id": "401874416535",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6057,
-    "awayWinPercentage": 0.3943,
-    "secondsLeft": 1499
+    "homeWinPercentage": 0.6506,
+    "awayWinPercentage": 0.34940000000000004,
+    "secondsLeft": 1366
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "4:28 - 2nd Quarter",
+   "detail": "3:03 - 2nd Quarter",
    "period": 2,
-   "clock": "4:28",
+   "clock": "3:03",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -60,34 +60,18 @@
     }
    ],
    "possession": "Philadelphia Eagles",
-   "down_distance": "3rd & 7 at PHI 43",
-   "last_play": " (No Huddle) T.Bigsby left tackle to PHI 43 for 1 yard (K.McDonald).",
-   "last_play_id": "4018731401574",
+   "down_distance": "4th & 1 at PHI 49",
+   "last_play": "Timeout #1 by PHI at 03:03.",
+   "last_play_id": "4018731401609",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3244,
-    "awayWinPercentage": 0.6756,
+    "homeWinPercentage": 0.3031,
+    "awayWinPercentage": 0.6969000000000001,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:12:39.128903+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "10:45 - 3rd Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "Timeout San Diego State, clock 10:45"
-  },
-  {
-   "ts": "2026-12-25T02:12:39.128933+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "6:14 - 2nd Quarter",
-   "possession": "Houston Texans",
-   "last_play": " (Shotgun) W.Marks left guard to PHI 35 for no gain (S.Mondon)."
-  },
   {
    "ts": "2026-12-25T02:14:43.522602+00:00",
    "type": "play",
@@ -111,14 +95,30 @@
    "detail": "4:28 - 2nd Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": " (No Huddle) T.Bigsby left tackle to PHI 43 for 1 yard (K.McDonald)."
+  },
+  {
+   "ts": "2026-12-25T02:18:38.804437+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "7:46 - 3rd Quarter",
+   "possession": "UNLV Rebels",
+   "last_play": "(07:55) Shotgun #11 J.Arnold pass complete short right to #84 K.Burnett caught at UNLV46, for 9 yards to the UNLV46 (#23 C.Mamaril)"
+  },
+  {
+   "ts": "2026-12-25T02:18:38.804467+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "3:03 - 2nd Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": "Timeout #1 by PHI at 03:03."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1218,
-  "NCAAB": 755,
-  "NBA": 1121,
-  "NFL": 480
+  "NCAAF": 894,
+  "NCAAB": 542,
+  "NBA": 727,
+  "NFL": 621
  }
 }
