@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T01:22:41.043945+00:00",
+ "generated_at": "2026-12-25T01:24:40.052316+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "3:17 - 2nd Quarter",
+   "detail": "3:05 - 2nd Quarter",
    "period": 2,
-   "clock": "3:17",
+   "clock": "3:05",
    "teams": [
     {
      "name": "UNLV Rebels",
      "abbr": "UNLV",
-     "score": 14,
+     "score": 20,
      "home_away": "home",
      "id": "2439"
     },
@@ -25,24 +25,19 @@
      "id": "21"
     }
    ],
-   "possession": "UNLV Rebels",
-   "down_distance": "1st & 10 at UNLV 38",
-   "last_play": "(03:47) Shotgun #11 J.Arnold rush middle for 4 yards gain to the UNLV38 (#88 K.Davis), 1ST DOWN",
-   "last_play_id": "401874416370",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.243,
-    "awayWinPercentage": 0.757,
-    "secondsLeft": 2024
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(Two-Point Conversion failed)",
+   "last_play_id": "-90055206",
+   "win_prob": {}
   },
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "10:39 - 1st Quarter",
+   "detail": "9:02 - 1st Quarter",
    "period": 1,
-   "clock": "10:39",
+   "clock": "9:02",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,27 +54,19 @@
      "id": "34"
     }
    ],
-   "possession": "Houston Texans",
-   "down_distance": "2nd & 12 at PHI 41",
-   "last_play": " E.Demercado up the middle to PHI 41 for -2 yards (A.Ebiketie).",
-   "last_play_id": "401873140246",
+   "possession": "Philadelphia Eagles",
+   "down_distance": "1st & 10 at PHI 6",
+   "last_play": "K.Kroeger punts 32 yards to PHI 6, Center-A.Brinkman, downed by HST-T.Smith.",
+   "last_play_id": "401873140316",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2396,
-    "awayWinPercentage": 0.7604,
+    "homeWinPercentage": 0.2616,
+    "awayWinPercentage": 0.7384,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:18:38.694433+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "4:25 - 2nd Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "Timeout San Diego State, clock 04:25"
-  },
   {
    "ts": "2026-12-25T01:20:39.356954+00:00",
    "type": "score",
@@ -121,14 +108,40 @@
    "detail": "10:39 - 1st Quarter",
    "possession": "Houston Texans",
    "last_play": " E.Demercado up the middle to PHI 41 for -2 yards (A.Ebiketie)."
+  },
+  {
+   "ts": "2026-12-25T01:24:40.046001+00:00",
+   "type": "score",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "team": "UNLV Rebels",
+   "from": 14,
+   "to": 20,
+   "detail": "3:05 - 2nd Quarter",
+   "last_play": "(Two-Point Conversion failed)"
+  },
+  {
+   "ts": "2026-12-25T01:24:40.046032+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "3:05 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(Two-Point Conversion failed)"
+  },
+  {
+   "ts": "2026-12-25T01:24:40.046039+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "9:02 - 1st Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": "K.Kroeger punts 32 yards to PHI 6, Center-A.Brinkman, downed by HST-T.Smith."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1042,
-  "NCAAB": 999,
-  "NBA": 577,
-  "NFL": 891
+  "NCAAF": 1034,
+  "NCAAB": 1219,
+  "NBA": 1008,
+  "NFL": 1162
  }
 }
