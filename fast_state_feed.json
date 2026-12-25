@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T02:10:40.446894+00:00",
+ "generated_at": "2026-12-25T02:12:39.135114+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "11:15 - 3rd Quarter",
+   "detail": "10:45 - 3rd Quarter",
    "period": 3,
-   "clock": "11:15",
+   "clock": "10:45",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,24 +25,24 @@
      "id": "21"
     }
    ],
-   "possession": "San Diego State Aztecs",
-   "down_distance": "4th & 4 at SDSU 40",
-   "last_play": "(11:37) Shotgun #11 S.Saunders rush right for 1 yard gain to the SDSU40 ()",
-   "last_play_id": "401874416503",
+   "possession": "UNLV Rebels",
+   "down_distance": null,
+   "last_play": "Timeout San Diego State, clock 10:45",
+   "last_play_id": "401874416515",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.604,
-    "awayWinPercentage": 0.396,
-    "secondsLeft": 1588
+    "homeWinPercentage": 0.5966,
+    "awayWinPercentage": 0.4034,
+    "secondsLeft": 1545
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "6:54 - 2nd Quarter",
+   "detail": "6:14 - 2nd Quarter",
    "period": 2,
-   "clock": "6:54",
+   "clock": "6:14",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -60,26 +60,18 @@
     }
    ],
    "possession": "Houston Texans",
-   "down_distance": "1st & 10 at PHI 35",
-   "last_play": "K.Kroeger punts 52 yards to PHI 21, Center-A.Brinkman. B.Covey to PHI 38 for 17 yards (F.Moreau). FUMBLES (F.Moreau), RECOVERED by HST-J.Smith at PHI 35.",
-   "last_play_id": "4018731401413",
+   "down_distance": "3rd & 10 at PHI 35",
+   "last_play": " (Shotgun) W.Marks left guard to PHI 35 for no gain (S.Mondon).",
+   "last_play_id": "4018731401477",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2357,
-    "awayWinPercentage": 0.7643,
+    "homeWinPercentage": 0.2653,
+    "awayWinPercentage": 0.7347,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:06:38.425799+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "(14:20) Shotgun #11 J.Arnold pass incomplete short right to #81 V.Carner thrown to SDSU49"
-  },
   {
    "ts": "2026-12-25T02:08:41.798717+00:00",
    "type": "play",
@@ -111,14 +103,30 @@
    "detail": "6:54 - 2nd Quarter",
    "possession": "Houston Texans",
    "last_play": "K.Kroeger punts 52 yards to PHI 21, Center-A.Brinkman. B.Covey to PHI 38 for 17 yards (F.Moreau). FUMBLES (F.Moreau), RECOVERED by HST-J.Smith at PHI 35."
+  },
+  {
+   "ts": "2026-12-25T02:12:39.128903+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "10:45 - 3rd Quarter",
+   "possession": "UNLV Rebels",
+   "last_play": "Timeout San Diego State, clock 10:45"
+  },
+  {
+   "ts": "2026-12-25T02:12:39.128933+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "6:14 - 2nd Quarter",
+   "possession": "Houston Texans",
+   "last_play": " (Shotgun) W.Marks left guard to PHI 35 for no gain (S.Mondon)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1141,
-  "NCAAB": 855,
-  "NBA": 793,
-  "NFL": 683
+  "NCAAF": 1134,
+  "NCAAB": 601,
+  "NBA": 724,
+  "NFL": 714
  }
 }
