@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T18:04:42.282287+00:00",
+ "generated_at": "2026-12-25T18:06:38.623538+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "2:54 - 2nd Quarter",
+   "detail": "2:43 - 2nd Quarter",
    "period": 2,
-   "clock": "2:54",
+   "clock": "2:43",
    "teams": [
     {
      "name": "New York Knicks",
@@ -28,20 +28,20 @@
    "possession": null,
    "down_distance": null,
    "last_play": "Knicks Full timeout",
-   "last_play_id": "401909097283",
+   "last_play_id": "401909097287",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.111,
-    "awayWinPercentage": 0.889
+    "homeWinPercentage": 0.128,
+    "awayWinPercentage": 0.872
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "15:00 - 1st Quarter",
+   "detail": "13:03 - 1st Quarter",
    "period": 1,
-   "clock": "15:00",
+   "clock": "13:03",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -58,47 +58,19 @@
      "id": "9"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at GB 22",
-   "last_play": "C.Santos kicks 62 yards from CHI 35 to GB 3. S.Moore MUFFS catch, and recovers at GB 10. S.Moore to GB 22 for 12 yards (D.Thieneman).",
-   "last_play_id": "40187314139",
+   "possession": "Green Bay Packers",
+   "down_distance": "3rd & 8 at GB 35",
+   "last_play": " J.Love pass incomplete short middle.",
+   "last_play_id": "401873141144",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5955,
-    "awayWinPercentage": 0.40449999999999997,
+    "homeWinPercentage": 0.6041,
+    "awayWinPercentage": 0.39590000000000003,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T18:00:38.355483+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "New York Knicks",
-   "from": 31,
-   "to": 33,
-   "detail": "3:18 - 2nd Quarter",
-   "last_play": "Victor Wembanyama enters the game for Stephon Castle"
-  },
-  {
-   "ts": "2026-12-25T18:00:38.355515+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 39,
-   "to": 45,
-   "detail": "3:18 - 2nd Quarter",
-   "last_play": "Victor Wembanyama enters the game for Stephon Castle"
-  },
-  {
-   "ts": "2026-12-25T18:00:38.355520+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "3:18 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Victor Wembanyama enters the game for Stephon Castle"
-  },
   {
    "ts": "2026-12-25T18:02:37.973099+00:00",
    "type": "play",
@@ -122,6 +94,22 @@
    "best_ask": 0.32999999999999996,
    "favors_candidate": false,
    "candidate_side_share": 0.041
+  },
+  {
+   "ts": "2026-12-25T18:06:38.013103+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "2:43 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Knicks Full timeout"
+  },
+  {
+   "ts": "2026-12-25T18:06:38.013137+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "13:03 - 1st Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": " J.Love pass incomplete short middle."
   }
  ],
  "price_velocity": [],
@@ -130,31 +118,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC25MIABOS-MIA",
-   "ts": "2026-12-25T18:04:41.768487+00:00",
+   "ts": "2026-12-25T18:06:38.043714+00:00",
    "best_bid": 0.32,
    "best_ask": 0.32999999999999996,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 39874.83,
-   "near_ask_usd": 931921.1,
-   "near_bid_qty": 130810.72,
-   "near_ask_qty": 1417345.31,
+   "near_bid_usd": 47715.27,
+   "near_ask_usd": 948707.63,
+   "near_bid_qty": 159824.57,
+   "near_ask_qty": 1440363.96,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 971795.93,
-   "bid_share": 0.041,
+   "total_near_usd": 996422.9,
+   "bid_share": 0.0479,
    "share_basis": "usd",
-   "bid_share_usd": 0.041,
-   "bid_share_qty": 0.0845,
+   "bid_share_usd": 0.0479,
+   "bid_share_qty": 0.0999,
    "dominant_side": "ask",
-   "side_share": 0.959,
+   "side_share": 0.9521,
    "one_sided": false,
-   "full_bid_share_usd": 0.0974,
-   "full_total_usd": 1383135.44,
+   "full_bid_share_usd": 0.1137,
+   "full_total_usd": 1427759.95,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 435,
+   "latency_ms": 579,
    "game": "Miami Heat @ Boston Celtics",
    "side": "Miami Heat",
    "sport": "basketball_nba",
@@ -163,38 +151,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.041,
+   "candidate_side_share": 0.0479,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-mia-bos-2026-12-25-v2",
-   "ts": "2026-12-25T18:04:41.768976+00:00",
+   "ts": "2026-12-25T18:06:38.044122+00:00",
    "best_bid": 0.326,
    "best_ask": 0.327,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 40739.93,
-   "near_ask_usd": 89344.68,
-   "near_bid_qty": 131543.24,
-   "near_ask_qty": 135608.33,
-   "near_bid_levels": 32,
+   "near_bid_usd": 38923.66,
+   "near_ask_usd": 90431.83,
+   "near_bid_qty": 125456.65,
+   "near_ask_qty": 137152.33,
+   "near_bid_levels": 31,
    "near_ask_levels": 31,
-   "total_near_usd": 130084.61,
-   "bid_share": 0.3132,
+   "total_near_usd": 129355.5,
+   "bid_share": 0.3009,
    "share_basis": "usd",
-   "bid_share_usd": 0.3132,
-   "bid_share_qty": 0.4924,
+   "bid_share_usd": 0.3009,
+   "bid_share_qty": 0.4777,
    "dominant_side": "ask",
-   "side_share": 0.6868,
+   "side_share": 0.6991,
    "one_sided": false,
-   "full_bid_share_usd": 0.3179,
-   "full_total_usd": 282697.33,
+   "full_bid_share_usd": 0.3132,
+   "full_total_usd": 275549.6,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 512,
+   "latency_ms": 533,
    "game": "Miami Heat @ Boston Celtics",
    "side": "Miami Heat",
    "sport": "basketball_nba",
@@ -204,14 +192,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Heat",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3132,
+   "candidate_side_share": 0.3009,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1064,
-  "NCAAB": 908,
-  "NBA": 896,
+  "NCAAF": 1117,
+  "NCAAB": 517,
+  "NBA": 698,
   "NFL": 555
  }
 }
