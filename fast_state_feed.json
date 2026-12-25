@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T01:30:41.558265+00:00",
+ "generated_at": "2026-12-25T01:32:39.338380+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "2:00 - 2nd Quarter",
+   "detail": "1:53 - 2nd Quarter",
    "period": 2,
-   "clock": "2:00",
+   "clock": "1:53",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,24 +25,24 @@
      "id": "21"
     }
    ],
-   "possession": "San Diego State Aztecs",
-   "down_distance": null,
-   "last_play": "Timeout San Diego State, clock 02:00",
-   "last_play_id": "401874416410",
+   "possession": "UNLV Rebels",
+   "down_distance": "1st & 10 at UNLV 34",
+   "last_play": "(01:58) #89 T.Dorje punt 49 yards to the UNLV34 #82 P.Zachary return 0 yards to the UNLV34, out of bounds at UNLV34",
+   "last_play_id": "401874416408",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4562,
-    "awayWinPercentage": 0.5438000000000001,
-    "secondsLeft": 1920
+    "homeWinPercentage": 0.3933,
+    "awayWinPercentage": 0.6067,
+    "secondsLeft": 1913
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "7:07 - 1st Quarter",
+   "detail": "6:08 - 1st Quarter",
    "period": 1,
-   "clock": "7:07",
+   "clock": "6:08",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,27 +59,19 @@
      "id": "34"
     }
    ],
-   "possession": "Philadelphia Eagles",
-   "down_distance": "4th & 16 at PHI 11",
-   "last_play": " (Shotgun) T.McKee pass incomplete short right to E.Stowers.",
-   "last_play_id": "401873140438",
+   "possession": "Houston Texans",
+   "down_distance": "1st & 10 at PHI 27",
+   "last_play": "C.Stroud scrambles right end ran ob at PHI 27 for 3 yards (J.Trotter).",
+   "last_play_id": "401873140509",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2307,
-    "awayWinPercentage": 0.7693,
+    "homeWinPercentage": 0.2057,
+    "awayWinPercentage": 0.7943,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:26:40.432821+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "9:02 - 1st Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": "Official Timeout at 09:02."
-  },
   {
    "ts": "2026-12-25T01:28:40.748204+00:00",
    "type": "play",
@@ -111,14 +103,30 @@
    "detail": "7:07 - 1st Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": " (Shotgun) T.McKee pass incomplete short right to E.Stowers."
+  },
+  {
+   "ts": "2026-12-25T01:32:39.327151+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "1:53 - 2nd Quarter",
+   "possession": "UNLV Rebels",
+   "last_play": "(01:58) #89 T.Dorje punt 49 yards to the UNLV34 #82 P.Zachary return 0 yards to the UNLV34, out of bounds at UNLV34"
+  },
+  {
+   "ts": "2026-12-25T01:32:39.327198+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "6:08 - 1st Quarter",
+   "possession": "Houston Texans",
+   "last_play": "C.Stroud scrambles right end ran ob at PHI 27 for 3 yards (J.Trotter)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1281,
-  "NCAAB": 592,
-  "NBA": 872,
-  "NFL": 538
+  "NCAAF": 1154,
+  "NCAAB": 434,
+  "NBA": 393,
+  "NFL": 782
  }
 }
