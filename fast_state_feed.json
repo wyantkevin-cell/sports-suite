@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:48:42.972585+00:00",
+ "generated_at": "2026-12-25T21:50:38.522405+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,14 +39,14 @@
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "9:44 - 1st Quarter",
+   "detail": "8:50 - 1st Quarter",
    "period": 1,
-   "clock": "9:44",
+   "clock": "8:50",
    "teams": [
     {
      "name": "Denver Broncos",
      "abbr": "DEN",
-     "score": 0,
+     "score": 3,
      "home_away": "home",
      "id": "7"
     },
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Denver Broncos",
-   "down_distance": "2nd & Goal at BUF 4",
-   "last_play": " (Shotgun) B.Nix pass incomplete short right to C.Sutton (D.Igbinosun).",
-   "last_play_id": "401873142273",
+   "down_distance": null,
+   "last_play": "Official Timeout at 08:50.",
+   "last_play_id": "401873142367",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5356,
-    "awayWinPercentage": 0.46440000000000003,
+    "homeWinPercentage": 0.4717,
+    "awayWinPercentage": 0.5283,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:44:38.084789+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 102,
-   "to": 108,
-   "detail": "7:57 - 4th Quarter",
-   "last_play": "Tim Hardaway Jr. makes 26-foot three point jumper (Bobby Portis assists)"
-  },
-  {
-   "ts": "2026-12-25T21:44:38.084818+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Miami Heat",
-   "from": 61,
-   "to": 69,
-   "detail": "7:57 - 4th Quarter",
-   "last_play": "Tim Hardaway Jr. makes 26-foot three point jumper (Bobby Portis assists)"
-  },
-  {
-   "ts": "2026-12-25T21:44:38.084824+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "7:57 - 4th Quarter",
-   "possession": null,
-   "last_play": "Tim Hardaway Jr. makes 26-foot three point jumper (Bobby Portis assists)"
-  },
-  {
-   "ts": "2026-12-25T21:44:38.084830+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "13:09 - 1st Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " (Shotgun) B.Nix pass incomplete short middle to J.Waddle."
-  },
   {
    "ts": "2026-12-25T21:46:40.005960+00:00",
    "type": "score",
@@ -178,14 +142,32 @@
    "detail": "9:44 - 1st Quarter",
    "possession": "Denver Broncos",
    "last_play": " (Shotgun) B.Nix pass incomplete short right to C.Sutton (D.Igbinosun)."
+  },
+  {
+   "ts": "2026-12-25T21:50:38.515674+00:00",
+   "type": "score",
+   "game": "Buffalo Bills at Denver Broncos",
+   "team": "Denver Broncos",
+   "from": 0,
+   "to": 3,
+   "detail": "8:50 - 1st Quarter",
+   "last_play": "Official Timeout at 08:50."
+  },
+  {
+   "ts": "2026-12-25T21:50:38.515702+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "8:50 - 1st Quarter",
+   "possession": "Denver Broncos",
+   "last_play": "Official Timeout at 08:50."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1013,
-  "NCAAB": 732,
-  "NBA": 803,
-  "NFL": 741
+  "NCAAF": 904,
+  "NCAAB": 703,
+  "NBA": 804,
+  "NFL": 844
  }
 }
