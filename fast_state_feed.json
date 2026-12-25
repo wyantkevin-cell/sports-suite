@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T00:28:41.939715+00:00",
+ "generated_at": "2026-12-25T00:30:39.275010+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "7:16 - 1st Quarter",
+   "detail": "6:11 - 1st Quarter",
    "period": 1,
-   "clock": "7:16",
+   "clock": "6:11",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,22 +25,19 @@
      "id": "21"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(C. DiLeva KICK)",
-   "last_play_id": "-90054947",
-   "win_prob": {}
+   "possession": "UNLV Rebels",
+   "down_distance": "1st & 10 at UNLV 36",
+   "last_play": "(06:42) Shotgun #0 J.Glover rush right for 9 yards gain to the UNLV36 (#14 I.Green), 1ST DOWN",
+   "last_play_id": "401874416134",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.5993,
+    "awayWinPercentage": 0.40069999999999995,
+    "secondsLeft": 3097
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:24:38.225416+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "7:16 - 1st Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "(07:47) No Huddle-Shotgun #11 S.Saunders pass complete deep right to #10 P.Threatt caught at UNLV47, for 31 yards to the UNLV47 (#1 M.Bin-Wahad), 1ST DOWN"
-  },
   {
    "ts": "2026-12-25T00:26:41.206926+00:00",
    "type": "score",
@@ -58,14 +55,22 @@
    "detail": "7:16 - 1st Quarter",
    "possession": null,
    "last_play": "(C. DiLeva KICK)"
+  },
+  {
+   "ts": "2026-12-25T00:30:39.268965+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "6:11 - 1st Quarter",
+   "possession": "UNLV Rebels",
+   "last_play": "(06:42) Shotgun #0 J.Glover rush right for 9 yards gain to the UNLV36 (#14 I.Green), 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1567,
-  "NCAAB": 690,
-  "NBA": 680,
-  "NFL": 988
+  "NCAAF": 1244,
+  "NCAAB": 609,
+  "NBA": 551,
+  "NFL": 1061
  }
 }
