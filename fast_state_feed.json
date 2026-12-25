@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:24:39.786020+00:00",
+ "generated_at": "2026-12-25T23:26:43.699489+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "12:54 - 3rd Quarter",
+   "detail": "11:30 - 3rd Quarter",
    "period": 3,
-   "clock": "12:54",
+   "clock": "11:30",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,46 +59,18 @@
     }
    ],
    "possession": "Buffalo Bills",
-   "down_distance": "3rd & 6 at DEN 46",
-   "last_play": " J.Allen pass incomplete short right [D.Tillman].",
-   "last_play_id": "4018731422421",
+   "down_distance": "2nd & 1 at DEN 29",
+   "last_play": " J.Allen pass short middle to D.Kincaid to DEN 29 for 9 yards (T.Hufanga; J.Strnad).",
+   "last_play_id": "4018731422469",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2735,
-    "awayWinPercentage": 0.7264999999999999,
+    "homeWinPercentage": 0.2078,
+    "awayWinPercentage": 0.7922,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:20:42.924262+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 55,
-   "to": 59,
-   "detail": "59.9 - 2nd Quarter",
-   "last_play": "VJ Edgecombe offensive rebound"
-  },
-  {
-   "ts": "2026-12-25T23:20:42.924290+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 59,
-   "to": 61,
-   "detail": "59.9 - 2nd Quarter",
-   "last_play": "VJ Edgecombe offensive rebound"
-  },
-  {
-   "ts": "2026-12-25T23:20:42.924295+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "59.9 - 2nd Quarter",
-   "possession": null,
-   "last_play": "VJ Edgecombe offensive rebound"
-  },
   {
    "ts": "2026-12-25T23:22:40.450269+00:00",
    "type": "score",
@@ -150,14 +122,22 @@
    "detail": "12:54 - 3rd Quarter",
    "possession": "Buffalo Bills",
    "last_play": " J.Allen pass incomplete short right [D.Tillman]."
+  },
+  {
+   "ts": "2026-12-25T23:26:43.697681+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "11:30 - 3rd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " J.Allen pass short middle to D.Kincaid to DEN 29 for 9 yards (T.Hufanga; J.Strnad)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1335,
-  "NCAAB": 781,
-  "NBA": 857,
-  "NFL": 689
+  "NCAAF": 1179,
+  "NCAAB": 607,
+  "NBA": 668,
+  "NFL": 986
  }
 }
