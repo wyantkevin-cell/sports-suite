@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T22:06:38.518326+00:00",
+ "generated_at": "2026-12-25T22:08:44.518861+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "1:06 - 1st Quarter",
+   "detail": "0:58 - 1st Quarter",
    "period": 1,
-   "clock": "1:06",
+   "clock": "0:58",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -26,44 +26,18 @@
     }
    ],
    "possession": "Denver Broncos",
-   "down_distance": "2nd & 10 at DEN 43",
-   "last_play": " (Shotgun) B.Nix pass incomplete deep left to E.Engram (C.Bishop).",
-   "last_play_id": "401873142748",
+   "down_distance": "3rd & 12 at DEN 41",
+   "last_play": " (Shotgun) B.Nix pass short middle to C.Sutton to DEN 41 for 8 yards (T.Bernard).",
+   "last_play_id": "401873142811",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4373,
-    "awayWinPercentage": 0.5627,
+    "homeWinPercentage": 0.4174,
+    "awayWinPercentage": 0.5826,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:02:40.547675+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Miami Heat",
-   "from": 82,
-   "to": 85,
-   "detail": "End of 4th Quarter",
-   "last_play": "End of the 4th Quarter"
-  },
-  {
-   "ts": "2026-12-25T22:02:40.547703+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "End of 4th Quarter",
-   "possession": null,
-   "last_play": "End of the 4th Quarter"
-  },
-  {
-   "ts": "2026-12-25T22:02:40.547709+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "3:54 - 1st Quarter",
-   "possession": null,
-   "last_play": "T.Doman kicks 55 yards from BUF 35 to DEN 10. T.Badie MUFFS catch, ball out of bounds at DEN 11."
-  },
   {
    "ts": "2026-12-25T22:04:43.678762+00:00",
    "type": "play",
@@ -79,14 +53,22 @@
    "detail": "1:06 - 1st Quarter",
    "possession": "Denver Broncos",
    "last_play": " (Shotgun) B.Nix pass incomplete deep left to E.Engram (C.Bishop)."
+  },
+  {
+   "ts": "2026-12-25T22:08:44.513543+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "0:58 - 1st Quarter",
+   "possession": "Denver Broncos",
+   "last_play": " (Shotgun) B.Nix pass short middle to C.Sutton to DEN 41 for 8 yards (T.Bernard)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1041,
-  "NCAAB": 637,
-  "NBA": 705,
-  "NFL": 976
+  "NCAAF": 888,
+  "NCAAB": 872,
+  "NBA": 847,
+  "NFL": 878
  }
 }
