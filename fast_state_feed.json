@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T01:24:40.052316+00:00",
+ "generated_at": "2026-12-25T01:26:40.438259+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "3:05 - 2nd Quarter",
+   "detail": "3:01 - 2nd Quarter",
    "period": 2,
-   "clock": "3:05",
+   "clock": "3:01",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -56,43 +56,17 @@
    ],
    "possession": "Philadelphia Eagles",
    "down_distance": "1st & 10 at PHI 6",
-   "last_play": "K.Kroeger punts 32 yards to PHI 6, Center-A.Brinkman, downed by HST-T.Smith.",
-   "last_play_id": "401873140316",
+   "last_play": "Official Timeout at 09:02.",
+   "last_play_id": "401873140326",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2616,
-    "awayWinPercentage": 0.7384,
+    "homeWinPercentage": 0.2619,
+    "awayWinPercentage": 0.7381,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:20:39.356954+00:00",
-   "type": "score",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "team": "San Diego State Aztecs",
-   "from": 22,
-   "to": 25,
-   "detail": "4:21 - 2nd Quarter",
-   "last_play": "(04:21) #96 C.DiLeva field goal attempt from 23 yards GOOD (H: #89 T.Dorje, LS: #64 C.Poulson), clock 04:21"
-  },
-  {
-   "ts": "2026-12-25T01:20:39.356984+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "4:21 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(04:21) #96 C.DiLeva field goal attempt from 23 yards GOOD (H: #89 T.Dorje, LS: #64 C.Poulson), clock 04:21"
-  },
-  {
-   "ts": "2026-12-25T01:20:39.356991+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "12:44 - 1st Quarter",
-   "possession": "Houston Texans",
-   "last_play": " W.Marks left tackle to HST 41 for 5 yards (A.Ebiketie)."
-  },
   {
    "ts": "2026-12-25T01:22:41.040195+00:00",
    "type": "play",
@@ -134,14 +108,22 @@
    "detail": "9:02 - 1st Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": "K.Kroeger punts 32 yards to PHI 6, Center-A.Brinkman, downed by HST-T.Smith."
+  },
+  {
+   "ts": "2026-12-25T01:26:40.432821+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "9:02 - 1st Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": "Official Timeout at 09:02."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1034,
-  "NCAAB": 1219,
-  "NBA": 1008,
-  "NFL": 1162
+  "NCAAF": 1191,
+  "NCAAB": 478,
+  "NBA": 595,
+  "NFL": 796
  }
 }
