@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T00:52:39.434078+00:00",
+ "generated_at": "2026-12-25T00:54:39.550157+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "12:19 - 2nd Quarter",
+   "detail": "11:43 - 2nd Quarter",
    "period": 2,
-   "clock": "12:19",
+   "clock": "11:43",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -20,32 +20,19 @@
     {
      "name": "San Diego State Aztecs",
      "abbr": "SDSU",
-     "score": 7,
+     "score": 14,
      "home_away": "away",
      "id": "21"
     }
    ],
-   "possession": "San Diego State Aztecs",
-   "down_distance": "1st & Goal at UNLV 2",
-   "last_play": "(12:23) Shotgun #21 J.Kinnard rush middle for 53 yards gain to the UNLV04, out of bounds at UNLV04, 1ST DOWN",
-   "last_play_id": "401874416242",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.605,
-    "awayWinPercentage": 0.395,
-    "secondsLeft": 2539
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(C. DiLeva KICK)",
+   "last_play_id": "-90055077",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:48:41.585433+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "13:10 - 2nd Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "Timeout UNLV, clock 13:11"
-  },
   {
    "ts": "2026-12-25T00:52:39.433508+00:00",
    "type": "play",
@@ -53,14 +40,32 @@
    "detail": "12:19 - 2nd Quarter",
    "possession": "San Diego State Aztecs",
    "last_play": "(12:23) Shotgun #21 J.Kinnard rush middle for 53 yards gain to the UNLV04, out of bounds at UNLV04, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-25T00:54:39.549447+00:00",
+   "type": "score",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "team": "San Diego State Aztecs",
+   "from": 7,
+   "to": 14,
+   "detail": "11:43 - 2nd Quarter",
+   "last_play": "(C. DiLeva KICK)"
+  },
+  {
+   "ts": "2026-12-25T00:54:39.549475+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "11:43 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(C. DiLeva KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 846,
-  "NCAAB": 836,
-  "NBA": 555,
-  "NFL": 681
+  "NCAAF": 1131,
+  "NCAAB": 768,
+  "NBA": 712,
+  "NFL": 915
  }
 }
