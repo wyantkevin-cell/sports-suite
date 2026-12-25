@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-25T23:14:40.775842+00:00",
+ "generated_at": "2026-12-25T23:16:43.132487+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "3:33 - 2nd Quarter",
+   "detail": "2:20 - 2nd Quarter",
    "period": 2,
-   "clock": "3:33",
+   "clock": "2:20",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 51,
+     "score": 54,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 53,
+     "score": 58,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ziaire Williams shooting foul",
-   "last_play_id": "401909099332",
+   "last_play": "Jake LaRavia makes 24-foot three point jumper (Quentin Grimes assists)",
+   "last_play_id": "401909099351",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.425,
-    "awayWinPercentage": 0.575
+    "homeWinPercentage": 0.359,
+    "awayWinPercentage": 0.641
    }
   },
   {
@@ -71,14 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:10:42.858868+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "4:59 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Lakers Full timeout"
-  },
   {
    "ts": "2026-12-25T23:12:41.586300+00:00",
    "type": "score",
@@ -124,14 +116,42 @@
    "detail": "3:33 - 2nd Quarter",
    "possession": null,
    "last_play": "Ziaire Williams shooting foul"
+  },
+  {
+   "ts": "2026-12-25T23:16:43.131756+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 51,
+   "to": 54,
+   "detail": "2:20 - 2nd Quarter",
+   "last_play": "Jake LaRavia makes 24-foot three point jumper (Quentin Grimes assists)"
+  },
+  {
+   "ts": "2026-12-25T23:16:43.131783+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 53,
+   "to": 58,
+   "detail": "2:20 - 2nd Quarter",
+   "last_play": "Jake LaRavia makes 24-foot three point jumper (Quentin Grimes assists)"
+  },
+  {
+   "ts": "2026-12-25T23:16:43.131788+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "2:20 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Jake LaRavia makes 24-foot three point jumper (Quentin Grimes assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1491,
-  "NCAAB": 499,
-  "NBA": 1177,
-  "NFL": 801
+  "NCAAF": 943,
+  "NCAAB": 432,
+  "NBA": 445,
+  "NFL": 1127
  }
 }
