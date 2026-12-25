@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T17:30:40.523537+00:00",
+ "generated_at": "2026-12-25T17:32:39.837675+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "3:23 - 1st Quarter",
+   "detail": "2:31 - 1st Quarter",
    "period": 1,
-   "clock": "3:23",
+   "clock": "2:31",
    "teams": [
     {
      "name": "New York Knicks",
@@ -27,34 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Devin Vassell misses shot",
-   "last_play_id": "401909097103",
+   "last_play": "OG Anunoby loose ball foul",
+   "last_play_id": "401909097117",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.335,
-    "awayWinPercentage": 0.665
+    "homeWinPercentage": 0.282,
+    "awayWinPercentage": 0.718
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T17:26:39.614011+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 13,
-   "to": 15,
-   "detail": "5:15 - 1st Quarter",
-   "last_play": "Knicks Full timeout"
-  },
-  {
-   "ts": "2026-12-25T17:26:39.614051+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "5:15 - 1st Quarter",
-   "possession": null,
-   "last_play": "Knicks Full timeout"
-  },
   {
    "ts": "2026-12-25T17:30:40.523005+00:00",
    "type": "play",
@@ -62,14 +44,22 @@
    "detail": "3:23 - 1st Quarter",
    "possession": null,
    "last_play": "Devin Vassell misses shot"
+  },
+  {
+   "ts": "2026-12-25T17:32:39.835037+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "2:31 - 1st Quarter",
+   "possession": null,
+   "last_play": "OG Anunoby loose ball foul"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1112,
-  "NCAAB": 835,
-  "NBA": 561,
-  "NFL": 860
+  "NCAAF": 1300,
+  "NCAAB": 641,
+  "NBA": 786,
+  "NFL": 882
  }
 }
