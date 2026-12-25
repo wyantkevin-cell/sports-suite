@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T00:44:41.113009+00:00",
+ "generated_at": "2026-12-25T00:46:39.601114+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "14:59 - 2nd Quarter",
+   "detail": "13:40 - 2nd Quarter",
    "period": 2,
-   "clock": "14:59",
+   "clock": "13:40",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,27 +25,19 @@
      "id": "21"
     }
    ],
-   "possession": "San Diego State Aztecs",
-   "down_distance": "4th & 6 at UNLV 36",
-   "last_play": "End of 1st quarter.",
-   "last_play_id": "401874416203",
+   "possession": "UNLV Rebels",
+   "down_distance": "3rd & 12 at UNLV 34",
+   "last_play": "(14:18) Shotgun #11 J.Arnold sacked for loss of 2 yards to the UNLV34 (#41 A.Lash, #91 A.Comier)",
+   "last_play_id": "401874416217",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7377,
-    "awayWinPercentage": 0.2623,
-    "secondsLeft": 2700
+    "homeWinPercentage": 0.7379,
+    "awayWinPercentage": 0.2621,
+    "secondsLeft": 2648
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:40:40.308983+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "0:30 - 1st Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "(00:35) Shotgun #7 L.Sutton rush middle for 3 yards gain to the UNLV36 (#4 T.Nkuba)"
-  },
   {
    "ts": "2026-12-25T00:42:45.465561+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "End of 1st Quarter",
    "possession": "San Diego State Aztecs",
    "last_play": "End of 1st quarter."
+  },
+  {
+   "ts": "2026-12-25T00:46:39.600568+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "13:40 - 2nd Quarter",
+   "possession": "UNLV Rebels",
+   "last_play": "(14:18) Shotgun #11 J.Arnold sacked for loss of 2 yards to the UNLV34 (#41 A.Lash, #91 A.Comier)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1276,
-  "NCAAB": 555,
+  "NCAAF": 1330,
+  "NCAAB": 653,
   "NBA": 640,
-  "NFL": 832
+  "NFL": 696
  }
 }
