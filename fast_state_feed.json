@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T17:40:38.390491+00:00",
+ "generated_at": "2026-12-25T17:42:41.596833+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "End of 1st Quarter",
-   "period": 1,
-   "clock": "0.0",
+   "detail": "11:42 - 2nd Quarter",
+   "period": 2,
+   "clock": "11:42",
    "teams": [
     {
      "name": "New York Knicks",
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 1st Quarter",
-   "last_play_id": "401909097150",
+   "last_play": "Tyler Kolek enters the game for Jalen Brunson",
+   "last_play_id": "401909097159",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.331,
@@ -37,34 +37,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T17:36:39.179883+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "New York Knicks",
-   "from": 14,
-   "to": 16,
-   "detail": "50.1 - 1st Quarter",
-   "last_play": "Karl-Anthony Towns enters the game for James Wiseman"
-  },
-  {
-   "ts": "2026-12-25T17:36:39.179913+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 19,
-   "to": 20,
-   "detail": "50.1 - 1st Quarter",
-   "last_play": "Karl-Anthony Towns enters the game for James Wiseman"
-  },
-  {
-   "ts": "2026-12-25T17:36:39.179918+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "50.1 - 1st Quarter",
-   "possession": null,
-   "last_play": "Karl-Anthony Towns enters the game for James Wiseman"
-  },
   {
    "ts": "2026-12-25T17:38:38.958789+00:00",
    "type": "score",
@@ -92,14 +64,22 @@
    "detail": "End of 1st Quarter",
    "possession": null,
    "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-25T17:42:41.591129+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "11:42 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Tyler Kolek enters the game for Jalen Brunson"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1293,
-  "NCAAB": 526,
-  "NBA": 779,
-  "NFL": 647
+  "NCAAF": 1341,
+  "NCAAB": 623,
+  "NBA": 850,
+  "NFL": 1016
  }
 }
