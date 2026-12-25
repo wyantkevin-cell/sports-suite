@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T01:42:41.135714+00:00",
+ "generated_at": "2026-12-25T01:44:39.326778+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "End of 2nd Quarter",
+   "detail": "7:20 - 2nd Quarter",
    "period": 2,
-   "clock": "0:00",
+   "clock": "7:20",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "2:45 - 1st Quarter",
+   "detail": "2:10 - 1st Quarter",
    "period": 1,
-   "clock": "2:45",
+   "clock": "2:10",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -60,44 +60,18 @@
     }
    ],
    "possession": "Houston Texans",
-   "down_distance": "1st & 10 at HOU 12",
-   "last_play": "Official Timeout at 02:45.",
-   "last_play_id": "401873140741",
+   "down_distance": "2nd & 7 at HOU 27",
+   "last_play": " (Shotgun) E.Demercado left tackle to HST 27 for 3 yards (T.Robinson).",
+   "last_play_id": "401873140781",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1502,
-    "awayWinPercentage": 0.8498,
+    "homeWinPercentage": 0.146,
+    "awayWinPercentage": 0.854,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:38:41.225322+00:00",
-   "type": "score",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "team": "UNLV Rebels",
-   "from": 20,
-   "to": 26,
-   "detail": "0:17 - 2nd Quarter",
-   "last_play": "(00:23) Shotgun #11 J.Arnold pass complete short middle to #9 J.Thomas caught at SDSU05, for 22 yards to the SDSU00 TOUCHDOWN, clock 00:17, 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-25T01:38:41.225359+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "0:17 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(00:23) Shotgun #11 J.Arnold pass complete short middle to #9 J.Thomas caught at SDSU05, for 22 yards to the SDSU00 TOUCHDOWN, clock 00:17, 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-25T01:38:41.225366+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "4:14 - 1st Quarter",
-   "possession": null,
-   "last_play": "K.Fairbairn kicks 65 yards from HST 35 to end zone, Touchback to the PHI 35."
-  },
   {
    "ts": "2026-12-25T01:40:40.274427+00:00",
    "type": "play",
@@ -129,14 +103,22 @@
    "detail": "2:45 - 1st Quarter",
    "possession": "Houston Texans",
    "last_play": "Official Timeout at 02:45."
+  },
+  {
+   "ts": "2026-12-25T01:44:39.319971+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "2:10 - 1st Quarter",
+   "possession": "Houston Texans",
+   "last_play": " (Shotgun) E.Demercado left tackle to HST 27 for 3 yards (T.Robinson)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1081,
-  "NCAAB": 866,
-  "NBA": 932,
-  "NFL": 876
+  "NCAAF": 1256,
+  "NCAAB": 457,
+  "NBA": 772,
+  "NFL": 768
  }
 }
