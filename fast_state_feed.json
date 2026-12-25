@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:52:39.495956+00:00",
+ "generated_at": "2026-12-25T01:54:38.995419+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "14:22 - 2nd Quarter",
+   "detail": "12:56 - 2nd Quarter",
    "period": 2,
-   "clock": "14:22",
+   "clock": "12:56",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,27 +59,19 @@
      "id": "34"
     }
    ],
-   "possession": "Philadelphia Eagles",
-   "down_distance": "4th & 10 at PHI 26",
-   "last_play": " (Shotgun) T.McKee sacked at PHI 26 for -7 yards (D.Hunter).",
-   "last_play_id": "401873140944",
+   "possession": "Houston Texans",
+   "down_distance": "2nd & 8 at HOU 18",
+   "last_play": "W.Marks up the middle to HST 18 for 2 yards (A.Epenesa; K.James-Newby).",
+   "last_play_id": "401873140990",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1361,
-    "awayWinPercentage": 0.8639,
+    "homeWinPercentage": 0.1565,
+    "awayWinPercentage": 0.8435,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:48:40.290024+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "15:00 - 2nd Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": "END QUARTER 1"
-  },
   {
    "ts": "2026-12-25T01:52:39.485094+00:00",
    "type": "play",
@@ -87,14 +79,22 @@
    "detail": "14:22 - 2nd Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": " (Shotgun) T.McKee sacked at PHI 26 for -7 yards (D.Hunter)."
+  },
+  {
+   "ts": "2026-12-25T01:54:38.992748+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "12:56 - 2nd Quarter",
+   "possession": "Houston Texans",
+   "last_play": "W.Marks up the middle to HST 18 for 2 yards (A.Epenesa; K.James-Newby)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1199,
-  "NCAAB": 680,
-  "NBA": 710,
-  "NFL": 914
+  "NCAAF": 1216,
+  "NCAAB": 690,
+  "NBA": 586,
+  "NFL": 761
  }
 }
