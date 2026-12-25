@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T21:16:40.543619+00:00",
+ "generated_at": "2026-12-25T21:18:41.914997+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "7:31 - 3rd Quarter",
+   "detail": "6:57 - 3rd Quarter",
    "period": 3,
-   "clock": "7:31",
+   "clock": "6:57",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -20,15 +20,15 @@
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 41,
+     "score": 42,
      "home_away": "away",
      "id": "14"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Heat defensive team rebound",
-   "last_play_id": "401909098391",
+   "last_play": "Celtics offensive team rebound",
+   "last_play_id": "401909098407",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -37,24 +37,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:12:41.841612+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 64,
-   "to": 66,
-   "detail": "9:03 - 3rd Quarter",
-   "last_play": "Heat Full timeout"
-  },
-  {
-   "ts": "2026-12-25T21:12:41.841651+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "9:03 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Heat Full timeout"
-  },
   {
    "ts": "2026-12-25T21:16:40.537305+00:00",
    "type": "score",
@@ -72,14 +54,32 @@
    "detail": "7:31 - 3rd Quarter",
    "possession": null,
    "last_play": "Heat defensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T21:18:41.912506+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Miami Heat",
+   "from": 41,
+   "to": 42,
+   "detail": "6:57 - 3rd Quarter",
+   "last_play": "Celtics offensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T21:18:41.912535+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "6:57 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Celtics offensive team rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1169,
-  "NCAAB": 518,
-  "NBA": 1075,
-  "NFL": 962
+  "NCAAF": 1184,
+  "NCAAB": 638,
+  "NBA": 570,
+  "NFL": 812
  }
 }
