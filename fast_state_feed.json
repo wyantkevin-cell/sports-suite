@@ -1,60 +1,42 @@
 {
- "generated_at": "2026-12-25T17:56:40.189739+00:00",
+ "generated_at": "2026-12-25T17:58:38.749198+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "5:36 - 2nd Quarter",
+   "detail": "4:42 - 2nd Quarter",
    "period": 2,
-   "clock": "5:36",
+   "clock": "4:42",
    "teams": [
     {
      "name": "New York Knicks",
      "abbr": "NY",
-     "score": 28,
+     "score": 31,
      "home_away": "home",
      "id": "18"
     },
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 37,
+     "score": 39,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Knicks offensive team rebound",
-   "last_play_id": "401909097242",
+   "last_play": "Jose Alvarado makes 14-foot pullup jump shot",
+   "last_play_id": "401909097258",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.193,
-    "awayWinPercentage": 0.8069999999999999
+    "homeWinPercentage": 0.237,
+    "awayWinPercentage": 0.763
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T17:52:40.318104+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "New York Knicks",
-   "from": 24,
-   "to": 28,
-   "detail": "6:43 - 2nd Quarter",
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-25T17:52:40.318140+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "6:43 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Spurs Full timeout"
-  },
   {
    "ts": "2026-12-25T17:56:40.183825+00:00",
    "type": "score",
@@ -72,14 +54,42 @@
    "detail": "5:36 - 2nd Quarter",
    "possession": null,
    "last_play": "Knicks offensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T17:58:38.748630+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "New York Knicks",
+   "from": 28,
+   "to": 31,
+   "detail": "4:42 - 2nd Quarter",
+   "last_play": "Jose Alvarado makes 14-foot pullup jump shot"
+  },
+  {
+   "ts": "2026-12-25T17:58:38.748661+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "San Antonio Spurs",
+   "from": 37,
+   "to": 39,
+   "detail": "4:42 - 2nd Quarter",
+   "last_play": "Jose Alvarado makes 14-foot pullup jump shot"
+  },
+  {
+   "ts": "2026-12-25T17:58:38.748666+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "4:42 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Jose Alvarado makes 14-foot pullup jump shot"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1216,
-  "NCAAB": 448,
-  "NBA": 878,
-  "NFL": 956
+  "NCAAF": 1260,
+  "NCAAB": 517,
+  "NBA": 682,
+  "NFL": 671
  }
 }
