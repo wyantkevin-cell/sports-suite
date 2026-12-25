@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:28:47.202347+00:00",
+ "generated_at": "2026-12-25T20:30:41.318894+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Neemias Queta 3 second turnover",
-   "last_play_id": "401909098236",
+   "last_play": "Celtics Full timeout",
+   "last_play_id": "401909098237",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.885,
@@ -46,7 +46,7 @@
     {
      "name": "Chicago Bears",
      "abbr": "CHI",
-     "score": 20,
+     "score": 21,
      "home_away": "home",
      "id": "3"
     },
@@ -58,55 +58,19 @@
      "id": "9"
     }
    ],
-   "possession": null,
+   "possession": "Chicago Bears",
    "down_distance": null,
-   "last_play": " D.Swift right end for 19 yards, TOUCHDOWN.",
-   "last_play_id": "4018731413429",
+   "last_play": "Official Timeout at 09:32.",
+   "last_play_id": "4018731413460",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9355,
-    "awayWinPercentage": 0.0645,
+    "homeWinPercentage": 0.936,
+    "awayWinPercentage": 0.06399999999999995,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T20:24:42.368847+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 38,
-   "to": 40,
-   "detail": "8:15 - 2nd Quarter",
-   "last_play": "Neemias Queta defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T20:24:42.368895+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Miami Heat",
-   "from": 24,
-   "to": 25,
-   "detail": "8:15 - 2nd Quarter",
-   "last_play": "Neemias Queta defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T20:24:42.368899+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "8:15 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Neemias Queta defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T20:24:42.368905+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "12:30 - 4th Quarter",
-   "possession": "Chicago Bears",
-   "last_play": "(Shotgun) C.Williams pass short middle to L.Burden to GB 30 for 5 yards (X.McKinney; I.McDuffie). CHI-K.Monangai was injured during the play."
-  },
   {
    "ts": "2026-12-25T20:26:40.162689+00:00",
    "type": "score",
@@ -178,14 +142,40 @@
    "detail": "9:32 - 4th Quarter",
    "possession": null,
    "last_play": " D.Swift right end for 19 yards, TOUCHDOWN."
+  },
+  {
+   "ts": "2026-12-25T20:30:41.313038+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "6:20 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Celtics Full timeout"
+  },
+  {
+   "ts": "2026-12-25T20:30:41.313068+00:00",
+   "type": "score",
+   "game": "Green Bay Packers at Chicago Bears",
+   "team": "Chicago Bears",
+   "from": 20,
+   "to": 21,
+   "detail": "9:32 - 4th Quarter",
+   "last_play": "Official Timeout at 09:32."
+  },
+  {
+   "ts": "2026-12-25T20:30:41.313075+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "9:32 - 4th Quarter",
+   "possession": "Chicago Bears",
+   "last_play": "Official Timeout at 09:32."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 798,
-  "NCAAB": 1010,
-  "NBA": 621,
-  "NFL": 903
+  "NCAAF": 1130,
+  "NCAAB": 444,
+  "NBA": 715,
+  "NFL": 626
  }
 }
