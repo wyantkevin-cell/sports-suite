@@ -1,14 +1,48 @@
 {
- "generated_at": "2026-12-25T17:10:43.993709+00:00",
+ "generated_at": "2026-12-25T17:12:41.205345+00:00",
  "source": "fast_state_espn",
- "live_games": [],
+ "live_games": [
+  {
+   "sport": "NBA",
+   "espn_id": "401909097",
+   "name": "San Antonio Spurs at New York Knicks",
+   "detail": "10:20 - 1st Quarter",
+   "period": 1,
+   "clock": "10:20",
+   "teams": [
+    {
+     "name": "New York Knicks",
+     "abbr": "NY",
+     "score": 4,
+     "home_away": "home",
+     "id": "18"
+    },
+    {
+     "name": "San Antonio Spurs",
+     "abbr": "SA",
+     "score": 0,
+     "home_away": "away",
+     "id": "24"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Victor Wembanyama defensive rebound",
+   "last_play_id": "40190909716",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.485,
+    "awayWinPercentage": 0.515
+   }
+  }
+ ],
  "events": [],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1406,
-  "NCAAB": 843,
-  "NBA": 478,
-  "NFL": 815
+  "NCAAF": 1105,
+  "NCAAB": 625,
+  "NBA": 927,
+  "NFL": 1172
  }
 }
