@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T23:20:42.926317+00:00",
+ "generated_at": "2026-12-25T23:22:40.461022+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "59.9 - 2nd Quarter",
+   "detail": "0.1 - 2nd Quarter",
    "period": 2,
-   "clock": "59.9",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 59,
+     "score": 61,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 61,
+     "score": 63,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "VJ Edgecombe offensive rebound",
-   "last_play_id": "401909099380",
+   "last_play": "Quentin Grimes misses shot",
+   "last_play_id": "401909099400",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.49,
-    "awayWinPercentage": 0.51
+    "homeWinPercentage": 0.428,
+    "awayWinPercentage": 0.5720000000000001
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "14:52 - 3rd Quarter",
+   "period": 3,
+   "clock": "14:52",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -58,47 +58,19 @@
      "id": "2"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "END QUARTER 2",
-   "last_play_id": "4018731422285",
+   "possession": "Buffalo Bills",
+   "down_distance": "2nd & 9 at BUF 27",
+   "last_play": " J.Allen pass short right to D.Kincaid to BUF 27 for 1 yard (Q.Robinson).",
+   "last_play_id": "4018731422344",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3125,
-    "awayWinPercentage": 0.6875,
+    "homeWinPercentage": 0.3085,
+    "awayWinPercentage": 0.6915,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:16:43.131756+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 51,
-   "to": 54,
-   "detail": "2:20 - 2nd Quarter",
-   "last_play": "Jake LaRavia makes 24-foot three point jumper (Quentin Grimes assists)"
-  },
-  {
-   "ts": "2026-12-25T23:16:43.131783+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 53,
-   "to": 58,
-   "detail": "2:20 - 2nd Quarter",
-   "last_play": "Jake LaRavia makes 24-foot three point jumper (Quentin Grimes assists)"
-  },
-  {
-   "ts": "2026-12-25T23:16:43.131788+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "2:20 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Jake LaRavia makes 24-foot three point jumper (Quentin Grimes assists)"
-  },
   {
    "ts": "2026-12-25T23:18:40.141035+00:00",
    "type": "score",
@@ -154,14 +126,50 @@
    "detail": "59.9 - 2nd Quarter",
    "possession": null,
    "last_play": "VJ Edgecombe offensive rebound"
+  },
+  {
+   "ts": "2026-12-25T23:22:40.450269+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 59,
+   "to": 61,
+   "detail": "0.1 - 2nd Quarter",
+   "last_play": "Quentin Grimes misses shot"
+  },
+  {
+   "ts": "2026-12-25T23:22:40.450306+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 61,
+   "to": 63,
+   "detail": "0.1 - 2nd Quarter",
+   "last_play": "Quentin Grimes misses shot"
+  },
+  {
+   "ts": "2026-12-25T23:22:40.450310+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "0.1 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Quentin Grimes misses shot"
+  },
+  {
+   "ts": "2026-12-25T23:22:40.450316+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "14:52 - 3rd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " J.Allen pass short right to D.Kincaid to BUF 27 for 1 yard (Q.Robinson)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1414,
-  "NCAAB": 536,
-  "NBA": 1002,
-  "NFL": 736
+  "NCAAF": 932,
+  "NCAAB": 567,
+  "NBA": 869,
+  "NFL": 900
  }
 }
