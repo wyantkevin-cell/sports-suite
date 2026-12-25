@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T01:02:40.739391+00:00",
+ "generated_at": "2026-12-25T01:04:38.396624+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "8:59 - 2nd Quarter",
+   "detail": "8:49 - 2nd Quarter",
    "period": 2,
-   "clock": "8:59",
+   "clock": "8:49",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -20,32 +20,19 @@
     {
      "name": "San Diego State Aztecs",
      "abbr": "SDSU",
-     "score": 14,
+     "score": 22,
      "home_away": "away",
      "id": "21"
     }
    ],
-   "possession": "San Diego State Aztecs",
-   "down_distance": "3rd & 12 at UNLV 33",
-   "last_play": "(08:59) No Huddle-Shotgun #11 S.Saunders pass incomplete short left",
-   "last_play_id": "401874416287",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5054,
-    "awayWinPercentage": 0.49460000000000004,
-    "secondsLeft": 2339
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(B. Nassar Run For Two-point Conversion)",
+   "last_play_id": "-90055125",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:58:39.904073+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "11:37 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(11:44) #96 C.DiLeva kickoff 65 yards to the UNLV00 #82 P.Zachary return 23 yards to the UNLV23 (#34 D.Harrington)"
-  },
   {
    "ts": "2026-12-25T01:00:39.807445+00:00",
    "type": "play",
@@ -61,14 +48,32 @@
    "detail": "8:59 - 2nd Quarter",
    "possession": "San Diego State Aztecs",
    "last_play": "(08:59) No Huddle-Shotgun #11 S.Saunders pass incomplete short left"
+  },
+  {
+   "ts": "2026-12-25T01:04:38.390438+00:00",
+   "type": "score",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "team": "San Diego State Aztecs",
+   "from": 14,
+   "to": 22,
+   "detail": "8:49 - 2nd Quarter",
+   "last_play": "(B. Nassar Run For Two-point Conversion)"
+  },
+  {
+   "ts": "2026-12-25T01:04:38.390474+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "8:49 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(B. Nassar Run For Two-point Conversion)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1088,
-  "NCAAB": 973,
-  "NBA": 1126,
-  "NFL": 906
+  "NCAAF": 1464,
+  "NCAAB": 653,
+  "NBA": 996,
+  "NFL": 710
  }
 }
