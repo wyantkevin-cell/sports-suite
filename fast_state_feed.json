@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T22:40:38.914797+00:00",
+ "generated_at": "2026-12-25T22:42:39.563363+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "2:09 - 1st Quarter",
+   "detail": "1:30 - 1st Quarter",
    "period": 1,
-   "clock": "2:09",
+   "clock": "1:30",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 32,
+     "score": 36,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 20,
+     "score": 22,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Kentavious Caldwell-Pope personal foul",
-   "last_play_id": "401909099145",
+   "last_play": "VJ Edgecombe makes free throw 2 of 2",
+   "last_play_id": "401909099154",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.841,
-    "awayWinPercentage": 0.15900000000000003
+    "homeWinPercentage": 0.815,
+    "awayWinPercentage": 0.18500000000000005
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "4:43 - 2nd Quarter",
+   "detail": "3:19 - 2nd Quarter",
    "period": 2,
-   "clock": "4:43",
+   "clock": "3:19",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,26 +59,18 @@
     }
    ],
    "possession": "Buffalo Bills",
-   "down_distance": "1st & Goal at DEN 4",
-   "last_play": " J.Cook left end to DEN 4 for 2 yards (D.Tillman; T.Hufanga).",
-   "last_play_id": "4018731421568",
+   "down_distance": "3rd & Goal at DEN 5",
+   "last_play": " J.Allen pass incomplete short left to D.Kincaid (R.Moss).",
+   "last_play_id": "4018731421624",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2825,
-    "awayWinPercentage": 0.7175,
+    "homeWinPercentage": 0.3154,
+    "awayWinPercentage": 0.6846,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:36:39.539313+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "5:48 - 2nd Quarter",
-   "possession": "Buffalo Bills",
-   "last_play": " (Shotgun) J.Allen scrambles right end to DEN 20 for 6 yards (D.Jones; N.Bonitto).\nPENALTY on DEN-P.Surtain, Defensive Holding, 5 yards, enforced at DEN 20."
-  },
   {
    "ts": "2026-12-25T22:38:39.702424+00:00",
    "type": "play",
@@ -130,14 +122,50 @@
    "detail": "4:43 - 2nd Quarter",
    "possession": "Buffalo Bills",
    "last_play": " J.Cook left end to DEN 4 for 2 yards (D.Tillman; T.Hufanga)."
+  },
+  {
+   "ts": "2026-12-25T22:42:39.556743+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 32,
+   "to": 36,
+   "detail": "1:30 - 1st Quarter",
+   "last_play": "VJ Edgecombe makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-25T22:42:39.556776+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 20,
+   "to": 22,
+   "detail": "1:30 - 1st Quarter",
+   "last_play": "VJ Edgecombe makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-25T22:42:39.556780+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "1:30 - 1st Quarter",
+   "possession": null,
+   "last_play": "VJ Edgecombe makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-25T22:42:39.556786+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "3:19 - 2nd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " J.Allen pass incomplete short left to D.Kincaid (R.Moss)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1076,
-  "NCAAB": 802,
-  "NBA": 836,
-  "NFL": 543
+  "NCAAF": 1588,
+  "NCAAB": 580,
+  "NBA": 600,
+  "NFL": 754
  }
 }
