@@ -6,33 +6,33 @@
     {
       "admission": "ev",
       "commence_time": "2026-12-25T19:30:00Z",
-      "edge_pp": 1.12,
-      "edge_pp_shrunk": 0.555,
+      "edge_pp": 1.19,
+      "edge_pp_shrunk": 0.595,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9619,
-        "novig_taker": -0.0951,
-        "prophetx_taker": 0.0133
+        "kalshi_taker": -0.9219,
+        "novig_taker": -0.0551,
+        "prophetx_taker": 0.0533
       },
-      "ev_pct": 3.52,
+      "ev_pct": 3.75,
       "event_id": "d60e7fc0690e4dff121a086395e24de4",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -1.26,
-        "novig_taker": 1.47,
-        "prophetx_taker": 1.81
+        "kalshi_taker": -1.03,
+        "novig_taker": 1.7,
+        "prophetx_taker": 2.04
       },
       "flagged_at": "2026-12-25T18:02:27.061123+00:00",
       "game": "Miami Heat @ Boston Celtics",
       "gate_qualifies_pp": false,
       "id": "8d4f7ec6031b3b5b",
-      "last_flagged_at": "2026-12-25T18:02:27.061123+00:00",
+      "last_flagged_at": "2026-12-25T18:17:27.100397+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.3286,
-      "pinnacle_last_update": "2026-12-25T18:02:21Z",
-      "pinnacle_quote_age_secs": 6.1,
+      "pinnacle_fair_prob": 0.3294,
+      "pinnacle_last_update": "2026-12-25T18:17:17Z",
+      "pinnacle_quote_age_secs": 10.1,
       "point": null,
-      "rank_score_pp": 0.0133,
+      "rank_score_pp": 0.0533,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
       "side": "Miami Heat",
@@ -46,7 +46,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-25T18:02:31.912692+00:00",
+  "generated_at": "2026-12-25T18:17:31.998616+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -68,7 +68,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-25T18:02:29.535105+00:00",
+  "snapshot_generated_at": "2026-12-25T18:17:29.195225+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
