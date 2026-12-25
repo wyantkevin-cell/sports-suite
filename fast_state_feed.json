@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-25T22:18:39.780737+00:00",
+ "generated_at": "2026-12-25T22:20:38.336974+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "9:02 - 1st Quarter",
+   "detail": "7:56 - 1st Quarter",
    "period": 1,
-   "clock": "9:02",
+   "clock": "7:56",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 7,
+     "score": 12,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 4,
+     "score": 5,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Quentin Grimes personal foul",
-   "last_play_id": "40190909936",
+   "last_play": "Jake LaRavia shooting foul",
+   "last_play_id": "40190909953",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.574,
-    "awayWinPercentage": 0.42600000000000005
+    "homeWinPercentage": 0.662,
+    "awayWinPercentage": 0.33799999999999997
    }
   },
   {
@@ -59,26 +59,18 @@
     }
    ],
    "possession": "Denver Broncos",
-   "down_distance": "1st & 10 at DEN 22",
-   "last_play": "Official Timeout at 13:51.",
-   "last_play_id": "4018731421027",
+   "down_distance": "2nd & 7 at DEN 25",
+   "last_play": " (Shotgun) B.Nix pass short right to J.Waddle pushed ob at DEN 25 for 3 yards (C.Benford).",
+   "last_play_id": "4018731421040",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4328,
-    "awayWinPercentage": 0.5671999999999999,
+    "homeWinPercentage": 0.4245,
+    "awayWinPercentage": 0.5755,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:14:39.730910+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "14:45 - 2nd Quarter",
-   "possession": "Buffalo Bills",
-   "last_play": "T.Grable reported in as eligible.  J.Cook right end pushed ob at DEN 43 for 24 yards (T.Hufanga). PENALTY on BUF, Offensive Holding, 10 yards, enforced at BUF 43."
-  },
   {
    "ts": "2026-12-25T22:16:39.685515+00:00",
    "type": "score",
@@ -150,14 +142,50 @@
    "detail": "13:51 - 2nd Quarter",
    "possession": "Denver Broncos",
    "last_play": "Official Timeout at 13:51."
+  },
+  {
+   "ts": "2026-12-25T22:20:38.331720+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 7,
+   "to": 12,
+   "detail": "7:56 - 1st Quarter",
+   "last_play": "Jake LaRavia shooting foul"
+  },
+  {
+   "ts": "2026-12-25T22:20:38.331745+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 4,
+   "to": 5,
+   "detail": "7:56 - 1st Quarter",
+   "last_play": "Jake LaRavia shooting foul"
+  },
+  {
+   "ts": "2026-12-25T22:20:38.331749+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "7:56 - 1st Quarter",
+   "possession": null,
+   "last_play": "Jake LaRavia shooting foul"
+  },
+  {
+   "ts": "2026-12-25T22:20:38.331754+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "13:51 - 2nd Quarter",
+   "possession": "Denver Broncos",
+   "last_play": " (Shotgun) B.Nix pass short right to J.Waddle pushed ob at DEN 25 for 3 yards (C.Benford)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1058,
-  "NCAAB": 658,
-  "NBA": 575,
-  "NFL": 643
+  "NCAAF": 1377,
+  "NCAAB": 513,
+  "NBA": 556,
+  "NFL": 653
  }
 }
