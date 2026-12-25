@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-25T23:16:43.132487+00:00",
+ "generated_at": "2026-12-25T23:18:40.144024+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "2:20 - 2nd Quarter",
+   "detail": "2:02 - 2nd Quarter",
    "period": 2,
-   "clock": "2:20",
+   "clock": "2:02",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 54,
+     "score": 55,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 58,
+     "score": 59,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jake LaRavia makes 24-foot three point jumper (Quentin Grimes assists)",
-   "last_play_id": "401909099351",
+   "last_play": "Tyrese Maxey shooting foul",
+   "last_play_id": "401909099362",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.359,
-    "awayWinPercentage": 0.641
+    "homeWinPercentage": 0.406,
+    "awayWinPercentage": 0.594
    }
   },
   {
@@ -71,24 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:12:41.586300+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 45,
-   "to": 47,
-   "detail": "4:29 - 2nd Quarter",
-   "last_play": "Sandro Mamukelashvili foul"
-  },
-  {
-   "ts": "2026-12-25T23:12:41.586329+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "4:29 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Sandro Mamukelashvili foul"
-  },
   {
    "ts": "2026-12-25T23:14:40.767185+00:00",
    "type": "score",
@@ -144,14 +126,42 @@
    "detail": "2:20 - 2nd Quarter",
    "possession": null,
    "last_play": "Jake LaRavia makes 24-foot three point jumper (Quentin Grimes assists)"
+  },
+  {
+   "ts": "2026-12-25T23:18:40.141035+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 54,
+   "to": 55,
+   "detail": "2:02 - 2nd Quarter",
+   "last_play": "Tyrese Maxey shooting foul"
+  },
+  {
+   "ts": "2026-12-25T23:18:40.141076+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 58,
+   "to": 59,
+   "detail": "2:02 - 2nd Quarter",
+   "last_play": "Tyrese Maxey shooting foul"
+  },
+  {
+   "ts": "2026-12-25T23:18:40.141081+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "2:02 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Tyrese Maxey shooting foul"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 943,
-  "NCAAB": 432,
-  "NBA": 445,
-  "NFL": 1127
+  "NCAAF": 1318,
+  "NCAAB": 661,
+  "NBA": 932,
+  "NFL": 661
  }
 }
