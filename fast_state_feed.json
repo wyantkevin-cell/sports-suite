@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:00:39.031140+00:00",
+ "generated_at": "2026-12-25T03:02:39.449878+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "San Diego State Aztecs",
-   "down_distance": "1st & 10 at SDSU 39",
-   "last_play": "(08:03) #26 M.Choules punt 58 yards to the SDSU20 #3 N.Acevedo return 19 yards to the SDSU39 (#13 J.Allen)",
-   "last_play_id": "401874416706",
+   "down_distance": null,
+   "last_play": "Timeout UNLV, clock 07:57",
+   "last_play_id": "401874416714",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.988,
-    "awayWinPercentage": 0.01200000000000001,
+    "homeWinPercentage": 0.9875,
+    "awayWinPercentage": 0.012499999999999956,
     "secondsLeft": 477
    }
   },
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "11:54 - 3rd Quarter",
+   "detail": "11:03 - 3rd Quarter",
    "period": 3,
-   "clock": "11:54",
+   "clock": "11:03",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,35 +59,19 @@
      "id": "34"
     }
    ],
-   "possession": "Houston Texans",
-   "down_distance": "3rd & 13 at PHI 49",
-   "last_play": " (Shotgun) PENALTY on HST-A.Ersery, False Start, 5 yards, enforced at PHI 44 - No Play.",
-   "last_play_id": "4018731402349",
+   "possession": "Philadelphia Eagles",
+   "down_distance": "1st & 10 at PHI 20",
+   "last_play": " K.Kroeger punts 54 yards to end zone, Center-A.Brinkman, Touchback.",
+   "last_play_id": "4018731402432",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2358,
-    "awayWinPercentage": 0.7642,
+    "homeWinPercentage": 0.2572,
+    "awayWinPercentage": 0.7428,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:56:41.305957+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "10:01 - 4th Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "(10:08) Shotgun #11 J.Arnold rush middle for 5 yards gain to the UNLV21 (#34 D.Harrington), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-25T02:56:41.305994+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "14:07 - 3rd Quarter",
-   "possession": "Houston Texans",
-   "last_play": "Official Timeout at 14:07."
-  },
   {
    "ts": "2026-12-25T02:58:40.061502+00:00",
    "type": "play",
@@ -119,14 +103,30 @@
    "detail": "11:54 - 3rd Quarter",
    "possession": "Houston Texans",
    "last_play": " (Shotgun) PENALTY on HST-A.Ersery, False Start, 5 yards, enforced at PHI 44 - No Play."
+  },
+  {
+   "ts": "2026-12-25T03:02:39.442545+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "7:57 - 4th Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "Timeout UNLV, clock 07:57"
+  },
+  {
+   "ts": "2026-12-25T03:02:39.442588+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "11:03 - 3rd Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": " K.Kroeger punts 54 yards to end zone, Center-A.Brinkman, Touchback."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1067,
-  "NCAAB": 968,
-  "NBA": 615,
-  "NFL": 720
+  "NCAAF": 1364,
+  "NCAAB": 1161,
+  "NBA": 906,
+  "NFL": 680
  }
 }
