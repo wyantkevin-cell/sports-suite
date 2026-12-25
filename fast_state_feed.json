@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:32:41.559601+00:00",
+ "generated_at": "2026-12-25T03:34:41.389227+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Houston Texans",
-   "down_distance": "3rd & 7 at PHI 36",
-   "last_play": "END QUARTER 3",
-   "last_play_id": "4018731403142",
+   "down_distance": "4th & 6 at PHI 35",
+   "last_play": " (Shotgun) E.Demercado left guard to PHI 35 for 1 yard (C.DeJean; S.Mondon).",
+   "last_play_id": "4018731403162",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3126,
-    "awayWinPercentage": 0.6874,
+    "homeWinPercentage": 0.3457,
+    "awayWinPercentage": 0.6543,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T03:28:41.481767+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "1:25 - 3rd Quarter",
-   "possession": "Houston Texans",
-   "last_play": " E.Demercado right guard to PHI 40 for 4 yards (A.Mukuba)."
-  },
   {
    "ts": "2026-12-25T03:30:41.341450+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "15:00 - 4th Quarter",
    "possession": "Houston Texans",
    "last_play": "END QUARTER 3"
+  },
+  {
+   "ts": "2026-12-25T03:34:41.381333+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "15:00 - 4th Quarter",
+   "possession": "Houston Texans",
+   "last_play": " (Shotgun) E.Demercado left guard to PHI 35 for 1 yard (C.DeJean; S.Mondon)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1459,
-  "NCAAB": 638,
-  "NBA": 759,
-  "NFL": 1189
+  "NCAAF": 1043,
+  "NCAAB": 776,
+  "NBA": 923,
+  "NFL": 1038
  }
 }
