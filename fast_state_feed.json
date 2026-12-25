@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T22:28:39.753324+00:00",
+ "generated_at": "2026-12-25T22:30:37.850902+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "6:40 - 1st Quarter",
+   "detail": "5:44 - 1st Quarter",
    "period": 1,
-   "clock": "6:40",
+   "clock": "5:44",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -20,28 +20,28 @@
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 7,
+     "score": 9,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "76ers offensive team rebound",
-   "last_play_id": "40190909981",
+   "last_play": "Kentavious Caldwell-Pope enters the game for Tyrese Maxey",
+   "last_play_id": "40190909998",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.84,
-    "awayWinPercentage": 0.16000000000000003
+    "homeWinPercentage": 0.793,
+    "awayWinPercentage": 0.20699999999999996
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "10:35 - 2nd Quarter",
+   "detail": "9:08 - 2nd Quarter",
    "period": 2,
-   "clock": "10:35",
+   "clock": "9:08",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Buffalo Bills",
-   "down_distance": "1st & 10 at BUF 13",
-   "last_play": "Official Timeout at 10:35.",
-   "last_play_id": "4018731421250",
+   "down_distance": "2nd & 10 at BUF 32",
+   "last_play": " (Shotgun) J.Allen pass incomplete deep right (B.Jones).",
+   "last_play_id": "4018731421314",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4193,
-    "awayWinPercentage": 0.5807,
+    "homeWinPercentage": 0.4141,
+    "awayWinPercentage": 0.5859,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:24:42.789474+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 17,
-   "to": 20,
-   "detail": "7:14 - 1st Quarter",
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-25T22:24:42.789502+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 5,
-   "to": 7,
-   "detail": "7:14 - 1st Quarter",
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-25T22:24:42.789506+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "7:14 - 1st Quarter",
-   "possession": null,
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-25T22:24:42.789513+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "11:19 - 2nd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " (Shotgun) B.Nix pass incomplete short left to C.Sutton (T.Sanders)."
-  },
   {
    "ts": "2026-12-25T22:26:39.697545+00:00",
    "type": "play",
@@ -132,14 +96,40 @@
    "detail": "6:40 - 1st Quarter",
    "possession": null,
    "last_play": "76ers offensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T22:30:37.850207+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 7,
+   "to": 9,
+   "detail": "5:44 - 1st Quarter",
+   "last_play": "Kentavious Caldwell-Pope enters the game for Tyrese Maxey"
+  },
+  {
+   "ts": "2026-12-25T22:30:37.850235+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "5:44 - 1st Quarter",
+   "possession": null,
+   "last_play": "Kentavious Caldwell-Pope enters the game for Tyrese Maxey"
+  },
+  {
+   "ts": "2026-12-25T22:30:37.850241+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "9:08 - 2nd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " (Shotgun) J.Allen pass incomplete deep right (B.Jones)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1212,
-  "NCAAB": 878,
-  "NBA": 715,
-  "NFL": 751
+  "NCAAF": 1005,
+  "NCAAB": 539,
+  "NBA": 582,
+  "NFL": 765
  }
 }
