@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T21:06:38.624124+00:00",
+ "generated_at": "2026-12-25T21:08:43.287206+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "11:44 - 3rd Quarter",
+   "detail": "10:05 - 3rd Quarter",
    "period": 3,
-   "clock": "11:44",
+   "clock": "10:05",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 60,
+     "score": 62,
      "home_away": "home",
      "id": "2"
     },
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jordan Walsh offensive rebound",
-   "last_play_id": "401909098341",
+   "last_play": "Derrick White defensive rebound",
+   "last_play_id": "401909098360",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.98,
-    "awayWinPercentage": 0.020000000000000018
+    "homeWinPercentage": 0.988,
+    "awayWinPercentage": 0.01200000000000001
    }
   },
   {
@@ -67,14 +67,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-25T21:02:39.969438+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "2:00 - 4th Quarter",
-   "possession": "Green Bay Packers",
-   "last_play": "(Shotgun) J.Love pass incomplete short middle to M.Golden."
-  },
-  {
    "ts": "2026-12-25T21:04:40.422373+00:00",
    "type": "score",
    "game": "Green Bay Packers at Chicago Bears",
@@ -107,14 +99,32 @@
    "detail": "1:16 - 4th Quarter",
    "possession": "Green Bay Packers",
    "last_play": "(Two-Point Pass Conversion Failed)"
+  },
+  {
+   "ts": "2026-12-25T21:08:43.282622+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 60,
+   "to": 62,
+   "detail": "10:05 - 3rd Quarter",
+   "last_play": "Derrick White defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T21:08:43.282650+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "10:05 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Derrick White defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1171,
-  "NCAAB": 802,
-  "NBA": 752,
-  "NFL": 753
+  "NCAAF": 1694,
+  "NCAAB": 1108,
+  "NBA": 856,
+  "NFL": 974
  }
 }
