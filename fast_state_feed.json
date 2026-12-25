@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T03:28:41.487615+00:00",
+ "generated_at": "2026-12-25T03:30:41.347945+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "1:25 - 3rd Quarter",
+   "detail": "0:03 - 3rd Quarter",
    "period": 3,
-   "clock": "1:25",
+   "clock": "0:03",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Houston Texans",
-   "down_distance": "1st & 10 at PHI 39",
-   "last_play": " E.Demercado right guard to PHI 40 for 4 yards (A.Mukuba).",
-   "last_play_id": "4018731403051",
+   "down_distance": "3rd & 7 at PHI 36",
+   "last_play": " (Shotgun) E.Demercado right guard to PHI 36 for 3 yards (J.Carter).",
+   "last_play_id": "4018731403120",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2873,
-    "awayWinPercentage": 0.7127,
+    "homeWinPercentage": 0.3125,
+    "awayWinPercentage": 0.6875,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T03:24:38.490348+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "2:05 - 3rd Quarter",
-   "possession": "Houston Texans",
-   "last_play": "Official Timeout at 02:05."
-  },
   {
    "ts": "2026-12-25T03:26:44.844408+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "1:25 - 3rd Quarter",
    "possession": "Houston Texans",
    "last_play": " E.Demercado right guard to PHI 40 for 4 yards (A.Mukuba)."
+  },
+  {
+   "ts": "2026-12-25T03:30:41.341450+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "0:03 - 3rd Quarter",
+   "possession": "Houston Texans",
+   "last_play": " (Shotgun) E.Demercado right guard to PHI 36 for 3 yards (J.Carter)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1011,
-  "NCAAB": 601,
-  "NBA": 1080,
-  "NFL": 1420
+  "NCAAF": 1102,
+  "NCAAB": 872,
+  "NBA": 721,
+  "NFL": 825
  }
 }
