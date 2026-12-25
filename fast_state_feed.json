@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T21:04:40.432825+00:00",
+ "generated_at": "2026-12-25T21:06:38.624124+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0.1",
+   "detail": "11:44 - 3rd Quarter",
+   "period": 3,
+   "clock": "11:44",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 2nd Quarter",
-   "last_play_id": "401909098334",
+   "last_play": "Jordan Walsh offensive rebound",
+   "last_play_id": "401909098341",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.976,
-    "awayWinPercentage": 0.02400000000000002
+    "homeWinPercentage": 0.98,
+    "awayWinPercentage": 0.020000000000000018
    }
   },
   {
@@ -58,27 +58,14 @@
      "id": "9"
     }
    ],
-   "possession": null,
+   "possession": "Green Bay Packers",
    "down_distance": null,
-   "last_play": "(Shotgun) J.Love pass short left to S.Williams for 14 yards, TOUCHDOWN.",
-   "last_play_id": "4018731414242",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.832,
-    "awayWinPercentage": 0.16800000000000004,
-    "secondsLeft": 0
-   }
+   "last_play": "(Two-Point Pass Conversion Failed)",
+   "last_play_id": "-559583",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:00:40.787067+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "2:00 - 4th Quarter",
-   "possession": "Green Bay Packers",
-   "last_play": "Two-Minute Warning"
-  },
   {
    "ts": "2026-12-25T21:02:39.969438+00:00",
    "type": "play",
@@ -104,14 +91,30 @@
    "detail": "1:16 - 4th Quarter",
    "possession": null,
    "last_play": "(Shotgun) J.Love pass short left to S.Williams for 14 yards, TOUCHDOWN."
+  },
+  {
+   "ts": "2026-12-25T21:06:38.613065+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "11:44 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Jordan Walsh offensive rebound"
+  },
+  {
+   "ts": "2026-12-25T21:06:38.613096+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "1:16 - 4th Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": "(Two-Point Pass Conversion Failed)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1140,
-  "NCAAB": 452,
-  "NBA": 1128,
-  "NFL": 908
+  "NCAAF": 1171,
+  "NCAAB": 802,
+  "NBA": 752,
+  "NFL": 753
  }
 }
