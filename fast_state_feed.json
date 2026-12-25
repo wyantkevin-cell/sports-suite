@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T22:38:39.705842+00:00",
+ "generated_at": "2026-12-25T22:40:38.914797+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "3:36 - 1st Quarter",
+   "detail": "2:09 - 1st Quarter",
    "period": 1,
-   "clock": "3:36",
+   "clock": "2:09",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 26,
+     "score": 32,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 14,
+     "score": 20,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tyrese Maxey enters the game for Jaylen Brown",
-   "last_play_id": "401909099128",
+   "last_play": "Kentavious Caldwell-Pope personal foul",
+   "last_play_id": "401909099145",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.812,
-    "awayWinPercentage": 0.18799999999999994
+    "homeWinPercentage": 0.841,
+    "awayWinPercentage": 0.15900000000000003
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "4:51 - 2nd Quarter",
+   "detail": "4:43 - 2nd Quarter",
    "period": 2,
-   "clock": "4:51",
+   "clock": "4:43",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Buffalo Bills",
-   "down_distance": "3rd & 1 at DEN 6",
-   "last_play": "Official Timeout at 04:51.",
-   "last_play_id": "4018731421556",
+   "down_distance": "1st & Goal at DEN 4",
+   "last_play": " J.Cook left end to DEN 4 for 2 yards (D.Tillman; T.Hufanga).",
+   "last_play_id": "4018731421568",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2891,
-    "awayWinPercentage": 0.7109,
+    "homeWinPercentage": 0.2825,
+    "awayWinPercentage": 0.7175,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:34:39.388617+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 24,
-   "to": 26,
-   "detail": "3:58 - 1st Quarter",
-   "last_play": "Lakers Full timeout"
-  },
-  {
-   "ts": "2026-12-25T22:34:39.388644+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 10,
-   "to": 14,
-   "detail": "3:58 - 1st Quarter",
-   "last_play": "Lakers Full timeout"
-  },
-  {
-   "ts": "2026-12-25T22:34:39.388648+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "3:58 - 1st Quarter",
-   "possession": null,
-   "last_play": "Lakers Full timeout"
-  },
-  {
-   "ts": "2026-12-25T22:34:39.388654+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "7:08 - 2nd Quarter",
-   "possession": "Buffalo Bills",
-   "last_play": " J.Allen pass incomplete short left to R.Davis."
-  },
   {
    "ts": "2026-12-25T22:36:39.539313+00:00",
    "type": "play",
@@ -130,14 +94,50 @@
    "detail": "4:51 - 2nd Quarter",
    "possession": "Buffalo Bills",
    "last_play": "Official Timeout at 04:51."
+  },
+  {
+   "ts": "2026-12-25T22:40:38.914135+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 26,
+   "to": 32,
+   "detail": "2:09 - 1st Quarter",
+   "last_play": "Kentavious Caldwell-Pope personal foul"
+  },
+  {
+   "ts": "2026-12-25T22:40:38.914171+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 14,
+   "to": 20,
+   "detail": "2:09 - 1st Quarter",
+   "last_play": "Kentavious Caldwell-Pope personal foul"
+  },
+  {
+   "ts": "2026-12-25T22:40:38.914175+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "2:09 - 1st Quarter",
+   "possession": null,
+   "last_play": "Kentavious Caldwell-Pope personal foul"
+  },
+  {
+   "ts": "2026-12-25T22:40:38.914181+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "4:43 - 2nd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " J.Cook left end to DEN 4 for 2 yards (D.Tillman; T.Hufanga)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 846,
-  "NCAAB": 661,
-  "NBA": 506,
-  "NFL": 1166
+  "NCAAF": 1076,
+  "NCAAB": 802,
+  "NBA": 836,
+  "NFL": 543
  }
 }
