@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T00:40:40.315665+00:00",
+ "generated_at": "2026-12-25T00:42:45.468256+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "0:30 - 1st Quarter",
+   "detail": "End of 1st Quarter",
    "period": 1,
-   "clock": "0:30",
+   "clock": "0:00",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -26,36 +26,18 @@
     }
    ],
    "possession": "San Diego State Aztecs",
-   "down_distance": "4th & 3 at UNLV 36",
-   "last_play": "(00:35) Shotgun #7 L.Sutton rush middle for 3 yards gain to the UNLV36 (#4 T.Nkuba)",
-   "last_play_id": "401874416197",
+   "down_distance": "4th & 6 at UNLV 36",
+   "last_play": "End of 1st quarter.",
+   "last_play_id": "401874416203",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7363,
-    "awayWinPercentage": 0.26370000000000005,
-    "secondsLeft": 2730
+    "homeWinPercentage": 0.7377,
+    "awayWinPercentage": 0.2623,
+    "secondsLeft": 2700
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:36:38.743061+00:00",
-   "type": "score",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "team": "UNLV Rebels",
-   "from": 13,
-   "to": 14,
-   "detail": "2:59 - 1st Quarter",
-   "last_play": "(R. Villela KICK)"
-  },
-  {
-   "ts": "2026-12-25T00:36:38.743090+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "2:59 - 1st Quarter",
-   "possession": null,
-   "last_play": "(R. Villela KICK)"
-  },
   {
    "ts": "2026-12-25T00:38:39.940246+00:00",
    "type": "play",
@@ -71,14 +53,22 @@
    "detail": "0:30 - 1st Quarter",
    "possession": "San Diego State Aztecs",
    "last_play": "(00:35) Shotgun #7 L.Sutton rush middle for 3 yards gain to the UNLV36 (#4 T.Nkuba)"
+  },
+  {
+   "ts": "2026-12-25T00:42:45.465561+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "End of 1st Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "End of 1st quarter."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1174,
-  "NCAAB": 760,
-  "NBA": 738,
-  "NFL": 677
+  "NCAAF": 1173,
+  "NCAAB": 845,
+  "NBA": 644,
+  "NFL": 679
  }
 }
