@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-25T17:32:39.837675+00:00",
+ "generated_at": "2026-12-25T17:34:41.398096+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "2:31 - 1st Quarter",
+   "detail": "1:36 - 1st Quarter",
    "period": 1,
-   "clock": "2:31",
+   "clock": "1:36",
    "teams": [
     {
      "name": "New York Knicks",
      "abbr": "NY",
-     "score": 12,
+     "score": 14,
      "home_away": "home",
      "id": "18"
     },
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 15,
+     "score": 19,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "OG Anunoby loose ball foul",
-   "last_play_id": "401909097117",
+   "last_play": "Jalen Brunson out of bounds lost ball turnover",
+   "last_play_id": "401909097125",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.282,
-    "awayWinPercentage": 0.718
+    "homeWinPercentage": 0.271,
+    "awayWinPercentage": 0.729
    }
   }
  ],
@@ -52,14 +52,42 @@
    "detail": "2:31 - 1st Quarter",
    "possession": null,
    "last_play": "OG Anunoby loose ball foul"
+  },
+  {
+   "ts": "2026-12-25T17:34:41.397508+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "New York Knicks",
+   "from": 12,
+   "to": 14,
+   "detail": "1:36 - 1st Quarter",
+   "last_play": "Jalen Brunson out of bounds lost ball turnover"
+  },
+  {
+   "ts": "2026-12-25T17:34:41.397553+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "San Antonio Spurs",
+   "from": 15,
+   "to": 19,
+   "detail": "1:36 - 1st Quarter",
+   "last_play": "Jalen Brunson out of bounds lost ball turnover"
+  },
+  {
+   "ts": "2026-12-25T17:34:41.397558+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "1:36 - 1st Quarter",
+   "possession": null,
+   "last_play": "Jalen Brunson out of bounds lost ball turnover"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1300,
-  "NCAAB": 641,
-  "NBA": 786,
-  "NFL": 882
+  "NCAAF": 1428,
+  "NCAAB": 848,
+  "NBA": 883,
+  "NFL": 911
  }
 }
