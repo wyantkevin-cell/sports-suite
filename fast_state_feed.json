@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:34:39.391362+00:00",
+ "generated_at": "2026-12-25T22:36:39.545966+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "7:08 - 2nd Quarter",
+   "detail": "5:48 - 2nd Quarter",
    "period": 2,
-   "clock": "7:08",
+   "clock": "5:48",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,44 +59,18 @@
     }
    ],
    "possession": "Buffalo Bills",
-   "down_distance": "3rd & 7 at DEN 35",
-   "last_play": " J.Allen pass incomplete short left to R.Davis.",
-   "last_play_id": "4018731421440",
+   "down_distance": "1st & 10 at DEN 15",
+   "last_play": " (Shotgun) J.Allen scrambles right end to DEN 20 for 6 yards (D.Jones; N.Bonitto).\nPENALTY on DEN-P.Surtain, Defensive Holding, 5 yards, enforced at DEN 20.",
+   "last_play_id": "4018731421488",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.37,
-    "awayWinPercentage": 0.63,
+    "homeWinPercentage": 0.3025,
+    "awayWinPercentage": 0.6975,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:30:37.850207+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 7,
-   "to": 9,
-   "detail": "5:44 - 1st Quarter",
-   "last_play": "Kentavious Caldwell-Pope enters the game for Tyrese Maxey"
-  },
-  {
-   "ts": "2026-12-25T22:30:37.850235+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "5:44 - 1st Quarter",
-   "possession": null,
-   "last_play": "Kentavious Caldwell-Pope enters the game for Tyrese Maxey"
-  },
-  {
-   "ts": "2026-12-25T22:30:37.850241+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "9:08 - 2nd Quarter",
-   "possession": "Buffalo Bills",
-   "last_play": " (Shotgun) J.Allen pass incomplete deep right (B.Jones)."
-  },
   {
    "ts": "2026-12-25T22:32:41.384346+00:00",
    "type": "score",
@@ -168,14 +142,22 @@
    "detail": "7:08 - 2nd Quarter",
    "possession": "Buffalo Bills",
    "last_play": " J.Allen pass incomplete short left to R.Davis."
+  },
+  {
+   "ts": "2026-12-25T22:36:39.539313+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "5:48 - 2nd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " (Shotgun) J.Allen scrambles right end to DEN 20 for 6 yards (D.Jones; N.Bonitto).\nPENALTY on DEN-P.Surtain, Defensive Holding, 5 yards, enforced at DEN 20."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1091,
-  "NCAAB": 713,
-  "NBA": 806,
-  "NFL": 1183
+  "NCAAF": 1088,
+  "NCAAB": 700,
+  "NBA": 748,
+  "NFL": 672
  }
 }
