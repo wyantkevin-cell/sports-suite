@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T02:32:40.576180+00:00",
+ "generated_at": "2026-12-25T02:34:42.076336+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "4:35 - 3rd Quarter",
+   "detail": "3:19 - 3rd Quarter",
    "period": 3,
-   "clock": "4:35",
+   "clock": "3:19",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,24 +25,24 @@
      "id": "21"
     }
    ],
-   "possession": "San Diego State Aztecs",
-   "down_distance": null,
-   "last_play": "Timeout San Diego State, clock 04:35",
-   "last_play_id": "401874416586",
+   "possession": "UNLV Rebels",
+   "down_distance": "1st & 10 at SDSU 26",
+   "last_play": "(03:48) No Huddle-Shotgun #11 S.Saunders pass intercepted by #8 K.Ka'aihue at SDSU49 broken up by #2 D.Harris #8 K.Ka'aihue return 23 yards to the SDSU26 (#3 N.Acevedo)",
+   "last_play_id": "401874416590",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.837,
-    "awayWinPercentage": 0.16300000000000003,
-    "secondsLeft": 1175
+    "homeWinPercentage": 0.9066,
+    "awayWinPercentage": 0.09340000000000004,
+    "secondsLeft": 1114
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "1:21 - 2nd Quarter",
+   "detail": "0:47 - 2nd Quarter",
    "period": 2,
-   "clock": "1:21",
+   "clock": "0:47",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,35 +59,19 @@
      "id": "34"
     }
    ],
-   "possession": "Philadelphia Eagles",
-   "down_distance": "4th & 3 at PHI 13",
-   "last_play": " (Shotgun) T.McKee pass incomplete short left to D.Smith.",
-   "last_play_id": "4018731401889",
+   "possession": "Houston Texans",
+   "down_distance": "3rd & 8 at PHI 49",
+   "last_play": " (No Huddle, Shotgun) C.Stroud pass incomplete deep right to N.Collins.",
+   "last_play_id": "4018731401976",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2614,
-    "awayWinPercentage": 0.7385999999999999,
+    "homeWinPercentage": 0.3033,
+    "awayWinPercentage": 0.6967,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:28:39.626594+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "4:55 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(05:01) #39 E.Schwartz kickoff 50 yards to the SDSU15 #22 M.Garrison return 9 yards to the fumbled by #22 M.Garrison at recovered by SDSU #21 J.Kinnard at SDSU24, End Of Play"
-  },
-  {
-   "ts": "2026-12-25T02:28:39.626629+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "1:31 - 2nd Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": "Official Timeout at 01:31."
-  },
   {
    "ts": "2026-12-25T02:30:39.766442+00:00",
    "type": "play",
@@ -111,14 +95,30 @@
    "detail": "1:21 - 2nd Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": " (Shotgun) T.McKee pass incomplete short left to D.Smith."
+  },
+  {
+   "ts": "2026-12-25T02:34:42.071193+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "3:19 - 3rd Quarter",
+   "possession": "UNLV Rebels",
+   "last_play": "(03:48) No Huddle-Shotgun #11 S.Saunders pass intercepted by #8 K.Ka'aihue at SDSU49 broken up by #2 D.Harris #8 K.Ka'aihue return 23 yards to the SDSU26 (#3 N.Acevedo)"
+  },
+  {
+   "ts": "2026-12-25T02:34:42.071229+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "0:47 - 2nd Quarter",
+   "possession": "Houston Texans",
+   "last_play": " (No Huddle, Shotgun) C.Stroud pass incomplete deep right to N.Collins."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1307,
-  "NCAAB": 595,
-  "NBA": 966,
-  "NFL": 704
+  "NCAAF": 928,
+  "NCAAB": 738,
+  "NBA": 866,
+  "NFL": 736
  }
 }
