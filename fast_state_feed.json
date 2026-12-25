@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:38:41.230811+00:00",
+ "generated_at": "2026-12-25T01:40:40.275232+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,22 +27,17 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(00:23) Shotgun #11 J.Arnold pass complete short middle to #9 J.Thomas caught at SDSU05, for 22 yards to the SDSU00 TOUCHDOWN, clock 00:17, 1ST DOWN",
-   "last_play_id": "401874416441",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6138,
-    "awayWinPercentage": 0.3862,
-    "secondsLeft": 1817
-   }
+   "last_play": "(Two-Point Conversion failed)",
+   "last_play_id": "-90055260",
+   "win_prob": {}
   },
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "4:14 - 1st Quarter",
+   "detail": "2:54 - 1st Quarter",
    "period": 1,
-   "clock": "4:14",
+   "clock": "2:54",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,35 +54,19 @@
      "id": "34"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at PHI 35",
-   "last_play": "K.Fairbairn kicks 65 yards from HST 35 to end zone, Touchback to the PHI 35.",
-   "last_play_id": "401873140634",
+   "possession": "Philadelphia Eagles",
+   "down_distance": "4th & 3 at PHI 42",
+   "last_play": " (Shotgun) T.McKee pass incomplete deep right to D.Smith.",
+   "last_play_id": "401873140707",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1674,
-    "awayWinPercentage": 0.8326,
+    "homeWinPercentage": 0.1428,
+    "awayWinPercentage": 0.8572,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:34:40.216041+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "1:16 - 2nd Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "(01:23) No Huddle-Shotgun #11 J.Arnold pass incomplete short left to #24 D.Jones thrown to SDSU32"
-  },
-  {
-   "ts": "2026-12-25T01:34:40.216070+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "4:55 - 1st Quarter",
-   "possession": null,
-   "last_play": " C.Stroud pass deep middle to F.Moreau for 16 yards, TOUCHDOWN [J.Carter]."
-  },
   {
    "ts": "2026-12-25T01:36:40.819082+00:00",
    "type": "play",
@@ -139,14 +118,30 @@
    "detail": "4:14 - 1st Quarter",
    "possession": null,
    "last_play": "K.Fairbairn kicks 65 yards from HST 35 to end zone, Touchback to the PHI 35."
+  },
+  {
+   "ts": "2026-12-25T01:40:40.274427+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "0:17 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(Two-Point Conversion failed)"
+  },
+  {
+   "ts": "2026-12-25T01:40:40.274455+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "2:54 - 1st Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": " (Shotgun) T.McKee pass incomplete deep right to D.Smith."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1232,
-  "NCAAB": 677,
-  "NBA": 589,
-  "NFL": 587
+  "NCAAF": 1348,
+  "NCAAB": 564,
+  "NBA": 577,
+  "NFL": 900
  }
 }
