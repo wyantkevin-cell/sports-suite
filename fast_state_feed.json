@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T21:38:38.277547+00:00",
+ "generated_at": "2026-12-25T21:40:41.123442+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "10:07 - 4th Quarter",
+   "detail": "9:58 - 4th Quarter",
    "period": 4,
-   "clock": "10:07",
+   "clock": "9:58",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 100,
+     "score": 102,
      "home_away": "home",
      "id": "2"
     },
@@ -34,17 +34,38 @@
     "homeWinPercentage": 0.999,
     "awayWinPercentage": 0.0010000000000000009
    }
+  },
+  {
+   "sport": "NFL",
+   "espn_id": "401873142",
+   "name": "Buffalo Bills at Denver Broncos",
+   "detail": "15:00 - 1st Quarter",
+   "period": 1,
+   "clock": "15:00",
+   "teams": [
+    {
+     "name": "Denver Broncos",
+     "abbr": "DEN",
+     "score": 0,
+     "home_away": "home",
+     "id": "7"
+    },
+    {
+     "name": "Buffalo Bills",
+     "abbr": "BUF",
+     "score": 0,
+     "home_away": "away",
+     "id": "2"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": null,
+   "last_play_id": null,
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:34:39.524949+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "End of 3rd Quarter",
-   "possession": null,
-   "last_play": "End of the 3rd Quarter"
-  },
   {
    "ts": "2026-12-25T21:36:38.199633+00:00",
    "type": "play",
@@ -80,14 +101,24 @@
    "detail": "10:07 - 4th Quarter",
    "possession": null,
    "last_play": "Baylor Scheierman defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T21:40:41.122571+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 100,
+   "to": 102,
+   "detail": "9:58 - 4th Quarter",
+   "last_play": "Baylor Scheierman defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1259,
-  "NCAAB": 365,
-  "NBA": 746,
-  "NFL": 406
+  "NCAAF": 914,
+  "NCAAB": 551,
+  "NBA": 692,
+  "NFL": 1008
  }
 }
