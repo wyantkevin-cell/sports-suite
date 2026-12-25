@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:56:39.932196+00:00",
+ "generated_at": "2026-12-25T03:58:40.780077+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -25,27 +25,19 @@
      "id": "34"
     }
    ],
-   "possession": "Philadelphia Eagles",
-   "down_distance": null,
-   "last_play": "Official Timeout at 04:12.",
-   "last_play_id": "4018731403730",
+   "possession": null,
+   "down_distance": "1st & 10 at HOU 27",
+   "last_play": "J.Elliott kicks 61 yards from PHI 35 to HST 4. T.Smith to HST 27 for 23 yards (K.Moore). FUMBLES (K.Moore), ball out of bounds at HST 27.",
+   "last_play_id": "4018731403740",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6605,
-    "awayWinPercentage": 0.3395,
+    "homeWinPercentage": 0.6445,
+    "awayWinPercentage": 0.35550000000000004,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T03:52:42.069949+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "6:53 - 4th Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": " T.McKee pass short right to D.Goedert pushed ob at HST 29 for 16 yards (R.Blankenship)."
-  },
   {
    "ts": "2026-12-25T03:54:44.719872+00:00",
    "type": "play",
@@ -71,14 +63,22 @@
    "detail": "4:12 - 4th Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": "Official Timeout at 04:12."
+  },
+  {
+   "ts": "2026-12-25T03:58:40.779210+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "4:12 - 4th Quarter",
+   "possession": null,
+   "last_play": "J.Elliott kicks 61 yards from PHI 35 to HST 4. T.Smith to HST 27 for 23 yards (K.Moore). FUMBLES (K.Moore), ball out of bounds at HST 27."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1167,
-  "NCAAB": 710,
-  "NBA": 802,
-  "NFL": 805
+  "NCAAF": 1191,
+  "NCAAB": 788,
+  "NBA": 662,
+  "NFL": 796
  }
 }
