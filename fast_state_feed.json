@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T20:16:40.234932+00:00",
+ "generated_at": "2026-12-25T20:18:41.093327+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "End of 1st Quarter",
-   "period": 1,
-   "clock": "0.1",
+   "detail": "11:15 - 2nd Quarter",
+   "period": 2,
+   "clock": "11:15",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 33,
+     "score": 35,
      "home_away": "home",
      "id": "2"
     },
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 1st Quarter",
-   "last_play_id": "401909098159",
+   "last_play": "Neemias Queta defensive rebound",
+   "last_play_id": "401909098172",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.876,
-    "awayWinPercentage": 0.124
+    "homeWinPercentage": 0.906,
+    "awayWinPercentage": 0.09399999999999997
    }
   },
   {
@@ -71,22 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T20:12:39.633046+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "1:12 - 1st Quarter",
-   "possession": null,
-   "last_play": "Bam Adebayo enters the game for Giannis Antetokounmpo"
-  },
-  {
-   "ts": "2026-12-25T20:12:39.633075+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "1:17 - 3rd Quarter",
-   "possession": "Chicago Bears",
-   "last_play": "Official Timeout at 01:17."
-  },
   {
    "ts": "2026-12-25T20:14:40.016001+00:00",
    "type": "score",
@@ -130,14 +114,32 @@
    "detail": "15:00 - 4th Quarter",
    "possession": "Chicago Bears",
    "last_play": "END QUARTER 3"
+  },
+  {
+   "ts": "2026-12-25T20:18:41.089844+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 33,
+   "to": 35,
+   "detail": "11:15 - 2nd Quarter",
+   "last_play": "Neemias Queta defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T20:18:41.089881+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "11:15 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Neemias Queta defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1197,
-  "NCAAB": 541,
-  "NBA": 515,
-  "NFL": 855
+  "NCAAF": 1368,
+  "NCAAB": 588,
+  "NBA": 660,
+  "NFL": 944
  }
 }
