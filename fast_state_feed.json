@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:04:38.013522+00:00",
+ "generated_at": "2026-12-25T19:06:38.251233+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "6:55 - 2nd Quarter",
+   "detail": "5:49 - 2nd Quarter",
    "period": 2,
-   "clock": "6:55",
+   "clock": "5:49",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -59,50 +59,18 @@
     }
    ],
    "possession": "Chicago Bears",
-   "down_distance": "1st & 10 at CHI 33",
-   "last_play": " (Shotgun) C.Williams pass short right to D.Swift to CHI 33 for 7 yards (E.Williams).",
-   "last_play_id": "4018731411576",
+   "down_distance": "2nd & 20 at CHI 23",
+   "last_play": "(Shotgun) C.Williams pass incomplete short right to C.Loveland.",
+   "last_play_id": "4018731411634",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7905,
-    "awayWinPercentage": 0.20950000000000002,
+    "homeWinPercentage": 0.755,
+    "awayWinPercentage": 0.245,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T19:00:37.046701+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "48.7 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Spurs offensive team rebound"
-  },
-  {
-   "ts": "2026-12-25T19:00:37.046731+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "8:25 - 2nd Quarter",
-   "possession": "Green Bay Packers",
-   "last_play": "Timeout #3 by GB at 08:25."
-  },
-  {
-   "ts": "2026-12-25T19:00:37.598101+00:00",
-   "type": "orderbook_imbalance",
-   "venue": "polymarket_us",
-   "market_id": "aec-nba-mia-bos-2026-12-25-v2",
-   "game": "Miami Heat @ Boston Celtics",
-   "side": "Miami Heat",
-   "dominant_side": "ask",
-   "side_share": 0.705,
-   "bid_share": 0.295,
-   "total_near_usd": 197536.31,
-   "best_bid": 0.327,
-   "best_ask": 0.328,
-   "favors_candidate": false,
-   "candidate_side_share": 0.295
-  },
   {
    "ts": "2026-12-25T19:02:37.853801+00:00",
    "type": "play",
@@ -134,14 +102,22 @@
    "detail": "6:55 - 2nd Quarter",
    "possession": "Chicago Bears",
    "last_play": " (Shotgun) C.Williams pass short right to D.Swift to CHI 33 for 7 yards (E.Williams)."
+  },
+  {
+   "ts": "2026-12-25T19:06:38.238673+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "5:49 - 2nd Quarter",
+   "possession": "Chicago Bears",
+   "last_play": "(Shotgun) C.Williams pass incomplete short right to C.Loveland."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 970,
-  "NCAAB": 400,
-  "NBA": 487,
-  "NFL": 819
+  "NCAAF": 1372,
+  "NCAAB": 716,
+  "NBA": 412,
+  "NFL": 577
  }
 }
