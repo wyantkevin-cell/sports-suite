@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T01:44:39.326778+00:00",
+ "generated_at": "2026-12-25T01:46:39.946697+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "7:20 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "7:20",
+   "clock": "0:00",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,7 +25,7 @@
      "id": "21"
     }
    ],
-   "possession": "San Diego State Aztecs",
+   "possession": null,
    "down_distance": null,
    "last_play": "End of Half.",
    "last_play_id": "401874416462",
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "2:10 - 1st Quarter",
+   "detail": "0:41 - 1st Quarter",
    "period": 1,
-   "clock": "2:10",
+   "clock": "0:41",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -60,34 +60,18 @@
     }
    ],
    "possession": "Houston Texans",
-   "down_distance": "2nd & 7 at HOU 27",
-   "last_play": " (Shotgun) E.Demercado left tackle to HST 27 for 3 yards (T.Robinson).",
-   "last_play_id": "401873140781",
+   "down_distance": "4th & 5 at HOU 29",
+   "last_play": " (Shotgun) C.Stroud pass incomplete deep right to X.Hutchinson.",
+   "last_play_id": "401873140825",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.146,
-    "awayWinPercentage": 0.854,
+    "homeWinPercentage": 0.167,
+    "awayWinPercentage": 0.833,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:40:40.274427+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "0:17 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(Two-Point Conversion failed)"
-  },
-  {
-   "ts": "2026-12-25T01:40:40.274455+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "2:54 - 1st Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": " (Shotgun) T.McKee pass incomplete deep right to D.Smith."
-  },
   {
    "ts": "2026-12-25T01:42:41.129855+00:00",
    "type": "play",
@@ -111,14 +95,22 @@
    "detail": "2:10 - 1st Quarter",
    "possession": "Houston Texans",
    "last_play": " (Shotgun) E.Demercado left tackle to HST 27 for 3 yards (T.Robinson)."
+  },
+  {
+   "ts": "2026-12-25T01:46:39.939027+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "0:41 - 1st Quarter",
+   "possession": "Houston Texans",
+   "last_play": " (Shotgun) C.Stroud pass incomplete deep right to X.Hutchinson."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1256,
-  "NCAAB": 457,
-  "NBA": 772,
-  "NFL": 768
+  "NCAAF": 1334,
+  "NCAAB": 625,
+  "NBA": 674,
+  "NFL": 785
  }
 }
