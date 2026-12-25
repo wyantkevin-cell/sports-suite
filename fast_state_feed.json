@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T21:20:40.251347+00:00",
+ "generated_at": "2026-12-25T21:22:41.409974+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "6:50 - 3rd Quarter",
+   "detail": "6:35 - 3rd Quarter",
    "period": 3,
-   "clock": "6:50",
+   "clock": "6:35",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Heat Full timeout",
-   "last_play_id": "401909098419",
+   "last_play": "Bam Adebayo bad pass\nturnover (Paul George steals)",
+   "last_play_id": "401909098420",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -37,24 +37,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:16:40.537305+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 66,
-   "to": 73,
-   "detail": "7:31 - 3rd Quarter",
-   "last_play": "Heat defensive team rebound"
-  },
-  {
-   "ts": "2026-12-25T21:16:40.537333+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "7:31 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Heat defensive team rebound"
-  },
   {
    "ts": "2026-12-25T21:18:41.912506+00:00",
    "type": "score",
@@ -90,14 +72,22 @@
    "detail": "6:50 - 3rd Quarter",
    "possession": null,
    "last_play": "Heat Full timeout"
+  },
+  {
+   "ts": "2026-12-25T21:22:41.408059+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "6:35 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Bam Adebayo bad pass\nturnover (Paul George steals)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1480,
-  "NCAAB": 544,
-  "NBA": 585,
-  "NFL": 768
+  "NCAAF": 1378,
+  "NCAAB": 655,
+  "NBA": 735,
+  "NFL": 792
  }
 }
