@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T21:32:39.822728+00:00",
+ "generated_at": "2026-12-25T21:34:39.531281+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "13.6 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "13.6",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Dru Smith offensive rebound",
-   "last_play_id": "401909098493",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401909098498",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -37,34 +37,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:28:42.244945+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 84,
-   "to": 89,
-   "detail": "3:14 - 3rd Quarter",
-   "last_play": "Sam Hauser enters the game for Paul George"
-  },
-  {
-   "ts": "2026-12-25T21:28:42.244970+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Miami Heat",
-   "from": 45,
-   "to": 49,
-   "detail": "3:14 - 3rd Quarter",
-   "last_play": "Sam Hauser enters the game for Paul George"
-  },
-  {
-   "ts": "2026-12-25T21:28:42.244974+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "3:14 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Sam Hauser enters the game for Paul George"
-  },
   {
    "ts": "2026-12-25T21:30:40.053396+00:00",
    "type": "score",
@@ -120,14 +92,22 @@
    "detail": "13.6 - 3rd Quarter",
    "possession": null,
    "last_play": "Dru Smith offensive rebound"
+  },
+  {
+   "ts": "2026-12-25T21:34:39.524949+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1439,
-  "NCAAB": 909,
-  "NBA": 517,
-  "NFL": 733
+  "NCAAF": 1110,
+  "NCAAB": 709,
+  "NBA": 894,
+  "NFL": 939
  }
 }
