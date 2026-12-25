@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-25T20:00:39.497853+00:00",
+ "generated_at": "2026-12-25T20:02:38.897009+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "6:24 - 1st Quarter",
+   "detail": "4:54 - 1st Quarter",
    "period": 1,
-   "clock": "6:24",
+   "clock": "4:54",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 16,
+     "score": 18,
      "home_away": "home",
      "id": "2"
     },
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 7,
+     "score": 11,
      "home_away": "away",
      "id": "14"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jayson Tatum defensive rebound",
-   "last_play_id": "40190909880",
+   "last_play": "Sam Hauser defensive rebound",
+   "last_play_id": "401909098102",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.855,
@@ -39,14 +39,14 @@
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "5:30 - 3rd Quarter",
+   "detail": "3:58 - 3rd Quarter",
    "period": 3,
-   "clock": "5:30",
+   "clock": "3:58",
    "teams": [
     {
      "name": "Chicago Bears",
      "abbr": "CHI",
-     "score": 7,
+     "score": 14,
      "home_away": "home",
      "id": "3"
     },
@@ -59,64 +59,18 @@
     }
    ],
    "possession": "Chicago Bears",
-   "down_distance": "3rd & Goal at GB 3",
-   "last_play": " D.Swift right guard to GB 3 for 3 yards (Z.Franklin; C.McClellan).",
-   "last_play_id": "4018731412747",
+   "down_distance": null,
+   "last_play": "Official Timeout at 03:58.",
+   "last_play_id": "4018731412830",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6113,
-    "awayWinPercentage": 0.38870000000000005,
+    "homeWinPercentage": 0.6995,
+    "awayWinPercentage": 0.3005,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T19:56:39.613508+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 11,
-   "to": 14,
-   "detail": "6:46 - 1st Quarter",
-   "last_play": "Heat Full timeout"
-  },
-  {
-   "ts": "2026-12-25T19:56:39.613536+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Miami Heat",
-   "from": 5,
-   "to": 7,
-   "detail": "6:46 - 1st Quarter",
-   "last_play": "Heat Full timeout"
-  },
-  {
-   "ts": "2026-12-25T19:56:39.613541+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "6:46 - 1st Quarter",
-   "possession": null,
-   "last_play": "Heat Full timeout"
-  },
-  {
-   "ts": "2026-12-25T19:56:39.613545+00:00",
-   "type": "score",
-   "game": "Green Bay Packers at Chicago Bears",
-   "team": "Chicago Bears",
-   "from": 7,
-   "to": 10,
-   "detail": "6:55 - 3rd Quarter",
-   "last_play": " C.Santos 26 yard field goal is GOOD, Center-S.Daly, Holder-T.Taylor."
-  },
-  {
-   "ts": "2026-12-25T19:56:39.613549+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "6:55 - 3rd Quarter",
-   "possession": null,
-   "last_play": " C.Santos 26 yard field goal is GOOD, Center-S.Daly, Holder-T.Taylor."
-  },
   {
    "ts": "2026-12-25T19:58:38.747593+00:00",
    "type": "score",
@@ -152,14 +106,60 @@
    "detail": "5:30 - 3rd Quarter",
    "possession": "Chicago Bears",
    "last_play": " D.Swift right guard to GB 3 for 3 yards (Z.Franklin; C.McClellan)."
+  },
+  {
+   "ts": "2026-12-25T20:02:38.893800+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 16,
+   "to": 18,
+   "detail": "4:54 - 1st Quarter",
+   "last_play": "Sam Hauser defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T20:02:38.893828+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Miami Heat",
+   "from": 7,
+   "to": 11,
+   "detail": "4:54 - 1st Quarter",
+   "last_play": "Sam Hauser defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T20:02:38.893833+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "4:54 - 1st Quarter",
+   "possession": null,
+   "last_play": "Sam Hauser defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T20:02:38.893838+00:00",
+   "type": "score",
+   "game": "Green Bay Packers at Chicago Bears",
+   "team": "Chicago Bears",
+   "from": 7,
+   "to": 14,
+   "detail": "3:58 - 3rd Quarter",
+   "last_play": "Official Timeout at 03:58."
+  },
+  {
+   "ts": "2026-12-25T20:02:38.893841+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "3:58 - 3rd Quarter",
+   "possession": "Chicago Bears",
+   "last_play": "Official Timeout at 03:58."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 986,
-  "NCAAB": 644,
-  "NBA": 579,
-  "NFL": 1100
+  "NCAAF": 934,
+  "NCAAB": 560,
+  "NBA": 584,
+  "NFL": 518
  }
 }
