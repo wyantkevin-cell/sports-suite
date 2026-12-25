@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:46:41.100466+00:00",
+ "generated_at": "2026-12-25T22:48:42.268907+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "3:19 - 2nd Quarter",
+   "detail": "2:12 - 2nd Quarter",
    "period": 2,
-   "clock": "3:19",
+   "clock": "2:12",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -58,55 +58,19 @@
      "id": "2"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at DEN 27",
-   "last_play": "T.Doman kicks 58 yards from BUF 35 to DEN 7. M.Mims to DEN 27 for 20 yards (M.Hoecht).",
-   "last_play_id": "4018731421693",
+   "possession": "Denver Broncos",
+   "down_distance": "2nd & 18 at DEN 19",
+   "last_play": " (Shotgun) B.Nix pass short left to R.Harvey to DEN 31 for 2 yards (D.Williams).\nPENALTY on DEN-G.Bolles, Offensive Holding, 10 yards, enforced at DEN 29 - No Play.",
+   "last_play_id": "4018731421748",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2473,
-    "awayWinPercentage": 0.7527,
+    "homeWinPercentage": 0.2133,
+    "awayWinPercentage": 0.7867,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:42:39.556743+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 32,
-   "to": 36,
-   "detail": "1:30 - 1st Quarter",
-   "last_play": "VJ Edgecombe makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-25T22:42:39.556776+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 20,
-   "to": 22,
-   "detail": "1:30 - 1st Quarter",
-   "last_play": "VJ Edgecombe makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-25T22:42:39.556780+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "1:30 - 1st Quarter",
-   "possession": null,
-   "last_play": "VJ Edgecombe makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-25T22:42:39.556786+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "3:19 - 2nd Quarter",
-   "possession": "Buffalo Bills",
-   "last_play": " J.Allen pass incomplete short left to D.Kincaid (R.Moss)."
-  },
   {
    "ts": "2026-12-25T22:44:38.859629+00:00",
    "type": "score",
@@ -188,14 +152,22 @@
    "detail": "3:19 - 2nd Quarter",
    "possession": null,
    "last_play": "T.Doman kicks 58 yards from BUF 35 to DEN 7. M.Mims to DEN 27 for 20 yards (M.Hoecht)."
+  },
+  {
+   "ts": "2026-12-25T22:48:42.262757+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "2:12 - 2nd Quarter",
+   "possession": "Denver Broncos",
+   "last_play": " (Shotgun) B.Nix pass short left to R.Harvey to DEN 31 for 2 yards (D.Williams).\nPENALTY on DEN-G.Bolles, Offensive Holding, 10 yards, enforced at DEN 29 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1280,
-  "NCAAB": 628,
-  "NBA": 815,
-  "NFL": 755
+  "NCAAF": 1043,
+  "NCAAB": 581,
+  "NBA": 598,
+  "NFL": 893
  }
 }
