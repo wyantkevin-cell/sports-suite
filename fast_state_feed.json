@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T19:50:43.329252+00:00",
+ "generated_at": "2026-12-25T19:52:41.455635+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "10:52 - 1st Quarter",
+   "detail": "9:22 - 1st Quarter",
    "period": 1,
-   "clock": "10:52",
+   "clock": "9:22",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 3,
+     "score": 8,
      "home_away": "home",
      "id": "2"
     },
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 2,
+     "score": 5,
      "home_away": "away",
      "id": "14"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Heat offensive team rebound",
-   "last_play_id": "40190909818",
+   "last_play": "Jayson Tatum defensive rebound",
+   "last_play_id": "40190909836",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.745,
-    "awayWinPercentage": 0.255
+    "homeWinPercentage": 0.798,
+    "awayWinPercentage": 0.20199999999999996
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "11:37 - 3rd Quarter",
+   "detail": "9:12 - 3rd Quarter",
    "period": 3,
-   "clock": "11:37",
+   "clock": "9:12",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Chicago Bears",
-   "down_distance": "1st & 10 at GB 34",
-   "last_play": " (Shotgun) C.Williams pass short left to R.Odunze to GB 34 for 15 yards (E.Williams).",
-   "last_play_id": "4018731412426",
+   "down_distance": "3rd & 1 at GB 25",
+   "last_play": " (Shotgun) PENALTY on GB-D.Dennis-Sutton, Neutral Zone Infraction, 5 yards, enforced at GB 30 - No Play.",
+   "last_play_id": "4018731412547",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5668,
-    "awayWinPercentage": 0.43320000000000003,
+    "homeWinPercentage": 0.5979,
+    "awayWinPercentage": 0.4021,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T19:46:42.393461+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "New York Knicks",
-   "from": 84,
-   "to": 86,
-   "detail": "14.0 - 4th Quarter",
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-25T19:46:42.393489+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 90,
-   "to": 91,
-   "detail": "14.0 - 4th Quarter",
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-25T19:46:42.393494+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "14.0 - 4th Quarter",
-   "possession": null,
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-25T19:46:42.393499+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "11:42 - 3rd Quarter",
-   "possession": "Green Bay Packers",
-   "last_play": " (Shotgun) J.Jacobs left end to GB 24 for -4 yards (A.Booker)."
-  },
   {
    "ts": "2026-12-25T19:48:40.078325+00:00",
    "type": "score",
@@ -140,14 +104,50 @@
    "detail": "11:37 - 3rd Quarter",
    "possession": "Chicago Bears",
    "last_play": " (Shotgun) C.Williams pass short left to R.Odunze to GB 34 for 15 yards (E.Williams)."
+  },
+  {
+   "ts": "2026-12-25T19:52:41.449049+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 3,
+   "to": 8,
+   "detail": "9:22 - 1st Quarter",
+   "last_play": "Jayson Tatum defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T19:52:41.449083+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Miami Heat",
+   "from": 2,
+   "to": 5,
+   "detail": "9:22 - 1st Quarter",
+   "last_play": "Jayson Tatum defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T19:52:41.449089+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "9:22 - 1st Quarter",
+   "possession": null,
+   "last_play": "Jayson Tatum defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T19:52:41.449096+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "9:12 - 3rd Quarter",
+   "possession": "Chicago Bears",
+   "last_play": " (Shotgun) PENALTY on GB-D.Dennis-Sutton, Neutral Zone Infraction, 5 yards, enforced at GB 30 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1177,
-  "NCAAB": 560,
-  "NBA": 518,
-  "NFL": 650
+  "NCAAF": 1018,
+  "NCAAB": 658,
+  "NBA": 593,
+  "NFL": 907
  }
 }
