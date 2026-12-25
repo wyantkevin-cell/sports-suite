@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T02:36:39.753555+00:00",
+ "generated_at": "2026-12-25T02:38:41.920483+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "1:24 - 3rd Quarter",
+   "detail": "0:44 - 3rd Quarter",
    "period": 3,
-   "clock": "1:24",
+   "clock": "0:44",
    "teams": [
     {
      "name": "UNLV Rebels",
      "abbr": "UNLV",
-     "score": 33,
+     "score": 40,
      "home_away": "home",
      "id": "2439"
     },
@@ -25,24 +25,19 @@
      "id": "21"
     }
    ],
-   "possession": "UNLV Rebels",
-   "down_distance": "1st & 10 at SDSU 15",
-   "last_play": "(01:33) Shotgun #11 J.Arnold rush middle for 2 yards gain to the SDSU15 (#95 G.Lightfoot), 1ST DOWN",
-   "last_play_id": "401874416609",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9329,
-    "awayWinPercentage": 0.06710000000000005,
-    "secondsLeft": 984
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(R. Villela KICK)",
+   "last_play_id": "-90055444",
+   "win_prob": {}
   },
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "0:12 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0:12",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -54,40 +49,24 @@
     {
      "name": "Houston Texans",
      "abbr": "HOU",
-     "score": 7,
+     "score": 10,
      "home_away": "away",
      "id": "34"
     }
    ],
-   "possession": "Houston Texans",
-   "down_distance": "3rd & 4 at PHI 34",
-   "last_play": " (Shotgun) C.Stroud pass incomplete short middle to E.Demercado.",
-   "last_play_id": "4018731402056",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "END QUARTER 2",
+   "last_play_id": "4018731402135",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2599,
-    "awayWinPercentage": 0.7401,
+    "homeWinPercentage": 0.2404,
+    "awayWinPercentage": 0.7596,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:32:40.566985+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "4:35 - 3rd Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "Timeout San Diego State, clock 04:35"
-  },
-  {
-   "ts": "2026-12-25T02:32:40.567031+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "1:21 - 2nd Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": " (Shotgun) T.McKee pass incomplete short left to D.Smith."
-  },
   {
    "ts": "2026-12-25T02:34:42.071193+00:00",
    "type": "play",
@@ -119,14 +98,50 @@
    "detail": "0:12 - 2nd Quarter",
    "possession": "Houston Texans",
    "last_play": " (Shotgun) C.Stroud pass incomplete short middle to E.Demercado."
+  },
+  {
+   "ts": "2026-12-25T02:38:41.913919+00:00",
+   "type": "score",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "team": "UNLV Rebels",
+   "from": 33,
+   "to": 40,
+   "detail": "0:44 - 3rd Quarter",
+   "last_play": "(R. Villela KICK)"
+  },
+  {
+   "ts": "2026-12-25T02:38:41.913952+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "0:44 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(R. Villela KICK)"
+  },
+  {
+   "ts": "2026-12-25T02:38:41.913961+00:00",
+   "type": "score",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "team": "Houston Texans",
+   "from": 7,
+   "to": 10,
+   "detail": "Halftime",
+   "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-25T02:38:41.913967+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "END QUARTER 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1261,
-  "NCAAB": 470,
-  "NBA": 407,
-  "NFL": 616
+  "NCAAF": 1402,
+  "NCAAB": 924,
+  "NBA": 821,
+  "NFL": 678
  }
 }
