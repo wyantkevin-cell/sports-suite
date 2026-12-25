@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T18:36:37.952364+00:00",
+ "generated_at": "2026-12-25T18:38:38.365723+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "10:02 - 3rd Quarter",
+   "detail": "9:10 - 3rd Quarter",
    "period": 3,
-   "clock": "10:02",
+   "clock": "9:10",
    "teams": [
     {
      "name": "New York Knicks",
@@ -20,28 +20,28 @@
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 54,
+     "score": 57,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Spurs Full timeout",
-   "last_play_id": "401909097359",
+   "last_play": "Julian Champagnie makes 22-foot shot (Devin Vassell assists)",
+   "last_play_id": "401909097367",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.193,
-    "awayWinPercentage": 0.8069999999999999
+    "homeWinPercentage": 0.146,
+    "awayWinPercentage": 0.854
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "2:41 - 1st Quarter",
+   "detail": "1:18 - 1st Quarter",
    "period": 1,
-   "clock": "2:41",
+   "clock": "1:18",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -59,44 +59,18 @@
     }
    ],
    "possession": "Green Bay Packers",
-   "down_distance": "1st & 10 at GB 42",
-   "last_play": " J.Love pass short left to C.Watson pushed ob at GB 42 for 13 yards (J.Johnson).",
-   "last_play_id": "401873141917",
+   "down_distance": "3rd & 9 at GB 43",
+   "last_play": "Timeout #2 by GB at 01:18.",
+   "last_play_id": "401873141981",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7311,
-    "awayWinPercentage": 0.26890000000000003,
+    "homeWinPercentage": 0.7517,
+    "awayWinPercentage": 0.24829999999999997,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T18:32:38.306541+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "10:44 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Julian Champagnie offensive foul turnover"
-  },
-  {
-   "ts": "2026-12-25T18:32:38.306578+00:00",
-   "type": "score",
-   "game": "Green Bay Packers at Chicago Bears",
-   "team": "Chicago Bears",
-   "from": 6,
-   "to": 7,
-   "detail": "3:27 - 1st Quarter",
-   "last_play": "Official Timeout at 03:27."
-  },
-  {
-   "ts": "2026-12-25T18:32:38.306584+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "3:27 - 1st Quarter",
-   "possession": "Chicago Bears",
-   "last_play": "Official Timeout at 03:27."
-  },
   {
    "ts": "2026-12-25T18:34:36.313986+00:00",
    "type": "score",
@@ -122,6 +96,32 @@
    "detail": "2:41 - 1st Quarter",
    "possession": "Green Bay Packers",
    "last_play": " J.Love pass short left to C.Watson pushed ob at GB 42 for 13 yards (J.Johnson)."
+  },
+  {
+   "ts": "2026-12-25T18:38:37.809339+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "San Antonio Spurs",
+   "from": 54,
+   "to": 57,
+   "detail": "9:10 - 3rd Quarter",
+   "last_play": "Julian Champagnie makes 22-foot shot (Devin Vassell assists)"
+  },
+  {
+   "ts": "2026-12-25T18:38:37.809375+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "9:10 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Julian Champagnie makes 22-foot shot (Devin Vassell assists)"
+  },
+  {
+   "ts": "2026-12-25T18:38:37.809383+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "1:18 - 1st Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": "Timeout #2 by GB at 01:18."
   }
  ],
  "price_velocity": [],
@@ -130,31 +130,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC25MIABOS-MIA",
-   "ts": "2026-12-25T18:36:37.292897+00:00",
+   "ts": "2026-12-25T18:38:37.830572+00:00",
    "best_bid": 0.32,
    "best_ask": 0.32999999999999996,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 48610.46,
-   "near_ask_usd": 881473.97,
-   "near_bid_qty": 158878.07,
-   "near_ask_qty": 1336300.33,
+   "near_bid_usd": 48695.16,
+   "near_ask_usd": 894097.82,
+   "near_bid_qty": 159085.58,
+   "near_ask_qty": 1355335.54,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 930084.43,
-   "bid_share": 0.0523,
+   "total_near_usd": 942792.97,
+   "bid_share": 0.0516,
    "share_basis": "usd",
-   "bid_share_usd": 0.0523,
-   "bid_share_qty": 0.1063,
+   "bid_share_usd": 0.0516,
+   "bid_share_qty": 0.105,
    "dominant_side": "ask",
-   "side_share": 0.9477,
+   "side_share": 0.9484,
    "one_sided": false,
-   "full_bid_share_usd": 0.1261,
-   "full_total_usd": 1172826.72,
+   "full_bid_share_usd": 0.1188,
+   "full_total_usd": 1177070.33,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 446,
+   "latency_ms": 420,
    "game": "Miami Heat @ Boston Celtics",
    "side": "Miami Heat",
    "sport": "basketball_nba",
@@ -163,38 +163,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0523,
+   "candidate_side_share": 0.0516,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-mia-bos-2026-12-25-v2",
-   "ts": "2026-12-25T18:36:37.293334+00:00",
+   "ts": "2026-12-25T18:38:37.830986+00:00",
    "best_bid": 0.326,
    "best_ask": 0.327,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 58259.17,
-   "near_ask_usd": 129550.22,
-   "near_bid_qty": 188971.59,
-   "near_ask_qty": 196054.03,
-   "near_bid_levels": 34,
-   "near_ask_levels": 30,
-   "total_near_usd": 187809.38,
-   "bid_share": 0.3102,
+   "near_bid_usd": 59078.04,
+   "near_ask_usd": 129706.32,
+   "near_bid_qty": 191544.28,
+   "near_ask_qty": 196283.12,
+   "near_bid_levels": 35,
+   "near_ask_levels": 31,
+   "total_near_usd": 188784.36,
+   "bid_share": 0.3129,
    "share_basis": "usd",
-   "bid_share_usd": 0.3102,
-   "bid_share_qty": 0.4908,
+   "bid_share_usd": 0.3129,
+   "bid_share_qty": 0.4939,
    "dominant_side": "ask",
-   "side_share": 0.6898,
+   "side_share": 0.6871,
    "one_sided": false,
-   "full_bid_share_usd": 0.2759,
-   "full_total_usd": 404643.24,
+   "full_bid_share_usd": 0.2774,
+   "full_total_usd": 405421.35,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 658,
+   "latency_ms": 534,
    "game": "Miami Heat @ Boston Celtics",
    "side": "Miami Heat",
    "sport": "basketball_nba",
@@ -204,14 +204,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Heat",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3102,
+   "candidate_side_share": 0.3129,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 818,
-  "NCAAB": 632,
-  "NBA": 611,
-  "NFL": 840
+  "NCAAF": 1021,
+  "NCAAB": 782,
+  "NBA": 531,
+  "NFL": 899
  }
 }
