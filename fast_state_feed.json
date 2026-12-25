@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T18:44:38.700410+00:00",
+ "generated_at": "2026-12-25T18:46:38.452990+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "5:28 - 3rd Quarter",
+   "detail": "5:10 - 3rd Quarter",
    "period": 3,
-   "clock": "5:28",
+   "clock": "5:10",
    "teams": [
     {
      "name": "New York Knicks",
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Karl-Anthony Towns offensive rebound",
-   "last_play_id": "401909097416",
+   "last_play": "(05:10) [Spurs] REF-INITIATED REVIEW (CALL OVERTURNED)",
+   "last_play_id": "401909097421",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.131,
-    "awayWinPercentage": 0.869
+    "homeWinPercentage": 0.19,
+    "awayWinPercentage": 0.81
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "15:00 - 2nd Quarter",
+   "detail": "14:46 - 2nd Quarter",
    "period": 2,
-   "clock": "15:00",
+   "clock": "14:46",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -58,45 +58,19 @@
      "id": "9"
     }
    ],
-   "possession": "Green Bay Packers",
-   "down_distance": "1st & 23 at CHI 33",
-   "last_play": " (Shotgun) PENALTY on GB-M.Redman, False Start, 5 yards, enforced at CHI 28 - No Play.",
-   "last_play_id": "4018731411112",
+   "possession": "Chicago Bears",
+   "down_distance": "1st & 10 at CHI 22",
+   "last_play": " (Shotgun) J.Love pass deep right intended for S.Williams INTERCEPTED by D.Thieneman [M.Sweat] at CHI 8. D.Thieneman to CHI 22 for 14 yards (C.Brooks).",
+   "last_play_id": "4018731411159",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6968,
-    "awayWinPercentage": 0.3032,
+    "homeWinPercentage": 0.7764,
+    "awayWinPercentage": 0.22360000000000002,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T18:40:39.724592+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 57,
-   "to": 59,
-   "detail": "8:11 - 3rd Quarter",
-   "last_play": "Karl-Anthony Towns defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T18:40:39.724624+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "8:11 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Karl-Anthony Towns defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T18:40:39.724632+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "0:02 - 1st Quarter",
-   "possession": "Green Bay Packers",
-   "last_play": " J.Love pass short left to M.Golden pushed ob at CHI 20 for 12 yards (D.Jackson)."
-  },
   {
    "ts": "2026-12-25T18:42:37.384488+00:00",
    "type": "score",
@@ -158,6 +132,22 @@
    "detail": "15:00 - 2nd Quarter",
    "possession": "Green Bay Packers",
    "last_play": " (Shotgun) PENALTY on GB-M.Redman, False Start, 5 yards, enforced at CHI 28 - No Play."
+  },
+  {
+   "ts": "2026-12-25T18:46:37.712356+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "5:10 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(05:10) [Spurs] REF-INITIATED REVIEW (CALL OVERTURNED)"
+  },
+  {
+   "ts": "2026-12-25T18:46:37.712392+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "14:46 - 2nd Quarter",
+   "possession": "Chicago Bears",
+   "last_play": " (Shotgun) J.Love pass deep right intended for S.Williams INTERCEPTED by D.Thieneman [M.Sweat] at CHI 8. D.Thieneman to CHI 22 for 14 yards (C.Brooks)."
   }
  ],
  "price_velocity": [],
@@ -166,31 +156,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC25MIABOS-MIA",
-   "ts": "2026-12-25T18:44:38.155145+00:00",
+   "ts": "2026-12-25T18:46:37.732687+00:00",
    "best_bid": 0.32,
    "best_ask": 0.32999999999999996,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 38836.24,
-   "near_ask_usd": 896010.42,
-   "near_bid_qty": 126543.22,
-   "near_ask_qty": 1358104.45,
+   "near_bid_usd": 48162.02,
+   "near_ask_usd": 902592.6,
+   "near_bid_qty": 157498.76,
+   "near_ask_qty": 1367503.31,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 934846.66,
-   "bid_share": 0.0415,
+   "total_near_usd": 950754.63,
+   "bid_share": 0.0507,
    "share_basis": "usd",
-   "bid_share_usd": 0.0415,
-   "bid_share_qty": 0.0852,
+   "bid_share_usd": 0.0507,
+   "bid_share_qty": 0.1033,
    "dominant_side": "ask",
-   "side_share": 0.9585,
+   "side_share": 0.9493,
    "one_sided": false,
-   "full_bid_share_usd": 0.1111,
-   "full_total_usd": 1169571.51,
+   "full_bid_share_usd": 0.1131,
+   "full_total_usd": 1179663.85,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 518,
+   "latency_ms": 584,
    "game": "Miami Heat @ Boston Celtics",
    "side": "Miami Heat",
    "sport": "basketball_nba",
@@ -199,38 +189,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0415,
+   "candidate_side_share": 0.0507,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-mia-bos-2026-12-25-v2",
-   "ts": "2026-12-25T18:44:38.155589+00:00",
-   "best_bid": 0.327,
-   "best_ask": 0.328,
+   "ts": "2026-12-25T18:46:37.733151+00:00",
+   "best_bid": 0.326,
+   "best_ask": 0.327,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 58227.74,
-   "near_ask_usd": 131619.6,
-   "near_bid_qty": 188922.57,
-   "near_ask_qty": 199106.89,
-   "near_bid_levels": 35,
-   "near_ask_levels": 31,
-   "total_near_usd": 189847.34,
-   "bid_share": 0.3067,
+   "near_bid_usd": 61673.1,
+   "near_ask_usd": 133120.47,
+   "near_bid_qty": 199872.81,
+   "near_ask_qty": 201580.04,
+   "near_bid_levels": 32,
+   "near_ask_levels": 33,
+   "total_near_usd": 194793.57,
+   "bid_share": 0.3166,
    "share_basis": "usd",
-   "bid_share_usd": 0.3067,
-   "bid_share_qty": 0.4869,
+   "bid_share_usd": 0.3166,
+   "bid_share_qty": 0.4979,
    "dominant_side": "ask",
-   "side_share": 0.6933,
+   "side_share": 0.6834,
    "one_sided": false,
-   "full_bid_share_usd": 0.2748,
-   "full_total_usd": 406492.66,
+   "full_bid_share_usd": 0.2829,
+   "full_total_usd": 410588.74,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 544,
+   "latency_ms": 719,
    "game": "Miami Heat @ Boston Celtics",
    "side": "Miami Heat",
    "sport": "basketball_nba",
@@ -240,14 +230,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Heat",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3067,
+   "candidate_side_share": 0.3166,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1521,
-  "NCAAB": 1018,
-  "NBA": 346,
-  "NFL": 452
+  "NCAAF": 1452,
+  "NCAAB": 523,
+  "NBA": 746,
+  "NFL": 759
  }
 }
