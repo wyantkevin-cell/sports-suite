@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T22:26:39.698286+00:00",
+ "generated_at": "2026-12-25T22:28:39.753324+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "7:14 - 1st Quarter",
+   "detail": "6:40 - 1st Quarter",
    "period": 1,
-   "clock": "7:14",
+   "clock": "6:40",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 20,
+     "score": 22,
      "home_away": "home",
      "id": "13"
     },
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "76ers Full timeout",
-   "last_play_id": "40190909972",
+   "last_play": "76ers offensive team rebound",
+   "last_play_id": "40190909981",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.802,
-    "awayWinPercentage": 0.19799999999999995
+    "homeWinPercentage": 0.84,
+    "awayWinPercentage": 0.16000000000000003
    }
   },
   {
@@ -71,32 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:22:39.798705+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 12,
-   "to": 17,
-   "detail": "7:14 - 1st Quarter",
-   "last_play": "Walker Kessler defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T22:22:39.798734+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "7:14 - 1st Quarter",
-   "possession": null,
-   "last_play": "Walker Kessler defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T22:22:39.798740+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "12:46 - 2nd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " R.Harvey left end to BUF 45 for 9 yards (K.Elarms-Orr; C.Bishop)."
-  },
   {
    "ts": "2026-12-25T22:24:42.789474+00:00",
    "type": "score",
@@ -140,14 +114,32 @@
    "detail": "10:35 - 2nd Quarter",
    "possession": "Buffalo Bills",
    "last_play": "Official Timeout at 10:35."
+  },
+  {
+   "ts": "2026-12-25T22:28:39.752508+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 20,
+   "to": 22,
+   "detail": "6:40 - 1st Quarter",
+   "last_play": "76ers offensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T22:28:39.752536+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "6:40 - 1st Quarter",
+   "possession": null,
+   "last_play": "76ers offensive team rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 841,
-  "NCAAB": 629,
-  "NBA": 939,
-  "NFL": 704
+  "NCAAF": 1212,
+  "NCAAB": 878,
+  "NBA": 715,
+  "NFL": 751
  }
 }
