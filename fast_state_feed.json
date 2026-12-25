@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:50:38.849467+00:00",
+ "generated_at": "2026-12-25T01:52:39.495956+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "15:00 - 2nd Quarter",
+   "detail": "14:22 - 2nd Quarter",
    "period": 2,
-   "clock": "15:00",
+   "clock": "14:22",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -60,26 +60,18 @@
     }
    ],
    "possession": "Philadelphia Eagles",
-   "down_distance": "2nd & 5 at PHI 31",
-   "last_play": "END QUARTER 1",
-   "last_play_id": "401873140902",
+   "down_distance": "4th & 10 at PHI 26",
+   "last_play": " (Shotgun) T.McKee sacked at PHI 26 for -7 yards (D.Hunter).",
+   "last_play_id": "401873140944",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1642,
-    "awayWinPercentage": 0.8358,
+    "homeWinPercentage": 0.1361,
+    "awayWinPercentage": 0.8639,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:46:39.939027+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "0:41 - 1st Quarter",
-   "possession": "Houston Texans",
-   "last_play": " (Shotgun) C.Stroud pass incomplete deep right to X.Hutchinson."
-  },
   {
    "ts": "2026-12-25T01:48:40.290024+00:00",
    "type": "play",
@@ -87,14 +79,22 @@
    "detail": "15:00 - 2nd Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": "END QUARTER 1"
+  },
+  {
+   "ts": "2026-12-25T01:52:39.485094+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "14:22 - 2nd Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": " (Shotgun) T.McKee sacked at PHI 26 for -7 yards (D.Hunter)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 842,
-  "NCAAB": 521,
-  "NBA": 983,
-  "NFL": 743
+  "NCAAF": 1199,
+  "NCAAB": 680,
+  "NBA": 710,
+  "NFL": 914
  }
 }
