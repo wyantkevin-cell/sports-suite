@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:06:40.950730+00:00",
+ "generated_at": "2026-12-25T20:08:40.880026+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "foul",
-   "last_play_id": "401909098127",
+   "last_play": "Celtics Full timeout",
+   "last_play_id": "401909098129",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.868,
-    "awayWinPercentage": 0.132
+    "homeWinPercentage": 0.858,
+    "awayWinPercentage": 0.14200000000000002
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "3:52 - 3rd Quarter",
+   "detail": "2:32 - 3rd Quarter",
    "period": 3,
-   "clock": "3:52",
+   "clock": "2:32",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -59,64 +59,18 @@
     }
    ],
    "possession": "Green Bay Packers",
-   "down_distance": "1st & 10 at GB 37",
-   "last_play": " (Shotgun) J.Love pass short middle to M.Golden to GB 37 for 17 yards (C.Lewis).",
-   "last_play_id": "4018731412884",
+   "down_distance": "2nd & 18 at GB 29",
+   "last_play": " (Shotgun) J.Love pass deep middle to M.Golden to CHI 44 for 17 yards (D.Thieneman).\nPENALTY on GB-L.Tomlinson, Illegal Use of Hands, 10 yards, enforced at GB 39 - No Play.",
+   "last_play_id": "4018731412931",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6727,
-    "awayWinPercentage": 0.32730000000000004,
+    "homeWinPercentage": 0.7367,
+    "awayWinPercentage": 0.2633,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T20:02:38.893800+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 16,
-   "to": 18,
-   "detail": "4:54 - 1st Quarter",
-   "last_play": "Sam Hauser defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T20:02:38.893828+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Miami Heat",
-   "from": 7,
-   "to": 11,
-   "detail": "4:54 - 1st Quarter",
-   "last_play": "Sam Hauser defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T20:02:38.893833+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "4:54 - 1st Quarter",
-   "possession": null,
-   "last_play": "Sam Hauser defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T20:02:38.893838+00:00",
-   "type": "score",
-   "game": "Green Bay Packers at Chicago Bears",
-   "team": "Chicago Bears",
-   "from": 7,
-   "to": 14,
-   "detail": "3:58 - 3rd Quarter",
-   "last_play": "Official Timeout at 03:58."
-  },
-  {
-   "ts": "2026-12-25T20:02:38.893841+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "3:58 - 3rd Quarter",
-   "possession": "Chicago Bears",
-   "last_play": "Official Timeout at 03:58."
-  },
   {
    "ts": "2026-12-25T20:04:40.923690+00:00",
    "type": "score",
@@ -170,14 +124,30 @@
    "detail": "3:52 - 3rd Quarter",
    "possession": "Green Bay Packers",
    "last_play": " (Shotgun) J.Love pass short middle to M.Golden to GB 37 for 17 yards (C.Lewis)."
+  },
+  {
+   "ts": "2026-12-25T20:08:40.876913+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "2:16 - 1st Quarter",
+   "possession": null,
+   "last_play": "Celtics Full timeout"
+  },
+  {
+   "ts": "2026-12-25T20:08:40.876945+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "2:32 - 3rd Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": " (Shotgun) J.Love pass deep middle to M.Golden to CHI 44 for 17 yards (D.Thieneman).\nPENALTY on GB-L.Tomlinson, Illegal Use of Hands, 10 yards, enforced at GB 39 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 817,
-  "NCAAB": 700,
-  "NBA": 821,
-  "NFL": 686
+  "NCAAF": 1139,
+  "NCAAB": 876,
+  "NBA": 526,
+  "NFL": 724
  }
 }
