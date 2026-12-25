@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T17:50:50.268034+00:00",
+ "generated_at": "2026-12-25T17:52:40.320598+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "6:54 - 2nd Quarter",
+   "detail": "6:43 - 2nd Quarter",
    "period": 2,
-   "clock": "6:54",
+   "clock": "6:43",
    "teams": [
     {
      "name": "New York Knicks",
      "abbr": "NY",
-     "score": 24,
+     "score": 28,
      "home_away": "home",
      "id": "18"
     },
@@ -27,34 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tobias Harris makes 24-foot three point jumper (Stephon Castle assists)",
-   "last_play_id": "401909097216",
+   "last_play": "Spurs Full timeout",
+   "last_play_id": "401909097228",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.158,
-    "awayWinPercentage": 0.842
+    "homeWinPercentage": 0.215,
+    "awayWinPercentage": 0.785
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T17:46:50.295488+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 26,
-   "to": 27,
-   "detail": "9:48 - 2nd Quarter",
-   "last_play": "OG Anunoby out of bounds bad pass turnover"
-  },
-  {
-   "ts": "2026-12-25T17:46:50.295521+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "9:48 - 2nd Quarter",
-   "possession": null,
-   "last_play": "OG Anunoby out of bounds bad pass turnover"
-  },
   {
    "ts": "2026-12-25T17:48:41.125662+00:00",
    "type": "score",
@@ -100,14 +82,32 @@
    "detail": "6:54 - 2nd Quarter",
    "possession": null,
    "last_play": "Tobias Harris makes 24-foot three point jumper (Stephon Castle assists)"
+  },
+  {
+   "ts": "2026-12-25T17:52:40.318104+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "New York Knicks",
+   "from": 24,
+   "to": 28,
+   "detail": "6:43 - 2nd Quarter",
+   "last_play": "Spurs Full timeout"
+  },
+  {
+   "ts": "2026-12-25T17:52:40.318140+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "6:43 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Spurs Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 885,
-  "NCAAB": 590,
-  "NBA": 723,
-  "NFL": 750
+  "NCAAF": 1169,
+  "NCAAB": 874,
+  "NBA": 519,
+  "NFL": 595
  }
 }
