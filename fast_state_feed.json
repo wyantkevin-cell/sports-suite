@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T02:38:41.920483+00:00",
+ "generated_at": "2026-12-25T02:40:44.180052+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "0:44 - 3rd Quarter",
+   "detail": "0:15 - 3rd Quarter",
    "period": 3,
-   "clock": "0:44",
+   "clock": "0:15",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,11 +25,16 @@
      "id": "21"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(R. Villela KICK)",
-   "last_play_id": "-90055444",
-   "win_prob": {}
+   "possession": "San Diego State Aztecs",
+   "down_distance": "3rd & 7 at SDSU 38",
+   "last_play": "(00:15) No Huddle-Shotgun #21 J.Kinnard rush left for 0 yards to the SDSU38 (#92 H.Gray)",
+   "last_play_id": "401874416628",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9675,
+    "awayWinPercentage": 0.03249999999999997,
+    "secondsLeft": 908
+   }
   },
   {
    "sport": "NFL",
@@ -67,22 +72,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:34:42.071193+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "3:19 - 3rd Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "(03:48) No Huddle-Shotgun #11 S.Saunders pass intercepted by #8 K.Ka'aihue at SDSU49 broken up by #2 D.Harris #8 K.Ka'aihue return 23 yards to the SDSU26 (#3 N.Acevedo)"
-  },
-  {
-   "ts": "2026-12-25T02:34:42.071229+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "0:47 - 2nd Quarter",
-   "possession": "Houston Texans",
-   "last_play": " (No Huddle, Shotgun) C.Stroud pass incomplete deep right to N.Collins."
-  },
   {
    "ts": "2026-12-25T02:36:39.749734+00:00",
    "type": "play",
@@ -134,14 +123,22 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-25T02:40:44.173694+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "0:15 - 3rd Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "(00:15) No Huddle-Shotgun #21 J.Kinnard rush left for 0 yards to the SDSU38 (#92 H.Gray)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1402,
-  "NCAAB": 924,
-  "NBA": 821,
-  "NFL": 678
+  "NCAAF": 1350,
+  "NCAAB": 838,
+  "NBA": 1114,
+  "NFL": 815
  }
 }
