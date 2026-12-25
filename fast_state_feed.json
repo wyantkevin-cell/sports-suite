@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T23:00:43.808022+00:00",
+ "generated_at": "2026-12-25T23:02:41.899493+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "7:47 - 2nd Quarter",
+   "detail": "6:09 - 2nd Quarter",
    "period": 2,
-   "clock": "7:47",
+   "clock": "6:09",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 44,
+     "score": 46,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 39,
+     "score": 43,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Lakers offensive team rebound",
-   "last_play_id": "401909099256",
+   "last_play": "LeBron James makes 1-foot shot (Anfernee Simons assists)",
+   "last_play_id": "401909099272",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.671,
-    "awayWinPercentage": 0.32899999999999996
+    "homeWinPercentage": 0.616,
+    "awayWinPercentage": 0.384
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "0:47 - 2nd Quarter",
+   "detail": "0:32 - 2nd Quarter",
    "period": 2,
-   "clock": "0:47",
+   "clock": "0:32",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -58,14 +58,14 @@
      "id": "2"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": " W.Lutz 27 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw.",
-   "last_play_id": "4018731422054",
+   "possession": "Buffalo Bills",
+   "down_distance": "3rd & 4 at BUF 41",
+   "last_play": " (No Huddle, Shotgun) J.Allen pass incomplete deep left to K.Coleman.",
+   "last_play_id": "4018731422116",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2974,
-    "awayWinPercentage": 0.7026,
+    "homeWinPercentage": 0.2912,
+    "awayWinPercentage": 0.7088,
     "secondsLeft": 0
    }
   }
@@ -122,14 +122,50 @@
    "detail": "0:47 - 2nd Quarter",
    "possession": null,
    "last_play": " W.Lutz 27 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw."
+  },
+  {
+   "ts": "2026-12-25T23:02:41.893015+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 44,
+   "to": 46,
+   "detail": "6:09 - 2nd Quarter",
+   "last_play": "LeBron James makes 1-foot shot (Anfernee Simons assists)"
+  },
+  {
+   "ts": "2026-12-25T23:02:41.893046+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 39,
+   "to": 43,
+   "detail": "6:09 - 2nd Quarter",
+   "last_play": "LeBron James makes 1-foot shot (Anfernee Simons assists)"
+  },
+  {
+   "ts": "2026-12-25T23:02:41.893051+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "6:09 - 2nd Quarter",
+   "possession": null,
+   "last_play": "LeBron James makes 1-foot shot (Anfernee Simons assists)"
+  },
+  {
+   "ts": "2026-12-25T23:02:41.893056+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "0:32 - 2nd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " (No Huddle, Shotgun) J.Allen pass incomplete deep left to K.Coleman."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 929,
-  "NCAAB": 695,
-  "NBA": 763,
-  "NFL": 843
+  "NCAAF": 1131,
+  "NCAAB": 610,
+  "NBA": 1074,
+  "NFL": 1150
  }
 }
