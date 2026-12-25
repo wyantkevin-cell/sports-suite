@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:24:42.795408+00:00",
+ "generated_at": "2026-12-25T22:26:39.698286+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "11:19 - 2nd Quarter",
+   "detail": "10:35 - 2nd Quarter",
    "period": 2,
-   "clock": "11:19",
+   "clock": "10:35",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -58,55 +58,19 @@
      "id": "2"
     }
    ],
-   "possession": "Denver Broncos",
-   "down_distance": "3rd & 10 at BUF 42",
-   "last_play": " (Shotgun) B.Nix pass incomplete short left to C.Sutton (T.Sanders).",
-   "last_play_id": "4018731421192",
+   "possession": "Buffalo Bills",
+   "down_distance": "1st & 10 at BUF 13",
+   "last_play": "Official Timeout at 10:35.",
+   "last_play_id": "4018731421250",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4447,
-    "awayWinPercentage": 0.5553,
+    "homeWinPercentage": 0.4193,
+    "awayWinPercentage": 0.5807,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:20:38.331720+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 7,
-   "to": 12,
-   "detail": "7:56 - 1st Quarter",
-   "last_play": "Jake LaRavia shooting foul"
-  },
-  {
-   "ts": "2026-12-25T22:20:38.331745+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 4,
-   "to": 5,
-   "detail": "7:56 - 1st Quarter",
-   "last_play": "Jake LaRavia shooting foul"
-  },
-  {
-   "ts": "2026-12-25T22:20:38.331749+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "7:56 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jake LaRavia shooting foul"
-  },
-  {
-   "ts": "2026-12-25T22:20:38.331754+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "13:51 - 2nd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " (Shotgun) B.Nix pass short right to J.Waddle pushed ob at DEN 25 for 3 yards (C.Benford)."
-  },
   {
    "ts": "2026-12-25T22:22:39.798705+00:00",
    "type": "score",
@@ -168,14 +132,22 @@
    "detail": "11:19 - 2nd Quarter",
    "possession": "Denver Broncos",
    "last_play": " (Shotgun) B.Nix pass incomplete short left to C.Sutton (T.Sanders)."
+  },
+  {
+   "ts": "2026-12-25T22:26:39.697545+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "10:35 - 2nd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": "Official Timeout at 10:35."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1135,
-  "NCAAB": 993,
-  "NBA": 521,
-  "NFL": 863
+  "NCAAF": 841,
+  "NCAAB": 629,
+  "NBA": 939,
+  "NFL": 704
  }
 }
