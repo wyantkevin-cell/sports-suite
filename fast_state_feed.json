@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T00:58:39.904621+00:00",
+ "generated_at": "2026-12-25T01:00:39.808559+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "11:37 - 2nd Quarter",
+   "detail": "10:10 - 2nd Quarter",
    "period": 2,
-   "clock": "11:37",
+   "clock": "10:10",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,37 +25,19 @@
      "id": "21"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at UNLV 23",
-   "last_play": "(11:44) #96 C.DiLeva kickoff 65 yards to the UNLV00 #82 P.Zachary return 23 yards to the UNLV23 (#34 D.Harrington)",
-   "last_play_id": "401874416255",
+   "possession": "UNLV Rebels",
+   "down_distance": "4th & 10 at UNLV 23",
+   "last_play": "(10:55) Shotgun #1 A.Orji sacked for loss of 4 yards to the UNLV23 (#18 K.Wallin)",
+   "last_play_id": "401874416268",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5761,
-    "awayWinPercentage": 0.42390000000000005,
-    "secondsLeft": 2497
+    "homeWinPercentage": 0.5258,
+    "awayWinPercentage": 0.47419999999999995,
+    "secondsLeft": 2446
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:54:39.549447+00:00",
-   "type": "score",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "team": "San Diego State Aztecs",
-   "from": 7,
-   "to": 14,
-   "detail": "11:43 - 2nd Quarter",
-   "last_play": "(C. DiLeva KICK)"
-  },
-  {
-   "ts": "2026-12-25T00:54:39.549475+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "11:43 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(C. DiLeva KICK)"
-  },
   {
    "ts": "2026-12-25T00:58:39.904073+00:00",
    "type": "play",
@@ -63,14 +45,22 @@
    "detail": "11:37 - 2nd Quarter",
    "possession": null,
    "last_play": "(11:44) #96 C.DiLeva kickoff 65 yards to the UNLV00 #82 P.Zachary return 23 yards to the UNLV23 (#34 D.Harrington)"
+  },
+  {
+   "ts": "2026-12-25T01:00:39.807445+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "10:10 - 2nd Quarter",
+   "possession": "UNLV Rebels",
+   "last_play": "(10:55) Shotgun #1 A.Orji sacked for loss of 4 yards to the UNLV23 (#18 K.Wallin)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1144,
-  "NCAAB": 1044,
-  "NBA": 788,
-  "NFL": 909
+  "NCAAF": 1367,
+  "NCAAB": 669,
+  "NBA": 504,
+  "NFL": 864
  }
 }
