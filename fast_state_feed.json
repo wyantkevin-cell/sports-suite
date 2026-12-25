@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:34:45.606430+00:00",
+ "generated_at": "2026-12-25T23:36:42.094166+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "8:48 - 3rd Quarter",
+   "detail": "6:46 - 3rd Quarter",
    "period": 3,
-   "clock": "8:48",
+   "clock": "6:46",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,13 +59,13 @@
     }
    ],
    "possession": "Denver Broncos",
-   "down_distance": "4th & 1 at DEN 47",
-   "last_play": " (Shotgun) B.Nix pass short left to T.Franklin to DEN 47 for 10 yards (D.Igbinosun).",
-   "last_play_id": "4018731422650",
+   "down_distance": "3rd & 7 at BUF 47",
+   "last_play": " (Shotgun) R.Harvey up the middle to BUF 47 for 3 yards (C.Bishop).",
+   "last_play_id": "4018731422720",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2944,
-    "awayWinPercentage": 0.7056,
+    "homeWinPercentage": 0.3383,
+    "awayWinPercentage": 0.6617,
     "secondsLeft": 0
    }
   }
@@ -86,14 +86,22 @@
    "detail": "8:48 - 3rd Quarter",
    "possession": "Denver Broncos",
    "last_play": " (Shotgun) B.Nix pass short left to T.Franklin to DEN 47 for 10 yards (D.Igbinosun)."
+  },
+  {
+   "ts": "2026-12-25T23:36:42.086442+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "6:46 - 3rd Quarter",
+   "possession": "Denver Broncos",
+   "last_play": " (Shotgun) R.Harvey up the middle to BUF 47 for 3 yards (C.Bishop)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1387,
-  "NCAAB": 1656,
-  "NBA": 1678,
-  "NFL": 2080
+  "NCAAF": 1801,
+  "NCAAB": 654,
+  "NBA": 959,
+  "NFL": 816
  }
 }
