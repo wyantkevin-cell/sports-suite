@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-25T21:44:38.094615+00:00",
+ "generated_at": "2026-12-25T21:46:40.013281+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "7:57 - 4th Quarter",
+   "detail": "7:21 - 4th Quarter",
    "period": 4,
-   "clock": "7:57",
+   "clock": "7:21",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 108,
+     "score": 110,
      "home_away": "home",
      "id": "2"
     },
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 69,
+     "score": 71,
      "home_away": "away",
      "id": "14"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tim Hardaway Jr. makes 26-foot three point jumper (Bobby Portis assists)",
-   "last_play_id": "401909098538",
+   "last_play": "Heat defensive team rebound",
+   "last_play_id": "401909098553",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "13:09 - 1st Quarter",
+   "detail": "11:44 - 1st Quarter",
    "period": 1,
-   "clock": "13:09",
+   "clock": "11:44",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,28 +59,18 @@
     }
    ],
    "possession": "Denver Broncos",
-   "down_distance": "2nd & 10 at 50",
-   "last_play": " (Shotgun) B.Nix pass incomplete short middle to J.Waddle.",
-   "last_play_id": "401873142134",
+   "down_distance": "1st & 10 at BUF 38",
+   "last_play": " A.Prentice right guard to BUF 38 for 3 yards (D.Williams).",
+   "last_play_id": "401873142201",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.433,
-    "awayWinPercentage": 0.567,
+    "homeWinPercentage": 0.4775,
+    "awayWinPercentage": 0.5225,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:40:41.122571+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 100,
-   "to": 102,
-   "detail": "9:58 - 4th Quarter",
-   "last_play": "Baylor Scheierman defensive rebound"
-  },
   {
    "ts": "2026-12-25T21:42:43.302271+00:00",
    "type": "play",
@@ -132,14 +122,50 @@
    "detail": "13:09 - 1st Quarter",
    "possession": "Denver Broncos",
    "last_play": " (Shotgun) B.Nix pass incomplete short middle to J.Waddle."
+  },
+  {
+   "ts": "2026-12-25T21:46:40.005960+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 108,
+   "to": 110,
+   "detail": "7:21 - 4th Quarter",
+   "last_play": "Heat defensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T21:46:40.006093+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Miami Heat",
+   "from": 69,
+   "to": 71,
+   "detail": "7:21 - 4th Quarter",
+   "last_play": "Heat defensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T21:46:40.006098+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "7:21 - 4th Quarter",
+   "possession": null,
+   "last_play": "Heat defensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T21:46:40.006105+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "11:44 - 1st Quarter",
+   "possession": "Denver Broncos",
+   "last_play": " A.Prentice right guard to BUF 38 for 3 yards (D.Williams)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 958,
-  "NCAAB": 418,
-  "NBA": 367,
-  "NFL": 1432
+  "NCAAF": 1312,
+  "NCAAB": 726,
+  "NBA": 797,
+  "NFL": 661
  }
 }
