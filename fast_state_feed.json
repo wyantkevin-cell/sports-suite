@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:56:39.618789+00:00",
+ "generated_at": "2026-12-25T19:58:38.756238+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,14 +39,14 @@
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "6:55 - 3rd Quarter",
+   "detail": "6:54 - 3rd Quarter",
    "period": 3,
-   "clock": "6:55",
+   "clock": "6:54",
    "teams": [
     {
      "name": "Chicago Bears",
      "abbr": "CHI",
-     "score": 10,
+     "score": 7,
      "home_away": "home",
      "id": "3"
     },
@@ -58,9 +58,9 @@
      "id": "9"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": " C.Santos 26 yard field goal is GOOD, Center-S.Daly, Holder-T.Taylor.",
+   "possession": "Chicago Bears",
+   "down_distance": "4th & 1 at GB 4",
+   "last_play": "C.Santos 26 yard field goal is GOOD, NULLIFIED by Penalty, Center-S.Daly, Holder-T.Taylor. PENALTY on GB-E.Williams, Defensive Offside, 4 yards, enforced at GB 8 - No Play.",
    "last_play_id": "4018731412671",
    "win_prob": {
     "tiePercentage": 0.0,
@@ -71,42 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T19:52:41.449049+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 3,
-   "to": 8,
-   "detail": "9:22 - 1st Quarter",
-   "last_play": "Jayson Tatum defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T19:52:41.449083+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Miami Heat",
-   "from": 2,
-   "to": 5,
-   "detail": "9:22 - 1st Quarter",
-   "last_play": "Jayson Tatum defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T19:52:41.449089+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "9:22 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jayson Tatum defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T19:52:41.449096+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "9:12 - 3rd Quarter",
-   "possession": "Chicago Bears",
-   "last_play": " (Shotgun) PENALTY on GB-D.Dennis-Sutton, Neutral Zone Infraction, 5 yards, enforced at GB 30 - No Play."
-  },
   {
    "ts": "2026-12-25T19:54:40.539534+00:00",
    "type": "score",
@@ -178,14 +142,24 @@
    "detail": "6:55 - 3rd Quarter",
    "possession": null,
    "last_play": " C.Santos 26 yard field goal is GOOD, Center-S.Daly, Holder-T.Taylor."
+  },
+  {
+   "ts": "2026-12-25T19:58:38.747593+00:00",
+   "type": "score",
+   "game": "Green Bay Packers at Chicago Bears",
+   "team": "Chicago Bears",
+   "from": 10,
+   "to": 7,
+   "detail": "6:54 - 3rd Quarter",
+   "last_play": "C.Santos 26 yard field goal is GOOD, NULLIFIED by Penalty, Center-S.Daly, Holder-T.Taylor. PENALTY on GB-E.Williams, Defensive Offside, 4 yards, enforced at GB 8 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 940,
-  "NCAAB": 1055,
-  "NBA": 899,
-  "NFL": 702
+  "NCAAF": 1178,
+  "NCAAB": 793,
+  "NBA": 961,
+  "NFL": 686
  }
 }
