@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:02:41.899493+00:00",
+ "generated_at": "2026-12-25T23:04:41.548786+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "LeBron James makes 1-foot shot (Anfernee Simons assists)",
-   "last_play_id": "401909099272",
+   "last_play": "76ers Full timeout",
+   "last_play_id": "401909099276",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.616,
-    "awayWinPercentage": 0.384
+    "homeWinPercentage": 0.661,
+    "awayWinPercentage": 0.33899999999999997
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "0:32 - 2nd Quarter",
+   "detail": "0:15 - 2nd Quarter",
    "period": 2,
-   "clock": "0:32",
+   "clock": "0:15",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,34 +59,18 @@
     }
    ],
    "possession": "Buffalo Bills",
-   "down_distance": "3rd & 4 at BUF 41",
-   "last_play": " (No Huddle, Shotgun) J.Allen pass incomplete deep left to K.Coleman.",
-   "last_play_id": "4018731422116",
+   "down_distance": "1st & 10 at BUF 46",
+   "last_play": " T.Doman punts 37 yards to DEN 22, Center-R.Ferguson, fair catch by M.Mims.\nPENALTY on DEN-J.Jackson, Running Into the Kicker, 5 yards, enforced at BUF 41 - No Play.",
+   "last_play_id": "4018731422159",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2912,
-    "awayWinPercentage": 0.7088,
+    "homeWinPercentage": 0.2868,
+    "awayWinPercentage": 0.7132000000000001,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:58:40.356164+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "9:09 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Adou Thiero offensive foul turnover"
-  },
-  {
-   "ts": "2026-12-25T22:58:40.356199+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "0:58 - 2nd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": "Timeout #1 by DEN at 00:58."
-  },
   {
    "ts": "2026-12-25T23:00:43.807277+00:00",
    "type": "score",
@@ -158,14 +142,30 @@
    "detail": "0:32 - 2nd Quarter",
    "possession": "Buffalo Bills",
    "last_play": " (No Huddle, Shotgun) J.Allen pass incomplete deep left to K.Coleman."
+  },
+  {
+   "ts": "2026-12-25T23:04:41.541768+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "6:09 - 2nd Quarter",
+   "possession": null,
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-25T23:04:41.541800+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "0:15 - 2nd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " T.Doman punts 37 yards to DEN 22, Center-R.Ferguson, fair catch by M.Mims.\nPENALTY on DEN-J.Jackson, Running Into the Kicker, 5 yards, enforced at BUF 41 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1131,
-  "NCAAB": 610,
-  "NBA": 1074,
-  "NFL": 1150
+  "NCAAF": 828,
+  "NCAAB": 1025,
+  "NBA": 725,
+  "NFL": 533
  }
 }
