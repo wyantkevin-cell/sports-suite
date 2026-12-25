@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T21:12:41.847765+00:00",
+ "generated_at": "2026-12-25T21:14:39.120240+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "9:03 - 3rd Quarter",
+   "detail": "8:43 - 3rd Quarter",
    "period": 3,
-   "clock": "9:03",
+   "clock": "8:43",
    "teams": [
     {
      "name": "Boston Celtics",
@@ -37,24 +37,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:08:43.282622+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 60,
-   "to": 62,
-   "detail": "10:05 - 3rd Quarter",
-   "last_play": "Derrick White defensive rebound"
-  },
-  {
-   "ts": "2026-12-25T21:08:43.282650+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "10:05 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Derrick White defensive rebound"
-  },
   {
    "ts": "2026-12-25T21:10:41.132162+00:00",
    "type": "score",
@@ -103,9 +85,9 @@
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 907,
-  "NCAAB": 702,
-  "NBA": 590,
-  "NFL": 920
+  "NCAAF": 1311,
+  "NCAAB": 772,
+  "NBA": 821,
+  "NFL": 530
  }
 }
