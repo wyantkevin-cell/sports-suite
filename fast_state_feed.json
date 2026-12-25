@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T23:08:42.480088+00:00",
+ "generated_at": "2026-12-25T23:10:42.861443+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "5:23 - 2nd Quarter",
+   "detail": "4:59 - 2nd Quarter",
    "period": 2,
-   "clock": "5:23",
+   "clock": "4:59",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Sandro Mamukelashvili defensive rebound",
-   "last_play_id": "401909099297",
+   "last_play": "Lakers Full timeout",
+   "last_play_id": "401909099308",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.65,
-    "awayWinPercentage": 0.35
+    "homeWinPercentage": 0.619,
+    "awayWinPercentage": 0.381
    }
   },
   {
@@ -71,22 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:04:41.541768+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "6:09 - 2nd Quarter",
-   "possession": null,
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-25T23:04:41.541800+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "0:15 - 2nd Quarter",
-   "possession": "Buffalo Bills",
-   "last_play": " T.Doman punts 37 yards to DEN 22, Center-R.Ferguson, fair catch by M.Mims.\nPENALTY on DEN-J.Jackson, Running Into the Kicker, 5 yards, enforced at BUF 41 - No Play."
-  },
   {
    "ts": "2026-12-25T23:06:41.202959+00:00",
    "type": "play",
@@ -138,14 +122,22 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-25T23:10:42.858868+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "4:59 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Lakers Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1291,
-  "NCAAB": 623,
-  "NBA": 845,
-  "NFL": 570
+  "NCAAF": 1049,
+  "NCAAB": 938,
+  "NBA": 860,
+  "NFL": 536
  }
 }
