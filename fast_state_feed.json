@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:06:39.252413+00:00",
+ "generated_at": "2026-12-25T03:08:39.173616+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "8:38 - 3rd Quarter",
+   "detail": "7:50 - 3rd Quarter",
    "period": 3,
-   "clock": "8:38",
+   "clock": "7:50",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -60,34 +60,18 @@
     }
    ],
    "possession": "Philadelphia Eagles",
-   "down_distance": "2nd & 7 at HOU 29",
-   "last_play": " (Shotgun) A.Dillon left tackle to HST 29 for 3 yards (K.Lassiter; N.Jones).",
-   "last_play_id": "4018731402554",
+   "down_distance": "3rd & 2 at HOU 24",
+   "last_play": " T.McKee pass incomplete short right to A.Dillon.",
+   "last_play_id": "4018731402610",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3319,
-    "awayWinPercentage": 0.6681,
+    "homeWinPercentage": 0.3609,
+    "awayWinPercentage": 0.6391,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T03:02:39.442545+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "7:57 - 4th Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "Timeout UNLV, clock 07:57"
-  },
-  {
-   "ts": "2026-12-25T03:02:39.442588+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "11:03 - 3rd Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": " K.Kroeger punts 54 yards to end zone, Center-A.Brinkman, Touchback."
-  },
   {
    "ts": "2026-12-25T03:04:38.655273+00:00",
    "type": "play",
@@ -119,14 +103,22 @@
    "detail": "8:38 - 3rd Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": " (Shotgun) A.Dillon left tackle to HST 29 for 3 yards (K.Lassiter; N.Jones)."
+  },
+  {
+   "ts": "2026-12-25T03:08:39.164027+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "7:50 - 3rd Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": " T.McKee pass incomplete short right to A.Dillon."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1004,
-  "NCAAB": 629,
-  "NBA": 890,
-  "NFL": 771
+  "NCAAF": 1300,
+  "NCAAB": 578,
+  "NBA": 685,
+  "NFL": 1040
  }
 }
