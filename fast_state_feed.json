@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:22:43.037875+00:00",
+ "generated_at": "2026-12-25T02:24:40.248870+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "UNLV Rebels",
      "abbr": "UNLV",
-     "score": 32,
+     "score": 33,
      "home_away": "home",
      "id": "2439"
     },
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(05:01) Shotgun #1 A.Orji rush middle for 1 yard gain to the SDSU00 TOUCHDOWN, clock 05:01. The previous play is under automatic review - \"\"",
-   "last_play_id": "401874416556",
+   "last_play": "(R. Villela KICK)",
+   "last_play_id": "-90055395",
    "win_prob": {}
   },
   {
@@ -67,22 +67,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:18:38.804437+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "7:46 - 3rd Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "(07:55) Shotgun #11 J.Arnold pass complete short right to #84 K.Burnett caught at UNLV46, for 9 yards to the UNLV46 (#23 C.Mamaril)"
-  },
-  {
-   "ts": "2026-12-25T02:18:38.804467+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "3:03 - 2nd Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": "Timeout #1 by PHI at 03:03."
-  },
   {
    "ts": "2026-12-25T02:20:40.878237+00:00",
    "type": "play",
@@ -124,14 +108,32 @@
    "detail": "2:00 - 2nd Quarter",
    "possession": "Houston Texans",
    "last_play": "Two-Minute Warning"
+  },
+  {
+   "ts": "2026-12-25T02:24:40.246899+00:00",
+   "type": "score",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "team": "UNLV Rebels",
+   "from": 32,
+   "to": 33,
+   "detail": "5:01 - 3rd Quarter",
+   "last_play": "(R. Villela KICK)"
+  },
+  {
+   "ts": "2026-12-25T02:24:40.246928+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "5:01 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(R. Villela KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1205,
-  "NCAAB": 715,
-  "NBA": 789,
-  "NFL": 723
+  "NCAAF": 1145,
+  "NCAAB": 600,
+  "NBA": 663,
+  "NFL": 888
  }
 }
