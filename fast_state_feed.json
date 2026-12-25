@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-25T23:18:40.144024+00:00",
+ "generated_at": "2026-12-25T23:20:42.926317+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "2:02 - 2nd Quarter",
+   "detail": "59.9 - 2nd Quarter",
    "period": 2,
-   "clock": "2:02",
+   "clock": "59.9",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 55,
+     "score": 59,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 59,
+     "score": 61,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tyrese Maxey shooting foul",
-   "last_play_id": "401909099362",
+   "last_play": "VJ Edgecombe offensive rebound",
+   "last_play_id": "401909099380",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.406,
-    "awayWinPercentage": 0.594
+    "homeWinPercentage": 0.49,
+    "awayWinPercentage": 0.51
    }
   },
   {
@@ -71,34 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:14:40.767185+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 49,
-   "to": 51,
-   "detail": "3:33 - 2nd Quarter",
-   "last_play": "Ziaire Williams shooting foul"
-  },
-  {
-   "ts": "2026-12-25T23:14:40.767212+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 47,
-   "to": 53,
-   "detail": "3:33 - 2nd Quarter",
-   "last_play": "Ziaire Williams shooting foul"
-  },
-  {
-   "ts": "2026-12-25T23:14:40.767217+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "3:33 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Ziaire Williams shooting foul"
-  },
   {
    "ts": "2026-12-25T23:16:43.131756+00:00",
    "type": "score",
@@ -154,14 +126,42 @@
    "detail": "2:02 - 2nd Quarter",
    "possession": null,
    "last_play": "Tyrese Maxey shooting foul"
+  },
+  {
+   "ts": "2026-12-25T23:20:42.924262+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 55,
+   "to": 59,
+   "detail": "59.9 - 2nd Quarter",
+   "last_play": "VJ Edgecombe offensive rebound"
+  },
+  {
+   "ts": "2026-12-25T23:20:42.924290+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 59,
+   "to": 61,
+   "detail": "59.9 - 2nd Quarter",
+   "last_play": "VJ Edgecombe offensive rebound"
+  },
+  {
+   "ts": "2026-12-25T23:20:42.924295+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "59.9 - 2nd Quarter",
+   "possession": null,
+   "last_play": "VJ Edgecombe offensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1318,
-  "NCAAB": 661,
-  "NBA": 932,
-  "NFL": 661
+  "NCAAF": 1414,
+  "NCAAB": 536,
+  "NBA": 1002,
+  "NFL": 736
  }
 }
