@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T21:08:43.287206+00:00",
+ "generated_at": "2026-12-25T21:10:41.132849+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "10:05 - 3rd Quarter",
+   "detail": "9:16 - 3rd Quarter",
    "period": 3,
-   "clock": "10:05",
+   "clock": "9:16",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 62,
+     "score": 64,
      "home_away": "home",
      "id": "2"
     },
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Derrick White defensive rebound",
-   "last_play_id": "401909098360",
+   "last_play": "Bam Adebayo offensive foul turnover",
+   "last_play_id": "401909098371",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.988,
-    "awayWinPercentage": 0.01200000000000001
+    "homeWinPercentage": 0.993,
+    "awayWinPercentage": 0.007000000000000006
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "1:16 - 4th Quarter",
+   "detail": "0:32 - 4th Quarter",
    "period": 4,
-   "clock": "1:16",
+   "clock": "0:32",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -58,32 +58,19 @@
      "id": "9"
     }
    ],
-   "possession": "Green Bay Packers",
-   "down_distance": null,
-   "last_play": "(Two-Point Pass Conversion Failed)",
-   "last_play_id": "-559583",
-   "win_prob": {}
+   "possession": "Chicago Bears",
+   "down_distance": "3rd & 12 at GB 48",
+   "last_play": " C.Williams kneels to GB 48 for -1 yards.",
+   "last_play_id": "4018731414335",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009,
+    "secondsLeft": 0
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:04:40.422373+00:00",
-   "type": "score",
-   "game": "Green Bay Packers at Chicago Bears",
-   "team": "Green Bay Packers",
-   "from": 13,
-   "to": 19,
-   "detail": "1:16 - 4th Quarter",
-   "last_play": "(Shotgun) J.Love pass short left to S.Williams for 14 yards, TOUCHDOWN."
-  },
-  {
-   "ts": "2026-12-25T21:04:40.422403+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "1:16 - 4th Quarter",
-   "possession": null,
-   "last_play": "(Shotgun) J.Love pass short left to S.Williams for 14 yards, TOUCHDOWN."
-  },
   {
    "ts": "2026-12-25T21:06:38.613065+00:00",
    "type": "play",
@@ -117,14 +104,40 @@
    "detail": "10:05 - 3rd Quarter",
    "possession": null,
    "last_play": "Derrick White defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T21:10:41.132162+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 62,
+   "to": 64,
+   "detail": "9:16 - 3rd Quarter",
+   "last_play": "Bam Adebayo offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-25T21:10:41.132191+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "9:16 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Bam Adebayo offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-25T21:10:41.132198+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "0:32 - 4th Quarter",
+   "possession": "Chicago Bears",
+   "last_play": " C.Williams kneels to GB 48 for -1 yards."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1694,
-  "NCAAB": 1108,
-  "NBA": 856,
-  "NFL": 974
+  "NCAAF": 1293,
+  "NCAAB": 1571,
+  "NBA": 398,
+  "NFL": 581
  }
 }
