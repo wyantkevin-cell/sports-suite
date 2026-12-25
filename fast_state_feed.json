@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T22:32:41.385192+00:00",
+ "generated_at": "2026-12-25T22:34:39.391362+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "4:44 - 1st Quarter",
+   "detail": "3:58 - 1st Quarter",
    "period": 1,
-   "clock": "4:44",
+   "clock": "3:58",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 24,
+     "score": 26,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 10,
+     "score": 14,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Walker Kessler shooting foul",
-   "last_play_id": "401909099114",
+   "last_play": "Lakers Full timeout",
+   "last_play_id": "401909099125",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8,
-    "awayWinPercentage": 0.19999999999999996
+    "homeWinPercentage": 0.812,
+    "awayWinPercentage": 0.18799999999999994
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "8:36 - 2nd Quarter",
+   "detail": "7:08 - 2nd Quarter",
    "period": 2,
-   "clock": "8:36",
+   "clock": "7:08",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,36 +59,18 @@
     }
    ],
    "possession": "Buffalo Bills",
-   "down_distance": "2nd & 10 at BUF 47",
-   "last_play": "J.Allen pass incomplete deep right to T.Shavers (J.McMillian).",
-   "last_play_id": "4018731421373",
+   "down_distance": "3rd & 7 at DEN 35",
+   "last_play": " J.Allen pass incomplete short left to R.Davis.",
+   "last_play_id": "4018731421440",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3952,
-    "awayWinPercentage": 0.6048,
+    "homeWinPercentage": 0.37,
+    "awayWinPercentage": 0.63,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:28:39.752508+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 20,
-   "to": 22,
-   "detail": "6:40 - 1st Quarter",
-   "last_play": "76ers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-25T22:28:39.752536+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "6:40 - 1st Quarter",
-   "possession": null,
-   "last_play": "76ers offensive team rebound"
-  },
   {
    "ts": "2026-12-25T22:30:37.850207+00:00",
    "type": "score",
@@ -150,14 +132,50 @@
    "detail": "8:36 - 2nd Quarter",
    "possession": "Buffalo Bills",
    "last_play": "J.Allen pass incomplete deep right to T.Shavers (J.McMillian)."
+  },
+  {
+   "ts": "2026-12-25T22:34:39.388617+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 24,
+   "to": 26,
+   "detail": "3:58 - 1st Quarter",
+   "last_play": "Lakers Full timeout"
+  },
+  {
+   "ts": "2026-12-25T22:34:39.388644+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 10,
+   "to": 14,
+   "detail": "3:58 - 1st Quarter",
+   "last_play": "Lakers Full timeout"
+  },
+  {
+   "ts": "2026-12-25T22:34:39.388648+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "3:58 - 1st Quarter",
+   "possession": null,
+   "last_play": "Lakers Full timeout"
+  },
+  {
+   "ts": "2026-12-25T22:34:39.388654+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "7:08 - 2nd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": " J.Allen pass incomplete short left to R.Davis."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1031,
-  "NCAAB": 3438,
-  "NBA": 685,
-  "NFL": 849
+  "NCAAF": 1091,
+  "NCAAB": 713,
+  "NBA": 806,
+  "NFL": 1183
  }
 }
