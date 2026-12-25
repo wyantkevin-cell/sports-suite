@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-25T17:58:38.749198+00:00",
+ "generated_at": "2026-12-25T18:00:38.364300+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "4:42 - 2nd Quarter",
+   "detail": "3:18 - 2nd Quarter",
    "period": 2,
-   "clock": "4:42",
+   "clock": "3:18",
    "teams": [
     {
      "name": "New York Knicks",
      "abbr": "NY",
-     "score": 31,
+     "score": 33,
      "home_away": "home",
      "id": "18"
     },
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 39,
+     "score": 45,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jose Alvarado makes 14-foot pullup jump shot",
-   "last_play_id": "401909097258",
+   "last_play": "Victor Wembanyama enters the game for Stephon Castle",
+   "last_play_id": "401909097280",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.237,
-    "awayWinPercentage": 0.763
+    "homeWinPercentage": 0.13,
+    "awayWinPercentage": 0.87
    }
   }
  ],
@@ -82,14 +82,42 @@
    "detail": "4:42 - 2nd Quarter",
    "possession": null,
    "last_play": "Jose Alvarado makes 14-foot pullup jump shot"
+  },
+  {
+   "ts": "2026-12-25T18:00:38.355483+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "New York Knicks",
+   "from": 31,
+   "to": 33,
+   "detail": "3:18 - 2nd Quarter",
+   "last_play": "Victor Wembanyama enters the game for Stephon Castle"
+  },
+  {
+   "ts": "2026-12-25T18:00:38.355515+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "San Antonio Spurs",
+   "from": 39,
+   "to": 45,
+   "detail": "3:18 - 2nd Quarter",
+   "last_play": "Victor Wembanyama enters the game for Stephon Castle"
+  },
+  {
+   "ts": "2026-12-25T18:00:38.355520+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "3:18 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Victor Wembanyama enters the game for Stephon Castle"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1260,
-  "NCAAB": 517,
-  "NBA": 682,
-  "NFL": 671
+  "NCAAF": 1444,
+  "NCAAB": 469,
+  "NBA": 911,
+  "NFL": 688
  }
 }
