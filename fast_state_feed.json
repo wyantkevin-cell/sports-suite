@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:00:40.793330+00:00",
+ "generated_at": "2026-12-25T21:02:39.970030+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -59,13 +59,13 @@
     }
    ],
    "possession": "Green Bay Packers",
-   "down_distance": "1st & 10 at CHI 45",
-   "last_play": "Two-Minute Warning",
-   "last_play_id": "4018731414141",
+   "down_distance": "2nd & 10 at CHI 45",
+   "last_play": "(Shotgun) J.Love pass incomplete short middle to M.Golden.",
+   "last_play_id": "4018731414153",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9164,
-    "awayWinPercentage": 0.08360000000000001,
+    "homeWinPercentage": 0.9325,
+    "awayWinPercentage": 0.0675,
     "secondsLeft": 0
    }
   }
@@ -86,14 +86,22 @@
    "detail": "2:00 - 4th Quarter",
    "possession": "Green Bay Packers",
    "last_play": "Two-Minute Warning"
+  },
+  {
+   "ts": "2026-12-25T21:02:39.969438+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "2:00 - 4th Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": "(Shotgun) J.Love pass incomplete short middle to M.Golden."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1296,
-  "NCAAB": 430,
-  "NBA": 571,
-  "NFL": 978
+  "NCAAF": 789,
+  "NCAAB": 494,
+  "NBA": 1211,
+  "NFL": 935
  }
 }
