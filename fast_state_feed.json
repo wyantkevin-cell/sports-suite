@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T23:46:43.569957+00:00",
+ "generated_at": "2026-12-25T23:48:42.388961+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "8:08 - 3rd Quarter",
+   "detail": "6:51 - 3rd Quarter",
    "period": 3,
-   "clock": "8:08",
+   "clock": "6:51",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 72,
+     "score": 77,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 70,
+     "score": 72,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "LeBron James makes free throw 1 of 2",
-   "last_play_id": "401909099445",
+   "last_play": "Austin Reaves defensive rebound",
+   "last_play_id": "401909099459",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.573,
-    "awayWinPercentage": 0.42700000000000005
+    "homeWinPercentage": 0.713,
+    "awayWinPercentage": 0.28700000000000003
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "2:03 - 3rd Quarter",
+   "detail": "0:17 - 3rd Quarter",
    "period": 3,
-   "clock": "2:03",
+   "clock": "0:17",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,64 +59,18 @@
     }
    ],
    "possession": "Buffalo Bills",
-   "down_distance": "4th & 1 at DEN 40",
-   "last_play": " (Shotgun) J.Allen pass short right to K.Coleman to DEN 40 for 12 yards (P.Surtain).",
-   "last_play_id": "4018731423019",
+   "down_distance": "1st & 10 at DEN 13",
+   "last_play": "END QUARTER 3",
+   "last_play_id": "4018731423131",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3982,
-    "awayWinPercentage": 0.6018,
+    "homeWinPercentage": 0.238,
+    "awayWinPercentage": 0.762,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:42:47.834620+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 66,
-   "to": 69,
-   "detail": "9:46 - 3rd Quarter",
-   "last_play": "Austin Reaves makes free throw 2 of 3"
-  },
-  {
-   "ts": "2026-12-25T23:42:47.834650+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 63,
-   "to": 66,
-   "detail": "9:46 - 3rd Quarter",
-   "last_play": "Austin Reaves makes free throw 2 of 3"
-  },
-  {
-   "ts": "2026-12-25T23:42:47.834657+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "9:46 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Austin Reaves makes free throw 2 of 3"
-  },
-  {
-   "ts": "2026-12-25T23:42:47.834663+00:00",
-   "type": "score",
-   "game": "Buffalo Bills at Denver Broncos",
-   "team": "Denver Broncos",
-   "from": 6,
-   "to": 9,
-   "detail": "3:18 - 3rd Quarter",
-   "last_play": "Official Timeout at 03:18."
-  },
-  {
-   "ts": "2026-12-25T23:42:47.834669+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "3:18 - 3rd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": "Official Timeout at 03:18."
-  },
   {
    "ts": "2026-12-25T23:44:47.876795+00:00",
    "type": "score",
@@ -188,14 +142,50 @@
    "detail": "2:03 - 3rd Quarter",
    "possession": "Buffalo Bills",
    "last_play": " (Shotgun) J.Allen pass short right to K.Coleman to DEN 40 for 12 yards (P.Surtain)."
+  },
+  {
+   "ts": "2026-12-25T23:48:42.388178+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 72,
+   "to": 77,
+   "detail": "6:51 - 3rd Quarter",
+   "last_play": "Austin Reaves defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T23:48:42.388207+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 70,
+   "to": 72,
+   "detail": "6:51 - 3rd Quarter",
+   "last_play": "Austin Reaves defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T23:48:42.388212+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "6:51 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Austin Reaves defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T23:48:42.388221+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "0:17 - 3rd Quarter",
+   "possession": "Buffalo Bills",
+   "last_play": "END QUARTER 3"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2645,
-  "NCAAB": 1137,
-  "NBA": 1403,
-  "NFL": 1751
+  "NCAAF": 2471,
+  "NCAAB": 1154,
+  "NBA": 1101,
+  "NFL": 1271
  }
 }
