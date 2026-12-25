@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T00:22:40.746266+00:00",
+ "generated_at": "2026-12-25T00:24:38.227433+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "8:48 - 1st Quarter",
+   "detail": "7:16 - 1st Quarter",
    "period": 1,
-   "clock": "8:48",
+   "clock": "7:16",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,20 +25,34 @@
      "id": "21"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(R. Villela KICK)",
-   "last_play_id": "-90054913",
-   "win_prob": {}
+   "possession": "San Diego State Aztecs",
+   "down_distance": "1st & 10 at UNLV 47",
+   "last_play": "(07:47) No Huddle-Shotgun #11 S.Saunders pass complete deep right to #10 P.Threatt caught at UNLV47, for 31 yards to the UNLV47 (#1 M.Bin-Wahad), 1ST DOWN",
+   "last_play_id": "401874416105",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.68,
+    "awayWinPercentage": 0.31999999999999995,
+    "secondsLeft": 3149
+   }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "ts": "2026-12-25T00:24:38.225416+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "7:16 - 1st Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "(07:47) No Huddle-Shotgun #11 S.Saunders pass complete deep right to #10 P.Threatt caught at UNLV47, for 31 yards to the UNLV47 (#1 M.Bin-Wahad), 1ST DOWN"
+  }
+ ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1602,
-  "NCAAB": 763,
-  "NBA": 991,
-  "NFL": 750
+  "NCAAF": 905,
+  "NCAAB": 585,
+  "NBA": 616,
+  "NFL": 868
  }
 }
