@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T22:52:39.797171+00:00",
+ "generated_at": "2026-12-25T22:54:40.384274+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "9:55 - 2nd Quarter",
+   "detail": "9:19 - 2nd Quarter",
    "period": 2,
-   "clock": "9:55",
+   "clock": "9:19",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -20,28 +20,28 @@
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 32,
+     "score": 37,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Adou Thiero personal foul",
-   "last_play_id": "401909099218",
+   "last_play": "Lakers Full timeout",
+   "last_play_id": "401909099235",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.865,
-    "awayWinPercentage": 0.135
+    "homeWinPercentage": 0.721,
+    "awayWinPercentage": 0.279
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "1:29 - 2nd Quarter",
+   "detail": "1:17 - 2nd Quarter",
    "period": 2,
-   "clock": "1:29",
+   "clock": "1:17",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,26 +59,18 @@
     }
    ],
    "possession": "Denver Broncos",
-   "down_distance": "1st & 15 at DEN 37",
-   "last_play": "(Shotgun) PENALTY on DEN-G.Bolles, False Start, 5 yards, enforced at DEN 42 - No Play.",
-   "last_play_id": "4018731421840",
+   "down_distance": "2nd & 15 at DEN 37",
+   "last_play": "(Shotgun) B.Nix pass incomplete deep left to T.Franklin (D.Igbinosun).",
+   "last_play_id": "4018731421864",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2394,
-    "awayWinPercentage": 0.7605999999999999,
+    "homeWinPercentage": 0.2339,
+    "awayWinPercentage": 0.7661,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:48:42.262757+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "2:12 - 2nd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " (Shotgun) B.Nix pass short left to R.Harvey to DEN 31 for 2 yards (D.Williams).\nPENALTY on DEN-G.Bolles, Offensive Holding, 10 yards, enforced at DEN 29 - No Play."
-  },
   {
    "ts": "2026-12-25T22:50:39.177948+00:00",
    "type": "score",
@@ -140,14 +132,40 @@
    "detail": "1:29 - 2nd Quarter",
    "possession": "Denver Broncos",
    "last_play": "(Shotgun) PENALTY on DEN-G.Bolles, False Start, 5 yards, enforced at DEN 42 - No Play."
+  },
+  {
+   "ts": "2026-12-25T22:54:40.376352+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 32,
+   "to": 37,
+   "detail": "9:19 - 2nd Quarter",
+   "last_play": "Lakers Full timeout"
+  },
+  {
+   "ts": "2026-12-25T22:54:40.376381+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "9:19 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Lakers Full timeout"
+  },
+  {
+   "ts": "2026-12-25T22:54:40.376388+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "1:17 - 2nd Quarter",
+   "possession": "Denver Broncos",
+   "last_play": "(Shotgun) B.Nix pass incomplete deep left to T.Franklin (D.Igbinosun)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1150,
-  "NCAAB": 607,
-  "NBA": 711,
-  "NFL": 667
+  "NCAAF": 943,
+  "NCAAB": 504,
+  "NBA": 760,
+  "NFL": 703
  }
 }
