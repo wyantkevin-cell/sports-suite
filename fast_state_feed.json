@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:40:40.612355+00:00",
+ "generated_at": "2026-12-25T19:42:41.754821+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -20,28 +20,28 @@
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 87,
+     "score": 89,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Spurs Full timeout",
-   "last_play_id": "401909097698",
+   "last_play": "Knicks Full timeout",
+   "last_play_id": "401909097705",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.112,
-    "awayWinPercentage": 0.888
+    "homeWinPercentage": 0.074,
+    "awayWinPercentage": 0.926
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "14:21 - 3rd Quarter",
+   "period": 3,
+   "clock": "14:21",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -58,47 +58,19 @@
      "id": "9"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "END QUARTER 2",
-   "last_play_id": "4018731412186",
+   "possession": "Chicago Bears",
+   "down_distance": "3rd & 6 at CHI 44",
+   "last_play": " D.Swift left tackle to CHI 44 for 2 yards (D.Wyatt; Z.Franklin).",
+   "last_play_id": "4018731412260",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4782,
-    "awayWinPercentage": 0.5218,
+    "homeWinPercentage": 0.5016,
+    "awayWinPercentage": 0.49839999999999995,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T19:36:40.089062+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "New York Knicks",
-   "from": 79,
-   "to": 80,
-   "detail": "1:03 - 4th Quarter",
-   "last_play": "Karl-Anthony Towns foul"
-  },
-  {
-   "ts": "2026-12-25T19:36:40.089088+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 81,
-   "to": 84,
-   "detail": "1:03 - 4th Quarter",
-   "last_play": "Karl-Anthony Towns foul"
-  },
-  {
-   "ts": "2026-12-25T19:36:40.089093+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "1:03 - 4th Quarter",
-   "possession": null,
-   "last_play": "Karl-Anthony Towns foul"
-  },
   {
    "ts": "2026-12-25T19:38:40.104509+00:00",
    "type": "score",
@@ -144,14 +116,40 @@
    "detail": "23.6 - 4th Quarter",
    "possession": null,
    "last_play": "Spurs Full timeout"
+  },
+  {
+   "ts": "2026-12-25T19:42:41.747601+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at New York Knicks",
+   "team": "San Antonio Spurs",
+   "from": 87,
+   "to": 89,
+   "detail": "23.6 - 4th Quarter",
+   "last_play": "Knicks Full timeout"
+  },
+  {
+   "ts": "2026-12-25T19:42:41.747628+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "23.6 - 4th Quarter",
+   "possession": null,
+   "last_play": "Knicks Full timeout"
+  },
+  {
+   "ts": "2026-12-25T19:42:41.747634+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "14:21 - 3rd Quarter",
+   "possession": "Chicago Bears",
+   "last_play": " D.Swift left tackle to CHI 44 for 2 yards (D.Wyatt; Z.Franklin)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1566,
-  "NCAAB": 858,
-  "NBA": 877,
-  "NFL": 896
+  "NCAAF": 923,
+  "NCAAB": 597,
+  "NBA": 519,
+  "NFL": 790
  }
 }
