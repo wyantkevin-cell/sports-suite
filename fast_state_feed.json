@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-25T21:26:38.755809+00:00",
+ "generated_at": "2026-12-25T21:28:42.250582+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "4:33 - 3rd Quarter",
+   "detail": "3:14 - 3rd Quarter",
    "period": 3,
-   "clock": "4:33",
+   "clock": "3:14",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 84,
+     "score": 89,
      "home_away": "home",
      "id": "2"
     },
     {
      "name": "Miami Heat",
      "abbr": "MIA",
-     "score": 45,
+     "score": 49,
      "home_away": "away",
      "id": "14"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mitchell Robinson shooting foul",
-   "last_play_id": "401909098450",
+   "last_play": "Sam Hauser enters the game for Paul George",
+   "last_play_id": "401909098467",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -37,14 +37,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:22:41.408059+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "6:35 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Bam Adebayo bad pass\nturnover (Paul George steals)"
-  },
   {
    "ts": "2026-12-25T21:24:39.946677+00:00",
    "type": "score",
@@ -90,14 +82,42 @@
    "detail": "4:33 - 3rd Quarter",
    "possession": null,
    "last_play": "Mitchell Robinson shooting foul"
+  },
+  {
+   "ts": "2026-12-25T21:28:42.244945+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 84,
+   "to": 89,
+   "detail": "3:14 - 3rd Quarter",
+   "last_play": "Sam Hauser enters the game for Paul George"
+  },
+  {
+   "ts": "2026-12-25T21:28:42.244970+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Miami Heat",
+   "from": 45,
+   "to": 49,
+   "detail": "3:14 - 3rd Quarter",
+   "last_play": "Sam Hauser enters the game for Paul George"
+  },
+  {
+   "ts": "2026-12-25T21:28:42.244974+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "3:14 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Sam Hauser enters the game for Paul George"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1454,
-  "NCAAB": 712,
-  "NBA": 558,
-  "NFL": 802
+  "NCAAF": 903,
+  "NCAAB": 1003,
+  "NBA": 783,
+  "NFL": 665
  }
 }
