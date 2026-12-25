@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T19:08:40.176789+00:00",
+ "generated_at": "2026-12-25T19:10:38.317346+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "10:06 - 4th Quarter",
+   "detail": "9:09 - 4th Quarter",
    "period": 4,
-   "clock": "10:06",
+   "clock": "9:09",
    "teams": [
     {
      "name": "New York Knicks",
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Victor Wembanyama misses shot",
-   "last_play_id": "401909097554",
+   "last_play": "Jordan Clarkson enters the game for Josh Hart",
+   "last_play_id": "401909097564",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.152,
-    "awayWinPercentage": 0.848
+    "homeWinPercentage": 0.116,
+    "awayWinPercentage": 0.884
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "5:09 - 2nd Quarter",
+   "detail": "5:00 - 2nd Quarter",
    "period": 2,
-   "clock": "5:09",
+   "clock": "5:00",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -53,40 +53,24 @@
     {
      "name": "Green Bay Packers",
      "abbr": "GB",
-     "score": 0,
+     "score": 7,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": "Green Bay Packers",
-   "down_distance": "2nd & 5 at CHI 22",
-   "last_play": " (Shotgun) J.Love pass incomplete short middle to M.Redman.",
-   "last_play_id": "4018731411728",
+   "down_distance": null,
+   "last_play": "Official Timeout at 05:00.",
+   "last_play_id": "4018731411794",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6769,
-    "awayWinPercentage": 0.32310000000000005,
+    "homeWinPercentage": 0.5987,
+    "awayWinPercentage": 0.4013,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T19:04:38.004061+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "End of 3rd Quarter",
-   "possession": null,
-   "last_play": "End of the 3rd Quarter"
-  },
-  {
-   "ts": "2026-12-25T19:04:38.004094+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "6:55 - 2nd Quarter",
-   "possession": "Chicago Bears",
-   "last_play": " (Shotgun) C.Williams pass short right to D.Swift to CHI 33 for 7 yards (E.Williams)."
-  },
   {
    "ts": "2026-12-25T19:06:38.238673+00:00",
    "type": "play",
@@ -110,14 +94,40 @@
    "detail": "5:09 - 2nd Quarter",
    "possession": "Green Bay Packers",
    "last_play": " (Shotgun) J.Love pass incomplete short middle to M.Redman."
+  },
+  {
+   "ts": "2026-12-25T19:10:38.316689+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "9:09 - 4th Quarter",
+   "possession": null,
+   "last_play": "Jordan Clarkson enters the game for Josh Hart"
+  },
+  {
+   "ts": "2026-12-25T19:10:38.316720+00:00",
+   "type": "score",
+   "game": "Green Bay Packers at Chicago Bears",
+   "team": "Green Bay Packers",
+   "from": 0,
+   "to": 7,
+   "detail": "5:00 - 2nd Quarter",
+   "last_play": "Official Timeout at 05:00."
+  },
+  {
+   "ts": "2026-12-25T19:10:38.316725+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "5:00 - 2nd Quarter",
+   "possession": "Green Bay Packers",
+   "last_play": "Official Timeout at 05:00."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 752,
-  "NCAAB": 585,
-  "NBA": 683,
-  "NFL": 625
+  "NCAAF": 840,
+  "NCAAB": 564,
+  "NBA": 658,
+  "NFL": 959
  }
 }
