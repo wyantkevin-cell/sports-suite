@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T00:56:39.814477+00:00",
+ "generated_at": "2026-12-25T00:58:39.904621+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "11:43 - 2nd Quarter",
+   "detail": "11:37 - 2nd Quarter",
    "period": 2,
-   "clock": "11:43",
+   "clock": "11:37",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -26,21 +26,18 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(C. DiLeva KICK)",
-   "last_play_id": "-90055077",
-   "win_prob": {}
+   "down_distance": "1st & 10 at UNLV 23",
+   "last_play": "(11:44) #96 C.DiLeva kickoff 65 yards to the UNLV00 #82 P.Zachary return 23 yards to the UNLV23 (#34 D.Harrington)",
+   "last_play_id": "401874416255",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.5761,
+    "awayWinPercentage": 0.42390000000000005,
+    "secondsLeft": 2497
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T00:52:39.433508+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "12:19 - 2nd Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "(12:23) Shotgun #21 J.Kinnard rush middle for 53 yards gain to the UNLV04, out of bounds at UNLV04, 1ST DOWN"
-  },
   {
    "ts": "2026-12-25T00:54:39.549447+00:00",
    "type": "score",
@@ -58,14 +55,22 @@
    "detail": "11:43 - 2nd Quarter",
    "possession": null,
    "last_play": "(C. DiLeva KICK)"
+  },
+  {
+   "ts": "2026-12-25T00:58:39.904073+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "11:37 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(11:44) #96 C.DiLeva kickoff 65 yards to the UNLV00 #82 P.Zachary return 23 yards to the UNLV23 (#34 D.Harrington)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
   "NCAAF": 1144,
-  "NCAAB": 554,
-  "NBA": 757,
-  "NFL": 843
+  "NCAAB": 1044,
+  "NBA": 788,
+  "NFL": 909
  }
 }
