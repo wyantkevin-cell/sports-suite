@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T19:52:41.455635+00:00",
+ "generated_at": "2026-12-25T19:54:40.543985+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "9:22 - 1st Quarter",
+   "detail": "8:18 - 1st Quarter",
    "period": 1,
-   "clock": "9:22",
+   "clock": "8:18",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 8,
+     "score": 11,
      "home_away": "home",
      "id": "2"
     },
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jayson Tatum defensive rebound",
-   "last_play_id": "40190909836",
+   "last_play": "Derrick White defensive rebound",
+   "last_play_id": "40190909851",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.798,
-    "awayWinPercentage": 0.20199999999999996
+    "homeWinPercentage": 0.843,
+    "awayWinPercentage": 0.15700000000000003
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873141",
    "name": "Green Bay Packers at Chicago Bears",
-   "detail": "9:12 - 3rd Quarter",
+   "detail": "8:18 - 3rd Quarter",
    "period": 3,
-   "clock": "9:12",
+   "clock": "8:18",
    "teams": [
     {
      "name": "Chicago Bears",
@@ -59,44 +59,18 @@
     }
    ],
    "possession": "Chicago Bears",
-   "down_distance": "3rd & 1 at GB 25",
-   "last_play": " (Shotgun) PENALTY on GB-D.Dennis-Sutton, Neutral Zone Infraction, 5 yards, enforced at GB 30 - No Play.",
-   "last_play_id": "4018731412547",
+   "down_distance": "2nd & 10 at GB 13",
+   "last_play": "(Shotgun) C.Williams pass incomplete short left [C.Valentine].",
+   "last_play_id": "4018731412596",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5979,
-    "awayWinPercentage": 0.4021,
+    "homeWinPercentage": 0.5844,
+    "awayWinPercentage": 0.41559999999999997,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T19:48:40.078325+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "New York Knicks",
-   "from": 86,
-   "to": 88,
-   "detail": "8.3 - 4th Quarter",
-   "last_play": "OG Anunoby personal take foul"
-  },
-  {
-   "ts": "2026-12-25T19:48:40.078355+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "8.3 - 4th Quarter",
-   "possession": null,
-   "last_play": "OG Anunoby personal take foul"
-  },
-  {
-   "ts": "2026-12-25T19:48:40.078362+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "11:37 - 3rd Quarter",
-   "possession": "Chicago Bears",
-   "last_play": "Official Timeout at 11:37."
-  },
   {
    "ts": "2026-12-25T19:50:43.314813+00:00",
    "type": "play",
@@ -140,14 +114,40 @@
    "detail": "9:12 - 3rd Quarter",
    "possession": "Chicago Bears",
    "last_play": " (Shotgun) PENALTY on GB-D.Dennis-Sutton, Neutral Zone Infraction, 5 yards, enforced at GB 30 - No Play."
+  },
+  {
+   "ts": "2026-12-25T19:54:40.539534+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 8,
+   "to": 11,
+   "detail": "8:18 - 1st Quarter",
+   "last_play": "Derrick White defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T19:54:40.539576+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "8:18 - 1st Quarter",
+   "possession": null,
+   "last_play": "Derrick White defensive rebound"
+  },
+  {
+   "ts": "2026-12-25T19:54:40.539583+00:00",
+   "type": "play",
+   "game": "Green Bay Packers at Chicago Bears",
+   "detail": "8:18 - 3rd Quarter",
+   "possession": "Chicago Bears",
+   "last_play": "(Shotgun) C.Williams pass incomplete short left [C.Valentine]."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1018,
-  "NCAAB": 658,
-  "NBA": 593,
-  "NFL": 907
+  "NCAAF": 849,
+  "NCAAB": 526,
+  "NBA": 1016,
+  "NFL": 533
  }
 }
