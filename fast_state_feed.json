@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:28:40.751996+00:00",
+ "generated_at": "2026-12-25T01:30:41.558265+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "San Diego State Aztecs",
-   "down_distance": "4th & 3 at SDSU 17",
-   "last_play": "(02:13) No Huddle-Shotgun #21 J.Kinnard rush middle for 1 yard loss to the SDSU17 ()",
-   "last_play_id": "401874416403",
+   "down_distance": null,
+   "last_play": "Timeout San Diego State, clock 02:00",
+   "last_play_id": "401874416410",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4488,
-    "awayWinPercentage": 0.5512,
-    "secondsLeft": 1927
+    "homeWinPercentage": 0.4562,
+    "awayWinPercentage": 0.5438000000000001,
+    "secondsLeft": 1920
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "8:27 - 1st Quarter",
+   "detail": "7:07 - 1st Quarter",
    "period": 1,
-   "clock": "8:27",
+   "clock": "7:07",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -60,44 +60,18 @@
     }
    ],
    "possession": "Philadelphia Eagles",
-   "down_distance": "1st & 10 at PHI 17",
-   "last_play": " (Shotgun) T.McKee pass short right to M.Lemon to PHI 17 for 7 yards (J.Hansen).",
-   "last_play_id": "401873140365",
+   "down_distance": "4th & 16 at PHI 11",
+   "last_play": " (Shotgun) T.McKee pass incomplete short right to E.Stowers.",
+   "last_play_id": "401873140438",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.275,
-    "awayWinPercentage": 0.725,
+    "homeWinPercentage": 0.2307,
+    "awayWinPercentage": 0.7693,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:24:40.046001+00:00",
-   "type": "score",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "team": "UNLV Rebels",
-   "from": 14,
-   "to": 20,
-   "detail": "3:05 - 2nd Quarter",
-   "last_play": "(Two-Point Conversion failed)"
-  },
-  {
-   "ts": "2026-12-25T01:24:40.046032+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "3:05 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(Two-Point Conversion failed)"
-  },
-  {
-   "ts": "2026-12-25T01:24:40.046039+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "9:02 - 1st Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": "K.Kroeger punts 32 yards to PHI 6, Center-A.Brinkman, downed by HST-T.Smith."
-  },
   {
    "ts": "2026-12-25T01:26:40.432821+00:00",
    "type": "play",
@@ -121,14 +95,30 @@
    "detail": "8:27 - 1st Quarter",
    "possession": "Philadelphia Eagles",
    "last_play": " (Shotgun) T.McKee pass short right to M.Lemon to PHI 17 for 7 yards (J.Hansen)."
+  },
+  {
+   "ts": "2026-12-25T01:30:41.555751+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "Timeout San Diego State, clock 02:00"
+  },
+  {
+   "ts": "2026-12-25T01:30:41.555776+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "7:07 - 1st Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": " (Shotgun) T.McKee pass incomplete short right to E.Stowers."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1189,
-  "NCAAB": 444,
-  "NBA": 796,
-  "NFL": 748
+  "NCAAF": 1281,
+  "NCAAB": 592,
+  "NBA": 872,
+  "NFL": 538
  }
 }
