@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-25T22:44:38.866201+00:00",
+ "generated_at": "2026-12-25T22:46:41.100466+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "23.9 - 1st Quarter",
+   "detail": "End of 1st Quarter",
    "period": 1,
-   "clock": "23.9",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 37,
+     "score": 39,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 24,
+     "score": 26,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Dean Wade defensive rebound",
-   "last_play_id": "401909099171",
+   "last_play": "End of the 1st Quarter",
+   "last_play_id": "401909099186",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.82,
-    "awayWinPercentage": 0.18000000000000005
+    "homeWinPercentage": 0.831,
+    "awayWinPercentage": 0.16900000000000004
    }
   },
   {
@@ -58,55 +58,19 @@
      "id": "2"
     }
    ],
-   "possession": "Buffalo Bills",
-   "down_distance": null,
-   "last_play": "Official Timeout at 03:19.",
-   "last_play_id": "4018731421686",
+   "possession": null,
+   "down_distance": "1st & 10 at DEN 27",
+   "last_play": "T.Doman kicks 58 yards from BUF 35 to DEN 7. M.Mims to DEN 27 for 20 yards (M.Hoecht).",
+   "last_play_id": "4018731421693",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2416,
-    "awayWinPercentage": 0.7584,
+    "homeWinPercentage": 0.2473,
+    "awayWinPercentage": 0.7527,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:40:38.914135+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 26,
-   "to": 32,
-   "detail": "2:09 - 1st Quarter",
-   "last_play": "Kentavious Caldwell-Pope personal foul"
-  },
-  {
-   "ts": "2026-12-25T22:40:38.914171+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 14,
-   "to": 20,
-   "detail": "2:09 - 1st Quarter",
-   "last_play": "Kentavious Caldwell-Pope personal foul"
-  },
-  {
-   "ts": "2026-12-25T22:40:38.914175+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "2:09 - 1st Quarter",
-   "possession": null,
-   "last_play": "Kentavious Caldwell-Pope personal foul"
-  },
-  {
-   "ts": "2026-12-25T22:40:38.914181+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "4:43 - 2nd Quarter",
-   "possession": "Buffalo Bills",
-   "last_play": " J.Cook left end to DEN 4 for 2 yards (D.Tillman; T.Hufanga)."
-  },
   {
    "ts": "2026-12-25T22:42:39.556743+00:00",
    "type": "score",
@@ -188,14 +152,50 @@
    "detail": "3:19 - 2nd Quarter",
    "possession": "Buffalo Bills",
    "last_play": "Official Timeout at 03:19."
+  },
+  {
+   "ts": "2026-12-25T22:46:41.085580+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 37,
+   "to": 39,
+   "detail": "End of 1st Quarter",
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-25T22:46:41.085616+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 24,
+   "to": 26,
+   "detail": "End of 1st Quarter",
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-25T22:46:41.085621+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "End of 1st Quarter",
+   "possession": null,
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-25T22:46:41.085626+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "3:19 - 2nd Quarter",
+   "possession": null,
+   "last_play": "T.Doman kicks 58 yards from BUF 35 to DEN 7. M.Mims to DEN 27 for 20 yards (M.Hoecht)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1238,
-  "NCAAB": 807,
-  "NBA": 715,
-  "NFL": 859
+  "NCAAF": 1280,
+  "NCAAB": 628,
+  "NBA": 815,
+  "NFL": 755
  }
 }
