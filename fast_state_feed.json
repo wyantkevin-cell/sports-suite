@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T23:38:42.960401+00:00",
+ "generated_at": "2026-12-25T23:40:44.681841+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0.0",
+   "detail": "10:50 - 3rd Quarter",
+   "period": 3,
+   "clock": "10:50",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 61,
+     "score": 66,
      "home_away": "home",
      "id": "13"
     },
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Adem Bona enters the game for Dominick Barlow",
-   "last_play_id": "401909099406",
+   "last_play": "LeBron James turnover",
+   "last_play_id": "401909099410",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.435,
-    "awayWinPercentage": 0.565
+    "homeWinPercentage": 0.528,
+    "awayWinPercentage": 0.472
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873142",
    "name": "Buffalo Bills at Denver Broncos",
-   "detail": "5:38 - 3rd Quarter",
+   "detail": "3:42 - 3rd Quarter",
    "period": 3,
-   "clock": "5:38",
+   "clock": "3:42",
    "teams": [
     {
      "name": "Denver Broncos",
@@ -59,26 +59,18 @@
     }
    ],
    "possession": "Denver Broncos",
-   "down_distance": "2nd & 8 at BUF 27",
-   "last_play": " J.Coleman left tackle to BUF 27 for 2 yards (T.Bernard).",
-   "last_play_id": "4018731422799",
+   "down_distance": "4th & 7 at BUF 26",
+   "last_play": " (Run formation) PENALTY on DEN, Delay of Game, 5 yards, enforced at BUF 21 - No Play.",
+   "last_play_id": "4018731422881",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3933,
-    "awayWinPercentage": 0.6067,
+    "homeWinPercentage": 0.345,
+    "awayWinPercentage": 0.655,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:34:45.605811+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "8:48 - 3rd Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " (Shotgun) B.Nix pass short left to T.Franklin to DEN 47 for 10 yards (D.Igbinosun)."
-  },
   {
    "ts": "2026-12-25T23:36:42.086442+00:00",
    "type": "play",
@@ -102,14 +94,40 @@
    "detail": "5:38 - 3rd Quarter",
    "possession": "Denver Broncos",
    "last_play": " J.Coleman left tackle to BUF 27 for 2 yards (T.Bernard)."
+  },
+  {
+   "ts": "2026-12-25T23:40:44.681034+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 61,
+   "to": 66,
+   "detail": "10:50 - 3rd Quarter",
+   "last_play": "LeBron James turnover"
+  },
+  {
+   "ts": "2026-12-25T23:40:44.681064+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "10:50 - 3rd Quarter",
+   "possession": null,
+   "last_play": "LeBron James turnover"
+  },
+  {
+   "ts": "2026-12-25T23:40:44.681074+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "3:42 - 3rd Quarter",
+   "possession": "Denver Broncos",
+   "last_play": " (Run formation) PENALTY on DEN, Delay of Game, 5 yards, enforced at BUF 21 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1900,
-  "NCAAB": 858,
-  "NBA": 1110,
-  "NFL": 1335
+  "NCAAF": 2010,
+  "NCAAB": 2251,
+  "NBA": 1329,
+  "NFL": 1365
  }
 }
