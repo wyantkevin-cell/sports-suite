@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T21:14:39.120240+00:00",
+ "generated_at": "2026-12-25T21:16:40.543619+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909098",
    "name": "Miami Heat at Boston Celtics",
-   "detail": "8:43 - 3rd Quarter",
+   "detail": "7:31 - 3rd Quarter",
    "period": 3,
-   "clock": "8:43",
+   "clock": "7:31",
    "teams": [
     {
      "name": "Boston Celtics",
      "abbr": "BOS",
-     "score": 66,
+     "score": 73,
      "home_away": "home",
      "id": "2"
     },
@@ -27,42 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Heat Full timeout",
-   "last_play_id": "401909098374",
+   "last_play": "Heat defensive team rebound",
+   "last_play_id": "401909098391",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.995,
-    "awayWinPercentage": 0.0050000000000000044
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T21:10:41.132162+00:00",
-   "type": "score",
-   "game": "Miami Heat at Boston Celtics",
-   "team": "Boston Celtics",
-   "from": 62,
-   "to": 64,
-   "detail": "9:16 - 3rd Quarter",
-   "last_play": "Bam Adebayo offensive foul turnover"
-  },
-  {
-   "ts": "2026-12-25T21:10:41.132191+00:00",
-   "type": "play",
-   "game": "Miami Heat at Boston Celtics",
-   "detail": "9:16 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Bam Adebayo offensive foul turnover"
-  },
-  {
-   "ts": "2026-12-25T21:10:41.132198+00:00",
-   "type": "play",
-   "game": "Green Bay Packers at Chicago Bears",
-   "detail": "0:32 - 4th Quarter",
-   "possession": "Chicago Bears",
-   "last_play": " C.Williams kneels to GB 48 for -1 yards."
-  },
   {
    "ts": "2026-12-25T21:12:41.841612+00:00",
    "type": "score",
@@ -80,14 +54,32 @@
    "detail": "9:03 - 3rd Quarter",
    "possession": null,
    "last_play": "Heat Full timeout"
+  },
+  {
+   "ts": "2026-12-25T21:16:40.537305+00:00",
+   "type": "score",
+   "game": "Miami Heat at Boston Celtics",
+   "team": "Boston Celtics",
+   "from": 66,
+   "to": 73,
+   "detail": "7:31 - 3rd Quarter",
+   "last_play": "Heat defensive team rebound"
+  },
+  {
+   "ts": "2026-12-25T21:16:40.537333+00:00",
+   "type": "play",
+   "game": "Miami Heat at Boston Celtics",
+   "detail": "7:31 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Heat defensive team rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1311,
-  "NCAAB": 772,
-  "NBA": 821,
-  "NFL": 530
+  "NCAAF": 1169,
+  "NCAAB": 518,
+  "NBA": 1075,
+  "NFL": 962
  }
 }
