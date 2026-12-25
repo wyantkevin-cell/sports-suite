@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T01:12:42.581768+00:00",
+ "generated_at": "2026-12-25T01:14:39.225754+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "7:15 - 2nd Quarter",
+   "detail": "6:59 - 2nd Quarter",
    "period": 2,
-   "clock": "7:15",
+   "clock": "6:59",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -25,15 +25,15 @@
      "id": "21"
     }
    ],
-   "possession": "UNLV Rebels",
-   "down_distance": "4th & 6 at UNLV 45",
-   "last_play": "(07:15) Shotgun #11 J.Arnold pass incomplete short middle",
-   "last_play_id": "401874416326",
+   "possession": "San Diego State Aztecs",
+   "down_distance": "2nd & 10 at SDSU 15",
+   "last_play": "(07:04) No Huddle-Shotgun #11 S.Saunders pass incomplete short left to #3 N.Acevedo thrown to SDSU25 QB hurried by #7 J.Pope",
+   "last_play_id": "401874416335",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3049,
-    "awayWinPercentage": 0.6951,
-    "secondsLeft": 2236
+    "homeWinPercentage": 0.326,
+    "awayWinPercentage": 0.6739999999999999,
+    "secondsLeft": 2219
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "7:15 - 2nd Quarter",
    "possession": "UNLV Rebels",
    "last_play": "(07:15) Shotgun #11 J.Arnold pass incomplete short middle"
+  },
+  {
+   "ts": "2026-12-25T01:14:39.225078+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "6:59 - 2nd Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "(07:04) No Huddle-Shotgun #11 S.Saunders pass incomplete short left to #3 N.Acevedo thrown to SDSU25 QB hurried by #7 J.Pope"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1072,
-  "NCAAB": 2523,
-  "NBA": 399,
-  "NFL": 611
+  "NCAAF": 675,
+  "NCAAB": 324,
+  "NBA": 1173,
+  "NFL": 876
  }
 }
