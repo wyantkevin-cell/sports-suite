@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:12:39.135114+00:00",
+ "generated_at": "2026-12-25T02:14:43.533305+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "6:14 - 2nd Quarter",
+   "detail": "4:49 - 2nd Quarter",
    "period": 2,
-   "clock": "6:14",
+   "clock": "4:49",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -59,35 +59,19 @@
      "id": "34"
     }
    ],
-   "possession": "Houston Texans",
-   "down_distance": "3rd & 10 at PHI 35",
-   "last_play": " (Shotgun) W.Marks left guard to PHI 35 for no gain (S.Mondon).",
-   "last_play_id": "4018731401477",
+   "possession": "Philadelphia Eagles",
+   "down_distance": "1st & 10 at PHI 40",
+   "last_play": "Official Timeout at 04:49.",
+   "last_play_id": "4018731401535",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2653,
-    "awayWinPercentage": 0.7347,
+    "homeWinPercentage": 0.3449,
+    "awayWinPercentage": 0.6551,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:08:41.798717+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "12:53 - 3rd Quarter",
-   "possession": "San Diego State Aztecs",
-   "last_play": "(12:56) #26 M.Choules punt 17 yards to the SDSU34, out of bounds at SDSU34"
-  },
-  {
-   "ts": "2026-12-25T02:08:41.798747+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "7:56 - 2nd Quarter",
-   "possession": "Houston Texans",
-   "last_play": " (Shotgun) C.Stroud pass short right to N.Collins to HST 26 for 1 yard (Q.Mitchell)."
-  },
   {
    "ts": "2026-12-25T02:10:40.441344+00:00",
    "type": "play",
@@ -119,14 +103,22 @@
    "detail": "6:14 - 2nd Quarter",
    "possession": "Houston Texans",
    "last_play": " (Shotgun) W.Marks left guard to PHI 35 for no gain (S.Mondon)."
+  },
+  {
+   "ts": "2026-12-25T02:14:43.522602+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "4:49 - 2nd Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": "Official Timeout at 04:49."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1134,
-  "NCAAB": 601,
+  "NCAAF": 1455,
+  "NCAAB": 665,
   "NBA": 724,
-  "NFL": 714
+  "NFL": 681
  }
 }
