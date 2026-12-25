@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T17:28:41.133476+00:00",
+ "generated_at": "2026-12-25T17:30:40.523537+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909097",
    "name": "San Antonio Spurs at New York Knicks",
-   "detail": "5:12 - 1st Quarter",
+   "detail": "3:23 - 1st Quarter",
    "period": 1,
-   "clock": "5:12",
+   "clock": "3:23",
    "teams": [
     {
      "name": "New York Knicks",
@@ -27,34 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Knicks Full timeout",
-   "last_play_id": "40190909781",
+   "last_play": "Devin Vassell misses shot",
+   "last_play_id": "401909097103",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.34,
-    "awayWinPercentage": 0.6599999999999999
+    "homeWinPercentage": 0.335,
+    "awayWinPercentage": 0.665
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T17:24:40.228391+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at New York Knicks",
-   "team": "San Antonio Spurs",
-   "from": 8,
-   "to": 13,
-   "detail": "5:20 - 1st Quarter",
-   "last_play": "Devin Vassell makes 25-foot shot (Tobias Harris assists)"
-  },
-  {
-   "ts": "2026-12-25T17:24:40.228423+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at New York Knicks",
-   "detail": "5:20 - 1st Quarter",
-   "possession": null,
-   "last_play": "Devin Vassell makes 25-foot shot (Tobias Harris assists)"
-  },
   {
    "ts": "2026-12-25T17:26:39.614011+00:00",
    "type": "score",
@@ -72,14 +54,22 @@
    "detail": "5:15 - 1st Quarter",
    "possession": null,
    "last_play": "Knicks Full timeout"
+  },
+  {
+   "ts": "2026-12-25T17:30:40.523005+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at New York Knicks",
+   "detail": "3:23 - 1st Quarter",
+   "possession": null,
+   "last_play": "Devin Vassell misses shot"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 867,
-  "NCAAB": 585,
-  "NBA": 547,
-  "NFL": 890
+  "NCAAF": 1112,
+  "NCAAB": 835,
+  "NBA": 561,
+  "NFL": 860
  }
 }
