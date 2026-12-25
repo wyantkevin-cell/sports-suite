@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T01:16:40.411326+00:00",
+ "generated_at": "2026-12-25T01:18:38.695027+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874416",
    "name": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "6:16 - 2nd Quarter",
+   "detail": "4:25 - 2nd Quarter",
    "period": 2,
-   "clock": "6:16",
+   "clock": "4:25",
    "teams": [
     {
      "name": "UNLV Rebels",
@@ -26,26 +26,52 @@
     }
    ],
    "possession": "San Diego State Aztecs",
-   "down_distance": "2nd & Goal at UNLV 2",
-   "last_play": "(06:21) No Huddle-Shotgun #7 L.Sutton rush middle for 5 yards gain to the UNLV02 (#7 J.Pope)",
-   "last_play_id": "401874416343",
+   "down_distance": null,
+   "last_play": "Timeout San Diego State, clock 04:25",
+   "last_play_id": "401874416358",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1857,
-    "awayWinPercentage": 0.8143,
-    "secondsLeft": 2176
+    "homeWinPercentage": 0.2332,
+    "awayWinPercentage": 0.7668,
+    "secondsLeft": 2065
+   }
+  },
+  {
+   "sport": "NFL",
+   "espn_id": "401873140",
+   "name": "Houston Texans at Philadelphia Eagles",
+   "detail": "13:39 - 1st Quarter",
+   "period": 1,
+   "clock": "13:39",
+   "teams": [
+    {
+     "name": "Philadelphia Eagles",
+     "abbr": "PHI",
+     "score": 0,
+     "home_away": "home",
+     "id": "21"
+    },
+    {
+     "name": "Houston Texans",
+     "abbr": "HOU",
+     "score": 0,
+     "home_away": "away",
+     "id": "34"
+    }
+   ],
+   "possession": "Philadelphia Eagles",
+   "down_distance": "4th & 14 at PHI 17",
+   "last_play": " (Shotgun) T.McKee pass incomplete short right.",
+   "last_play_id": "401873140110",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.228,
+    "awayWinPercentage": 0.772,
+    "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:12:42.581069+00:00",
-   "type": "play",
-   "game": "San Diego State Aztecs at UNLV Rebels",
-   "detail": "7:15 - 2nd Quarter",
-   "possession": "UNLV Rebels",
-   "last_play": "(07:15) Shotgun #11 J.Arnold pass incomplete short middle"
-  },
   {
    "ts": "2026-12-25T01:14:39.225078+00:00",
    "type": "play",
@@ -61,14 +87,22 @@
    "detail": "6:16 - 2nd Quarter",
    "possession": "San Diego State Aztecs",
    "last_play": "(06:21) No Huddle-Shotgun #7 L.Sutton rush middle for 5 yards gain to the UNLV02 (#7 J.Pope)"
+  },
+  {
+   "ts": "2026-12-25T01:18:38.694433+00:00",
+   "type": "play",
+   "game": "San Diego State Aztecs at UNLV Rebels",
+   "detail": "4:25 - 2nd Quarter",
+   "possession": "San Diego State Aztecs",
+   "last_play": "Timeout San Diego State, clock 04:25"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1016,
-  "NCAAB": 871,
-  "NBA": 607,
-  "NFL": 684
+  "NCAAF": 1226,
+  "NCAAB": 645,
+  "NBA": 1002,
+  "NFL": 877
  }
 }
