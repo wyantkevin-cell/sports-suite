@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T03:50:40.719687+00:00",
+ "generated_at": "2026-12-25T03:52:42.078553+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NFL",
    "espn_id": "401873140",
    "name": "Houston Texans at Philadelphia Eagles",
-   "detail": "7:52 - 4th Quarter",
+   "detail": "6:53 - 4th Quarter",
    "period": 4,
-   "clock": "7:52",
+   "clock": "6:53",
    "teams": [
     {
      "name": "Philadelphia Eagles",
@@ -25,27 +25,19 @@
      "id": "34"
     }
    ],
-   "possession": "Houston Texans",
-   "down_distance": "3rd & 8 at HOU 3",
-   "last_play": " E.Demercado right tackle to HST 3 for no gain (G.Hall).",
-   "last_play_id": "4018731403545",
+   "possession": "Philadelphia Eagles",
+   "down_distance": "1st & 10 at HOU 29",
+   "last_play": " T.McKee pass short right to D.Goedert pushed ob at HST 29 for 16 yards (R.Blankenship).",
+   "last_play_id": "4018731403616",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5021,
-    "awayWinPercentage": 0.4979,
+    "homeWinPercentage": 0.5933,
+    "awayWinPercentage": 0.40669999999999995,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T03:46:41.544984+00:00",
-   "type": "play",
-   "game": "Houston Texans at Philadelphia Eagles",
-   "detail": "8:39 - 4th Quarter",
-   "possession": "Philadelphia Eagles",
-   "last_play": " (Shotgun) T.McKee sacked at 50 for -7 yards (W.Anderson)."
-  },
   {
    "ts": "2026-12-25T03:48:41.341539+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "7:52 - 4th Quarter",
    "possession": "Houston Texans",
    "last_play": " E.Demercado right tackle to HST 3 for no gain (G.Hall)."
+  },
+  {
+   "ts": "2026-12-25T03:52:42.069949+00:00",
+   "type": "play",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "detail": "6:53 - 4th Quarter",
+   "possession": "Philadelphia Eagles",
+   "last_play": " T.McKee pass short right to D.Goedert pushed ob at HST 29 for 16 yards (R.Blankenship)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1219,
-  "NCAAB": 541,
-  "NBA": 1031,
-  "NFL": 922
+  "NCAAF": 1227,
+  "NCAAB": 953,
+  "NBA": 811,
+  "NFL": 960
  }
 }
