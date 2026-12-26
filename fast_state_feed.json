@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T02:24:40.619465+00:00",
+ "generated_at": "2026-12-26T02:26:40.499215+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0.0",
+   "detail": "11:57 - 3rd Quarter",
+   "period": 3,
+   "clock": "11:57",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 2nd Quarter",
-   "last_play_id": "401909100328",
+   "last_play": "Jared McCain enters the game for Nique Clifford",
+   "last_play_id": "401909100335",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.726,
@@ -67,14 +67,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-26T02:20:41.460419+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "2:00 - 2nd Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": "Two-Minute Warning"
-  },
-  {
    "ts": "2026-12-26T02:24:40.614282+00:00",
    "type": "score",
    "game": "Los Angeles Rams at Seattle Seahawks",
@@ -91,14 +83,22 @@
    "detail": "1:57 - 2nd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": "(Jason Myers Kick)"
+  },
+  {
+   "ts": "2026-12-26T02:26:40.493616+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "11:57 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Jared McCain enters the game for Nique Clifford"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1446,
-  "NCAAB": 893,
-  "NBA": 871,
-  "NFL": 1043
+  "NCAAF": 1156,
+  "NCAAB": 646,
+  "NBA": 1061,
+  "NFL": 782
  }
 }
