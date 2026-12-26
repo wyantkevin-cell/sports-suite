@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T05:04:44.409859+00:00",
+ "generated_at": "2026-12-26T05:06:41.985265+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "9:50 - 3rd Quarter",
+   "detail": "9:26 - 3rd Quarter",
    "period": 3,
-   "clock": "9:50",
+   "clock": "9:26",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cameron Johnson makes 5-foot shot (Nikola Jokic assists)",
-   "last_play_id": "401909101408",
+   "last_play": "Warriors Full timeout",
+   "last_play_id": "401909101417",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.452,
-    "awayWinPercentage": 0.548
+    "homeWinPercentage": 0.418,
+    "awayWinPercentage": 0.5820000000000001
    }
   }
  ],
@@ -92,14 +92,22 @@
    "detail": "9:50 - 3rd Quarter",
    "possession": null,
    "last_play": "Cameron Johnson makes 5-foot shot (Nikola Jokic assists)"
+  },
+  {
+   "ts": "2026-12-26T05:06:41.976953+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "9:26 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Warriors Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1549,
-  "NCAAB": 682,
-  "NBA": 1001,
-  "NFL": 1178
+  "NCAAF": 1244,
+  "NCAAB": 1076,
+  "NBA": 1327,
+  "NFL": 1265
  }
 }
