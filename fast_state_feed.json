@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T23:12:42.048060+00:00",
+ "generated_at": "2026-12-26T23:14:44.092660+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "12:34 - 4th Quarter",
+   "detail": "10:21 - 4th Quarter",
    "period": 4,
-   "clock": "12:34",
+   "clock": "10:21",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Illinois Fighting Illini",
-   "down_distance": "2nd & 3 at ILL 37",
-   "last_play": "(12:40) Shotgun #23 J.Anderson rush left for 7 yards gain to the Illini37 (#10 P.Seelmann; #15 D.McDonald)",
-   "last_play_id": "401874419578",
+   "down_distance": "1st & 10 at 50",
+   "last_play": "(10:28) Shotgun #22 C.Wyche II rush middle for 3 yards gain to the Illini50 (#16 C.Bryson), 1ST DOWN",
+   "last_play_id": "401874419590",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0027,
-    "awayWinPercentage": 0.9973,
-    "secondsLeft": 754
+    "homeWinPercentage": 0.001,
+    "awayWinPercentage": 0.999,
+    "secondsLeft": 621
    }
   },
   {
    "sport": "NCAAF",
    "espn_id": "401874420",
    "name": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "End of 1st Quarter",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "15:00 - 2nd Quarter",
+   "period": 2,
+   "clock": "15:00",
    "teams": [
     {
      "name": "Central Michigan Chippewas",
@@ -107,9 +107,9 @@
    "sport": "NBA",
    "espn_id": "401910190",
    "name": "New Orleans Pelicans at Brooklyn Nets",
-   "detail": "10:25 - 1st Quarter",
+   "detail": "9:15 - 1st Quarter",
    "period": 1,
-   "clock": "10:25",
+   "clock": "9:15",
    "teams": [
     {
      "name": "Brooklyn Nets",
@@ -121,28 +121,28 @@
     {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "score": 0,
+     "score": 3,
      "home_away": "away",
      "id": "3"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Day'Ron Sharpe makes 1-foot dunk (Mikel Brown Jr. assists)",
-   "last_play_id": "40191019021",
+   "last_play": "Pelicans offensive team rebound",
+   "last_play_id": "40191019039",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.684,
-    "awayWinPercentage": 0.31599999999999995
+    "homeWinPercentage": 0.638,
+    "awayWinPercentage": 0.362
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873145",
    "name": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "14:54 - 3rd Quarter",
+   "detail": "13:58 - 3rd Quarter",
    "period": 3,
-   "clock": "14:54",
+   "clock": "13:58",
    "teams": [
     {
      "name": "Indianapolis Colts",
@@ -159,53 +159,19 @@
      "id": "4"
     }
    ],
-   "possession": "Indianapolis Colts",
-   "down_distance": "2nd & 11 at IND 20",
-   "last_play": " J.Taylor left tackle to IND 20 for -1 yards (D.Lawrence).",
-   "last_play_id": "4018731452252",
+   "possession": "Cincinnati Bengals",
+   "down_distance": "2nd & 6 at IND 19",
+   "last_play": " J.Burrow pass short middle to M.Tinsley to IND 19 for 4 yards (W.Weeks).",
+   "last_play_id": "4018731452327",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.252,
-    "awayWinPercentage": 0.748,
+    "homeWinPercentage": 0.1799,
+    "awayWinPercentage": 0.8201,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T23:08:41.352088+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "12:55 - 4th Quarter",
-   "possession": "North Carolina Tar Heels",
-   "last_play": "(13:27) Shotgun #3 T.Burgess pass complete short middle to #1 J.Shipp caught at Illini49, for 22 yards to the Illini43 (#0 M.Resetich), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-26T23:08:41.352118+00:00",
-   "type": "play",
-   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "2:53 - 1st Quarter",
-   "possession": null,
-   "last_play": "#91 C.Heimbach kickoff 65 yards to the CMU00, Touchback"
-  },
-  {
-   "ts": "2026-12-26T23:08:41.352123+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Utah Jazz",
-   "team": "Utah Jazz",
-   "from": 47,
-   "to": 49,
-   "detail": "Halftime",
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-26T23:08:41.352126+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Utah Jazz",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "End of the 2nd Quarter"
-  },
   {
    "ts": "2026-12-26T23:10:43.209158+00:00",
    "type": "play",
@@ -237,6 +203,40 @@
    "detail": "14:54 - 3rd Quarter",
    "possession": "Indianapolis Colts",
    "last_play": " J.Taylor left tackle to IND 20 for -1 yards (D.Lawrence)."
+  },
+  {
+   "ts": "2026-12-26T23:14:43.668650+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "10:21 - 4th Quarter",
+   "possession": "Illinois Fighting Illini",
+   "last_play": "(10:28) Shotgun #22 C.Wyche II rush middle for 3 yards gain to the Illini50 (#16 C.Bryson), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-26T23:14:43.668682+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "team": "New Orleans Pelicans",
+   "from": 0,
+   "to": 3,
+   "detail": "9:15 - 1st Quarter",
+   "last_play": "Pelicans offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T23:14:43.668687+00:00",
+   "type": "play",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "detail": "9:15 - 1st Quarter",
+   "possession": null,
+   "last_play": "Pelicans offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T23:14:43.668691+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "detail": "13:58 - 3rd Quarter",
+   "possession": "Cincinnati Bengals",
+   "last_play": " J.Burrow pass short middle to M.Tinsley to IND 19 for 4 yards (W.Weeks)."
   }
  ],
  "price_velocity": [],
@@ -245,31 +245,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T23:12:41.557810+00:00",
+   "ts": "2026-12-26T23:14:43.687961+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 151394.76,
-   "near_ask_usd": 2832561.91,
-   "near_bid_qty": 574184.5,
-   "near_ask_qty": 4046869.98,
+   "near_bid_usd": 160824.72,
+   "near_ask_usd": 2859763.29,
+   "near_bid_qty": 613874.5,
+   "near_ask_qty": 4086584.56,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2983956.68,
-   "bid_share": 0.0507,
+   "total_near_usd": 3020588.02,
+   "bid_share": 0.0532,
    "share_basis": "usd",
-   "bid_share_usd": 0.0507,
-   "bid_share_qty": 0.1243,
+   "bid_share_usd": 0.0532,
+   "bid_share_qty": 0.1306,
    "dominant_side": "ask",
-   "side_share": 0.9493,
+   "side_share": 0.9468,
    "one_sided": false,
-   "full_bid_share_usd": 0.0841,
-   "full_total_usd": 3519021.41,
+   "full_bid_share_usd": 0.0859,
+   "full_total_usd": 3555652.75,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 489,
+   "latency_ms": 395,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -278,38 +278,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0507,
+   "candidate_side_share": 0.0532,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T23:12:41.558437+00:00",
+   "ts": "2026-12-26T23:14:43.688515+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
    "near_bid_usd": 53275.81,
-   "near_ask_usd": 138489.49,
+   "near_ask_usd": 138627.08,
    "near_bid_qty": 197641.61,
-   "near_ask_qty": 197267.18,
+   "near_ask_qty": 197460.18,
    "near_bid_levels": 30,
    "near_ask_levels": 25,
-   "total_near_usd": 191765.31,
-   "bid_share": 0.2778,
+   "total_near_usd": 191902.89,
+   "bid_share": 0.2776,
    "share_basis": "usd",
-   "bid_share_usd": 0.2778,
-   "bid_share_qty": 0.5005,
+   "bid_share_usd": 0.2776,
+   "bid_share_qty": 0.5002,
    "dominant_side": "ask",
-   "side_share": 0.7222,
+   "side_share": 0.7224,
    "one_sided": false,
-   "full_bid_share_usd": 0.2858,
-   "full_total_usd": 280846.11,
+   "full_bid_share_usd": 0.2856,
+   "full_total_usd": 280983.69,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 415,
+   "latency_ms": 403,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -319,14 +319,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2778,
+   "candidate_side_share": 0.2776,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 952,
-  "NCAAB": 636,
-  "NBA": 684,
-  "NFL": 718
+  "NCAAF": 936,
+  "NCAAB": 593,
+  "NBA": 662,
+  "NFL": 880
  }
 }
