@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:36:41.876600+00:00",
+ "generated_at": "2026-12-26T23:38:41.975977+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -35,9 +35,9 @@
    "sport": "NCAAF",
    "espn_id": "401874420",
    "name": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "8:24 - 2nd Quarter",
+   "detail": "6:10 - 2nd Quarter",
    "period": 2,
-   "clock": "8:24",
+   "clock": "6:10",
    "teams": [
     {
      "name": "Central Michigan Chippewas",
@@ -55,13 +55,13 @@
     }
    ],
    "possession": "Central Michigan Chippewas",
-   "down_distance": "2nd & 7 at MRSH 47",
-   "last_play": "Shotgun #31 J.Clerveaux rush middle for 3 yards gain to the MU47 (#17 D.Smith)",
-   "last_play_id": "401874420209",
+   "down_distance": "2nd & 6 at MRSH 24",
+   "last_play": "Shotgun #31 J.Clerveaux rush middle for 4 yards gain to the MU24 (#7 K.McBride; #27 C.Lewis)",
+   "last_play_id": "401874420222",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4578,
-    "awayWinPercentage": 0.5422,
+    "homeWinPercentage": 0.5061,
+    "awayWinPercentage": 0.4939,
     "secondsLeft": 2470
    }
   },
@@ -69,9 +69,9 @@
    "sport": "NBA",
    "espn_id": "401910189",
    "name": "Indiana Pacers at Utah Jazz",
-   "detail": "7:31 - 3rd Quarter",
+   "detail": "7:08 - 3rd Quarter",
    "period": 3,
-   "clock": "7:31",
+   "clock": "7:08",
    "teams": [
     {
      "name": "Utah Jazz",
@@ -83,33 +83,33 @@
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 77,
+     "score": 80,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jazz Full timeout",
-   "last_play_id": "401910189401",
+   "last_play": "Pascal Siakam makes 24-foot three point jumper (Andrew Nembhard assists)",
+   "last_play_id": "401910189414",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.061,
-    "awayWinPercentage": 0.9390000000000001
+    "homeWinPercentage": 0.032,
+    "awayWinPercentage": 0.968
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910190",
    "name": "New Orleans Pelicans at Brooklyn Nets",
-   "detail": "14.1 - 1st Quarter",
+   "detail": "End of 1st Quarter",
    "period": 1,
-   "clock": "14.1",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Brooklyn Nets",
      "abbr": "BKN",
-     "score": 25,
+     "score": 28,
      "home_away": "home",
      "id": "17"
     },
@@ -123,21 +123,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Derik Queen makes free throw 2 of 2",
-   "last_play_id": "401910190155",
+   "last_play": "End of the 1st Quarter",
+   "last_play_id": "401910190166",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.527,
-    "awayWinPercentage": 0.473
+    "homeWinPercentage": 0.599,
+    "awayWinPercentage": 0.401
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873145",
    "name": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "5:24 - 3rd Quarter",
+   "detail": "4:15 - 3rd Quarter",
    "period": 3,
-   "clock": "5:24",
+   "clock": "4:15",
    "teams": [
     {
      "name": "Indianapolis Colts",
@@ -155,98 +155,18 @@
     }
    ],
    "possession": "Indianapolis Colts",
-   "down_distance": "3rd & 8 at IND 17",
-   "last_play": " (Shotgun) S.McGowan right end to IND 17 for -1 yards (I.Foskey).",
-   "last_play_id": "4018731452832",
+   "down_distance": "2nd & 10 at IND 47",
+   "last_play": " (No Huddle, Shotgun) A.Richardson pass incomplete deep left to L.Treadwell.",
+   "last_play_id": "4018731452918",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0834,
-    "awayWinPercentage": 0.9166,
+    "homeWinPercentage": 0.1075,
+    "awayWinPercentage": 0.8925,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T23:32:42.415216+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "team": "North Carolina Tar Heels",
-   "from": 7,
-   "to": 13,
-   "detail": "2:01 - 4th Quarter",
-   "last_play": "(02:01) No Huddle-Shotgun #3 T.Burgess pass complete short left to #84 S.Easter caught at Illini00, for 16 yards to the Illini00 TOUCHDOWN, clock 00:00, 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-26T23:32:42.415243+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "2:01 - 4th Quarter",
-   "possession": null,
-   "last_play": "(02:01) No Huddle-Shotgun #3 T.Burgess pass complete short left to #84 S.Easter caught at Illini00, for 16 yards to the Illini00 TOUCHDOWN, clock 00:00, 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-26T23:32:42.415250+00:00",
-   "type": "play",
-   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "8:52 - 2nd Quarter",
-   "possession": "Central Michigan Chippewas",
-   "last_play": "Shotgun #43 N.Woodford rush middle for 6 yards gain to the CMU50 (#44 K.Hardge II), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-26T23:32:42.415253+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Utah Jazz",
-   "team": "Utah Jazz",
-   "from": 54,
-   "to": 59,
-   "detail": "8:19 - 3rd Quarter",
-   "last_play": "Lauri Markkanen makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-26T23:32:42.415256+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Utah Jazz",
-   "team": "Indiana Pacers",
-   "from": 71,
-   "to": 76,
-   "detail": "8:19 - 3rd Quarter",
-   "last_play": "Lauri Markkanen makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-26T23:32:42.415259+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Utah Jazz",
-   "detail": "8:19 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Lauri Markkanen makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-26T23:32:42.415262+00:00",
-   "type": "score",
-   "game": "New Orleans Pelicans at Brooklyn Nets",
-   "team": "New Orleans Pelicans",
-   "from": 21,
-   "to": 23,
-   "detail": "1:18 - 1st Quarter",
-   "last_play": "Derik Queen defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T23:32:42.415264+00:00",
-   "type": "play",
-   "game": "New Orleans Pelicans at Brooklyn Nets",
-   "detail": "1:18 - 1st Quarter",
-   "possession": null,
-   "last_play": "Derik Queen defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T23:32:42.415266+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "6:05 - 3rd Quarter",
-   "possession": "Indianapolis Colts",
-   "last_play": "R.Rehkow punts 41 yards to IND 15, Center-W.Wagner, fair catch by A.Gould."
-  },
   {
    "ts": "2026-12-26T23:34:41.827130+00:00",
    "type": "score",
@@ -370,6 +290,58 @@
    "detail": "5:24 - 3rd Quarter",
    "possession": "Indianapolis Colts",
    "last_play": " (Shotgun) S.McGowan right end to IND 17 for -1 yards (I.Foskey)."
+  },
+  {
+   "ts": "2026-12-26T23:38:41.167515+00:00",
+   "type": "play",
+   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
+   "detail": "6:10 - 2nd Quarter",
+   "possession": "Central Michigan Chippewas",
+   "last_play": "Shotgun #31 J.Clerveaux rush middle for 4 yards gain to the MU24 (#7 K.McBride; #27 C.Lewis)"
+  },
+  {
+   "ts": "2026-12-26T23:38:41.167537+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Utah Jazz",
+   "team": "Indiana Pacers",
+   "from": 77,
+   "to": 80,
+   "detail": "7:08 - 3rd Quarter",
+   "last_play": "Pascal Siakam makes 24-foot three point jumper (Andrew Nembhard assists)"
+  },
+  {
+   "ts": "2026-12-26T23:38:41.167541+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Utah Jazz",
+   "detail": "7:08 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Pascal Siakam makes 24-foot three point jumper (Andrew Nembhard assists)"
+  },
+  {
+   "ts": "2026-12-26T23:38:41.167545+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "team": "Brooklyn Nets",
+   "from": 25,
+   "to": 28,
+   "detail": "End of 1st Quarter",
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-26T23:38:41.167547+00:00",
+   "type": "play",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "detail": "End of 1st Quarter",
+   "possession": null,
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-26T23:38:41.167551+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "detail": "4:15 - 3rd Quarter",
+   "possession": "Indianapolis Colts",
+   "last_play": " (No Huddle, Shotgun) A.Richardson pass incomplete deep left to L.Treadwell."
   }
  ],
  "price_velocity": [],
@@ -378,18 +350,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T23:36:40.904685+00:00",
+   "ts": "2026-12-26T23:38:41.190488+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 176430.7,
-   "near_ask_usd": 2860302.52,
-   "near_bid_qty": 670255.95,
-   "near_ask_qty": 4087328.96,
+   "near_bid_usd": 176431.65,
+   "near_ask_usd": 2860556.83,
+   "near_bid_qty": 670260.95,
+   "near_ask_qty": 4087687.14,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 3036733.22,
+   "total_near_usd": 3036988.48,
    "bid_share": 0.0581,
    "share_basis": "usd",
    "bid_share_usd": 0.0581,
@@ -398,11 +370,11 @@
    "side_share": 0.9419,
    "one_sided": false,
    "full_bid_share_usd": 0.0899,
-   "full_total_usd": 3573518.69,
+   "full_total_usd": 3573832.45,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 677,
+   "latency_ms": 785,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -418,31 +390,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T23:36:40.905109+00:00",
+   "ts": "2026-12-26T23:38:41.190907+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 53213.22,
-   "near_ask_usd": 138645.73,
-   "near_bid_qty": 197384.61,
-   "near_ask_qty": 197472.74,
+   "near_bid_usd": 53244.98,
+   "near_ask_usd": 160888.03,
+   "near_bid_qty": 197503.37,
+   "near_ask_qty": 228565.49,
    "near_bid_levels": 29,
    "near_ask_levels": 25,
-   "total_near_usd": 191858.95,
-   "bid_share": 0.2774,
+   "total_near_usd": 214133.02,
+   "bid_share": 0.2487,
    "share_basis": "usd",
-   "bid_share_usd": 0.2774,
-   "bid_share_qty": 0.4999,
+   "bid_share_usd": 0.2487,
+   "bid_share_qty": 0.4635,
    "dominant_side": "ask",
-   "side_share": 0.7226,
+   "side_share": 0.7513,
    "one_sided": false,
-   "full_bid_share_usd": 0.286,
-   "full_total_usd": 280423.76,
+   "full_bid_share_usd": 0.2741,
+   "full_total_usd": 308214.75,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 971,
+   "latency_ms": 653,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -452,14 +424,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2774,
+   "candidate_side_share": 0.2487,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1356,
-  "NCAAB": 1096,
-  "NBA": 1154,
-  "NFL": 781
+  "NCAAF": 1792,
+  "NCAAB": 589,
+  "NBA": 812,
+  "NFL": 891
  }
 }
