@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:02:39.861649+00:00",
+ "generated_at": "2026-12-26T03:04:41.437139+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "10:48 - 3rd Quarter",
+   "detail": "9:58 - 3rd Quarter",
    "period": 3,
-   "clock": "10:48",
+   "clock": "9:58",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -58,55 +58,19 @@
      "id": "14"
     }
    ],
-   "possession": "Seattle Seahawks",
-   "down_distance": "4th & 1 at LAR 29",
-   "last_play": " (Shotgun) S.Darnold pass short left to J.Smith-Njigba to LA 29 for 11 yards (K.Curl) [B.Young].",
-   "last_play_id": "4018731432271",
+   "possession": "Los Angeles Rams",
+   "down_distance": "1st & 10 at LAR 29",
+   "last_play": "Official Timeout at 09:58.",
+   "last_play_id": "4018731432324",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5784,
-    "awayWinPercentage": 0.4216,
+    "homeWinPercentage": 0.5096,
+    "awayWinPercentage": 0.49039999999999995,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:58:39.630970+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 78,
-   "to": 80,
-   "detail": "11:17 - 4th Quarter",
-   "last_play": "Rudy Gobert shooting foul"
-  },
-  {
-   "ts": "2026-12-26T02:58:39.631000+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 80,
-   "to": 81,
-   "detail": "11:17 - 4th Quarter",
-   "last_play": "Rudy Gobert shooting foul"
-  },
-  {
-   "ts": "2026-12-26T02:58:39.631004+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "11:17 - 4th Quarter",
-   "possession": null,
-   "last_play": "Rudy Gobert shooting foul"
-  },
-  {
-   "ts": "2026-12-26T02:58:39.631011+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "14:16 - 3rd Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": " (Shotgun) S.Darnold pass short middle to J.Smith-Njigba to LA 49 for 11 yards (Q.Lake)."
-  },
   {
    "ts": "2026-12-26T03:00:59.312807+00:00",
    "type": "score",
@@ -178,14 +142,22 @@
    "detail": "10:48 - 3rd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": " (Shotgun) S.Darnold pass short left to J.Smith-Njigba to LA 29 for 11 yards (K.Curl) [B.Young]."
+  },
+  {
+   "ts": "2026-12-26T03:04:41.430478+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "9:58 - 3rd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": "Official Timeout at 09:58."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 948,
-  "NCAAB": 1178,
-  "NBA": 566,
-  "NFL": 656
+  "NCAAF": 1211,
+  "NCAAB": 648,
+  "NBA": 581,
+  "NFL": 672
  }
 }
