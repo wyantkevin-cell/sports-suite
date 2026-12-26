@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T02:38:40.782954+00:00",
+ "generated_at": "2026-12-26T02:40:40.006321+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "6:54 - 3rd Quarter",
+   "detail": "5:19 - 3rd Quarter",
    "period": 3,
-   "clock": "6:54",
+   "clock": "5:19",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 66,
+     "score": 68,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 65,
+     "score": 72,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Timberwolves offensive team rebound",
-   "last_play_id": "401909100399",
+   "last_play": "Rudy Gobert lost ball turnover (Micah Peavy steals)",
+   "last_play_id": "401909100408",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.614,
-    "awayWinPercentage": 0.386
+    "homeWinPercentage": 0.485,
+    "awayWinPercentage": 0.515
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "0:12 - 2nd Quarter",
+   "detail": "0:07 - 2nd Quarter",
    "period": 2,
-   "clock": "0:12",
+   "clock": "0:07",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,44 +59,18 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "1st & 10 at SEA 13",
-   "last_play": "Timeout #2 by SEA at 00:12.",
-   "last_play_id": "4018731431974",
+   "down_distance": "3rd & 10 at SEA 13",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short right to K.Mumpfield.",
+   "last_play_id": "4018731432017",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5371,
-    "awayWinPercentage": 0.4629,
+    "homeWinPercentage": 0.5414,
+    "awayWinPercentage": 0.4586,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:34:39.325779+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 63,
-   "to": 65,
-   "detail": "6:54 - 3rd Quarter",
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-26T02:34:39.325808+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "6:54 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-26T02:34:39.325815+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "0:29 - 2nd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " (Shotgun) M.Stafford pass incomplete short right to T.Higbee."
-  },
   {
    "ts": "2026-12-26T02:36:39.698640+00:00",
    "type": "play",
@@ -130,14 +104,50 @@
    "detail": "0:12 - 2nd Quarter",
    "possession": "Los Angeles Rams",
    "last_play": "Timeout #2 by SEA at 00:12."
+  },
+  {
+   "ts": "2026-12-26T02:40:40.005678+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 66,
+   "to": 68,
+   "detail": "5:19 - 3rd Quarter",
+   "last_play": "Rudy Gobert lost ball turnover (Micah Peavy steals)"
+  },
+  {
+   "ts": "2026-12-26T02:40:40.005709+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 65,
+   "to": 72,
+   "detail": "5:19 - 3rd Quarter",
+   "last_play": "Rudy Gobert lost ball turnover (Micah Peavy steals)"
+  },
+  {
+   "ts": "2026-12-26T02:40:40.005713+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "5:19 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Rudy Gobert lost ball turnover (Micah Peavy steals)"
+  },
+  {
+   "ts": "2026-12-26T02:40:40.005719+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "0:07 - 2nd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short right to K.Mumpfield."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1075,
-  "NCAAB": 884,
-  "NBA": 772,
-  "NFL": 841
+  "NCAAF": 771,
+  "NCAAB": 717,
+  "NBA": 795,
+  "NFL": 777
  }
 }
