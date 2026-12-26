@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T02:04:39.874983+00:00",
+ "generated_at": "2026-12-26T02:06:38.440012+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "2:37 - 2nd Quarter",
+   "detail": "1:14 - 2nd Quarter",
    "period": 2,
-   "clock": "2:37",
+   "clock": "1:14",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jared McCain defensive rebound",
-   "last_play_id": "401909100294",
+   "last_play": "Isaiah Hartenstein enters the game for Kenrich Williams",
+   "last_play_id": "401909100307",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.814,
-    "awayWinPercentage": 0.18600000000000005
+    "homeWinPercentage": 0.794,
+    "awayWinPercentage": 0.20599999999999996
    }
   },
   {
@@ -71,32 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:00:38.246766+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 42,
-   "to": 44,
-   "detail": "5:15 - 2nd Quarter",
-   "last_play": "Nique Clifford enters the game for Isaiah Hartenstein"
-  },
-  {
-   "ts": "2026-12-26T02:00:38.246795+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "5:15 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Nique Clifford enters the game for Isaiah Hartenstein"
-  },
-  {
-   "ts": "2026-12-26T02:00:38.246801+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "10:54 - 2nd Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": " J.Mixon up the middle to SEA 44 for 3 yards (N.Landman)."
-  },
   {
    "ts": "2026-12-26T02:02:41.760423+00:00",
    "type": "score",
@@ -158,14 +132,22 @@
    "detail": "9:48 - 2nd Quarter",
    "possession": "Los Angeles Rams",
    "last_play": "Official Timeout at 09:48."
+  },
+  {
+   "ts": "2026-12-26T02:06:38.433153+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "1:14 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Isaiah Hartenstein enters the game for Kenrich Williams"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 886,
-  "NCAAB": 699,
-  "NBA": 952,
-  "NFL": 613
+  "NCAAF": 911,
+  "NCAAB": 401,
+  "NBA": 785,
+  "NFL": 553
  }
 }
