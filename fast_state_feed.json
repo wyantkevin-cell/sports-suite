@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T21:50:40.873989+00:00",
+ "generated_at": "2026-12-26T21:52:41.978591+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874418",
    "name": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "3:12 - 3rd Quarter",
+   "detail": "1:06 - 3rd Quarter",
    "period": 3,
-   "clock": "3:12",
+   "clock": "1:06",
    "teams": [
     {
      "name": "Pittsburgh Panthers",
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "Pittsburgh Panthers",
-   "down_distance": "3rd & 10 at JMU 25",
-   "last_play": "Shotgun #12 B.Jackson pass incomplete short right to #9 J.Turner thrown to JMU08",
-   "last_play_id": "401874418600",
+   "down_distance": "3rd & Goal at JMU 6",
+   "last_play": "Shotgun #12 B.Jackson pass incomplete short left to #86 C.Kent thrown to JMU00",
+   "last_play_id": "401874418613",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1663,
-    "awayWinPercentage": 0.8337,
+    "homeWinPercentage": 0.2041,
+    "awayWinPercentage": 0.7959,
     "secondsLeft": 1294
    }
   },
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "1:42 - 2nd Quarter",
+   "detail": "1:16 - 2nd Quarter",
    "period": 2,
-   "clock": "1:42",
+   "clock": "1:16",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -60,23 +60,23 @@
     }
    ],
    "possession": "Illinois Fighting Illini",
-   "down_distance": "2nd & 1 at ILL 46",
-   "last_play": "(01:46) No Huddle-Shotgun #12 D.Eisenmenger pass complete short left to #10 T.Robinson caught at Illini43, for 9 yards to the Illini46 (#30 J.Hart), out of bounds",
-   "last_play_id": "401874419324",
+   "down_distance": null,
+   "last_play": "Timeout Illinois, clock 01:25",
+   "last_play_id": "401874419339",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2906,
-    "awayWinPercentage": 0.7094,
-    "secondsLeft": 1902
+    "homeWinPercentage": 0.2933,
+    "awayWinPercentage": 0.7067,
+    "secondsLeft": 1885
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "11:02 - 3rd Quarter",
+   "detail": "10:54 - 3rd Quarter",
    "period": 3,
-   "clock": "11:02",
+   "clock": "10:54",
    "teams": [
     {
      "name": "Atlanta Hawks",
@@ -88,28 +88,28 @@
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 62,
+     "score": 65,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Hawks Full timeout",
-   "last_play_id": "401910188320",
+   "last_play": "Ryan Kalkbrenner makes 24-foot shot (Dennis Schroder assists)",
+   "last_play_id": "401910188326",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.734,
-    "awayWinPercentage": 0.266
+    "homeWinPercentage": 0.719,
+    "awayWinPercentage": 0.281
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873145",
    "name": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "4:55 - 1st Quarter",
+   "detail": "4:14 - 1st Quarter",
    "period": 1,
-   "clock": "4:55",
+   "clock": "4:14",
    "teams": [
     {
      "name": "Indianapolis Colts",
@@ -128,7 +128,7 @@
    ],
    "possession": "Indianapolis Colts",
    "down_distance": "1st & Goal at CIN 8",
-   "last_play": " (Shotgun) A.Richardson pass short right to A.Gould to CIN 8 for 17 yards (J.Newton).",
+   "last_play": "(Shotgun) A.Richardson pass short right to A.Gould to CIN 8 for 17 yards (J.Newton).",
    "last_play_id": "401873145550",
    "win_prob": {
     "tiePercentage": 0.0,
@@ -139,30 +139,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T21:46:40.578658+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "5:18 - 3rd Quarter",
-   "possession": "Pittsburgh Panthers",
-   "last_play": "No Huddle-Shotgun #12 B.Jackson pass complete short left to #86 C.Kent caught at UP 44, for 5 yards to the UP 44 (#16 T.McGill), out of bounds"
-  },
-  {
-   "ts": "2026-12-26T21:46:40.578691+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "2:00 - 2nd Quarter",
-   "possession": "Illinois Fighting Illini",
-   "last_play": "Timeout Illinois, clock 02:00"
-  },
-  {
-   "ts": "2026-12-26T21:46:40.578700+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "8:14 - 1st Quarter",
-   "possession": "Indianapolis Colts",
-   "last_play": " A.Richardson pass incomplete deep right to Q.Watkins [T.Slaton]."
-  },
   {
    "ts": "2026-12-26T21:48:42.688455+00:00",
    "type": "play",
@@ -218,6 +194,40 @@
    "detail": "4:55 - 1st Quarter",
    "possession": "Indianapolis Colts",
    "last_play": " (Shotgun) A.Richardson pass short right to A.Gould to CIN 8 for 17 yards (J.Newton)."
+  },
+  {
+   "ts": "2026-12-26T21:52:41.099383+00:00",
+   "type": "play",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "detail": "1:06 - 3rd Quarter",
+   "possession": "Pittsburgh Panthers",
+   "last_play": "Shotgun #12 B.Jackson pass incomplete short left to #86 C.Kent thrown to JMU00"
+  },
+  {
+   "ts": "2026-12-26T21:52:41.099418+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "1:16 - 2nd Quarter",
+   "possession": "Illinois Fighting Illini",
+   "last_play": "Timeout Illinois, clock 01:25"
+  },
+  {
+   "ts": "2026-12-26T21:52:41.099425+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Charlotte Hornets",
+   "from": 62,
+   "to": 65,
+   "detail": "10:54 - 3rd Quarter",
+   "last_play": "Ryan Kalkbrenner makes 24-foot shot (Dennis Schroder assists)"
+  },
+  {
+   "ts": "2026-12-26T21:52:41.099431+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "10:54 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Ryan Kalkbrenner makes 24-foot shot (Dennis Schroder assists)"
   }
  ],
  "price_velocity": [],
@@ -226,18 +236,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T21:50:39.953554+00:00",
+   "ts": "2026-12-26T21:52:41.129694+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 160351.02,
-   "near_ask_usd": 2823400.6,
-   "near_bid_qty": 611747.61,
-   "near_ask_qty": 4034478.12,
+   "near_bid_usd": 160257.62,
+   "near_ask_usd": 2823388.24,
+   "near_bid_qty": 611771.91,
+   "near_ask_qty": 4034460.65,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2983751.61,
+   "total_near_usd": 2983645.86,
    "bid_share": 0.0537,
    "share_basis": "usd",
    "bid_share_usd": 0.0537,
@@ -245,12 +255,12 @@
    "dominant_side": "ask",
    "side_share": 0.9463,
    "one_sided": false,
-   "full_bid_share_usd": 0.0866,
-   "full_total_usd": 3525443.67,
+   "full_bid_share_usd": 0.0865,
+   "full_total_usd": 3525343.42,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 687,
+   "latency_ms": 690,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -266,31 +276,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T21:50:39.954265+00:00",
+   "ts": "2026-12-26T21:52:41.130423+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 55126.18,
-   "near_ask_usd": 117121.32,
-   "near_bid_qty": 204523.27,
-   "near_ask_qty": 167464.74,
+   "near_bid_usd": 54939.98,
+   "near_ask_usd": 116414.93,
+   "near_bid_qty": 203865.31,
+   "near_ask_qty": 166467.72,
    "near_bid_levels": 30,
-   "near_ask_levels": 25,
-   "total_near_usd": 172247.5,
-   "bid_share": 0.32,
+   "near_ask_levels": 27,
+   "total_near_usd": 171354.91,
+   "bid_share": 0.3206,
    "share_basis": "usd",
-   "bid_share_usd": 0.32,
-   "bid_share_qty": 0.5498,
+   "bid_share_usd": 0.3206,
+   "bid_share_qty": 0.5505,
    "dominant_side": "ask",
-   "side_share": 0.68,
+   "side_share": 0.6794,
    "one_sided": false,
-   "full_bid_share_usd": 0.3278,
-   "full_total_usd": 259320.91,
+   "full_bid_share_usd": 0.3281,
+   "full_total_usd": 258514.64,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 916,
+   "latency_ms": 847,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -300,14 +310,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.32,
+   "candidate_side_share": 0.3206,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1234,
-  "NCAAB": 846,
-  "NBA": 740,
-  "NFL": 798
+  "NCAAF": 1756,
+  "NCAAB": 779,
+  "NBA": 971,
+  "NFL": 772
  }
 }
