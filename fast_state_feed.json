@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:50:42.033039+00:00",
+ "generated_at": "2026-12-26T20:52:41.763150+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "7:56 - 1st Quarter",
+   "detail": "6:32 - 1st Quarter",
    "period": 1,
-   "clock": "7:56",
+   "clock": "6:32",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -60,95 +60,51 @@
     }
    ],
    "possession": "Illinois Fighting Illini",
-   "down_distance": "2nd & 6 at UNC 27",
-   "last_play": "(08:01) No Huddle-Shotgun #21 A.Laughery rush middle for 4 yards gain to the Heels27 (#15 D.McDonald)",
-   "last_play_id": "40187441981",
+   "down_distance": "2nd & 4 at UNC 13",
+   "last_play": "(06:38) No Huddle-Shotgun #21 A.Laughery rush middle for 6 yards gain to the Heels13 (#96 N.Maggio; #15 D.McDonald)",
+   "last_play_id": "40187441990",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6657,
-    "awayWinPercentage": 0.33430000000000004,
-    "secondsLeft": 3176
+    "homeWinPercentage": 0.636,
+    "awayWinPercentage": 0.364,
+    "secondsLeft": 3092
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "8:12 - 1st Quarter",
+   "detail": "6:17 - 1st Quarter",
    "period": 1,
-   "clock": "8:12",
+   "clock": "6:17",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 14,
+     "score": 18,
      "home_away": "home",
      "id": "1"
     },
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 9,
+     "score": 16,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Hornets Full timeout",
-   "last_play_id": "40191018853",
+   "last_play": "Hawks defensive team rebound",
+   "last_play_id": "40191018865",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.815,
-    "awayWinPercentage": 0.18500000000000005
+    "homeWinPercentage": 0.779,
+    "awayWinPercentage": 0.22099999999999997
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T20:46:41.404297+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "1:26 - 2nd Quarter",
-   "possession": "James Madison Dukes",
-   "last_play": "No Huddle-Shotgun #34 S.Cromwell rush left for 2 yards gain to the JMU23 (#9 J.Warren; #10 A.Sanford)"
-  },
-  {
-   "ts": "2026-12-26T20:46:41.404331+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "11:19 - 1st Quarter",
-   "possession": "Illinois Fighting Illini",
-   "last_play": "(11:57) Shotgun #12 D.Eisenmenger pass complete short right to #10 T.Robinson caught at Illini36, for 4 yards to the Illini36 (#18 J.Patterson), out of bounds, 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-26T20:46:41.404338+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 7,
-   "to": 9,
-   "detail": "8:55 - 1st Quarter",
-   "last_play": "Dennis Schroder makes 5-foot two point shot"
-  },
-  {
-   "ts": "2026-12-26T20:46:41.404342+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Charlotte Hornets",
-   "from": 6,
-   "to": 9,
-   "detail": "8:55 - 1st Quarter",
-   "last_play": "Dennis Schroder makes 5-foot two point shot"
-  },
-  {
-   "ts": "2026-12-26T20:46:41.404346+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "8:55 - 1st Quarter",
-   "possession": null,
-   "last_play": "Dennis Schroder makes 5-foot two point shot"
-  },
   {
    "ts": "2026-12-26T20:48:41.963270+00:00",
    "type": "play",
@@ -190,6 +146,42 @@
    "detail": "7:56 - 1st Quarter",
    "possession": "Illinois Fighting Illini",
    "last_play": "(08:01) No Huddle-Shotgun #21 A.Laughery rush middle for 4 yards gain to the Heels27 (#15 D.McDonald)"
+  },
+  {
+   "ts": "2026-12-26T20:52:40.850065+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "6:32 - 1st Quarter",
+   "possession": "Illinois Fighting Illini",
+   "last_play": "(06:38) No Huddle-Shotgun #21 A.Laughery rush middle for 6 yards gain to the Heels13 (#96 N.Maggio; #15 D.McDonald)"
+  },
+  {
+   "ts": "2026-12-26T20:52:40.850123+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 14,
+   "to": 18,
+   "detail": "6:17 - 1st Quarter",
+   "last_play": "Hawks defensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T20:52:40.850130+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Charlotte Hornets",
+   "from": 9,
+   "to": 16,
+   "detail": "6:17 - 1st Quarter",
+   "last_play": "Hawks defensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T20:52:40.850135+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "6:17 - 1st Quarter",
+   "possession": null,
+   "last_play": "Hawks defensive team rebound"
   }
  ],
  "price_velocity": [],
@@ -198,31 +190,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T20:50:41.409324+00:00",
+   "ts": "2026-12-26T20:52:40.876403+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 153553.15,
-   "near_ask_usd": 2790312.59,
-   "near_bid_qty": 586544.69,
-   "near_ask_qty": 3986154.47,
+   "near_bid_usd": 153569.74,
+   "near_ask_usd": 2810241.86,
+   "near_bid_qty": 586608.48,
+   "near_ask_qty": 4013534.22,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2943865.74,
-   "bid_share": 0.0522,
+   "total_near_usd": 2963811.59,
+   "bid_share": 0.0518,
    "share_basis": "usd",
-   "bid_share_usd": 0.0522,
-   "bid_share_qty": 0.1283,
+   "bid_share_usd": 0.0518,
+   "bid_share_qty": 0.1275,
    "dominant_side": "ask",
-   "side_share": 0.9478,
+   "side_share": 0.9482,
    "one_sided": false,
-   "full_bid_share_usd": 0.0881,
-   "full_total_usd": 3385872.71,
+   "full_bid_share_usd": 0.089,
+   "full_total_usd": 3353799.22,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 623,
+   "latency_ms": 592,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -231,38 +223,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0522,
+   "candidate_side_share": 0.0518,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T20:50:41.410074+00:00",
+   "ts": "2026-12-26T20:52:40.877184+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 56949.35,
-   "near_ask_usd": 123048.82,
-   "near_bid_qty": 210889.01,
-   "near_ask_qty": 175842.43,
+   "near_bid_usd": 56964.56,
+   "near_ask_usd": 123111.02,
+   "near_bid_qty": 210947.66,
+   "near_ask_qty": 175932.43,
    "near_bid_levels": 29,
-   "near_ask_levels": 25,
-   "total_near_usd": 179998.17,
-   "bid_share": 0.3164,
+   "near_ask_levels": 27,
+   "total_near_usd": 180075.58,
+   "bid_share": 0.3163,
    "share_basis": "usd",
-   "bid_share_usd": 0.3164,
+   "bid_share_usd": 0.3163,
    "bid_share_qty": 0.5453,
    "dominant_side": "ask",
-   "side_share": 0.6836,
+   "side_share": 0.6837,
    "one_sided": false,
    "full_bid_share_usd": 0.32,
-   "full_total_usd": 271012.13,
+   "full_total_usd": 271089.64,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 473,
+   "latency_ms": 880,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -272,14 +264,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3164,
+   "candidate_side_share": 0.3163,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1228,
-  "NCAAB": 774,
-  "NBA": 689,
-  "NFL": 866
+  "NCAAF": 1381,
+  "NCAAB": 641,
+  "NBA": 945,
+  "NFL": 1139
  }
 }
