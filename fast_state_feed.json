@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T04:30:45.950053+00:00",
+ "generated_at": "2026-12-26T04:32:41.694376+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "5:10 - 2nd Quarter",
+   "detail": "4:33 - 2nd Quarter",
    "period": 2,
-   "clock": "5:10",
+   "clock": "4:33",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -20,15 +20,15 @@
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 39,
+     "score": 42,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nikola Jokic makes 17-foot jumper (Julian Strawther assists)",
-   "last_play_id": "401909101307",
+   "last_play": "Nuggets Full timeout",
+   "last_play_id": "401909101321",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.642,
@@ -92,14 +92,32 @@
    "detail": "5:10 - 2nd Quarter",
    "possession": null,
    "last_play": "Nikola Jokic makes 17-foot jumper (Julian Strawther assists)"
+  },
+  {
+   "ts": "2026-12-26T04:32:41.687673+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 39,
+   "to": 42,
+   "detail": "4:33 - 2nd Quarter",
+   "last_play": "Nuggets Full timeout"
+  },
+  {
+   "ts": "2026-12-26T04:32:41.687701+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "4:33 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Nuggets Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2004,
-  "NCAAB": 1774,
-  "NBA": 1933,
-  "NFL": 1901
+  "NCAAF": 3478,
+  "NCAAB": 755,
+  "NBA": 915,
+  "NFL": 1084
  }
 }
