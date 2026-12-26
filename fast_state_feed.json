@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:12:42.574201+00:00",
+ "generated_at": "2026-12-26T02:14:38.551609+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "8:08 - 2nd Quarter",
+   "detail": "6:55 - 2nd Quarter",
    "period": 2,
-   "clock": "8:08",
+   "clock": "6:55",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "1st & 10 at SEA 41",
-   "last_play": "Official Timeout at 08:08.",
-   "last_play_id": "4018731431312",
+   "down_distance": "1st & 10 at LAR 49",
+   "last_play": " (Shotgun) S.Darnold pass short left to J.Smith-Njigba pushed ob at LA 49 for 8 yards (T.McDuffie).",
+   "last_play_id": "4018731431376",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4594,
-    "awayWinPercentage": 0.5406,
+    "homeWinPercentage": 0.4741,
+    "awayWinPercentage": 0.5259,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:08:38.219240+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 54,
-   "to": 56,
-   "detail": "0.1 - 2nd Quarter",
-   "last_play": "Nique Clifford enters the game for Aday Mara"
-  },
-  {
-   "ts": "2026-12-26T02:08:38.219266+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 48,
-   "to": 52,
-   "detail": "0.1 - 2nd Quarter",
-   "last_play": "Nique Clifford enters the game for Aday Mara"
-  },
-  {
-   "ts": "2026-12-26T02:08:38.219270+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "0.1 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Nique Clifford enters the game for Aday Mara"
-  },
-  {
-   "ts": "2026-12-26T02:08:38.219275+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "9:24 - 2nd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " (Shotgun) M.Stafford pass incomplete short middle to C.Parkinson (D.Thomas).\nPENALTY on SEA-J.Reed, Roughing the Passer, 15 yards, enforced at LA 4 - No Play."
-  },
   {
    "ts": "2026-12-26T02:10:40.041371+00:00",
    "type": "play",
@@ -122,14 +86,22 @@
    "detail": "8:08 - 2nd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": "Official Timeout at 08:08."
+  },
+  {
+   "ts": "2026-12-26T02:14:38.546035+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "6:55 - 2nd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": " (Shotgun) S.Darnold pass short left to J.Smith-Njigba pushed ob at LA 49 for 8 yards (T.McDuffie)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1297,
-  "NCAAB": 644,
-  "NBA": 813,
-  "NFL": 688
+  "NCAAF": 1039,
+  "NCAAB": 730,
+  "NBA": 676,
+  "NFL": 660
  }
 }
