@@ -1,7 +1,40 @@
 {
- "generated_at": "2026-12-26T03:42:40.972421+00:00",
+ "generated_at": "2026-12-26T03:44:41.277829+00:00",
  "source": "fast_state_espn",
  "live_games": [
+  {
+   "sport": "NBA",
+   "espn_id": "401909101",
+   "name": "Denver Nuggets at Golden State Warriors",
+   "detail": "11:34 - 1st Quarter",
+   "period": 1,
+   "clock": "11:34",
+   "teams": [
+    {
+     "name": "Golden State Warriors",
+     "abbr": "GS",
+     "score": 0,
+     "home_away": "home",
+     "id": "9"
+    },
+    {
+     "name": "Denver Nuggets",
+     "abbr": "DEN",
+     "score": 0,
+     "home_away": "away",
+     "id": "7"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Jamal Murray out of bounds lost ball turnover",
+   "last_play_id": "4019091017",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.468,
+    "awayWinPercentage": 0.532
+   }
+  },
   {
    "sport": "NFL",
    "espn_id": "401873143",
@@ -39,14 +72,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-26T03:38:47.893640+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "12:24 - 4th Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " (Shotgun) M.Stafford pass short middle to C.Parkinson to LA 38 for 5 yards (D.Witherspoon)."
-  },
-  {
    "ts": "2026-12-26T03:40:46.475919+00:00",
    "type": "play",
    "game": "Los Angeles Rams at Seattle Seahawks",
@@ -66,9 +91,9 @@
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1860,
-  "NCAAB": 775,
-  "NBA": 893,
-  "NFL": 843
+  "NCAAF": 1123,
+  "NCAAB": 713,
+  "NBA": 874,
+  "NFL": 1005
  }
 }
