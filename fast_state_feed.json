@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T05:18:44.000911+00:00",
+ "generated_at": "2026-12-26T05:20:40.393192+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "6:56 - 3rd Quarter",
+   "detail": "6:12 - 3rd Quarter",
    "period": 3,
-   "clock": "6:56",
+   "clock": "6:12",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -20,51 +20,23 @@
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 72,
+     "score": 76,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Gary Payton II enters the game for Charles Bassey",
-   "last_play_id": "401909101465",
+   "last_play": "Cameron Johnson makes free throw 2 of 2",
+   "last_play_id": "401909101489",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.271,
-    "awayWinPercentage": 0.729
+    "homeWinPercentage": 0.153,
+    "awayWinPercentage": 0.847
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:14:42.321061+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 68,
-   "to": 66,
-   "detail": "7:06 - 3rd Quarter",
-   "last_play": "Jamal Murray makes driving layup"
-  },
-  {
-   "ts": "2026-12-26T05:14:42.321097+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 66,
-   "to": 70,
-   "detail": "7:06 - 3rd Quarter",
-   "last_play": "Jamal Murray makes driving layup"
-  },
-  {
-   "ts": "2026-12-26T05:14:42.321102+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "7:06 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Jamal Murray makes driving layup"
-  },
   {
    "ts": "2026-12-26T05:16:43.649203+00:00",
    "type": "score",
@@ -90,14 +62,32 @@
    "detail": "6:56 - 3rd Quarter",
    "possession": null,
    "last_play": "Gary Payton II enters the game for Charles Bassey"
+  },
+  {
+   "ts": "2026-12-26T05:20:40.375621+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 72,
+   "to": 76,
+   "detail": "6:12 - 3rd Quarter",
+   "last_play": "Cameron Johnson makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T05:20:40.376124+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "6:12 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Cameron Johnson makes free throw 2 of 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1210,
-  "NCAAB": 1650,
-  "NBA": 1475,
-  "NFL": 1719
+  "NCAAF": 1368,
+  "NCAAB": 913,
+  "NBA": 865,
+  "NFL": 851
  }
 }
