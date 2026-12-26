@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-26T05:02:50.155446+00:00",
+ "generated_at": "2026-12-26T05:04:44.409859+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "10:55 - 3rd Quarter",
+   "detail": "9:50 - 3rd Quarter",
    "period": 3,
-   "clock": "10:55",
+   "clock": "9:50",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 61,
+     "score": 63,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 57,
+     "score": 64,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Yaxel Lendeborg makes 1-foot dunk (Draymond Green assists)",
-   "last_play_id": "401909101391",
+   "last_play": "Cameron Johnson makes 5-foot shot (Nikola Jokic assists)",
+   "last_play_id": "401909101408",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.665,
-    "awayWinPercentage": 0.33499999999999996
+    "homeWinPercentage": 0.452,
+    "awayWinPercentage": 0.548
    }
   }
  ],
@@ -64,14 +64,42 @@
    "detail": "10:55 - 3rd Quarter",
    "possession": null,
    "last_play": "Yaxel Lendeborg makes 1-foot dunk (Draymond Green assists)"
+  },
+  {
+   "ts": "2026-12-26T05:04:44.399375+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 61,
+   "to": 63,
+   "detail": "9:50 - 3rd Quarter",
+   "last_play": "Cameron Johnson makes 5-foot shot (Nikola Jokic assists)"
+  },
+  {
+   "ts": "2026-12-26T05:04:44.399416+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 57,
+   "to": 64,
+   "detail": "9:50 - 3rd Quarter",
+   "last_play": "Cameron Johnson makes 5-foot shot (Nikola Jokic assists)"
+  },
+  {
+   "ts": "2026-12-26T05:04:44.399421+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "9:50 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Cameron Johnson makes 5-foot shot (Nikola Jokic assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 3341,
-  "NCAAB": 1864,
-  "NBA": 2047,
-  "NFL": 2536
+  "NCAAF": 1549,
+  "NCAAB": 682,
+  "NBA": 1001,
+  "NFL": 1178
  }
 }
