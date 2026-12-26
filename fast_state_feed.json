@@ -1,60 +1,42 @@
 {
- "generated_at": "2026-12-26T04:26:45.908762+00:00",
+ "generated_at": "2026-12-26T04:28:42.953206+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "6:45 - 2nd Quarter",
+   "detail": "5:42 - 2nd Quarter",
    "period": 2,
-   "clock": "6:45",
+   "clock": "5:42",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 40,
+     "score": 42,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 35,
+     "score": 37,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nuggets Full timeout",
-   "last_play_id": "401909101288",
+   "last_play": "makes tip shot",
+   "last_play_id": "401909101297",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.607,
-    "awayWinPercentage": 0.393
+    "homeWinPercentage": 0.64,
+    "awayWinPercentage": 0.36
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:22:43.994722+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 35,
-   "to": 38,
-   "detail": "7:35 - 2nd Quarter",
-   "last_play": "Derrick Jones Jr. enters the game for Kris Dunn"
-  },
-  {
-   "ts": "2026-12-26T04:22:43.994752+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "7:35 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Derrick Jones Jr. enters the game for Kris Dunn"
-  },
   {
    "ts": "2026-12-26T04:24:43.283151+00:00",
    "type": "score",
@@ -82,14 +64,42 @@
    "detail": "6:45 - 2nd Quarter",
    "possession": null,
    "last_play": "Nuggets Full timeout"
+  },
+  {
+   "ts": "2026-12-26T04:28:42.946479+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 40,
+   "to": 42,
+   "detail": "5:42 - 2nd Quarter",
+   "last_play": "makes tip shot"
+  },
+  {
+   "ts": "2026-12-26T04:28:42.946505+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 35,
+   "to": 37,
+   "detail": "5:42 - 2nd Quarter",
+   "last_play": "makes tip shot"
+  },
+  {
+   "ts": "2026-12-26T04:28:42.946509+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "5:42 - 2nd Quarter",
+   "possession": null,
+   "last_play": "makes tip shot"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1539,
-  "NCAAB": 1146,
-  "NBA": 1306,
-  "NFL": 1684
+  "NCAAF": 1816,
+  "NCAAB": 1107,
+  "NBA": 1228,
+  "NFL": 1078
  }
 }
