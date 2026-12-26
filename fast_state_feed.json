@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T04:38:44.122095+00:00",
+ "generated_at": "2026-12-26T04:40:41.233721+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "1:44 - 2nd Quarter",
+   "detail": "1:30 - 2nd Quarter",
    "period": 2,
-   "clock": "1:44",
+   "clock": "1:30",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Warriors Full timeout",
-   "last_play_id": "401909101346",
+   "last_play": "Jamal Murray enters the game for Julian Strawther",
+   "last_play_id": "401909101356",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.686,
@@ -37,14 +37,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:34:44.127936+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "4:33 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(04:33) [Nuggets] COACH'S CHALLENGE (CALL REPLAYCENTER)"
-  },
   {
    "ts": "2026-12-26T04:36:42.642698+00:00",
    "type": "score",
@@ -100,14 +92,22 @@
    "detail": "1:44 - 2nd Quarter",
    "possession": null,
    "last_play": "Warriors Full timeout"
+  },
+  {
+   "ts": "2026-12-26T04:40:41.226566+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "1:30 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Jamal Murray enters the game for Julian Strawther"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1440,
-  "NCAAB": 987,
-  "NBA": 1125,
-  "NFL": 1219
+  "NCAAF": 1458,
+  "NCAAB": 812,
+  "NBA": 627,
+  "NFL": 963
  }
 }
