@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T02:32:38.851013+00:00",
+ "generated_at": "2026-12-26T02:34:39.329057+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "7:30 - 3rd Quarter",
+   "detail": "6:54 - 3rd Quarter",
    "period": 3,
-   "clock": "7:30",
+   "clock": "6:54",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -20,28 +20,28 @@
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 63,
+     "score": 65,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Alex Caruso defensive rebound",
-   "last_play_id": "401909100378",
+   "last_play": "Timberwolves Full timeout",
+   "last_play_id": "401909100396",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.649,
-    "awayWinPercentage": 0.351
+    "homeWinPercentage": 0.667,
+    "awayWinPercentage": 0.33299999999999996
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "0:33 - 2nd Quarter",
+   "detail": "0:29 - 2nd Quarter",
    "period": 2,
-   "clock": "0:33",
+   "clock": "0:29",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "1st & 10 at SEA 37",
-   "last_play": "Timeout #1 by LA at 00:33.",
-   "last_play_id": "4018731431823",
+   "down_distance": "2nd & 10 at SEA 23",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short right to T.Higbee.",
+   "last_play_id": "4018731431876",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5628,
-    "awayWinPercentage": 0.43720000000000003,
+    "homeWinPercentage": 0.5427,
+    "awayWinPercentage": 0.45730000000000004,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:28:42.950949+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 56,
-   "to": 58,
-   "detail": "10:30 - 3rd Quarter",
-   "last_play": "Ayo Dosunmu out of bounds lost ball turnover"
-  },
-  {
-   "ts": "2026-12-26T02:28:42.950977+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 52,
-   "to": 56,
-   "detail": "10:30 - 3rd Quarter",
-   "last_play": "Ayo Dosunmu out of bounds lost ball turnover"
-  },
-  {
-   "ts": "2026-12-26T02:28:42.950981+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "10:30 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Ayo Dosunmu out of bounds lost ball turnover"
-  },
-  {
-   "ts": "2026-12-26T02:28:42.950986+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "1:57 - 2nd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " (Shotgun) M.Stafford pass incomplete short right to K.Williams."
-  },
   {
    "ts": "2026-12-26T02:30:39.987118+00:00",
    "type": "score",
@@ -178,14 +142,40 @@
    "detail": "0:33 - 2nd Quarter",
    "possession": "Los Angeles Rams",
    "last_play": "Timeout #1 by LA at 00:33."
+  },
+  {
+   "ts": "2026-12-26T02:34:39.325779+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 63,
+   "to": 65,
+   "detail": "6:54 - 3rd Quarter",
+   "last_play": "Timberwolves Full timeout"
+  },
+  {
+   "ts": "2026-12-26T02:34:39.325808+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "6:54 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Timberwolves Full timeout"
+  },
+  {
+   "ts": "2026-12-26T02:34:39.325815+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "0:29 - 2nd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short right to T.Higbee."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 902,
-  "NCAAB": 552,
-  "NBA": 693,
-  "NFL": 661
+  "NCAAF": 998,
+  "NCAAB": 707,
+  "NBA": 613,
+  "NFL": 891
  }
 }
