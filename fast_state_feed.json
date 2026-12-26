@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:34:39.329057+00:00",
+ "generated_at": "2026-12-26T02:36:39.704940+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "0:29 - 2nd Quarter",
+   "detail": "0:24 - 2nd Quarter",
    "period": 2,
-   "clock": "0:29",
+   "clock": "0:24",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "2nd & 10 at SEA 23",
-   "last_play": " (Shotgun) M.Stafford pass incomplete short right to T.Higbee.",
-   "last_play_id": "4018731431876",
+   "down_distance": "3rd & 11 at SEA 24",
+   "last_play": " (Shotgun) M.Stafford pass short left to B.Corum pushed ob at SEA 24 for 4 yards (T.Okada).",
+   "last_play_id": "4018731431925",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5427,
-    "awayWinPercentage": 0.45730000000000004,
+    "homeWinPercentage": 0.5536,
+    "awayWinPercentage": 0.4464,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:30:39.987118+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 58,
-   "to": 62,
-   "detail": "8:46 - 3rd Quarter",
-   "last_play": "Rudy Gobert defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:30:39.987148+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 56,
-   "to": 60,
-   "detail": "8:46 - 3rd Quarter",
-   "last_play": "Rudy Gobert defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:30:39.987152+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "8:46 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Rudy Gobert defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:30:39.987158+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "1:18 - 2nd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": "(Shotgun) M.Stafford pass short left to C.Daniels to LA 29 for 1 yard (E.Jones). The Replay Official reviewed the short of the line to gain ruling, and the play was REVERSED. (Shotgun) M.Stafford pass short left to C.Daniels to LA 31 for 3 yards (E.Jones)."
-  },
   {
    "ts": "2026-12-26T02:32:38.845973+00:00",
    "type": "score",
@@ -168,14 +132,22 @@
    "detail": "0:29 - 2nd Quarter",
    "possession": "Los Angeles Rams",
    "last_play": " (Shotgun) M.Stafford pass incomplete short right to T.Higbee."
+  },
+  {
+   "ts": "2026-12-26T02:36:39.698640+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "0:24 - 2nd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " (Shotgun) M.Stafford pass short left to B.Corum pushed ob at SEA 24 for 4 yards (T.Okada)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 998,
-  "NCAAB": 707,
-  "NBA": 613,
-  "NFL": 891
+  "NCAAF": 1155,
+  "NCAAB": 621,
+  "NBA": 589,
+  "NFL": 740
  }
 }
