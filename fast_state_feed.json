@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:38:40.963781+00:00",
+ "generated_at": "2026-12-26T17:40:40.987779+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Virginia Cavaliers",
-   "down_distance": "4th & 9 at UVA 47",
-   "last_play": "End of 1st quarter.",
-   "last_play_id": "401874417154",
+   "down_distance": null,
+   "last_play": "Timeout Virginia, clock 10:32",
+   "last_play_id": "401874417160",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6127,
-    "awayWinPercentage": 0.3873,
-    "secondsLeft": 2700
+    "homeWinPercentage": 0.6246,
+    "awayWinPercentage": 0.37539999999999996,
+    "secondsLeft": 3332
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T17:34:38.298126+00:00",
-   "type": "play",
-   "game": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "2:56 - 1st Quarter",
-   "possession": "Virginia Cavaliers",
-   "last_play": "Shotgun #7 B.Pribula rush middle for 7 yards gain to the UVA17 (#21 D.Walters)"
-  },
   {
    "ts": "2026-12-26T17:36:41.434514+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "End of 1st Quarter",
    "possession": "Virginia Cavaliers",
    "last_play": "End of 1st quarter."
+  },
+  {
+   "ts": "2026-12-26T17:40:40.981469+00:00",
+   "type": "play",
+   "game": "Virginia Cavaliers at Northwestern Wildcats",
+   "detail": "End of 1st Quarter",
+   "possession": "Virginia Cavaliers",
+   "last_play": "Timeout Virginia, clock 10:32"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1537,
-  "NCAAB": 422,
-  "NBA": 862,
-  "NFL": 1124
+  "NCAAF": 1039,
+  "NCAAB": 587,
+  "NBA": 811,
+  "NFL": 1035
  }
 }
