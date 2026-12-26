@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T02:46:39.273705+00:00",
+ "generated_at": "2026-12-26T02:48:43.353902+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "2:50 - 3rd Quarter",
+   "detail": "2:49 - 3rd Quarter",
    "period": 3,
-   "clock": "2:50",
+   "clock": "2:49",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Thunder Full timeout",
-   "last_play_id": "401909100446",
+   "last_play": "LaMelo Ball enters the game for Zyon Pullin",
+   "last_play_id": "401909100448",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.336,
@@ -72,52 +72,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-26T02:42:39.519646+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 68,
-   "to": 70,
-   "detail": "4:23 - 3rd Quarter",
-   "last_play": "Micah Peavy shooting foul"
-  },
-  {
-   "ts": "2026-12-26T02:42:39.519675+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 72,
-   "to": 74,
-   "detail": "4:23 - 3rd Quarter",
-   "last_play": "Micah Peavy shooting foul"
-  },
-  {
-   "ts": "2026-12-26T02:42:39.519680+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "4:23 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Micah Peavy shooting foul"
-  },
-  {
-   "ts": "2026-12-26T02:42:39.519685+00:00",
-   "type": "score",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "team": "Los Angeles Rams",
-   "from": 7,
-   "to": 10,
-   "detail": "Halftime",
-   "last_play": "END QUARTER 2"
-  },
-  {
-   "ts": "2026-12-26T02:42:39.519689+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
-  {
    "ts": "2026-12-26T02:44:40.318941+00:00",
    "type": "score",
    "game": "Oklahoma City Thunder at Minnesota Timberwolves",
@@ -152,14 +106,22 @@
    "detail": "2:50 - 3rd Quarter",
    "possession": null,
    "last_play": "Thunder Full timeout"
+  },
+  {
+   "ts": "2026-12-26T02:48:43.353307+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "2:49 - 3rd Quarter",
+   "possession": null,
+   "last_play": "LaMelo Ball enters the game for Zyon Pullin"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1180,
-  "NCAAB": 634,
-  "NBA": 539,
-  "NFL": 695
+  "NCAAF": 887,
+  "NCAAB": 848,
+  "NBA": 654,
+  "NFL": 628
  }
 }
