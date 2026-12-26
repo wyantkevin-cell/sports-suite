@@ -1,60 +1,42 @@
 {
- "generated_at": "2026-12-26T05:26:40.820594+00:00",
+ "generated_at": "2026-12-26T05:28:38.959536+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "3:09 - 3rd Quarter",
+   "detail": "2:05 - 3rd Quarter",
    "period": 3,
-   "clock": "3:09",
+   "clock": "2:05",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 72,
+     "score": 75,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 83,
+     "score": 85,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nikola Jokic makes free throw 2 of 2",
-   "last_play_id": "401909101537",
+   "last_play": "Yaxel Lendeborg defensive rebound",
+   "last_play_id": "401909101547",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.112,
-    "awayWinPercentage": 0.888
+    "homeWinPercentage": 0.124,
+    "awayWinPercentage": 0.876
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:22:44.096429+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 66,
-   "to": 69,
-   "detail": "5:28 - 3rd Quarter",
-   "last_play": "Christian Braun offensive foul turnover"
-  },
-  {
-   "ts": "2026-12-26T05:22:44.096456+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "5:28 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Christian Braun offensive foul turnover"
-  },
   {
    "ts": "2026-12-26T05:24:40.816804+00:00",
    "type": "score",
@@ -110,14 +92,42 @@
    "detail": "3:09 - 3rd Quarter",
    "possession": null,
    "last_play": "Nikola Jokic makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T05:28:38.956226+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 72,
+   "to": 75,
+   "detail": "2:05 - 3rd Quarter",
+   "last_play": "Yaxel Lendeborg defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T05:28:38.956252+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 83,
+   "to": 85,
+   "detail": "2:05 - 3rd Quarter",
+   "last_play": "Yaxel Lendeborg defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T05:28:38.956257+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "2:05 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Yaxel Lendeborg defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1016,
-  "NCAAB": 857,
-  "NBA": 917,
-  "NFL": 910
+  "NCAAF": 1149,
+  "NCAAB": 429,
+  "NBA": 814,
+  "NFL": 470
  }
 }
