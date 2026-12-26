@@ -2,74 +2,28 @@
   "armed_families": [],
   "entries_note": "STRICT PULSE PAUSE: armed NONE, no new entries; flags are shadow-logging only",
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-26T18:10:00Z",
-      "edge_pp": 1.2,
-      "edge_pp_shrunk": 0.595,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9219,
-        "novig_taker": -0.0551,
-        "prophetx_taker": 0.0533
-      },
-      "ev_pct": 3.78,
-      "event_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "25-35",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.0,
-        "novig_taker": 1.73,
-        "prophetx_taker": 2.07
-      },
-      "flagged_at": "2026-12-26T15:32:29.453461+00:00",
-      "game": "Portland Trail Blazers @ Washington Wizards",
-      "gate_qualifies_pp": false,
-      "id": "bf60ac75dadc87d1",
-      "last_flagged_at": "2026-12-26T15:32:29.453461+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.3294,
-      "pinnacle_last_update": "2026-12-26T15:32:27Z",
-      "pinnacle_quote_age_secs": 2.5,
-      "point": null,
-      "rank_score_pp": 0.0533,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Washington Wizards",
-      "soft_book": "betrivers",
-      "soft_implied_prob": 0.3175,
-      "soft_price_american": 215,
-      "sport": "basketball_nba",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    }
-  ],
-  "generated_at": "2026-12-26T15:32:37.531025+00:00",
+  "flags": [],
+  "generated_at": "2026-12-26T15:47:35.708243+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {
-      "25-35": 1
-    },
+    "buckets_after_cap": {},
     "buckets_before_cap": {
-      "20-25": 1,
-      "25-35": 1
+      "20-25": 1
     },
     "dropped_lt25_fair": 1,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 1,
-    "flags_before_cap": 2,
+    "flags_after_cap": 0,
+    "flags_before_cap": 1,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.0,
+    "lt25_frac_after_cap": null,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-26T15:32:33.209247+00:00",
+  "snapshot_generated_at": "2026-12-26T15:47:32.990519+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
