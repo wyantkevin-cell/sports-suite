@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T05:20:40.393192+00:00",
+ "generated_at": "2026-12-26T05:22:44.098745+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "6:12 - 3rd Quarter",
+   "detail": "5:28 - 3rd Quarter",
    "period": 3,
-   "clock": "6:12",
+   "clock": "5:28",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 66,
+     "score": 69,
      "home_away": "home",
      "id": "9"
     },
@@ -27,34 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cameron Johnson makes free throw 2 of 2",
-   "last_play_id": "401909101489",
+   "last_play": "Christian Braun offensive foul turnover",
+   "last_play_id": "401909101503",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.153,
-    "awayWinPercentage": 0.847
+    "homeWinPercentage": 0.231,
+    "awayWinPercentage": 0.769
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:16:43.649203+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 70,
-   "to": 72,
-   "detail": "6:56 - 3rd Quarter",
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-26T05:16:43.649244+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "6:56 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Warriors Full timeout"
-  },
   {
    "ts": "2026-12-26T05:18:43.989453+00:00",
    "type": "play",
@@ -80,14 +62,32 @@
    "detail": "6:12 - 3rd Quarter",
    "possession": null,
    "last_play": "Cameron Johnson makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T05:22:44.096429+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 66,
+   "to": 69,
+   "detail": "5:28 - 3rd Quarter",
+   "last_play": "Christian Braun offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-26T05:22:44.096456+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "5:28 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Christian Braun offensive foul turnover"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1368,
-  "NCAAB": 913,
-  "NBA": 865,
-  "NFL": 851
+  "NCAAF": 1159,
+  "NCAAB": 916,
+  "NBA": 606,
+  "NFL": 1177
  }
 }
