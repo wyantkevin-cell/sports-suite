@@ -1,70 +1,42 @@
 {
- "generated_at": "2026-12-26T04:22:44.004839+00:00",
+ "generated_at": "2026-12-26T04:24:43.286938+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "7:35 - 2nd Quarter",
+   "detail": "6:45 - 2nd Quarter",
    "period": 2,
-   "clock": "7:35",
+   "clock": "6:45",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 38,
+     "score": 40,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 33,
+     "score": 35,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Derrick Jones Jr. enters the game for Kris Dunn",
-   "last_play_id": "401909101280",
+   "last_play": "Nuggets Full timeout",
+   "last_play_id": "401909101288",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.634,
-    "awayWinPercentage": 0.366
+    "homeWinPercentage": 0.607,
+    "awayWinPercentage": 0.393
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:18:51.196997+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 30,
-   "to": 35,
-   "detail": "9:06 - 2nd Quarter",
-   "last_play": "Gary Payton II defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T04:18:51.197033+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 26,
-   "to": 29,
-   "detail": "9:06 - 2nd Quarter",
-   "last_play": "Gary Payton II defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T04:18:51.197038+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "9:06 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Gary Payton II defensive rebound"
-  },
   {
    "ts": "2026-12-26T04:20:45.354419+00:00",
    "type": "score",
@@ -100,14 +72,42 @@
    "detail": "7:35 - 2nd Quarter",
    "possession": null,
    "last_play": "Derrick Jones Jr. enters the game for Kris Dunn"
+  },
+  {
+   "ts": "2026-12-26T04:24:43.283151+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 38,
+   "to": 40,
+   "detail": "6:45 - 2nd Quarter",
+   "last_play": "Nuggets Full timeout"
+  },
+  {
+   "ts": "2026-12-26T04:24:43.283179+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 33,
+   "to": 35,
+   "detail": "6:45 - 2nd Quarter",
+   "last_play": "Nuggets Full timeout"
+  },
+  {
+   "ts": "2026-12-26T04:24:43.283184+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "6:45 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Nuggets Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2929,
-  "NCAAB": 698,
-  "NBA": 840,
-  "NFL": 950
+  "NCAAF": 1232,
+  "NCAAB": 1465,
+  "NBA": 1226,
+  "NFL": 1811
  }
 }
