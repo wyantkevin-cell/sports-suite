@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T17:26:40.418374+00:00",
+ "generated_at": "2026-12-26T17:28:43.051336+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874417",
    "name": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "6:36 - 1st Quarter",
+   "detail": "5:20 - 1st Quarter",
    "period": 1,
-   "clock": "6:36",
+   "clock": "5:20",
    "teams": [
     {
      "name": "Northwestern Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Northwestern Wildcats",
-   "down_distance": "1st & 10 at UVA 45",
-   "last_play": "#4 N.Marchiol rush middle for 3 yards gain to the UVA45 (#14 F.Camac; #55 A.Britton), 1ST DOWN",
-   "last_play_id": "40187441796",
+   "down_distance": null,
+   "last_play": "Timeout Northwestern, clock 05:19",
+   "last_play_id": "401874417108",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6663,
-    "awayWinPercentage": 0.3337,
-    "secondsLeft": 3186
+    "homeWinPercentage": 0.6364,
+    "awayWinPercentage": 0.36360000000000003,
+    "secondsLeft": 3019
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T17:22:42.166498+00:00",
-   "type": "play",
-   "game": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "8:06 - 1st Quarter",
-   "possession": "Northwestern Wildcats",
-   "last_play": "Shotgun #7 B.Pribula sacked for loss of 6 yards to the NU43 (#33 B.Brus, #47 M.Kilbane), TURNOVER ON DOWNS"
-  },
   {
    "ts": "2026-12-26T17:26:40.410997+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "6:36 - 1st Quarter",
    "possession": "Northwestern Wildcats",
    "last_play": "#4 N.Marchiol rush middle for 3 yards gain to the UVA45 (#14 F.Camac; #55 A.Britton), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-26T17:28:43.047614+00:00",
+   "type": "play",
+   "game": "Virginia Cavaliers at Northwestern Wildcats",
+   "detail": "5:20 - 1st Quarter",
+   "possession": "Northwestern Wildcats",
+   "last_play": "Timeout Northwestern, clock 05:19"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1266,
-  "NCAAB": 692,
-  "NBA": 1014,
-  "NFL": 904
+  "NCAAF": 1454,
+  "NCAAB": 914,
+  "NBA": 728,
+  "NFL": 910
  }
 }
