@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T01:16:48.167032+00:00",
+ "generated_at": "2026-12-26T01:18:44.182937+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "8:31 - 1st Quarter",
+   "detail": "7:12 - 1st Quarter",
    "period": 1,
-   "clock": "8:31",
+   "clock": "7:12",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 10,
+     "score": 12,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 9,
+     "score": 13,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Rudy Gobert defensive rebound",
-   "last_play_id": "40190910036",
+   "last_play": "Timberwolves offensive team rebound",
+   "last_play_id": "40190910052",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.68,
-    "awayWinPercentage": 0.31999999999999995
+    "homeWinPercentage": 0.627,
+    "awayWinPercentage": 0.373
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "15:00 - 1st Quarter",
+   "detail": "13:37 - 1st Quarter",
    "period": 1,
-   "clock": "15:00",
+   "clock": "13:37",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -58,14 +58,14 @@
      "id": "14"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at LAR 29",
-   "last_play": "J.Myers kicks 64 yards from SEA 35 to LA 1. R.Rivers to LA 29 for 28 yards (P.O'Connell).",
-   "last_play_id": "40187314341",
+   "possession": "Los Angeles Rams",
+   "down_distance": "4th & 1 at LAR 38",
+   "last_play": " J.Dedich reported in as eligible.  M.Stafford pass incomplete short left to T.Higbee (D.Lawrence) [D.Lawrence].",
+   "last_play_id": "401873143111",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5269,
-    "awayWinPercentage": 0.47309999999999997,
+    "homeWinPercentage": 0.5676,
+    "awayWinPercentage": 0.4324,
     "secondsLeft": 0
    }
   }
@@ -98,14 +98,50 @@
    "detail": "8:31 - 1st Quarter",
    "possession": null,
    "last_play": "Rudy Gobert defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T01:18:44.175812+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 10,
+   "to": 12,
+   "detail": "7:12 - 1st Quarter",
+   "last_play": "Timberwolves offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T01:18:44.175856+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 9,
+   "to": 13,
+   "detail": "7:12 - 1st Quarter",
+   "last_play": "Timberwolves offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T01:18:44.175864+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "7:12 - 1st Quarter",
+   "possession": null,
+   "last_play": "Timberwolves offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T01:18:44.175872+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "13:37 - 1st Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " J.Dedich reported in as eligible.  M.Stafford pass incomplete short left to T.Higbee (D.Lawrence) [D.Lawrence]."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1262,
-  "NCAAB": 1806,
-  "NBA": 2747,
-  "NFL": 2026
+  "NCAAF": 3413,
+  "NCAAB": 915,
+  "NBA": 754,
+  "NFL": 868
  }
 }
