@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T01:42:40.246119+00:00",
+ "generated_at": "2026-12-26T01:44:37.280784+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "11:42 - 2nd Quarter",
+   "detail": "10:30 - 2nd Quarter",
    "period": 2,
-   "clock": "11:42",
+   "clock": "10:30",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 35,
+     "score": 37,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 26,
+     "score": 30,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Aday Mara enters the game for Kenrich Williams",
-   "last_play_id": "401909100162",
+   "last_play": "Nikola Topic shooting foul",
+   "last_play_id": "401909100180",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.829,
-    "awayWinPercentage": 0.17100000000000004
+    "homeWinPercentage": 0.832,
+    "awayWinPercentage": 0.16800000000000004
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "2:08 - 1st Quarter",
+   "detail": "1:20 - 1st Quarter",
    "period": 1,
-   "clock": "2:08",
+   "clock": "1:20",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,44 +59,18 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "3rd & 13 at LAR 39",
-   "last_play": " S.Darnold pass short left to A.Barner to LA 39 for -1 yards (T.McDuffie).",
-   "last_play_id": "401873143693",
+   "down_distance": "4th & 13 at LAR 39",
+   "last_play": " (Shotgun) S.Darnold pass incomplete deep middle to C.Kupp.",
+   "last_play_id": "401873143718",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3712,
-    "awayWinPercentage": 0.6288,
+    "homeWinPercentage": 0.3517,
+    "awayWinPercentage": 0.6483,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:38:40.885794+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 31,
-   "to": 35,
-   "detail": "End of 1st Quarter",
-   "last_play": "End of the 1st Quarter"
-  },
-  {
-   "ts": "2026-12-26T01:38:40.885822+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "End of 1st Quarter",
-   "possession": null,
-   "last_play": "End of the 1st Quarter"
-  },
-  {
-   "ts": "2026-12-26T01:38:40.885829+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "4:37 - 1st Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": " (Shotgun) PENALTY on SEA-C.Cross, False Start, 5 yards, enforced at LA 42 - No Play."
-  },
   {
    "ts": "2026-12-26T01:40:39.810063+00:00",
    "type": "play",
@@ -120,14 +94,50 @@
    "detail": "2:08 - 1st Quarter",
    "possession": "Seattle Seahawks",
    "last_play": " S.Darnold pass short left to A.Barner to LA 39 for -1 yards (T.McDuffie)."
+  },
+  {
+   "ts": "2026-12-26T01:44:37.274854+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 35,
+   "to": 37,
+   "detail": "10:30 - 2nd Quarter",
+   "last_play": "Nikola Topic shooting foul"
+  },
+  {
+   "ts": "2026-12-26T01:44:37.274882+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 26,
+   "to": 30,
+   "detail": "10:30 - 2nd Quarter",
+   "last_play": "Nikola Topic shooting foul"
+  },
+  {
+   "ts": "2026-12-26T01:44:37.274887+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "10:30 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Nikola Topic shooting foul"
+  },
+  {
+   "ts": "2026-12-26T01:44:37.274892+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "1:20 - 1st Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": " (Shotgun) S.Darnold pass incomplete deep middle to C.Kupp."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1364,
-  "NCAAB": 728,
-  "NBA": 618,
-  "NFL": 874
+  "NCAAF": 982,
+  "NCAAB": 536,
+  "NBA": 592,
+  "NFL": 747
  }
 }
