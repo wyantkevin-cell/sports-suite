@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T04:32:41.694376+00:00",
+ "generated_at": "2026-12-26T04:34:44.131073+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,44 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nuggets Full timeout",
-   "last_play_id": "401909101321",
+   "last_play": "(04:33) [Nuggets] COACH'S CHALLENGE (CALL REPLAYCENTER)",
+   "last_play_id": "401909101322",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.642,
-    "awayWinPercentage": 0.358
+    "homeWinPercentage": 0.613,
+    "awayWinPercentage": 0.387
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:28:42.946479+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 40,
-   "to": 42,
-   "detail": "5:42 - 2nd Quarter",
-   "last_play": "makes tip shot"
-  },
-  {
-   "ts": "2026-12-26T04:28:42.946505+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 35,
-   "to": 37,
-   "detail": "5:42 - 2nd Quarter",
-   "last_play": "makes tip shot"
-  },
-  {
-   "ts": "2026-12-26T04:28:42.946509+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "5:42 - 2nd Quarter",
-   "possession": null,
-   "last_play": "makes tip shot"
-  },
   {
    "ts": "2026-12-26T04:30:45.944563+00:00",
    "type": "score",
@@ -110,14 +82,22 @@
    "detail": "4:33 - 2nd Quarter",
    "possession": null,
    "last_play": "Nuggets Full timeout"
+  },
+  {
+   "ts": "2026-12-26T04:34:44.127936+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "4:33 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(04:33) [Nuggets] COACH'S CHALLENGE (CALL REPLAYCENTER)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 3478,
-  "NCAAB": 755,
-  "NBA": 915,
-  "NFL": 1084
+  "NCAAF": 1710,
+  "NCAAB": 1733,
+  "NBA": 1564,
+  "NFL": 2035
  }
 }
