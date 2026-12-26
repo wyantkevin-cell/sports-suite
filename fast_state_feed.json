@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T05:08:48.082893+00:00",
+ "generated_at": "2026-12-26T05:10:42.834085+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "9:26 - 3rd Quarter",
+   "detail": "8:51 - 3rd Quarter",
    "period": 3,
-   "clock": "9:26",
+   "clock": "8:51",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 63,
+     "score": 66,
      "home_away": "home",
      "id": "9"
     },
@@ -27,44 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Warriors Full timeout",
-   "last_play_id": "401909101417",
+   "last_play": "Gui Santos defensive rebound",
+   "last_play_id": "401909101431",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.418,
-    "awayWinPercentage": 0.5820000000000001
+    "homeWinPercentage": 0.567,
+    "awayWinPercentage": 0.43300000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:04:44.399375+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 61,
-   "to": 63,
-   "detail": "9:50 - 3rd Quarter",
-   "last_play": "Cameron Johnson makes 5-foot shot (Nikola Jokic assists)"
-  },
-  {
-   "ts": "2026-12-26T05:04:44.399416+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 57,
-   "to": 64,
-   "detail": "9:50 - 3rd Quarter",
-   "last_play": "Cameron Johnson makes 5-foot shot (Nikola Jokic assists)"
-  },
-  {
-   "ts": "2026-12-26T05:04:44.399421+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "9:50 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Cameron Johnson makes 5-foot shot (Nikola Jokic assists)"
-  },
   {
    "ts": "2026-12-26T05:06:41.976953+00:00",
    "type": "play",
@@ -72,14 +44,32 @@
    "detail": "9:26 - 3rd Quarter",
    "possession": null,
    "last_play": "Warriors Full timeout"
+  },
+  {
+   "ts": "2026-12-26T05:10:42.833260+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 63,
+   "to": 66,
+   "detail": "8:51 - 3rd Quarter",
+   "last_play": "Gui Santos defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T05:10:42.833298+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "8:51 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Gui Santos defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1896,
-  "NCAAB": 2498,
-  "NBA": 2071,
-  "NFL": 2457
+  "NCAAF": 1365,
+  "NCAAB": 650,
+  "NBA": 1025,
+  "NFL": 751
  }
 }
