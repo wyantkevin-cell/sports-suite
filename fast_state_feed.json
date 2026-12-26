@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T05:58:39.541942+00:00",
+ "generated_at": "2026-12-26T06:00:39.397933+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "3:13 - 4th Quarter",
+   "detail": "2:44 - 4th Quarter",
    "period": 4,
-   "clock": "3:13",
+   "clock": "2:44",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -27,44 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nuggets Full timeout",
-   "last_play_id": "401909101714",
+   "last_play": "Al Horford defensive rebound",
+   "last_play_id": "401909101718",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.044,
-    "awayWinPercentage": 0.956
+    "homeWinPercentage": 0.063,
+    "awayWinPercentage": 0.937
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:54:40.096193+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 92,
-   "to": 94,
-   "detail": "5:29 - 4th Quarter",
-   "last_play": "Warriors offensive team rebound"
-  },
-  {
-   "ts": "2026-12-26T05:54:40.096220+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 105,
-   "to": 108,
-   "detail": "5:29 - 4th Quarter",
-   "last_play": "Warriors offensive team rebound"
-  },
-  {
-   "ts": "2026-12-26T05:54:40.096225+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "5:29 - 4th Quarter",
-   "possession": null,
-   "last_play": "Warriors offensive team rebound"
-  },
   {
    "ts": "2026-12-26T05:56:40.080230+00:00",
    "type": "score",
@@ -110,14 +82,22 @@
    "detail": "3:13 - 4th Quarter",
    "possession": null,
    "last_play": "Nuggets Full timeout"
+  },
+  {
+   "ts": "2026-12-26T06:00:39.388628+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "2:44 - 4th Quarter",
+   "possession": null,
+   "last_play": "Al Horford defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1220,
-  "NCAAB": 475,
-  "NBA": 1117,
-  "NFL": 927
+  "NCAAF": 943,
+  "NCAAB": 447,
+  "NBA": 882,
+  "NFL": 572
  }
 }
