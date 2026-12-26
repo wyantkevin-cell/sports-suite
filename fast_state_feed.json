@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:16:44.007443+00:00",
+ "generated_at": "2026-12-26T02:18:44.149114+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "5:03 - 2nd Quarter",
+   "detail": "3:01 - 2nd Quarter",
    "period": 2,
-   "clock": "5:03",
+   "clock": "3:01",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,13 +59,13 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "1st & 10 at LAR 34",
-   "last_play": " (Shotgun) R.Shaheed left end to LA 34 for 7 yards (Q.Lake).",
-   "last_play_id": "4018731431458",
+   "down_distance": "2nd & 9 at LAR 20",
+   "last_play": " (Shotgun) J.Smith-Njigba right end pushed ob at LA 20 for 1 yard (E.Forbes).",
+   "last_play_id": "4018731431502",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4997,
-    "awayWinPercentage": 0.5003,
+    "homeWinPercentage": 0.5077,
+    "awayWinPercentage": 0.49229999999999996,
     "secondsLeft": 0
    }
   }
@@ -86,14 +86,22 @@
    "detail": "5:03 - 2nd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": " (Shotgun) R.Shaheed left end to LA 34 for 7 yards (Q.Lake)."
+  },
+  {
+   "ts": "2026-12-26T02:18:44.144199+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "3:01 - 2nd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": " (Shotgun) J.Smith-Njigba right end pushed ob at LA 20 for 1 yard (E.Forbes)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1380,
-  "NCAAB": 820,
-  "NBA": 926,
-  "NFL": 949
+  "NCAAF": 1031,
+  "NCAAB": 664,
+  "NBA": 954,
+  "NFL": 888
  }
 }
