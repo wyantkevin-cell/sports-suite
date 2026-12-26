@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:58:40.247032+00:00",
+ "generated_at": "2026-12-26T22:00:39.280534+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,22 +27,22 @@
    ],
    "possession": "James Madison Dukes",
    "down_distance": "1st & 10 at JMU 49",
-   "last_play": "No Huddle-Shotgun #34 S.Cromwell rush right for 19 yards gain to the JMU49 (#15 T.Forney; #0 B.Lovelace), 1ST DOWN",
-   "last_play_id": "401874418631",
+   "last_play": "End of 3rd quarter.",
+   "last_play_id": "401874418637",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0579,
-    "awayWinPercentage": 0.9421,
-    "secondsLeft": 958
+    "homeWinPercentage": 0.0535,
+    "awayWinPercentage": 0.9465,
+    "secondsLeft": 900
    }
   },
   {
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "0:26 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0:26",
+   "clock": "0:00",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -59,57 +59,57 @@
      "id": "356"
     }
    ],
-   "possession": "North Carolina Tar Heels",
-   "down_distance": "1st & 10 at UNC 40",
-   "last_play": "(00:40) Shotgun #26 J.Troupe rush middle for 11 yards gain to the Heels40 (#26 I.Kante), 1ST DOWN",
-   "last_play_id": "401874419364",
+   "possession": null,
+   "down_distance": "1st & 10 at ILL 26",
+   "last_play": "(00:00) No Huddle-Shotgun #3 T.Burgess rush right for 16 yards gain to the Illini26 (#26 I.Kante), 1ST DOWN",
+   "last_play_id": "401874419377",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3254,
-    "awayWinPercentage": 0.6746,
-    "secondsLeft": 1836
+    "homeWinPercentage": 0.3727,
+    "awayWinPercentage": 0.6273,
+    "secondsLeft": 1811
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "8:54 - 3rd Quarter",
+   "detail": "7:39 - 3rd Quarter",
    "period": 3,
-   "clock": "8:54",
+   "clock": "7:39",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 68,
+     "score": 72,
      "home_away": "home",
      "id": "1"
     },
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 69,
+     "score": 74,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ryan Kalkbrenner defensive rebound",
-   "last_play_id": "401910188353",
+   "last_play": "Onyeka Okongwu makes free throw 2 of 2",
+   "last_play_id": "401910188364",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.613,
-    "awayWinPercentage": 0.387
+    "homeWinPercentage": 0.607,
+    "awayWinPercentage": 0.393
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873145",
    "name": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "3:24 - 1st Quarter",
+   "detail": "1:34 - 1st Quarter",
    "period": 1,
-   "clock": "3:24",
+   "clock": "1:34",
    "teams": [
     {
      "name": "Indianapolis Colts",
@@ -127,80 +127,18 @@
     }
    ],
    "possession": "Cincinnati Bengals",
-   "down_distance": "1st & 10 at CIN 41",
-   "last_play": " (Shotgun) S.Perine up the middle to CIN 41 for 8 yards (B.Boettcher).",
-   "last_play_id": "401873145703",
+   "down_distance": "2nd & 9 at IND 45",
+   "last_play": " (Shotgun) S.Perine up the middle to IND 45 for 1 yard (W.Weeks; K.Givens).",
+   "last_play_id": "401873145772",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2834,
-    "awayWinPercentage": 0.7166,
+    "homeWinPercentage": 0.2871,
+    "awayWinPercentage": 0.7129,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T21:54:39.435316+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "1:01 - 3rd Quarter",
-   "possession": "Pittsburgh Panthers",
-   "last_play": "Shotgun #12 B.Jackson pass incomplete short left to #87 D.McCray thrown to JMU00 broken up by #15 J.Hooten"
-  },
-  {
-   "ts": "2026-12-26T21:54:39.435343+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "1:09 - 2nd Quarter",
-   "possession": "Illinois Fighting Illini",
-   "last_play": "Timeout North Carolina, clock 01:09"
-  },
-  {
-   "ts": "2026-12-26T21:54:39.435347+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 66,
-   "to": 68,
-   "detail": "9:36 - 3rd Quarter",
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T21:54:39.435351+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Charlotte Hornets",
-   "from": 65,
-   "to": 67,
-   "detail": "9:36 - 3rd Quarter",
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T21:54:39.435353+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "9:36 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T21:54:39.435356+00:00",
-   "type": "score",
-   "game": "Cincinnati Bengals at Indianapolis Colts",
-   "team": "Indianapolis Colts",
-   "from": 0,
-   "to": 6,
-   "detail": "4:09 - 1st Quarter",
-   "last_play": "Official Timeout at 04:09."
-  },
-  {
-   "ts": "2026-12-26T21:54:39.435359+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "4:09 - 1st Quarter",
-   "possession": "Indianapolis Colts",
-   "last_play": "Official Timeout at 04:09."
-  },
   {
    "ts": "2026-12-26T21:56:39.130822+00:00",
    "type": "play",
@@ -258,6 +196,58 @@
    "detail": "3:24 - 1st Quarter",
    "possession": "Cincinnati Bengals",
    "last_play": " (Shotgun) S.Perine up the middle to CIN 41 for 8 yards (B.Boettcher)."
+  },
+  {
+   "ts": "2026-12-26T22:00:38.561968+00:00",
+   "type": "play",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "detail": "End of 3rd Quarter",
+   "possession": "James Madison Dukes",
+   "last_play": "End of 3rd quarter."
+  },
+  {
+   "ts": "2026-12-26T22:00:38.562000+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "(00:00) No Huddle-Shotgun #3 T.Burgess rush right for 16 yards gain to the Illini26 (#26 I.Kante), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-26T22:00:38.562006+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 68,
+   "to": 72,
+   "detail": "7:39 - 3rd Quarter",
+   "last_play": "Onyeka Okongwu makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T22:00:38.562009+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Charlotte Hornets",
+   "from": 69,
+   "to": 74,
+   "detail": "7:39 - 3rd Quarter",
+   "last_play": "Onyeka Okongwu makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T22:00:38.562012+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "7:39 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Onyeka Okongwu makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T22:00:38.562016+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "detail": "1:34 - 1st Quarter",
+   "possession": "Cincinnati Bengals",
+   "last_play": " (Shotgun) S.Perine up the middle to IND 45 for 1 yard (W.Weeks; K.Givens)."
   }
  ],
  "price_velocity": [],
@@ -266,31 +256,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T21:58:39.690557+00:00",
+   "ts": "2026-12-26T22:00:38.580947+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 160321.22,
-   "near_ask_usd": 2823301.56,
-   "near_bid_qty": 612011.91,
-   "near_ask_qty": 4034337.69,
+   "near_bid_usd": 160354.02,
+   "near_ask_usd": 2832858.94,
+   "near_bid_qty": 612135.61,
+   "near_ask_qty": 4047798.8,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2983622.78,
-   "bid_share": 0.0537,
+   "total_near_usd": 2993212.96,
+   "bid_share": 0.0536,
    "share_basis": "usd",
-   "bid_share_usd": 0.0537,
-   "bid_share_qty": 0.1317,
+   "bid_share_usd": 0.0536,
+   "bid_share_qty": 0.1314,
    "dominant_side": "ask",
-   "side_share": 0.9463,
+   "side_share": 0.9464,
    "one_sided": false,
-   "full_bid_share_usd": 0.0866,
-   "full_total_usd": 3525320.34,
+   "full_bid_share_usd": 0.0863,
+   "full_total_usd": 3534930.85,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 556,
+   "latency_ms": 420,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -299,38 +289,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0537,
+   "candidate_side_share": 0.0536,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T21:58:39.691011+00:00",
+   "ts": "2026-12-26T22:00:38.581453+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 57341.03,
-   "near_ask_usd": 123822.98,
-   "near_bid_qty": 213111.31,
-   "near_ask_qty": 177164.72,
+   "near_bid_usd": 57585.07,
+   "near_ask_usd": 118263.1,
+   "near_bid_qty": 213992.31,
+   "near_ask_qty": 169278.72,
    "near_bid_levels": 32,
-   "near_ask_levels": 26,
-   "total_near_usd": 181164.01,
-   "bid_share": 0.3165,
+   "near_ask_levels": 29,
+   "total_near_usd": 175848.17,
+   "bid_share": 0.3275,
    "share_basis": "usd",
-   "bid_share_usd": 0.3165,
-   "bid_share_qty": 0.5461,
+   "bid_share_usd": 0.3275,
+   "bid_share_qty": 0.5583,
    "dominant_side": "ask",
-   "side_share": 0.6835,
+   "side_share": 0.6725,
    "one_sided": false,
-   "full_bid_share_usd": 0.3228,
-   "full_total_usd": 270474.4,
+   "full_bid_share_usd": 0.3302,
+   "full_total_usd": 265161.15,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 404,
+   "latency_ms": 698,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -340,14 +330,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3165,
+   "candidate_side_share": 0.3275,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1338,
-  "NCAAB": 777,
-  "NBA": 1153,
-  "NFL": 596
+  "NCAAF": 944,
+  "NCAAB": 497,
+  "NBA": 570,
+  "NFL": 987
  }
 }
