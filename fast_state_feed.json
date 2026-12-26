@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T02:02:41.767633+00:00",
+ "generated_at": "2026-12-26T02:04:39.874983+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "3:50 - 2nd Quarter",
+   "detail": "2:37 - 2nd Quarter",
    "period": 2,
-   "clock": "3:50",
+   "clock": "2:37",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 51,
+     "score": 54,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 44,
+     "score": 48,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jaylen Clark defensive rebound",
-   "last_play_id": "401909100268",
+   "last_play": "Jared McCain defensive rebound",
+   "last_play_id": "401909100294",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.812,
-    "awayWinPercentage": 0.18799999999999994
+    "homeWinPercentage": 0.814,
+    "awayWinPercentage": 0.18600000000000005
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "10:21 - 2nd Quarter",
+   "detail": "9:48 - 2nd Quarter",
    "period": 2,
-   "clock": "10:21",
+   "clock": "9:48",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -58,35 +58,19 @@
      "id": "14"
     }
    ],
-   "possession": "Seattle Seahawks",
-   "down_distance": "3rd & 1 at 50",
-   "last_play": "J.Mixon right tackle to 50 for 6 yards (B.Young; S.Dolac). ** Injury Update: LA-E.Forbes has returned to the game.   (Virtual Measurement).",
-   "last_play_id": "4018731431089",
+   "possession": "Los Angeles Rams",
+   "down_distance": "1st & 10 at LAR 4",
+   "last_play": "Official Timeout at 09:48.",
+   "last_play_id": "4018731431188",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4786,
-    "awayWinPercentage": 0.5214,
+    "homeWinPercentage": 0.432,
+    "awayWinPercentage": 0.5680000000000001,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:58:42.821898+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "5:36 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Thunder Full timeout"
-  },
-  {
-   "ts": "2026-12-26T01:58:42.821926+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "12:48 - 2nd Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": " (Shotgun) E.Wilson up the middle to SEA 28 for 8 yards (Q.Lake)."
-  },
   {
    "ts": "2026-12-26T02:00:38.246766+00:00",
    "type": "score",
@@ -138,14 +122,50 @@
    "detail": "10:21 - 2nd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": "J.Mixon right tackle to 50 for 6 yards (B.Young; S.Dolac). ** Injury Update: LA-E.Forbes has returned to the game.   (Virtual Measurement)."
+  },
+  {
+   "ts": "2026-12-26T02:04:39.868529+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 51,
+   "to": 54,
+   "detail": "2:37 - 2nd Quarter",
+   "last_play": "Jared McCain defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T02:04:39.868560+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 44,
+   "to": 48,
+   "detail": "2:37 - 2nd Quarter",
+   "last_play": "Jared McCain defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T02:04:39.868565+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "2:37 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Jared McCain defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T02:04:39.868570+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "9:48 - 2nd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": "Official Timeout at 09:48."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1224,
-  "NCAAB": 494,
-  "NBA": 577,
-  "NFL": 711
+  "NCAAF": 886,
+  "NCAAB": 699,
+  "NBA": 952,
+  "NFL": 613
  }
 }
