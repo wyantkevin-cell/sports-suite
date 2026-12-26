@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:38:41.505473+00:00",
+ "generated_at": "2026-12-26T19:40:43.190314+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -49,7 +49,7 @@
     {
      "name": "James Madison Dukes",
      "abbr": "JMU",
-     "score": 6,
+     "score": 7,
      "home_away": "away",
      "id": "256"
     }
@@ -64,9 +64,9 @@
    "sport": "NBA",
    "espn_id": "401910187",
    "name": "Portland Trail Blazers at Washington Wizards",
-   "detail": "10:12 - 3rd Quarter",
+   "detail": "8:59 - 3rd Quarter",
    "period": 3,
-   "clock": "10:12",
+   "clock": "8:59",
    "teams": [
     {
      "name": "Washington Wizards",
@@ -78,49 +78,23 @@
     {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "score": 60,
+     "score": 64,
      "home_away": "away",
      "id": "22"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(10:12) [Wizards] COACH'S CHALLENGE (CALL OVERTURNED) [Wizards] retain their timeout",
-   "last_play_id": "401910187433",
+   "last_play": "Will Riley lost ball turnover (Jayson Kent steals)",
+   "last_play_id": "401910187446",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.802,
-    "awayWinPercentage": 0.19799999999999995
+    "homeWinPercentage": 0.719,
+    "awayWinPercentage": 0.281
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T19:34:41.413530+00:00",
-   "type": "play",
-   "game": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "12:10 - 4th Quarter",
-   "possession": "Virginia Cavaliers",
-   "last_play": "Timeout Virginia, clock 12:10"
-  },
-  {
-   "ts": "2026-12-26T19:34:41.413559+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 69,
-   "to": 72,
-   "detail": "10:18 - 3rd Quarter",
-   "last_play": "Trail Blazers Full timeout"
-  },
-  {
-   "ts": "2026-12-26T19:34:41.413566+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "detail": "10:18 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Trail Blazers Full timeout"
-  },
   {
    "ts": "2026-12-26T19:36:42.724867+00:00",
    "type": "play",
@@ -172,6 +146,34 @@
    "detail": "10:12 - 3rd Quarter",
    "possession": null,
    "last_play": "(10:12) [Wizards] COACH'S CHALLENGE (CALL OVERTURNED) [Wizards] retain their timeout"
+  },
+  {
+   "ts": "2026-12-26T19:40:42.599565+00:00",
+   "type": "score",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "team": "James Madison Dukes",
+   "from": 6,
+   "to": 7,
+   "detail": "1:15 - 1st Quarter",
+   "last_play": null
+  },
+  {
+   "ts": "2026-12-26T19:40:42.599595+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Washington Wizards",
+   "team": "Portland Trail Blazers",
+   "from": 60,
+   "to": 64,
+   "detail": "8:59 - 3rd Quarter",
+   "last_play": "Will Riley lost ball turnover (Jayson Kent steals)"
+  },
+  {
+   "ts": "2026-12-26T19:40:42.599602+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Washington Wizards",
+   "detail": "8:59 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Will Riley lost ball turnover (Jayson Kent steals)"
   }
  ],
  "price_velocity": [],
@@ -180,31 +182,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T19:38:40.574586+00:00",
+   "ts": "2026-12-26T19:40:42.625178+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 145939.27,
-   "near_ask_usd": 2180407.94,
+   "near_bid_usd": 146039.27,
+   "near_ask_usd": 2180402.83,
    "near_bid_qty": 554660.66,
-   "near_ask_qty": 3114421.24,
+   "near_ask_qty": 3114413.99,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2326347.2,
-   "bid_share": 0.0627,
+   "total_near_usd": 2326442.1,
+   "bid_share": 0.0628,
    "share_basis": "usd",
-   "bid_share_usd": 0.0627,
+   "bid_share_usd": 0.0628,
    "bid_share_qty": 0.1512,
    "dominant_side": "ask",
-   "side_share": 0.9373,
+   "side_share": 0.9372,
    "one_sided": false,
-   "full_bid_share_usd": 0.0935,
-   "full_total_usd": 2810505.66,
+   "full_bid_share_usd": 0.0936,
+   "full_total_usd": 2810601.26,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 930,
+   "latency_ms": 492,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -213,38 +215,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0627,
+   "candidate_side_share": 0.0628,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T19:38:40.575292+00:00",
-   "best_bid": 0.283,
-   "best_ask": 0.285,
+   "ts": "2026-12-26T19:40:42.625768+00:00",
+   "best_bid": 0.282,
+   "best_ask": 0.284,
    "spread": 0.002,
    "band": 0.05,
-   "near_bid_usd": 52928.27,
-   "near_ask_usd": 110307.29,
-   "near_bid_qty": 196867.99,
-   "near_ask_qty": 158105.05,
-   "near_bid_levels": 31,
+   "near_bid_usd": 52907.46,
+   "near_ask_usd": 111555.9,
+   "near_bid_qty": 196787.99,
+   "near_ask_qty": 159858.52,
+   "near_bid_levels": 30,
    "near_ask_levels": 26,
-   "total_near_usd": 163235.56,
-   "bid_share": 0.3242,
+   "total_near_usd": 164463.36,
+   "bid_share": 0.3217,
    "share_basis": "usd",
-   "bid_share_usd": 0.3242,
-   "bid_share_qty": 0.5546,
+   "bid_share_usd": 0.3217,
+   "bid_share_qty": 0.5518,
    "dominant_side": "ask",
-   "side_share": 0.6758,
+   "side_share": 0.6783,
    "one_sided": false,
-   "full_bid_share_usd": 0.3215,
-   "full_total_usd": 258571.67,
+   "full_bid_share_usd": 0.3199,
+   "full_total_usd": 259801.47,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 813,
+   "latency_ms": 563,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -254,14 +256,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3242,
+   "candidate_side_share": 0.3217,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2166,
-  "NCAAB": 506,
-  "NBA": 812,
-  "NFL": 830
+  "NCAAF": 1213,
+  "NCAAB": 1036,
+  "NBA": 756,
+  "NFL": 789
  }
 }
