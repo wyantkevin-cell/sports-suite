@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:20:44.662414+00:00",
+ "generated_at": "2026-12-26T01:22:48.459314+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "12:55 - 1st Quarter",
+   "detail": "10:46 - 1st Quarter",
    "period": 1,
-   "clock": "12:55",
+   "clock": "10:46",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,46 +59,18 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "3rd & 1 at SEA 48",
-   "last_play": " M.Stafford pass short right to K.Mumpfield to SEA 48 for 5 yards (D.Witherspoon).",
-   "last_play_id": "401873143182",
+   "down_distance": "2nd & 9 at SEA 26",
+   "last_play": " B.Corum right tackle to SEA 26 for 1 yard (U.Nwosu; L.Williams).",
+   "last_play_id": "401873143256",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4937,
-    "awayWinPercentage": 0.5063,
+    "homeWinPercentage": 0.4736,
+    "awayWinPercentage": 0.5264,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:16:48.166168+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 6,
-   "to": 10,
-   "detail": "8:31 - 1st Quarter",
-   "last_play": "Rudy Gobert defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T01:16:48.166199+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 2,
-   "to": 9,
-   "detail": "8:31 - 1st Quarter",
-   "last_play": "Rudy Gobert defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T01:16:48.166205+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "8:31 - 1st Quarter",
-   "possession": null,
-   "last_play": "Rudy Gobert defensive rebound"
-  },
   {
    "ts": "2026-12-26T01:18:44.175812+00:00",
    "type": "score",
@@ -170,14 +142,22 @@
    "detail": "12:55 - 1st Quarter",
    "possession": "Los Angeles Rams",
    "last_play": " M.Stafford pass short right to K.Mumpfield to SEA 48 for 5 yards (D.Witherspoon)."
+  },
+  {
+   "ts": "2026-12-26T01:22:48.453661+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "10:46 - 1st Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " B.Corum right tackle to SEA 26 for 1 yard (U.Nwosu; L.Williams)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2206,
-  "NCAAB": 1556,
-  "NBA": 804,
-  "NFL": 1003
+  "NCAAF": 2002,
+  "NCAAB": 2659,
+  "NBA": 2302,
+  "NFL": 3037
  }
 }
