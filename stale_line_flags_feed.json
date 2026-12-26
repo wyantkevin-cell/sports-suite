@@ -26,11 +26,11 @@
       "game": "Arizona Cardinals @ New Orleans Saints",
       "gate_qualifies_pp": false,
       "id": "c3caa123f6267ded",
-      "last_flagged_at": "2026-12-26T18:47:30.848029+00:00",
+      "last_flagged_at": "2026-12-26T19:02:31.223906+00:00",
       "market": "h2h",
       "pinnacle_fair_prob": 0.2977,
-      "pinnacle_last_update": "2026-12-26T18:47:22Z",
-      "pinnacle_quote_age_secs": 8.8,
+      "pinnacle_last_update": "2026-12-26T19:02:18Z",
+      "pinnacle_quote_age_secs": 13.2,
       "point": null,
       "rank_score_pp": 0.0898,
       "rank_venue": "prophetx_taker",
@@ -44,67 +44,23 @@
         "novig_taker",
         "prophetx_taker"
       ]
-    },
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-26T22:30:00Z",
-      "edge_pp": 1.16,
-      "edge_pp_shrunk": 0.58,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -1.0169,
-        "novig_taker": -0.1044,
-        "prophetx_taker": 0.0097
-      },
-      "ev_pct": 3.29,
-      "event_id": "68a4f15bd92b2fba6805710e62db9180",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "35-55",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.25,
-        "novig_taker": 1.35,
-        "prophetx_taker": 1.67
-      },
-      "flagged_at": "2026-12-26T18:47:32.578783+00:00",
-      "game": "Marshall Thundering Herd @ Central Michigan Chippewas",
-      "gate_qualifies_pp": false,
-      "id": "553c6b70eb23ce4d",
-      "last_flagged_at": "2026-12-26T18:47:32.578783+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.3637,
-      "pinnacle_last_update": "2026-12-26T18:47:31Z",
-      "pinnacle_quote_age_secs": 1.6,
-      "point": null,
-      "rank_score_pp": 0.0097,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Central Michigan Chippewas",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.3521,
-      "soft_price_american": 184,
-      "sport": "americanfootball_ncaaf",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
     }
   ],
-  "generated_at": "2026-12-26T18:47:38.648602+00:00",
+  "generated_at": "2026-12-26T19:02:38.363237+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
     "buckets_after_cap": {
-      "25-35": 1,
-      "35-55": 1
+      "25-35": 1
     },
     "buckets_before_cap": {
-      "20-25": 3,
-      "25-35": 1,
-      "35-55": 1
+      "20-25": 2,
+      "25-35": 1
     },
-    "dropped_lt25_fair": 3,
+    "dropped_lt25_fair": 2,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 2,
-    "flags_before_cap": 5,
+    "flags_after_cap": 1,
+    "flags_before_cap": 3,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": 0.0,
@@ -113,7 +69,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-26T18:47:32.582233+00:00",
+  "snapshot_generated_at": "2026-12-26T19:02:33.187616+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
