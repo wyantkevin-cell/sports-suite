@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-26T02:48:43.353902+00:00",
+ "generated_at": "2026-12-26T02:50:46.785854+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "2:49 - 3rd Quarter",
+   "detail": "1:10 - 3rd Quarter",
    "period": 3,
-   "clock": "2:49",
+   "clock": "1:10",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 72,
+     "score": 77,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 77,
+     "score": 80,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "LaMelo Ball enters the game for Zyon Pullin",
-   "last_play_id": "401909100448",
+   "last_play": "Trey Lyles makes 24-foot three point jumper (Donte DiVincenzo assists)",
+   "last_play_id": "401909100464",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.336,
-    "awayWinPercentage": 0.6639999999999999
+    "homeWinPercentage": 0.555,
+    "awayWinPercentage": 0.44499999999999995
    }
   },
   {
@@ -72,34 +72,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-26T02:44:40.318941+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 70,
-   "to": 72,
-   "detail": "3:03 - 3rd Quarter",
-   "last_play": "Aday Mara defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:44:40.318969+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 74,
-   "to": 77,
-   "detail": "3:03 - 3rd Quarter",
-   "last_play": "Aday Mara defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:44:40.318973+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "3:03 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Aday Mara defensive rebound"
-  },
-  {
    "ts": "2026-12-26T02:46:39.265814+00:00",
    "type": "play",
    "game": "Oklahoma City Thunder at Minnesota Timberwolves",
@@ -114,14 +86,42 @@
    "detail": "2:49 - 3rd Quarter",
    "possession": null,
    "last_play": "LaMelo Ball enters the game for Zyon Pullin"
+  },
+  {
+   "ts": "2026-12-26T02:50:46.767977+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 72,
+   "to": 77,
+   "detail": "1:10 - 3rd Quarter",
+   "last_play": "Trey Lyles makes 24-foot three point jumper (Donte DiVincenzo assists)"
+  },
+  {
+   "ts": "2026-12-26T02:50:46.768006+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 77,
+   "to": 80,
+   "detail": "1:10 - 3rd Quarter",
+   "last_play": "Trey Lyles makes 24-foot three point jumper (Donte DiVincenzo assists)"
+  },
+  {
+   "ts": "2026-12-26T02:50:46.768010+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "1:10 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Trey Lyles makes 24-foot three point jumper (Donte DiVincenzo assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 887,
-  "NCAAB": 848,
-  "NBA": 654,
-  "NFL": 628
+  "NCAAF": 1266,
+  "NCAAB": 1491,
+  "NBA": 366,
+  "NFL": 681
  }
 }
