@@ -5,48 +5,48 @@
   "flags": [
     {
       "admission": "ev",
-      "commence_time": "2026-12-26T18:10:00Z",
-      "edge_pp": 0.89,
-      "edge_pp_shrunk": 0.445,
+      "commence_time": "2026-12-27T18:00:00Z",
+      "edge_pp": 1.19,
+      "edge_pp_shrunk": 0.6,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9594,
-        "novig_taker": -0.1569,
-        "prophetx_taker": -0.0566
+        "kalshi_taker": -0.8285,
+        "novig_taker": -0.0122,
+        "prophetx_taker": 0.0898
       },
-      "ev_pct": 3.2,
-      "event_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
+      "ev_pct": 4.18,
+      "event_id": "8fd00347b6d77ce384d83cba814430d7",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -1.86,
-        "novig_taker": 1.03,
-        "prophetx_taker": 1.39
+        "kalshi_taker": -0.82,
+        "novig_taker": 2.04,
+        "prophetx_taker": 2.39
       },
-      "flagged_at": "2026-12-26T17:47:38.781758+00:00",
-      "game": "Portland Trail Blazers @ Washington Wizards",
+      "flagged_at": "2026-12-25T14:02:29.387221+00:00",
+      "game": "Arizona Cardinals @ New Orleans Saints",
       "gate_qualifies_pp": false,
-      "id": "8054fe31c693ab08",
-      "last_flagged_at": "2026-12-26T17:47:38.781758+00:00",
+      "id": "c3caa123f6267ded",
+      "last_flagged_at": "2026-12-26T18:02:30.713195+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.2867,
-      "pinnacle_last_update": "2026-12-26T17:47:27Z",
-      "pinnacle_quote_age_secs": 11.8,
+      "pinnacle_fair_prob": 0.2977,
+      "pinnacle_last_update": "2026-12-26T18:02:27Z",
+      "pinnacle_quote_age_secs": 3.7,
       "point": null,
-      "rank_score_pp": -0.0566,
+      "rank_score_pp": 0.0898,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
-      "side": "Washington Wizards",
-      "soft_book": "hardrockbet",
-      "soft_implied_prob": 0.2778,
-      "soft_price_american": 260,
-      "sport": "basketball_nba",
+      "side": "Arizona Cardinals",
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2857,
+      "soft_price_american": 250,
+      "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "novig_taker",
         "prophetx_taker"
       ]
     }
   ],
-  "generated_at": "2026-12-26T17:47:44.488740+00:00",
+  "generated_at": "2026-12-26T18:02:36.294624+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -69,7 +69,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-26T17:47:41.083698+00:00",
+  "snapshot_generated_at": "2026-12-26T18:02:33.233789+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
