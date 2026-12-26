@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T20:36:42.868711+00:00",
+ "generated_at": "2026-12-26T20:38:41.143952+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874418",
    "name": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "2:41 - 2nd Quarter",
+   "detail": "2:00 - 2nd Quarter",
    "period": 2,
-   "clock": "2:41",
+   "clock": "2:00",
    "teams": [
     {
      "name": "Pittsburgh Panthers",
@@ -25,55 +25,53 @@
      "id": "256"
     }
    ],
-   "possession": "James Madison Dukes",
-   "down_distance": "3rd & 3 at JMU 42",
-   "last_play": "No Huddle-Shotgun #1 J.Evans pass incomplete short left to #11 N.Grevious thrown to JMU50 broken up by #25 K.McRae Jr.",
-   "last_play_id": "401874418390",
+   "possession": "Pittsburgh Panthers",
+   "down_distance": "2nd & 9 at PITT 35",
+   "last_play": "Shotgun #9 J.Turner rush left for 1 yard gain to the UP 35 (#2 N.Jackson)",
+   "last_play_id": "401874418403",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1377,
-    "awayWinPercentage": 0.8623000000000001,
-    "secondsLeft": 1992
+    "homeWinPercentage": 0.1616,
+    "awayWinPercentage": 0.8384,
+    "secondsLeft": 1926
+   }
+  },
+  {
+   "sport": "NCAAF",
+   "espn_id": "401874419",
+   "name": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "14:21 - 1st Quarter",
+   "period": 1,
+   "clock": "14:21",
+   "teams": [
+    {
+     "name": "North Carolina Tar Heels",
+     "abbr": "UNC",
+     "score": 0,
+     "home_away": "home",
+     "id": "153"
+    },
+    {
+     "name": "Illinois Fighting Illini",
+     "abbr": "ILL",
+     "score": 0,
+     "home_away": "away",
+     "id": "356"
+    }
+   ],
+   "possession": "North Carolina Tar Heels",
+   "down_distance": "2nd & 2 at UNC 44",
+   "last_play": "(14:28) Shotgun #7 B.Hall rush middle for 8 yards gain to the Heels44 (#21 B.Clawson; #0 M.Resetich)",
+   "last_play_id": "40187441917",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.6144,
+    "awayWinPercentage": 0.38560000000000005,
+    "secondsLeft": 3561
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T20:32:42.590422+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "4:32 - 2nd Quarter",
-   "possession": "Pittsburgh Panthers",
-   "last_play": "No Huddle-Shotgun #12 B.Jackson pass incomplete deep left to #3 C.Hicks thrown to JMU25 broken up by #23 K.Willis"
-  },
-  {
-   "ts": "2026-12-26T20:32:42.590484+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 121,
-   "to": 123,
-   "detail": "4.0 - 4th Quarter",
-   "last_play": "John Ukomadu defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T20:32:42.590491+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "team": "Portland Trail Blazers",
-   "from": 112,
-   "to": 113,
-   "detail": "4.0 - 4th Quarter",
-   "last_play": "John Ukomadu defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T20:32:42.590497+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "detail": "4.0 - 4th Quarter",
-   "possession": null,
-   "last_play": "John Ukomadu defensive rebound"
-  },
   {
    "ts": "2026-12-26T20:34:41.047679+00:00",
    "type": "play",
@@ -89,6 +87,14 @@
    "detail": "2:41 - 2nd Quarter",
    "possession": "James Madison Dukes",
    "last_play": "No Huddle-Shotgun #1 J.Evans pass incomplete short left to #11 N.Grevious thrown to JMU50 broken up by #25 K.McRae Jr."
+  },
+  {
+   "ts": "2026-12-26T20:38:40.224551+00:00",
+   "type": "play",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "Pittsburgh Panthers",
+   "last_play": "Shotgun #9 J.Turner rush left for 1 yard gain to the UP 35 (#2 N.Jackson)"
   }
  ],
  "price_velocity": [],
@@ -97,7 +103,7 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T20:36:41.954941+00:00",
+   "ts": "2026-12-26T20:38:40.250615+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
@@ -117,11 +123,11 @@
    "side_share": 0.9458,
    "one_sided": false,
    "full_bid_share_usd": 0.0891,
-   "full_total_usd": 3348093.46,
+   "full_total_usd": 3347770.96,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 476,
+   "latency_ms": 581,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -137,31 +143,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T20:36:41.955566+00:00",
+   "ts": "2026-12-26T20:38:40.251422+00:00",
    "best_bid": 0.281,
    "best_ask": 0.284,
    "spread": 0.003,
    "band": 0.05,
    "near_bid_usd": 52725.44,
-   "near_ask_usd": 110336.77,
+   "near_ask_usd": 96076.93,
    "near_bid_qty": 195822.04,
-   "near_ask_qty": 158589.31,
+   "near_ask_qty": 137839.31,
    "near_bid_levels": 27,
-   "near_ask_levels": 27,
-   "total_near_usd": 163062.21,
-   "bid_share": 0.3233,
+   "near_ask_levels": 26,
+   "total_near_usd": 148802.37,
+   "bid_share": 0.3543,
    "share_basis": "usd",
-   "bid_share_usd": 0.3233,
-   "bid_share_qty": 0.5525,
+   "bid_share_usd": 0.3543,
+   "bid_share_qty": 0.5869,
    "dominant_side": "ask",
-   "side_share": 0.6767,
+   "side_share": 0.6457,
    "one_sided": false,
-   "full_bid_share_usd": 0.3265,
-   "full_total_usd": 252703.7,
+   "full_bid_share_usd": 0.3437,
+   "full_total_usd": 240099.67,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 912,
+   "latency_ms": 891,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -171,14 +177,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3233,
+   "candidate_side_share": 0.3543,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1077,
-  "NCAAB": 1016,
-  "NBA": 1250,
-  "NFL": 879
+  "NCAAF": 1199,
+  "NCAAB": 692,
+  "NBA": 932,
+  "NFL": 1090
  }
 }
