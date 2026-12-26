@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T21:16:43.189205+00:00",
+ "generated_at": "2026-12-26T21:18:41.555480+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874418",
    "name": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "14:12 - 3rd Quarter",
+   "detail": "13:12 - 3rd Quarter",
    "period": 3,
-   "clock": "14:12",
+   "clock": "13:12",
    "teams": [
     {
      "name": "Pittsburgh Panthers",
@@ -25,24 +25,24 @@
      "id": "256"
     }
    ],
-   "possession": "James Madison Dukes",
-   "down_distance": "4th & 15 at JMU 20",
-   "last_play": "No Huddle-Shotgun #1 J.Evans sacked for loss of 9 yards to the JMU20 (#10 A.Sanford)",
-   "last_play_id": "401874418459",
+   "possession": "Pittsburgh Panthers",
+   "down_distance": "2nd & 7 at PITT 38",
+   "last_play": "Shotgun #9 J.Turner rush middle for 3 yards gain to the UP 38 (#88 K.Bush)",
+   "last_play_id": "401874418469",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1741,
-    "awayWinPercentage": 0.8259,
-    "secondsLeft": 1800
+    "homeWinPercentage": 0.1624,
+    "awayWinPercentage": 0.8376,
+    "secondsLeft": 1692
    }
   },
   {
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "13:02 - 2nd Quarter",
+   "detail": "11:04 - 2nd Quarter",
    "period": 2,
-   "clock": "13:02",
+   "clock": "11:04",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -60,87 +60,51 @@
     }
    ],
    "possession": "Illinois Fighting Illini",
-   "down_distance": "1st & 10 at UNC 40",
-   "last_play": "(13:20) Shotgun #12 D.Eisenmenger pass complete short right to #10 T.Robinson caught at Heels40, for 17 yards to the Heels40, out of bounds at Heels40, 1ST DOWN",
-   "last_play_id": "401874419189",
+   "down_distance": "1st & 10 at UNC 29",
+   "last_play": "(11:35) Shotgun #12 D.Eisenmenger pass complete short right to #87 B.Thurman caught at Heels29, for 3 yards to the Heels29, out of bounds at Heels29, 1ST DOWN",
+   "last_play_id": "401874419202",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4973,
-    "awayWinPercentage": 0.5026999999999999,
-    "secondsLeft": 2587
+    "homeWinPercentage": 0.476,
+    "awayWinPercentage": 0.524,
+    "secondsLeft": 2489
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "7:38 - 2nd Quarter",
+   "detail": "6:21 - 2nd Quarter",
    "period": 2,
-   "clock": "7:38",
+   "clock": "6:21",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 43,
+     "score": 47,
      "home_away": "home",
      "id": "1"
     },
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 44,
+     "score": 47,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Hawks Full timeout",
-   "last_play_id": "401910188203",
+   "last_play": "Dennis Schroder defensive rebound",
+   "last_play_id": "401910188229",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.691,
-    "awayWinPercentage": 0.30900000000000005
+    "homeWinPercentage": 0.684,
+    "awayWinPercentage": 0.31599999999999995
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T21:12:54.283150+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "14:12 - 3rd Quarter",
-   "possession": "James Madison Dukes",
-   "last_play": "No Huddle-Shotgun #34 S.Cromwell rush middle for 4 yards gain to the JMU29 (#9 J.Warren). #9 K.Simpson injured on the play"
-  },
-  {
-   "ts": "2026-12-26T21:12:54.283235+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 39,
-   "to": 43,
-   "detail": "8:48 - 2nd Quarter",
-   "last_play": "Dyson Daniels makes 12-foot driving floating jump shot (RayJ Dennis assists)"
-  },
-  {
-   "ts": "2026-12-26T21:12:54.283242+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Charlotte Hornets",
-   "from": 39,
-   "to": 42,
-   "detail": "8:48 - 2nd Quarter",
-   "last_play": "Dyson Daniels makes 12-foot driving floating jump shot (RayJ Dennis assists)"
-  },
-  {
-   "ts": "2026-12-26T21:12:54.283246+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "8:48 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Dyson Daniels makes 12-foot driving floating jump shot (RayJ Dennis assists)"
-  },
   {
    "ts": "2026-12-26T21:14:40.439285+00:00",
    "type": "score",
@@ -174,6 +138,50 @@
    "detail": "13:02 - 2nd Quarter",
    "possession": "Illinois Fighting Illini",
    "last_play": "(13:20) Shotgun #12 D.Eisenmenger pass complete short right to #10 T.Robinson caught at Heels40, for 17 yards to the Heels40, out of bounds at Heels40, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-26T21:18:40.871365+00:00",
+   "type": "play",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "detail": "13:12 - 3rd Quarter",
+   "possession": "Pittsburgh Panthers",
+   "last_play": "Shotgun #9 J.Turner rush middle for 3 yards gain to the UP 38 (#88 K.Bush)"
+  },
+  {
+   "ts": "2026-12-26T21:18:40.871415+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "11:04 - 2nd Quarter",
+   "possession": "Illinois Fighting Illini",
+   "last_play": "(11:35) Shotgun #12 D.Eisenmenger pass complete short right to #87 B.Thurman caught at Heels29, for 3 yards to the Heels29, out of bounds at Heels29, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-26T21:18:40.871422+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 43,
+   "to": 47,
+   "detail": "6:21 - 2nd Quarter",
+   "last_play": "Dennis Schroder defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T21:18:40.871427+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Charlotte Hornets",
+   "from": 44,
+   "to": 47,
+   "detail": "6:21 - 2nd Quarter",
+   "last_play": "Dennis Schroder defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T21:18:40.871431+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "6:21 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Dennis Schroder defensive rebound"
   }
  ],
  "price_velocity": [],
@@ -182,31 +190,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T21:16:42.443082+00:00",
+   "ts": "2026-12-26T21:18:40.898711+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 150371.24,
-   "near_ask_usd": 2764953.96,
-   "near_bid_qty": 570349.42,
-   "near_ask_qty": 3949583.46,
+   "near_bid_usd": 159926.97,
+   "near_ask_usd": 2783667.82,
+   "near_bid_qty": 610147.42,
+   "near_ask_qty": 3976247.76,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2915325.2,
-   "bid_share": 0.0516,
+   "total_near_usd": 2943594.79,
+   "bid_share": 0.0543,
    "share_basis": "usd",
-   "bid_share_usd": 0.0516,
-   "bid_share_qty": 0.1262,
+   "bid_share_usd": 0.0543,
+   "bid_share_qty": 0.133,
    "dominant_side": "ask",
-   "side_share": 0.9484,
+   "side_share": 0.9457,
    "one_sided": false,
-   "full_bid_share_usd": 0.0894,
-   "full_total_usd": 3302343.08,
+   "full_bid_share_usd": 0.0915,
+   "full_total_usd": 3328950.55,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 745,
+   "latency_ms": 655,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -215,25 +223,25 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0516,
+   "candidate_side_share": 0.0543,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T21:16:42.443788+00:00",
+   "ts": "2026-12-26T21:18:40.899353+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
    "near_bid_usd": 58088.78,
-   "near_ask_usd": 121999.27,
+   "near_ask_usd": 121992.2,
    "near_bid_qty": 215783.88,
-   "near_ask_qty": 174591.57,
+   "near_ask_qty": 174581.57,
    "near_bid_levels": 32,
-   "near_ask_levels": 27,
-   "total_near_usd": 180088.05,
+   "near_ask_levels": 25,
+   "total_near_usd": 180080.98,
    "bid_share": 0.3226,
    "share_basis": "usd",
    "bid_share_usd": 0.3226,
@@ -242,11 +250,11 @@
    "side_share": 0.6774,
    "one_sided": false,
    "full_bid_share_usd": 0.3252,
-   "full_total_usd": 269998.78,
+   "full_total_usd": 269994.89,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 616,
+   "latency_ms": 533,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -261,9 +269,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1513,
-  "NCAAB": 871,
-  "NBA": 951,
-  "NFL": 814
+  "NCAAF": 1247,
+  "NCAAB": 761,
+  "NBA": 978,
+  "NFL": 913
  }
 }
