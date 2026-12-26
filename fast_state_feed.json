@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T04:20:45.362690+00:00",
+ "generated_at": "2026-12-26T04:22:44.004839+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "8:00 - 2nd Quarter",
+   "detail": "7:35 - 2nd Quarter",
    "period": 2,
-   "clock": "8:00",
+   "clock": "7:35",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 35,
+     "score": 38,
      "home_away": "home",
      "id": "9"
     },
@@ -27,52 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cameron Johnson makes 16-foot pullup jump shot (Marvin Bagley III assists)",
-   "last_play_id": "401909101259",
+   "last_play": "Derrick Jones Jr. enters the game for Kris Dunn",
+   "last_play_id": "401909101280",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.541,
-    "awayWinPercentage": 0.45899999999999996
+    "homeWinPercentage": 0.634,
+    "awayWinPercentage": 0.366
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:16:41.446538+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 24,
-   "to": 26,
-   "detail": "10:40 - 2nd Quarter",
-   "last_play": "Bryce Hopkins offensive rebound"
-  },
-  {
-   "ts": "2026-12-26T04:16:41.446567+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "10:40 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Bryce Hopkins offensive rebound"
-  },
-  {
-   "ts": "2026-12-26T04:16:41.446574+00:00",
-   "type": "score",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "team": "Los Angeles Rams",
-   "from": 10,
-   "to": 13,
-   "detail": "0:18 - 4th Quarter",
-   "last_play": "B.McManus kicks onside -999 yards from LA 35 to . C.Kupp (didn't try to advance) to LA 45 for -10 yards."
-  },
-  {
-   "ts": "2026-12-26T04:16:41.446578+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "0:18 - 4th Quarter",
-   "possession": null,
-   "last_play": "B.McManus kicks onside -999 yards from LA 35 to . C.Kupp (didn't try to advance) to LA 45 for -10 yards."
-  },
   {
    "ts": "2026-12-26T04:18:51.196997+00:00",
    "type": "score",
@@ -118,14 +82,32 @@
    "detail": "8:00 - 2nd Quarter",
    "possession": null,
    "last_play": "Cameron Johnson makes 16-foot pullup jump shot (Marvin Bagley III assists)"
+  },
+  {
+   "ts": "2026-12-26T04:22:43.994722+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 35,
+   "to": 38,
+   "detail": "7:35 - 2nd Quarter",
+   "last_play": "Derrick Jones Jr. enters the game for Kris Dunn"
+  },
+  {
+   "ts": "2026-12-26T04:22:43.994752+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "7:35 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Derrick Jones Jr. enters the game for Kris Dunn"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1942,
-  "NCAAB": 2134,
-  "NBA": 2752,
-  "NFL": 2244
+  "NCAAF": 2929,
+  "NCAAB": 698,
+  "NBA": 840,
+  "NFL": 950
  }
 }
