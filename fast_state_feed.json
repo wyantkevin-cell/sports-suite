@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T21:26:48.586118+00:00",
+ "generated_at": "2026-12-26T21:28:47.844329+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874418",
    "name": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "8:40 - 3rd Quarter",
+   "detail": "8:33 - 3rd Quarter",
    "period": 3,
-   "clock": "8:40",
+   "clock": "8:33",
    "teams": [
     {
      "name": "Pittsburgh Panthers",
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "8:52 - 2nd Quarter",
+   "detail": "8:33 - 2nd Quarter",
    "period": 2,
-   "clock": "8:52",
+   "clock": "8:33",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -60,105 +60,51 @@
     }
    ],
    "possession": "North Carolina Tar Heels",
-   "down_distance": "2nd & 11 at UNC 24",
-   "last_play": "(08:57) PENALTY Heels False Start (#68 A.Banfield) 5 yards from Heels29 to Heels24. NO PLAY",
-   "last_play_id": "401874419231",
+   "down_distance": "4th & 11 at UNC 24",
+   "last_play": "(08:46) Shotgun #3 T.Burgess pass incomplete short middle to #1 J.Shipp thrown to Heels39 broken up by #26 I.Kante QB hurried by #40 E.Rhea",
+   "last_play_id": "401874419237",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3518,
-    "awayWinPercentage": 0.6482,
-    "secondsLeft": 2337
+    "homeWinPercentage": 0.3182,
+    "awayWinPercentage": 0.6818,
+    "secondsLeft": 2322
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "3:04 - 2nd Quarter",
+   "detail": "1:33 - 2nd Quarter",
    "period": 2,
-   "clock": "3:04",
+   "clock": "1:33",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 55,
+     "score": 59,
      "home_away": "home",
      "id": "1"
     },
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 56,
+     "score": 59,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Brandon Miller enters the game for Sion James",
-   "last_play_id": "401910188273",
+   "last_play": "Grant Williams personal foul",
+   "last_play_id": "401910188285",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.614,
-    "awayWinPercentage": 0.386
+    "homeWinPercentage": 0.737,
+    "awayWinPercentage": 0.263
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T21:22:42.112624+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "9:20 - 3rd Quarter",
-   "possession": "Pittsburgh Panthers",
-   "last_play": "Shotgun #12 B.Jackson pass incomplete deep left to #7 M.Knight thrown to JMU02"
-  },
-  {
-   "ts": "2026-12-26T21:22:42.112662+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "team": "Illinois Fighting Illini",
-   "from": 13,
-   "to": 14,
-   "detail": "9:29 - 2nd Quarter",
-   "last_play": "(E. Moczulski KICK)"
-  },
-  {
-   "ts": "2026-12-26T21:22:42.112669+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "9:29 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(E. Moczulski KICK)"
-  },
-  {
-   "ts": "2026-12-26T21:22:42.112676+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 49,
-   "to": 51,
-   "detail": "4:15 - 2nd Quarter",
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T21:22:42.112681+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Charlotte Hornets",
-   "from": 50,
-   "to": 56,
-   "detail": "4:15 - 2nd Quarter",
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T21:22:42.112685+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "4:15 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Hawks Full timeout"
-  },
   {
    "ts": "2026-12-26T21:24:41.310783+00:00",
    "type": "play",
@@ -200,6 +146,42 @@
    "detail": "3:04 - 2nd Quarter",
    "possession": null,
    "last_play": "Brandon Miller enters the game for Sion James"
+  },
+  {
+   "ts": "2026-12-26T21:28:46.973746+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "8:33 - 2nd Quarter",
+   "possession": "North Carolina Tar Heels",
+   "last_play": "(08:46) Shotgun #3 T.Burgess pass incomplete short middle to #1 J.Shipp thrown to Heels39 broken up by #26 I.Kante QB hurried by #40 E.Rhea"
+  },
+  {
+   "ts": "2026-12-26T21:28:46.973789+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 55,
+   "to": 59,
+   "detail": "1:33 - 2nd Quarter",
+   "last_play": "Grant Williams personal foul"
+  },
+  {
+   "ts": "2026-12-26T21:28:46.973795+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Charlotte Hornets",
+   "from": 56,
+   "to": 59,
+   "detail": "1:33 - 2nd Quarter",
+   "last_play": "Grant Williams personal foul"
+  },
+  {
+   "ts": "2026-12-26T21:28:46.973800+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "1:33 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Grant Williams personal foul"
   }
  ],
  "price_velocity": [],
@@ -208,7 +190,7 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T21:26:47.675988+00:00",
+   "ts": "2026-12-26T21:28:47.009111+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
@@ -228,11 +210,11 @@
    "side_share": 0.9467,
    "one_sided": false,
    "full_bid_share_usd": 0.0852,
-   "full_total_usd": 3579825.47,
+   "full_total_usd": 3579736.47,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 721,
+   "latency_ms": 652,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -248,31 +230,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T21:26:47.676643+00:00",
+   "ts": "2026-12-26T21:28:47.009762+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 55415.62,
-   "near_ask_usd": 113290.77,
-   "near_bid_qty": 205560.71,
-   "near_ask_qty": 162063.57,
-   "near_bid_levels": 31,
-   "near_ask_levels": 26,
-   "total_near_usd": 168706.39,
-   "bid_share": 0.3285,
+   "near_bid_usd": 58021.75,
+   "near_ask_usd": 120200.77,
+   "near_bid_qty": 215547.03,
+   "near_ask_qty": 172063.57,
+   "near_bid_levels": 32,
+   "near_ask_levels": 27,
+   "total_near_usd": 178222.52,
+   "bid_share": 0.3256,
    "share_basis": "usd",
-   "bid_share_usd": 0.3285,
-   "bid_share_qty": 0.5592,
+   "bid_share_usd": 0.3256,
+   "bid_share_qty": 0.5561,
    "dominant_side": "ask",
-   "side_share": 0.6715,
+   "side_share": 0.6744,
    "one_sided": false,
-   "full_bid_share_usd": 0.3294,
-   "full_total_usd": 258604.55,
+   "full_bid_share_usd": 0.3275,
+   "full_total_usd": 268115.41,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 908,
+   "latency_ms": 833,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -282,14 +264,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3285,
+   "candidate_side_share": 0.3256,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1974,
-  "NCAAB": 1035,
-  "NBA": 933,
-  "NFL": 786
+  "NCAAF": 1670,
+  "NCAAB": 599,
+  "NBA": 865,
+  "NFL": 886
  }
 }
