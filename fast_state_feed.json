@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T20:40:41.279168+00:00",
+ "generated_at": "2026-12-26T20:42:55.276412+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874418",
    "name": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "2:00 - 2nd Quarter",
+   "detail": "1:32 - 2nd Quarter",
    "period": 2,
-   "clock": "2:00",
+   "clock": "1:32",
    "teams": [
     {
      "name": "Pittsburgh Panthers",
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "Pittsburgh Panthers",
-   "down_distance": null,
-   "last_play": "Timeout Pittsburgh, clock 02:00",
-   "last_play_id": "401874418410",
+   "down_distance": "2nd & 10 at JMU 25",
+   "last_play": "No Huddle-Shotgun #12 B.Jackson pass incomplete short left to #11 L.Wright thrown to JMU23",
+   "last_play_id": "401874418415",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1595,
-    "awayWinPercentage": 0.8405,
+    "homeWinPercentage": 0.2195,
+    "awayWinPercentage": 0.7805,
     "secondsLeft": 1920
    }
   },
@@ -61,27 +61,22 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(13:20) No Huddle-Shotgun #3 T.Burgess pass complete deep right to #1 J.Shipp caught at Illini18, for 62 yards loss to the Heels00 TOUCHDOWN, clock 13:13",
-   "last_play_id": "40187441925",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4189,
-    "awayWinPercentage": 0.5811,
-    "secondsLeft": 3493
-   }
+   "last_play": "(A. Burrell KICK)",
+   "last_play_id": "-90056978",
+   "win_prob": {}
   },
   {
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "11:56 - 1st Quarter",
+   "detail": "10:24 - 1st Quarter",
    "period": 1,
-   "clock": "11:56",
+   "clock": "10:24",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 0,
+     "score": 5,
      "home_away": "home",
      "id": "1"
     },
@@ -95,24 +90,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ryan Kalkbrenner vs. Onyeka Okongwu (Nickeil Alexander-Walker gains possession)",
-   "last_play_id": "4019101884",
+   "last_play": "Luguentz Dort makes 11-foot pullup jump shot (Dyson Daniels assists)",
+   "last_play_id": "40191018815",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.748,
-    "awayWinPercentage": 0.252
+    "homeWinPercentage": 0.816,
+    "awayWinPercentage": 0.18400000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T20:36:41.932175+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "2:41 - 2nd Quarter",
-   "possession": "James Madison Dukes",
-   "last_play": "No Huddle-Shotgun #1 J.Evans pass incomplete short left to #11 N.Grevious thrown to JMU50 broken up by #25 K.McRae Jr."
-  },
   {
    "ts": "2026-12-26T20:38:40.224551+00:00",
    "type": "play",
@@ -146,6 +133,40 @@
    "detail": "13:13 - 1st Quarter",
    "possession": null,
    "last_play": "(13:20) No Huddle-Shotgun #3 T.Burgess pass complete deep right to #1 J.Shipp caught at Illini18, for 62 yards loss to the Heels00 TOUCHDOWN, clock 13:13"
+  },
+  {
+   "ts": "2026-12-26T20:42:54.354876+00:00",
+   "type": "play",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "detail": "1:32 - 2nd Quarter",
+   "possession": "Pittsburgh Panthers",
+   "last_play": "No Huddle-Shotgun #12 B.Jackson pass incomplete short left to #11 L.Wright thrown to JMU23"
+  },
+  {
+   "ts": "2026-12-26T20:42:54.354923+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "13:13 - 1st Quarter",
+   "possession": null,
+   "last_play": "(A. Burrell KICK)"
+  },
+  {
+   "ts": "2026-12-26T20:42:54.354929+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 0,
+   "to": 5,
+   "detail": "10:24 - 1st Quarter",
+   "last_play": "Luguentz Dort makes 11-foot pullup jump shot (Dyson Daniels assists)"
+  },
+  {
+   "ts": "2026-12-26T20:42:54.354935+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "10:24 - 1st Quarter",
+   "possession": null,
+   "last_play": "Luguentz Dort makes 11-foot pullup jump shot (Dyson Daniels assists)"
   }
  ],
  "price_velocity": [],
@@ -154,31 +175,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T20:40:40.616423+00:00",
+   "ts": "2026-12-26T20:42:54.385382+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 153489.55,
-   "near_ask_usd": 2790463.26,
-   "near_bid_qty": 586304.69,
-   "near_ask_qty": 3987948.27,
+   "near_bid_usd": 153501.45,
+   "near_ask_usd": 2820219.22,
+   "near_bid_qty": 586348.99,
+   "near_ask_qty": 4031011.38,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2943952.81,
-   "bid_share": 0.0521,
+   "total_near_usd": 2973720.67,
+   "bid_share": 0.0516,
    "share_basis": "usd",
-   "bid_share_usd": 0.0521,
-   "bid_share_qty": 0.1282,
+   "bid_share_usd": 0.0516,
+   "bid_share_qty": 0.127,
    "dominant_side": "ask",
-   "side_share": 0.9479,
+   "side_share": 0.9484,
    "one_sided": false,
-   "full_bid_share_usd": 0.0862,
-   "full_total_usd": 3462787.4,
+   "full_bid_share_usd": 0.0864,
+   "full_total_usd": 3452190.18,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 491,
+   "latency_ms": 596,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -187,38 +208,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0521,
+   "candidate_side_share": 0.0516,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T20:40:40.617007+00:00",
+   "ts": "2026-12-26T20:42:54.386050+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
    "near_bid_usd": 52693.69,
-   "near_ask_usd": 100023.02,
+   "near_ask_usd": 110279.07,
    "near_bid_qty": 195702.69,
-   "near_ask_qty": 143553.31,
-   "near_bid_levels": 30,
-   "near_ask_levels": 26,
-   "total_near_usd": 152716.71,
-   "bid_share": 0.345,
+   "near_ask_qty": 157857.43,
+   "near_bid_levels": 29,
+   "near_ask_levels": 25,
+   "total_near_usd": 162972.76,
+   "bid_share": 0.3233,
    "share_basis": "usd",
-   "bid_share_usd": 0.345,
-   "bid_share_qty": 0.5769,
+   "bid_share_usd": 0.3233,
+   "bid_share_qty": 0.5535,
    "dominant_side": "ask",
-   "side_share": 0.655,
+   "side_share": 0.6767,
    "one_sided": false,
-   "full_bid_share_usd": 0.338,
-   "full_total_usd": 244001.33,
+   "full_bid_share_usd": 0.3262,
+   "full_total_usd": 252388.58,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 661,
+   "latency_ms": 889,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -228,14 +249,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.345,
+   "candidate_side_share": 0.3233,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1240,
-  "NCAAB": 527,
-  "NBA": 646,
-  "NFL": 1285
+  "NCAAF": 1730,
+  "NCAAB": 552,
+  "NBA": 648,
+  "NFL": 848
  }
 }
