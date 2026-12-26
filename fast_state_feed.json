@@ -1,60 +1,42 @@
 {
- "generated_at": "2026-12-26T05:24:40.822740+00:00",
+ "generated_at": "2026-12-26T05:26:40.820594+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "3:35 - 3rd Quarter",
+   "detail": "3:09 - 3rd Quarter",
    "period": 3,
-   "clock": "3:35",
+   "clock": "3:09",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 71,
+     "score": 72,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 81,
+     "score": 83,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jamal Murray makes 25-foot shot",
-   "last_play_id": "401909101523",
+   "last_play": "Nikola Jokic makes free throw 2 of 2",
+   "last_play_id": "401909101537",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.136,
-    "awayWinPercentage": 0.864
+    "homeWinPercentage": 0.112,
+    "awayWinPercentage": 0.888
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:20:40.375621+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 72,
-   "to": 76,
-   "detail": "6:12 - 3rd Quarter",
-   "last_play": "Cameron Johnson makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-26T05:20:40.376124+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "6:12 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Cameron Johnson makes free throw 2 of 2"
-  },
   {
    "ts": "2026-12-26T05:22:44.096429+00:00",
    "type": "score",
@@ -100,14 +82,42 @@
    "detail": "3:35 - 3rd Quarter",
    "possession": null,
    "last_play": "Jamal Murray makes 25-foot shot"
+  },
+  {
+   "ts": "2026-12-26T05:26:40.815965+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 71,
+   "to": 72,
+   "detail": "3:09 - 3rd Quarter",
+   "last_play": "Nikola Jokic makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T05:26:40.815992+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 81,
+   "to": 83,
+   "detail": "3:09 - 3rd Quarter",
+   "last_play": "Nikola Jokic makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T05:26:40.815996+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "3:09 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Nikola Jokic makes free throw 2 of 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 948,
-  "NCAAB": 1105,
-  "NBA": 577,
-  "NFL": 759
+  "NCAAF": 1016,
+  "NCAAB": 857,
+  "NBA": 917,
+  "NFL": 910
  }
 }
