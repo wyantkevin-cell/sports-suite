@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T17:42:44.239525+00:00",
+ "generated_at": "2026-12-26T17:44:39.096547+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874417",
    "name": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "14:02 - 2nd Quarter",
+   "detail": "13:06 - 2nd Quarter",
    "period": 2,
-   "clock": "14:02",
+   "clock": "13:06",
    "teams": [
     {
      "name": "Northwestern Wildcats",
@@ -25,27 +25,19 @@
      "id": "258"
     }
    ],
-   "possession": "Virginia Cavaliers",
-   "down_distance": "1st & 10 at NU 40",
-   "last_play": "Shotgun #7 B.Pribula rush right for 11 yards gain to the NU40 (#7 O.Adeyi), 1ST DOWN",
-   "last_play_id": "401874417165",
+   "possession": "Northwestern Wildcats",
+   "down_distance": "2nd & 19 at NU 33",
+   "last_play": "Shotgun #4 N.Marchiol sacked for loss of 9 yards to the NU33 (#14 F.Camac, #5 K.Robinson)",
+   "last_play_id": "401874417175",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5354,
-    "awayWinPercentage": 0.4646,
-    "secondsLeft": 2700
+    "homeWinPercentage": 0.6076,
+    "awayWinPercentage": 0.39239999999999997,
+    "secondsLeft": 2611
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T17:38:40.961025+00:00",
-   "type": "play",
-   "game": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "End of 1st Quarter",
-   "possession": "Virginia Cavaliers",
-   "last_play": "End of 1st quarter."
-  },
   {
    "ts": "2026-12-26T17:40:40.981469+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "14:02 - 2nd Quarter",
    "possession": "Virginia Cavaliers",
    "last_play": "Shotgun #7 B.Pribula rush right for 11 yards gain to the NU40 (#7 O.Adeyi), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-26T17:44:39.090611+00:00",
+   "type": "play",
+   "game": "Virginia Cavaliers at Northwestern Wildcats",
+   "detail": "13:06 - 2nd Quarter",
+   "possession": "Northwestern Wildcats",
+   "last_play": "Shotgun #4 N.Marchiol sacked for loss of 9 yards to the NU33 (#14 F.Camac, #5 K.Robinson)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 812,
-  "NCAAB": 572,
-  "NBA": 872,
-  "NFL": 1040
+  "NCAAF": 922,
+  "NCAAB": 727,
+  "NBA": 962,
+  "NFL": 578
  }
 }
