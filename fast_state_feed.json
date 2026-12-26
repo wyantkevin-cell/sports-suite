@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T22:56:42.652238+00:00",
+ "generated_at": "2026-12-26T22:58:41.224310+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "1:14 - 3rd Quarter",
+   "detail": "0:34 - 3rd Quarter",
    "period": 3,
-   "clock": "1:14",
+   "clock": "0:34",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -25,24 +25,24 @@
      "id": "356"
     }
    ],
-   "possession": "North Carolina Tar Heels",
-   "down_distance": "2nd & 3 at UNC 19",
-   "last_play": "(01:22) Shotgun #0 D.June rush middle for 7 yards gain to the Heels19 (#9 R.Jones III; #10 J.Kreutz)",
-   "last_play_id": "401874419523",
+   "possession": "Illinois Fighting Illini",
+   "down_distance": "1st & 10 at ILL 35",
+   "last_play": "(00:34) #92 A.Burrell punt 45 yards to the Illini35 fair catch by #0 M.Resetich at Illini35",
+   "last_play_id": "401874419534",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0102,
-    "awayWinPercentage": 0.9898,
-    "secondsLeft": 979
+    "homeWinPercentage": 0.005,
+    "awayWinPercentage": 0.995,
+    "secondsLeft": 934
    }
   },
   {
    "sport": "NCAAF",
    "espn_id": "401874420",
    "name": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "6:50 - 1st Quarter",
+   "detail": "6:17 - 1st Quarter",
    "period": 1,
-   "clock": "6:50",
+   "clock": "6:17",
    "teams": [
     {
      "name": "Central Michigan Chippewas",
@@ -60,13 +60,13 @@
     }
    ],
    "possession": "Marshall Thundering Herd",
-   "down_distance": "1st & 10 at MRSH 35",
-   "last_play": "Shotgun #7 C.Del Rio-Wilson rush right for 7 yards gain to the MU35 (#19 D.Bryant, Jr.), 1ST DOWN",
-   "last_play_id": "40187442078",
+   "down_distance": "2nd & 3 at MRSH 42",
+   "last_play": "Shotgun #7 C.Del Rio-Wilson pass complete short left to #81 T.Payne caught at MU41, for 7 yards to the MU42 (#14 J.Taylor)",
+   "last_play_id": "40187442082",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6749,
-    "awayWinPercentage": 0.32509999999999994,
+    "homeWinPercentage": 0.6695,
+    "awayWinPercentage": 0.3305,
     "secondsLeft": 3155
    }
   },
@@ -74,47 +74,47 @@
    "sport": "NBA",
    "espn_id": "401910189",
    "name": "Indiana Pacers at Utah Jazz",
-   "detail": "4:15 - 2nd Quarter",
+   "detail": "3:53 - 2nd Quarter",
    "period": 2,
-   "clock": "4:15",
+   "clock": "3:53",
    "teams": [
     {
      "name": "Utah Jazz",
      "abbr": "UTAH",
-     "score": 37,
+     "score": 40,
      "home_away": "home",
      "id": "26"
     },
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 47,
+     "score": 48,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Keyonte George shooting foul",
-   "last_play_id": "401910189283",
+   "last_play": "Pacers Full timeout",
+   "last_play_id": "401910189291",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.177,
-    "awayWinPercentage": 0.823
+    "homeWinPercentage": 0.231,
+    "awayWinPercentage": 0.769
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873145",
    "name": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "0:08 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0:08",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Indianapolis Colts",
      "abbr": "IND",
-     "score": 13,
+     "score": 16,
      "home_away": "home",
      "id": "11"
     },
@@ -126,91 +126,19 @@
      "id": "4"
     }
    ],
-   "possession": "Indianapolis Colts",
-   "down_distance": "2nd & 10 at CIN 16",
-   "last_play": " (No Huddle) A.Richardson spiked the ball to stop the clock.",
-   "last_play_id": "4018731452138",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "END QUARTER 2",
+   "last_play_id": "4018731452211",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2539,
-    "awayWinPercentage": 0.7461,
+    "homeWinPercentage": 0.2649,
+    "awayWinPercentage": 0.7351,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T22:52:39.676317+00:00",
-   "type": "score",
-   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "team": "Central Michigan Chippewas",
-   "from": 6,
-   "to": 7,
-   "detail": "7:41 - 1st Quarter",
-   "last_play": "(B. Doak KICK)"
-  },
-  {
-   "ts": "2026-12-26T22:52:39.676344+00:00",
-   "type": "play",
-   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "7:41 - 1st Quarter",
-   "possession": null,
-   "last_play": "(B. Doak KICK)"
-  },
-  {
-   "ts": "2026-12-26T22:52:39.676349+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Charlotte Hornets",
-   "from": 108,
-   "to": 110,
-   "detail": "10.3 - 4th Quarter",
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T22:52:39.676352+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "10.3 - 4th Quarter",
-   "possession": null,
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T22:52:39.676355+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Utah Jazz",
-   "team": "Utah Jazz",
-   "from": 28,
-   "to": 30,
-   "detail": "5:56 - 2nd Quarter",
-   "last_play": "Ivica Zubac misses shot"
-  },
-  {
-   "ts": "2026-12-26T22:52:39.676358+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Utah Jazz",
-   "team": "Indiana Pacers",
-   "from": 40,
-   "to": 42,
-   "detail": "5:56 - 2nd Quarter",
-   "last_play": "Ivica Zubac misses shot"
-  },
-  {
-   "ts": "2026-12-26T22:52:39.676361+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Utah Jazz",
-   "detail": "5:56 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Ivica Zubac misses shot"
-  },
-  {
-   "ts": "2026-12-26T22:52:39.676364+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "0:35 - 2nd Quarter",
-   "possession": "Indianapolis Colts",
-   "last_play": " (Shotgun) A.Richardson pass short middle to S.McGowan to 50 for 10 yards (B.Mafe)."
-  },
   {
    "ts": "2026-12-26T22:54:39.272046+00:00",
    "type": "play",
@@ -306,6 +234,68 @@
    "detail": "0:08 - 2nd Quarter",
    "possession": "Indianapolis Colts",
    "last_play": " (No Huddle) A.Richardson spiked the ball to stop the clock."
+  },
+  {
+   "ts": "2026-12-26T22:58:40.643445+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "0:34 - 3rd Quarter",
+   "possession": "Illinois Fighting Illini",
+   "last_play": "(00:34) #92 A.Burrell punt 45 yards to the Illini35 fair catch by #0 M.Resetich at Illini35"
+  },
+  {
+   "ts": "2026-12-26T22:58:40.643478+00:00",
+   "type": "play",
+   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
+   "detail": "6:17 - 1st Quarter",
+   "possession": "Marshall Thundering Herd",
+   "last_play": "Shotgun #7 C.Del Rio-Wilson pass complete short left to #81 T.Payne caught at MU41, for 7 yards to the MU42 (#14 J.Taylor)"
+  },
+  {
+   "ts": "2026-12-26T22:58:40.643484+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Utah Jazz",
+   "team": "Utah Jazz",
+   "from": 37,
+   "to": 40,
+   "detail": "3:53 - 2nd Quarter",
+   "last_play": "Pacers Full timeout"
+  },
+  {
+   "ts": "2026-12-26T22:58:40.643489+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Utah Jazz",
+   "team": "Indiana Pacers",
+   "from": 47,
+   "to": 48,
+   "detail": "3:53 - 2nd Quarter",
+   "last_play": "Pacers Full timeout"
+  },
+  {
+   "ts": "2026-12-26T22:58:40.643492+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Utah Jazz",
+   "detail": "3:53 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Pacers Full timeout"
+  },
+  {
+   "ts": "2026-12-26T22:58:40.643496+00:00",
+   "type": "score",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "team": "Indianapolis Colts",
+   "from": 13,
+   "to": 16,
+   "detail": "Halftime",
+   "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-26T22:58:40.643500+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "END QUARTER 2"
   }
  ],
  "price_velocity": [],
@@ -314,31 +304,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T22:56:42.131212+00:00",
+   "ts": "2026-12-26T22:58:40.665025+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 160950.9,
-   "near_ask_usd": 2850112.42,
-   "near_bid_qty": 614349.38,
-   "near_ask_qty": 4072800.94,
+   "near_bid_usd": 160933.48,
+   "near_ask_usd": 2850052.81,
+   "near_bid_qty": 614285.38,
+   "near_ask_qty": 4072715.91,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 3011063.32,
-   "bid_share": 0.0535,
+   "total_near_usd": 3010986.29,
+   "bid_share": 0.0534,
    "share_basis": "usd",
-   "bid_share_usd": 0.0535,
+   "bid_share_usd": 0.0534,
    "bid_share_qty": 0.1311,
    "dominant_side": "ask",
-   "side_share": 0.9465,
+   "side_share": 0.9466,
    "one_sided": false,
    "full_bid_share_usd": 0.0862,
-   "full_total_usd": 3546357.36,
+   "full_total_usd": 3546287.52,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 520,
+   "latency_ms": 543,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -347,25 +337,25 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0535,
+   "candidate_side_share": 0.0534,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T22:56:42.131675+00:00",
+   "ts": "2026-12-26T22:58:40.665498+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
    "near_bid_usd": 53198.11,
-   "near_ask_usd": 140131.91,
+   "near_ask_usd": 140124.84,
    "near_bid_qty": 197363.43,
-   "near_ask_qty": 199645.82,
+   "near_ask_qty": 199635.82,
    "near_bid_levels": 30,
-   "near_ask_levels": 27,
-   "total_near_usd": 193330.02,
+   "near_ask_levels": 25,
+   "total_near_usd": 193322.95,
    "bid_share": 0.2752,
    "share_basis": "usd",
    "bid_share_usd": 0.2752,
@@ -374,11 +364,11 @@
    "side_share": 0.7248,
    "one_sided": false,
    "full_bid_share_usd": 0.292,
-   "full_total_usd": 287995.5,
+   "full_total_usd": 287988.43,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 405,
+   "latency_ms": 558,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -393,9 +383,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 966,
-  "NCAAB": 822,
-  "NBA": 640,
-  "NFL": 966
+  "NCAAF": 1219,
+  "NCAAB": 662,
+  "NBA": 976,
+  "NFL": 1087
  }
 }
