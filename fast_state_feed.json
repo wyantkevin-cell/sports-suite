@@ -1,70 +1,42 @@
 {
- "generated_at": "2026-12-26T05:30:42.088990+00:00",
+ "generated_at": "2026-12-26T05:32:39.995986+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "57.8 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "57.8",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 79,
+     "score": 84,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 87,
+     "score": 92,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bryce Hopkins defensive rebound",
-   "last_play_id": "401909101557",
+   "last_play": "Warriors offensive team rebound",
+   "last_play_id": "401909101576",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2,
-    "awayWinPercentage": 0.8
+    "homeWinPercentage": 0.161,
+    "awayWinPercentage": 0.839
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:26:40.815965+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 71,
-   "to": 72,
-   "detail": "3:09 - 3rd Quarter",
-   "last_play": "Nikola Jokic makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-26T05:26:40.815992+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 81,
-   "to": 83,
-   "detail": "3:09 - 3rd Quarter",
-   "last_play": "Nikola Jokic makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-26T05:26:40.815996+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "3:09 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Nikola Jokic makes free throw 2 of 2"
-  },
   {
    "ts": "2026-12-26T05:28:38.956226+00:00",
    "type": "score",
@@ -120,14 +92,42 @@
    "detail": "57.8 - 3rd Quarter",
    "possession": null,
    "last_play": "Bryce Hopkins defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T05:32:39.980094+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 79,
+   "to": 84,
+   "detail": "End of 3rd Quarter",
+   "last_play": "Warriors offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T05:32:39.980121+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 87,
+   "to": 92,
+   "detail": "End of 3rd Quarter",
+   "last_play": "Warriors offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T05:32:39.980126+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "Warriors offensive team rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1020,
-  "NCAAB": 550,
-  "NBA": 798,
-  "NFL": 694
+  "NCAAF": 943,
+  "NCAAB": 583,
+  "NBA": 696,
+  "NFL": 602
  }
 }
