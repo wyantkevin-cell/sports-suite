@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T01:24:45.068065+00:00",
+ "generated_at": "2026-12-26T01:26:41.792275+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "5:21 - 1st Quarter",
+   "detail": "4:25 - 1st Quarter",
    "period": 1,
-   "clock": "5:21",
+   "clock": "4:25",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 15,
+     "score": 20,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 15,
+     "score": 20,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Shai Gilgeous-Alexander defensive rebound",
-   "last_play_id": "40190910083",
+   "last_play": "Shai Gilgeous-Alexander makes 24-foot running pullup jump shot",
+   "last_play_id": "40190910096",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.623,
-    "awayWinPercentage": 0.377
+    "homeWinPercentage": 0.569,
+    "awayWinPercentage": 0.43100000000000005
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "10:05 - 1st Quarter",
+   "detail": "8:07 - 1st Quarter",
    "period": 1,
-   "clock": "10:05",
+   "clock": "8:07",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -58,55 +58,19 @@
      "id": "14"
     }
    ],
-   "possession": "Los Angeles Rams",
-   "down_distance": "2nd & 5 at SEA 6",
-   "last_play": " (Shotgun) B.Corum right guard to SEA 6 for 5 yards (J.Love; E.Jones).",
-   "last_play_id": "401873143311",
+   "possession": null,
+   "down_distance": null,
+   "last_play": " B.Corum up the middle for 1 yard, TOUCHDOWN.",
+   "last_play_id": "401873143358",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.424,
-    "awayWinPercentage": 0.5760000000000001,
+    "homeWinPercentage": 0.3785,
+    "awayWinPercentage": 0.6214999999999999,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:20:44.657064+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 12,
-   "to": 15,
-   "detail": "5:57 - 1st Quarter",
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-26T01:20:44.657096+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 13,
-   "to": 15,
-   "detail": "5:57 - 1st Quarter",
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-26T01:20:44.657103+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "5:57 - 1st Quarter",
-   "possession": null,
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-26T01:20:44.657112+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "12:55 - 1st Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " M.Stafford pass short right to K.Mumpfield to SEA 48 for 5 yards (D.Witherspoon)."
-  },
   {
    "ts": "2026-12-26T01:22:48.453661+00:00",
    "type": "play",
@@ -130,14 +94,50 @@
    "detail": "10:05 - 1st Quarter",
    "possession": "Los Angeles Rams",
    "last_play": " (Shotgun) B.Corum right guard to SEA 6 for 5 yards (J.Love; E.Jones)."
+  },
+  {
+   "ts": "2026-12-26T01:26:41.791573+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 15,
+   "to": 20,
+   "detail": "4:25 - 1st Quarter",
+   "last_play": "Shai Gilgeous-Alexander makes 24-foot running pullup jump shot"
+  },
+  {
+   "ts": "2026-12-26T01:26:41.791604+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 15,
+   "to": 20,
+   "detail": "4:25 - 1st Quarter",
+   "last_play": "Shai Gilgeous-Alexander makes 24-foot running pullup jump shot"
+  },
+  {
+   "ts": "2026-12-26T01:26:41.791611+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "4:25 - 1st Quarter",
+   "possession": null,
+   "last_play": "Shai Gilgeous-Alexander makes 24-foot running pullup jump shot"
+  },
+  {
+   "ts": "2026-12-26T01:26:41.791620+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "8:07 - 1st Quarter",
+   "possession": null,
+   "last_play": " B.Corum up the middle for 1 yard, TOUCHDOWN."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1553,
-  "NCAAB": 1226,
-  "NBA": 1654,
-  "NFL": 1802
+  "NCAAF": 2261,
+  "NCAAB": 1025,
+  "NBA": 645,
+  "NFL": 1011
  }
 }
