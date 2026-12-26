@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-26T00:02:41.199655+00:00",
+ "generated_at": "2026-12-26T00:04:42.245782+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "3:49 - 3rd Quarter",
+   "detail": "2:05 - 3rd Quarter",
    "period": 3,
-   "clock": "3:49",
+   "clock": "2:05",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 79,
+     "score": 83,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 84,
+     "score": 91,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Lakers Full timeout",
-   "last_play_id": "401909099520",
+   "last_play": "Jaylen Brown misses shot",
+   "last_play_id": "401909099531",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.32,
-    "awayWinPercentage": 0.6799999999999999
+    "homeWinPercentage": 0.259,
+    "awayWinPercentage": 0.741
    }
   },
   {
@@ -46,7 +46,7 @@
     {
      "name": "Denver Broncos",
      "abbr": "DEN",
-     "score": 15,
+     "score": 17,
      "home_away": "home",
      "id": "7"
     },
@@ -58,35 +58,19 @@
      "id": "2"
     }
    ],
-   "possession": null,
+   "possession": "Denver Broncos",
    "down_distance": null,
-   "last_play": " B.Nix pass short right to P.Bryant for 2 yards, TOUCHDOWN.",
-   "last_play_id": "4018731423408",
+   "last_play": "Official Timeout at 10:40.",
+   "last_play_id": "4018731423441",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7231,
-    "awayWinPercentage": 0.27690000000000003,
+    "homeWinPercentage": 0.7719,
+    "awayWinPercentage": 0.22809999999999997,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T23:58:48.148165+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "4:05 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Kentavious Caldwell-Pope foul"
-  },
-  {
-   "ts": "2026-12-25T23:58:48.148199+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "12:10 - 4th Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " (Shotgun) R.Harvey up the middle to BUF 41 for 7 yards (D.Williams)."
-  },
   {
    "ts": "2026-12-26T00:00:41.980740+00:00",
    "type": "score",
@@ -130,14 +114,60 @@
    "detail": "10:40 - 4th Quarter",
    "possession": null,
    "last_play": " B.Nix pass short right to P.Bryant for 2 yards, TOUCHDOWN."
+  },
+  {
+   "ts": "2026-12-26T00:04:42.241978+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 79,
+   "to": 83,
+   "detail": "2:05 - 3rd Quarter",
+   "last_play": "Jaylen Brown misses shot"
+  },
+  {
+   "ts": "2026-12-26T00:04:42.242006+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 84,
+   "to": 91,
+   "detail": "2:05 - 3rd Quarter",
+   "last_play": "Jaylen Brown misses shot"
+  },
+  {
+   "ts": "2026-12-26T00:04:42.242012+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "2:05 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Jaylen Brown misses shot"
+  },
+  {
+   "ts": "2026-12-26T00:04:42.242017+00:00",
+   "type": "score",
+   "game": "Buffalo Bills at Denver Broncos",
+   "team": "Denver Broncos",
+   "from": 15,
+   "to": 17,
+   "detail": "10:40 - 4th Quarter",
+   "last_play": "Official Timeout at 10:40."
+  },
+  {
+   "ts": "2026-12-26T00:04:42.242022+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "10:40 - 4th Quarter",
+   "possession": "Denver Broncos",
+   "last_play": "Official Timeout at 10:40."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1201,
-  "NCAAB": 1142,
-  "NBA": 890,
-  "NFL": 1181
+  "NCAAF": 1876,
+  "NCAAB": 908,
+  "NBA": 1231,
+  "NFL": 1131
  }
 }
