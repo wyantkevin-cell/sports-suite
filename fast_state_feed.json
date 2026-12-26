@@ -1,70 +1,42 @@
 {
- "generated_at": "2026-12-26T04:40:41.233721+00:00",
+ "generated_at": "2026-12-26T04:42:41.518733+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "1:30 - 2nd Quarter",
+   "detail": "43.4 - 2nd Quarter",
    "period": 2,
-   "clock": "1:30",
+   "clock": "43.4",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 56,
+     "score": 58,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 50,
+     "score": 53,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jamal Murray enters the game for Julian Strawther",
-   "last_play_id": "401909101356",
+   "last_play": "Derrick Jones Jr. makes 23-foot three point jumper (Jamal Murray assists)",
+   "last_play_id": "401909101365",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.686,
-    "awayWinPercentage": 0.31399999999999995
+    "homeWinPercentage": 0.657,
+    "awayWinPercentage": 0.34299999999999997
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:36:42.642698+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 47,
-   "to": 52,
-   "detail": "3:28 - 2nd Quarter",
-   "last_play": "Julian Strawther makes 25-foot three point jumper (Nikola Jokic assists)"
-  },
-  {
-   "ts": "2026-12-26T04:36:42.642727+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 42,
-   "to": 45,
-   "detail": "3:28 - 2nd Quarter",
-   "last_play": "Julian Strawther makes 25-foot three point jumper (Nikola Jokic assists)"
-  },
-  {
-   "ts": "2026-12-26T04:36:42.642731+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "3:28 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Julian Strawther makes 25-foot three point jumper (Nikola Jokic assists)"
-  },
   {
    "ts": "2026-12-26T04:38:44.114470+00:00",
    "type": "score",
@@ -100,14 +72,42 @@
    "detail": "1:30 - 2nd Quarter",
    "possession": null,
    "last_play": "Jamal Murray enters the game for Julian Strawther"
+  },
+  {
+   "ts": "2026-12-26T04:42:41.513139+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 56,
+   "to": 58,
+   "detail": "43.4 - 2nd Quarter",
+   "last_play": "Derrick Jones Jr. makes 23-foot three point jumper (Jamal Murray assists)"
+  },
+  {
+   "ts": "2026-12-26T04:42:41.513192+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 50,
+   "to": 53,
+   "detail": "43.4 - 2nd Quarter",
+   "last_play": "Derrick Jones Jr. makes 23-foot three point jumper (Jamal Murray assists)"
+  },
+  {
+   "ts": "2026-12-26T04:42:41.513198+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "43.4 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Derrick Jones Jr. makes 23-foot three point jumper (Jamal Murray assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1458,
-  "NCAAB": 812,
-  "NBA": 627,
-  "NFL": 963
+  "NCAAF": 1286,
+  "NCAAB": 816,
+  "NBA": 1476,
+  "NFL": 1277
  }
 }
