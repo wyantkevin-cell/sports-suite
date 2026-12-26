@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:12:55.060351+00:00",
+ "generated_at": "2026-12-26T21:14:41.208258+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "End of 1st Quarter",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "15:00 - 2nd Quarter",
+   "period": 2,
+   "clock": "15:00",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -74,9 +74,9 @@
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "8:48 - 2nd Quarter",
+   "detail": "7:38 - 2nd Quarter",
    "period": 2,
-   "clock": "8:48",
+   "clock": "7:38",
    "teams": [
     {
      "name": "Atlanta Hawks",
@@ -88,49 +88,23 @@
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 42,
+     "score": 44,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Dyson Daniels makes 12-foot driving floating jump shot (RayJ Dennis assists)",
-   "last_play_id": "401910188190",
+   "last_play": "Hawks Full timeout",
+   "last_play_id": "401910188203",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.714,
-    "awayWinPercentage": 0.28600000000000003
+    "homeWinPercentage": 0.691,
+    "awayWinPercentage": 0.30900000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T21:08:42.608653+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "1:19 - 1st Quarter",
-   "possession": "Illinois Fighting Illini",
-   "last_play": "(01:26) Shotgun #3 T.Burgess pass intercepted by #29 J.Finley IV at Illini00, Touchback"
-  },
-  {
-   "ts": "2026-12-26T21:08:42.608687+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Charlotte Hornets",
-   "from": 36,
-   "to": 39,
-   "detail": "11:33 - 2nd Quarter",
-   "last_play": "Royce O'Neale enters the game for Naz Reid"
-  },
-  {
-   "ts": "2026-12-26T21:08:42.608693+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "11:33 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Royce O'Neale enters the game for Naz Reid"
-  },
   {
    "ts": "2026-12-26T21:10:40.751039+00:00",
    "type": "play",
@@ -200,6 +174,24 @@
    "detail": "8:48 - 2nd Quarter",
    "possession": null,
    "last_play": "Dyson Daniels makes 12-foot driving floating jump shot (RayJ Dennis assists)"
+  },
+  {
+   "ts": "2026-12-26T21:14:40.439285+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Charlotte Hornets",
+   "from": 42,
+   "to": 44,
+   "detail": "7:38 - 2nd Quarter",
+   "last_play": "Hawks Full timeout"
+  },
+  {
+   "ts": "2026-12-26T21:14:40.439316+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "7:38 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Hawks Full timeout"
   }
  ],
  "price_velocity": [],
@@ -208,31 +200,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T21:12:54.309440+00:00",
+   "ts": "2026-12-26T21:14:40.466895+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 159703.7,
-   "near_ask_usd": 2798244.84,
-   "near_bid_qty": 609682.15,
-   "near_ask_qty": 3997307.96,
+   "near_bid_usd": 150261.57,
+   "near_ask_usd": 2776788.67,
+   "near_bid_qty": 569935.45,
+   "near_ask_qty": 3966295.49,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2957948.54,
-   "bid_share": 0.054,
+   "total_near_usd": 2927050.24,
+   "bid_share": 0.0513,
    "share_basis": "usd",
-   "bid_share_usd": 0.054,
-   "bid_share_qty": 0.1323,
+   "bid_share_usd": 0.0513,
+   "bid_share_qty": 0.1256,
    "dominant_side": "ask",
-   "side_share": 0.946,
+   "side_share": 0.9487,
    "one_sided": false,
-   "full_bid_share_usd": 0.0909,
-   "full_total_usd": 3348693.79,
+   "full_bid_share_usd": 0.089,
+   "full_total_usd": 3314280.96,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 750,
+   "latency_ms": 665,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -241,38 +233,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.054,
+   "candidate_side_share": 0.0513,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T21:12:54.310042+00:00",
+   "ts": "2026-12-26T21:14:40.467534+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 56327.01,
-   "near_ask_usd": 112793.26,
-   "near_bid_qty": 209273.9,
-   "near_ask_qty": 161589.04,
-   "near_bid_levels": 30,
-   "near_ask_levels": 25,
-   "total_near_usd": 169120.28,
-   "bid_share": 0.3331,
+   "near_bid_usd": 56360.71,
+   "near_ask_usd": 112893.26,
+   "near_bid_qty": 209410.88,
+   "near_ask_qty": 161735.02,
+   "near_bid_levels": 31,
+   "near_ask_levels": 26,
+   "total_near_usd": 169253.97,
+   "bid_share": 0.333,
    "share_basis": "usd",
-   "bid_share_usd": 0.3331,
-   "bid_share_qty": 0.5643,
+   "bid_share_usd": 0.333,
+   "bid_share_qty": 0.5642,
    "dominant_side": "ask",
-   "side_share": 0.6669,
+   "side_share": 0.667,
    "one_sided": false,
-   "full_bid_share_usd": 0.3311,
-   "full_total_usd": 260088.54,
+   "full_bid_share_usd": 0.331,
+   "full_total_usd": 260222.24,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 675,
+   "latency_ms": 740,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -282,14 +274,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3331,
+   "candidate_side_share": 0.333,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1396,
-  "NCAAB": 683,
-  "NBA": 808,
-  "NFL": 1072
+  "NCAAF": 1166,
+  "NCAAB": 685,
+  "NBA": 905,
+  "NFL": 823
  }
 }
