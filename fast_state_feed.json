@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-26T01:32:39.924466+00:00",
+ "generated_at": "2026-12-26T01:34:39.005255+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "2:53 - 1st Quarter",
+   "detail": "1:18 - 1st Quarter",
    "period": 1,
-   "clock": "2:53",
+   "clock": "1:18",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 23,
+     "score": 28,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 24,
+     "score": 26,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zyon Pullin loose ball foul",
-   "last_play_id": "401909100113",
+   "last_play": "Trey Lyles defensive rebound",
+   "last_play_id": "401909100130",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.568,
-    "awayWinPercentage": 0.43200000000000005
+    "homeWinPercentage": 0.618,
+    "awayWinPercentage": 0.382
    }
   },
   {
@@ -71,42 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:28:44.806266+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 20,
-   "to": 22,
-   "detail": "3:38 - 1st Quarter",
-   "last_play": "Thunder Full timeout"
-  },
-  {
-   "ts": "2026-12-26T01:28:44.806299+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "3:38 - 1st Quarter",
-   "possession": null,
-   "last_play": "Thunder Full timeout"
-  },
-  {
-   "ts": "2026-12-26T01:28:44.806317+00:00",
-   "type": "score",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "team": "Los Angeles Rams",
-   "from": 0,
-   "to": 7,
-   "detail": "8:02 - 1st Quarter",
-   "last_play": "Official Timeout at 08:02."
-  },
-  {
-   "ts": "2026-12-26T01:28:44.806323+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "8:02 - 1st Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": "Official Timeout at 08:02."
-  },
   {
    "ts": "2026-12-26T01:30:41.545535+00:00",
    "type": "play",
@@ -150,14 +114,42 @@
    "detail": "7:12 - 1st Quarter",
    "possession": "Seattle Seahawks",
    "last_play": "Official Timeout at 07:12."
+  },
+  {
+   "ts": "2026-12-26T01:34:39.002017+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 23,
+   "to": 28,
+   "detail": "1:18 - 1st Quarter",
+   "last_play": "Trey Lyles defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T01:34:39.002044+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 24,
+   "to": 26,
+   "detail": "1:18 - 1st Quarter",
+   "last_play": "Trey Lyles defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T01:34:39.002049+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "1:18 - 1st Quarter",
+   "possession": null,
+   "last_play": "Trey Lyles defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1131,
-  "NCAAB": 565,
-  "NBA": 769,
-  "NFL": 761
+  "NCAAF": 733,
+  "NCAAB": 388,
+  "NBA": 503,
+  "NFL": 903
  }
 }
