@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T02:30:39.993054+00:00",
+ "generated_at": "2026-12-26T02:32:38.851013+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "8:46 - 3rd Quarter",
+   "detail": "7:30 - 3rd Quarter",
    "period": 3,
-   "clock": "8:46",
+   "clock": "7:30",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 62,
+     "score": 65,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 60,
+     "score": 63,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Rudy Gobert defensive rebound",
-   "last_play_id": "401909100362",
+   "last_play": "Alex Caruso defensive rebound",
+   "last_play_id": "401909100378",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.686,
-    "awayWinPercentage": 0.31399999999999995
+    "homeWinPercentage": 0.649,
+    "awayWinPercentage": 0.351
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "1:18 - 2nd Quarter",
+   "detail": "0:33 - 2nd Quarter",
    "period": 2,
-   "clock": "1:18",
+   "clock": "0:33",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,26 +59,18 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "1st & 10 at LAR 31",
-   "last_play": "(Shotgun) M.Stafford pass short left to C.Daniels to LA 29 for 1 yard (E.Jones). The Replay Official reviewed the short of the line to gain ruling, and the play was REVERSED. (Shotgun) M.Stafford pass short left to C.Daniels to LA 31 for 3 yards (E.Jones).",
-   "last_play_id": "4018731431707",
+   "down_distance": "1st & 10 at SEA 37",
+   "last_play": "Timeout #1 by LA at 00:33.",
+   "last_play_id": "4018731431823",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6586,
-    "awayWinPercentage": 0.34140000000000004,
+    "homeWinPercentage": 0.5628,
+    "awayWinPercentage": 0.43720000000000003,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:26:40.493616+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "11:57 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Jared McCain enters the game for Nique Clifford"
-  },
   {
    "ts": "2026-12-26T02:28:42.950949+00:00",
    "type": "score",
@@ -150,14 +142,50 @@
    "detail": "1:18 - 2nd Quarter",
    "possession": "Los Angeles Rams",
    "last_play": "(Shotgun) M.Stafford pass short left to C.Daniels to LA 29 for 1 yard (E.Jones). The Replay Official reviewed the short of the line to gain ruling, and the play was REVERSED. (Shotgun) M.Stafford pass short left to C.Daniels to LA 31 for 3 yards (E.Jones)."
+  },
+  {
+   "ts": "2026-12-26T02:32:38.845973+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 62,
+   "to": 65,
+   "detail": "7:30 - 3rd Quarter",
+   "last_play": "Alex Caruso defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T02:32:38.846001+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 60,
+   "to": 63,
+   "detail": "7:30 - 3rd Quarter",
+   "last_play": "Alex Caruso defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T02:32:38.846005+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "7:30 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Alex Caruso defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T02:32:38.846011+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "0:33 - 2nd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": "Timeout #1 by LA at 00:33."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1032,
-  "NCAAB": 516,
-  "NBA": 558,
-  "NFL": 929
+  "NCAAF": 902,
+  "NCAAB": 552,
+  "NBA": 693,
+  "NFL": 661
  }
 }
