@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:00:40.439240+00:00",
+ "generated_at": "2026-12-26T19:02:43.578752+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,14 +26,14 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "#90 J.Kleather field goal attempt from 33 yards GOOD (LS: #60 E.Boutorwick), clock 10:16",
-   "last_play_id": "401874417428",
+   "down_distance": "1st & 10 at UVA 21",
+   "last_play": "#90 J.Kleather kickoff 40 yards to the UVA25 muffed by #0 X.Brown at UVA25 recovered by UVA #4 J.Gibson at UVA21, End Of Play",
+   "last_play_id": "401874417431",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6527,
-    "awayWinPercentage": 0.34730000000000005,
-    "secondsLeft": 1800
+    "homeWinPercentage": 0.6605,
+    "awayWinPercentage": 0.3395,
+    "secondsLeft": 1512
    }
   },
   {
@@ -47,7 +47,7 @@
     {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "score": 47,
+     "score": 49,
      "home_away": "home",
      "id": "27"
     },
@@ -61,24 +61,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Robert Williams III makes tip shot",
-   "last_play_id": "401910187307",
+   "last_play": "Trail Blazers Full timeout",
+   "last_play_id": "401910187316",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.484,
-    "awayWinPercentage": 0.516
+    "homeWinPercentage": 0.516,
+    "awayWinPercentage": 0.484
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T18:56:39.799550+00:00",
-   "type": "play",
-   "game": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "11:33 - 3rd Quarter",
-   "possession": "Northwestern Wildcats",
-   "last_play": "Shotgun #6 J.Himon II rush right for 11 yards loss to the UVA19 (#7 J.Persinger)"
-  },
   {
    "ts": "2026-12-26T18:58:39.209908+00:00",
    "type": "score",
@@ -142,6 +134,32 @@
    "detail": "5:09 - 2nd Quarter",
    "possession": null,
    "last_play": "Robert Williams III makes tip shot"
+  },
+  {
+   "ts": "2026-12-26T19:02:42.694085+00:00",
+   "type": "play",
+   "game": "Virginia Cavaliers at Northwestern Wildcats",
+   "detail": "10:16 - 3rd Quarter",
+   "possession": null,
+   "last_play": "#90 J.Kleather kickoff 40 yards to the UVA25 muffed by #0 X.Brown at UVA25 recovered by UVA #4 J.Gibson at UVA21, End Of Play"
+  },
+  {
+   "ts": "2026-12-26T19:02:42.694114+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Washington Wizards",
+   "team": "Washington Wizards",
+   "from": 47,
+   "to": 49,
+   "detail": "5:09 - 2nd Quarter",
+   "last_play": "Trail Blazers Full timeout"
+  },
+  {
+   "ts": "2026-12-26T19:02:42.694120+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Washington Wizards",
+   "detail": "5:09 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Trail Blazers Full timeout"
   }
  ],
  "price_velocity": [],
@@ -150,18 +168,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T19:00:39.793399+00:00",
+   "ts": "2026-12-26T19:02:42.716901+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 145738.75,
-   "near_ask_usd": 2169088.21,
-   "near_bid_qty": 553899.3,
-   "near_ask_qty": 3098476.6,
+   "near_bid_usd": 145761.26,
+   "near_ask_usd": 2169051.92,
+   "near_bid_qty": 553983.6,
+   "near_ask_qty": 3098425.42,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2314826.97,
+   "total_near_usd": 2314813.18,
    "bid_share": 0.063,
    "share_basis": "usd",
    "bid_share_usd": 0.063,
@@ -169,12 +187,12 @@
    "dominant_side": "ask",
    "side_share": 0.937,
    "one_sided": false,
-   "full_bid_share_usd": 0.0938,
-   "full_total_usd": 2798956.76,
+   "full_bid_share_usd": 0.0939,
+   "full_total_usd": 2798942.97,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 645,
+   "latency_ms": 861,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -190,7 +208,7 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T19:00:39.793926+00:00",
+   "ts": "2026-12-26T19:02:42.717542+00:00",
    "best_bid": 0.282,
    "best_ask": 0.285,
    "spread": 0.003,
@@ -210,11 +228,11 @@
    "side_share": 0.6941,
    "one_sided": false,
    "full_bid_share_usd": 0.3079,
-   "full_total_usd": 288407.99,
+   "full_total_usd": 288406.79,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 563,
+   "latency_ms": 364,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -229,9 +247,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1173,
-  "NCAAB": 753,
-  "NBA": 756,
-  "NFL": 1160
+  "NCAAF": 1211,
+  "NCAAB": 590,
+  "NBA": 913,
+  "NFL": 1055
  }
 }
