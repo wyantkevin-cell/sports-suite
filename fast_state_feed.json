@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T04:14:40.718759+00:00",
+ "generated_at": "2026-12-26T04:16:41.455526+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "End of 1st Quarter",
-   "period": 1,
-   "clock": "0.0",
+   "detail": "10:40 - 2nd Quarter",
+   "period": 2,
+   "clock": "10:40",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -20,19 +20,19 @@
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 24,
+     "score": 26,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 1st Quarter",
-   "last_play_id": "401909101199",
+   "last_play": "Bryce Hopkins offensive rebound",
+   "last_play_id": "401909101224",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.634,
-    "awayWinPercentage": 0.366
+    "homeWinPercentage": 0.569,
+    "awayWinPercentage": 0.43100000000000005
    }
   },
   {
@@ -53,15 +53,15 @@
     {
      "name": "Los Angeles Rams",
      "abbr": "LAR",
-     "score": 10,
+     "score": 13,
      "home_away": "away",
      "id": "14"
     }
    ],
-   "possession": "Los Angeles Rams",
-   "down_distance": "3rd & 11 at SEA 33",
-   "last_play": "(No Huddle) M.Stafford spiked the ball to stop the clock.",
-   "last_play_id": "4018731433946",
+   "possession": null,
+   "down_distance": "1st & 10 at LAR 45",
+   "last_play": "B.McManus kicks onside -999 yards from LA 35 to . C.Kupp (didn't try to advance) to LA 45 for -10 yards.",
+   "last_play_id": "4018731433989",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -71,34 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:10:49.015273+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 26,
-   "to": 29,
-   "detail": "17.6 - 1st Quarter",
-   "last_play": "Kris Dunn personal foul"
-  },
-  {
-   "ts": "2026-12-26T04:10:49.015305+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 21,
-   "to": 24,
-   "detail": "17.6 - 1st Quarter",
-   "last_play": "Kris Dunn personal foul"
-  },
-  {
-   "ts": "2026-12-26T04:10:49.015309+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "17.6 - 1st Quarter",
-   "possession": null,
-   "last_play": "Kris Dunn personal foul"
-  },
   {
    "ts": "2026-12-26T04:12:45.500866+00:00",
    "type": "score",
@@ -132,14 +104,50 @@
    "detail": "0:18 - 4th Quarter",
    "possession": "Los Angeles Rams",
    "last_play": "(No Huddle) M.Stafford spiked the ball to stop the clock."
+  },
+  {
+   "ts": "2026-12-26T04:16:41.446538+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 24,
+   "to": 26,
+   "detail": "10:40 - 2nd Quarter",
+   "last_play": "Bryce Hopkins offensive rebound"
+  },
+  {
+   "ts": "2026-12-26T04:16:41.446567+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "10:40 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Bryce Hopkins offensive rebound"
+  },
+  {
+   "ts": "2026-12-26T04:16:41.446574+00:00",
+   "type": "score",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "team": "Los Angeles Rams",
+   "from": 10,
+   "to": 13,
+   "detail": "0:18 - 4th Quarter",
+   "last_play": "B.McManus kicks onside -999 yards from LA 35 to . C.Kupp (didn't try to advance) to LA 45 for -10 yards."
+  },
+  {
+   "ts": "2026-12-26T04:16:41.446578+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "0:18 - 4th Quarter",
+   "possession": null,
+   "last_play": "B.McManus kicks onside -999 yards from LA 35 to . C.Kupp (didn't try to advance) to LA 45 for -10 yards."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1942,
-  "NCAAB": 921,
-  "NBA": 866,
-  "NFL": 1079
+  "NCAAF": 1341,
+  "NCAAB": 1399,
+  "NBA": 1660,
+  "NFL": 1856
  }
 }
