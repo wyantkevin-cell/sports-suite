@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T02:52:41.997760+00:00",
+ "generated_at": "2026-12-26T02:54:42.583690+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "31.0 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "31.0",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Thunder offensive team rebound",
-   "last_play_id": "401909100484",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401909100498",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.454,
-    "awayWinPercentage": 0.546
+    "homeWinPercentage": 0.472,
+    "awayWinPercentage": 0.528
    }
   },
   {
@@ -71,14 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:48:43.353307+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "2:49 - 3rd Quarter",
-   "possession": null,
-   "last_play": "LaMelo Ball enters the game for Zyon Pullin"
-  },
   {
    "ts": "2026-12-26T02:50:46.767977+00:00",
    "type": "score",
@@ -124,14 +116,22 @@
    "detail": "31.0 - 3rd Quarter",
    "possession": null,
    "last_play": "Thunder offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T02:54:42.578679+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1247,
-  "NCAAB": 701,
-  "NBA": 678,
-  "NFL": 604
+  "NCAAF": 1066,
+  "NCAAB": 630,
+  "NBA": 664,
+  "NFL": 1146
  }
 }
