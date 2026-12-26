@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T01:48:40.449573+00:00",
+ "generated_at": "2026-12-26T01:50:40.161167+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "8:40 - 2nd Quarter",
+   "detail": "7:12 - 2nd Quarter",
    "period": 2,
-   "clock": "8:40",
+   "clock": "7:12",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 42,
+     "score": 44,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 33,
+     "score": 40,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Alex Caruso makes free throw 1 of 3",
-   "last_play_id": "401909100201",
+   "last_play": "Nikola Topic defensive rebound",
+   "last_play_id": "401909100221",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.811,
-    "awayWinPercentage": 0.18899999999999995
+    "homeWinPercentage": 0.787,
+    "awayWinPercentage": 0.21299999999999997
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "1:09 - 1st Quarter",
+   "detail": "0:32 - 1st Quarter",
    "period": 1,
-   "clock": "1:09",
+   "clock": "0:32",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -58,55 +58,19 @@
      "id": "14"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at LAR 31",
-   "last_play": "J.Myers kicks 61 yards from SEA 35 to LA 4. R.Rivers to LA 31 for 27 yards (B.Russell).",
-   "last_play_id": "401873143768",
+   "possession": "Los Angeles Rams",
+   "down_distance": "3rd & 17 at LAR 24",
+   "last_play": " (Shotgun) K.Williams up the middle to LA 24 for 3 yards (D.Thomas).",
+   "last_play_id": "401873143866",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4035,
-    "awayWinPercentage": 0.5965,
+    "homeWinPercentage": 0.4552,
+    "awayWinPercentage": 0.5448,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:44:37.274854+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 35,
-   "to": 37,
-   "detail": "10:30 - 2nd Quarter",
-   "last_play": "Nikola Topic shooting foul"
-  },
-  {
-   "ts": "2026-12-26T01:44:37.274882+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 26,
-   "to": 30,
-   "detail": "10:30 - 2nd Quarter",
-   "last_play": "Nikola Topic shooting foul"
-  },
-  {
-   "ts": "2026-12-26T01:44:37.274887+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "10:30 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Nikola Topic shooting foul"
-  },
-  {
-   "ts": "2026-12-26T01:44:37.274892+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "1:20 - 1st Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": " (Shotgun) S.Darnold pass incomplete deep middle to C.Kupp."
-  },
   {
    "ts": "2026-12-26T01:46:39.372813+00:00",
    "type": "score",
@@ -168,14 +132,50 @@
    "detail": "1:09 - 1st Quarter",
    "possession": null,
    "last_play": "J.Myers kicks 61 yards from SEA 35 to LA 4. R.Rivers to LA 31 for 27 yards (B.Russell)."
+  },
+  {
+   "ts": "2026-12-26T01:50:40.155238+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 42,
+   "to": 44,
+   "detail": "7:12 - 2nd Quarter",
+   "last_play": "Nikola Topic defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T01:50:40.155268+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 33,
+   "to": 40,
+   "detail": "7:12 - 2nd Quarter",
+   "last_play": "Nikola Topic defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T01:50:40.155274+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "7:12 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Nikola Topic defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T01:50:40.155281+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "0:32 - 1st Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " (Shotgun) K.Williams up the middle to LA 24 for 3 yards (D.Thomas)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1426,
-  "NCAAB": 752,
-  "NBA": 1022,
-  "NFL": 889
+  "NCAAF": 914,
+  "NCAAB": 596,
+  "NBA": 518,
+  "NFL": 908
  }
 }
