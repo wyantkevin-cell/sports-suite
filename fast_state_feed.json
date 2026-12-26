@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T03:48:42.126794+00:00",
+ "generated_at": "2026-12-26T03:50:40.281713+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "8:51 - 1st Quarter",
+   "detail": "8:11 - 1st Quarter",
    "period": 1,
-   "clock": "8:51",
+   "clock": "8:11",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 6,
+     "score": 8,
      "home_away": "home",
      "id": "9"
     },
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nikola Jokic defensive rebound",
-   "last_play_id": "40190910135",
+   "last_play": "Georges Niang enters the game for Brandin Podziemski",
+   "last_play_id": "40190910153",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.575,
-    "awayWinPercentage": 0.42500000000000004
+    "homeWinPercentage": 0.671,
+    "awayWinPercentage": 0.32899999999999996
    }
   },
   {
@@ -59,13 +59,13 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "1st & 10 at LAR 24",
-   "last_play": "Official Timeout at 08:40.",
-   "last_play_id": "4018731433262",
+   "down_distance": "1st & 10 at LAR 37",
+   "last_play": " M.Stafford pass short right to K.Mumpfield ran ob at LA 37 for 13 yards.",
+   "last_play_id": "4018731433269",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8226,
-    "awayWinPercentage": 0.1774,
+    "homeWinPercentage": 0.8038,
+    "awayWinPercentage": 0.19620000000000004,
     "secondsLeft": 0
    }
   }
@@ -122,14 +122,40 @@
    "detail": "8:40 - 4th Quarter",
    "possession": "Los Angeles Rams",
    "last_play": "Official Timeout at 08:40."
+  },
+  {
+   "ts": "2026-12-26T03:50:40.275094+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 6,
+   "to": 8,
+   "detail": "8:11 - 1st Quarter",
+   "last_play": "Georges Niang enters the game for Brandin Podziemski"
+  },
+  {
+   "ts": "2026-12-26T03:50:40.275136+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "8:11 - 1st Quarter",
+   "possession": null,
+   "last_play": "Georges Niang enters the game for Brandin Podziemski"
+  },
+  {
+   "ts": "2026-12-26T03:50:40.275144+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "8:40 - 4th Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " M.Stafford pass short right to K.Mumpfield ran ob at LA 37 for 13 yards."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1327,
-  "NCAAB": 1027,
-  "NBA": 1141,
-  "NFL": 1358
+  "NCAAF": 1711,
+  "NCAAB": 880,
+  "NBA": 1077,
+  "NFL": 619
  }
 }
