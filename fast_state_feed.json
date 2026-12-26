@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-26T02:26:40.499215+00:00",
+ "generated_at": "2026-12-26T02:28:42.962444+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "11:57 - 3rd Quarter",
+   "detail": "10:30 - 3rd Quarter",
    "period": 3,
-   "clock": "11:57",
+   "clock": "10:30",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 56,
+     "score": 58,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 52,
+     "score": 56,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jared McCain enters the game for Nique Clifford",
-   "last_play_id": "401909100335",
+   "last_play": "Ayo Dosunmu out of bounds lost ball turnover",
+   "last_play_id": "401909100349",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.726,
-    "awayWinPercentage": 0.274
+    "homeWinPercentage": 0.655,
+    "awayWinPercentage": 0.345
    }
   },
   {
@@ -58,11 +58,16 @@
      "id": "14"
     }
    ],
-   "possession": "Seattle Seahawks",
-   "down_distance": null,
-   "last_play": "(Jason Myers Kick)",
-   "last_play_id": "-560412",
-   "win_prob": {}
+   "possession": "Los Angeles Rams",
+   "down_distance": "2nd & 10 at LAR 20",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short right to K.Williams.",
+   "last_play_id": "4018731431659",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.5481,
+    "awayWinPercentage": 0.45189999999999997,
+    "secondsLeft": 0
+   }
   }
  ],
  "events": [
@@ -91,14 +96,50 @@
    "detail": "11:57 - 3rd Quarter",
    "possession": null,
    "last_play": "Jared McCain enters the game for Nique Clifford"
+  },
+  {
+   "ts": "2026-12-26T02:28:42.950949+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 56,
+   "to": 58,
+   "detail": "10:30 - 3rd Quarter",
+   "last_play": "Ayo Dosunmu out of bounds lost ball turnover"
+  },
+  {
+   "ts": "2026-12-26T02:28:42.950977+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 52,
+   "to": 56,
+   "detail": "10:30 - 3rd Quarter",
+   "last_play": "Ayo Dosunmu out of bounds lost ball turnover"
+  },
+  {
+   "ts": "2026-12-26T02:28:42.950981+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "10:30 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Ayo Dosunmu out of bounds lost ball turnover"
+  },
+  {
+   "ts": "2026-12-26T02:28:42.950986+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "1:57 - 2nd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short right to K.Williams."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1156,
-  "NCAAB": 646,
-  "NBA": 1061,
-  "NFL": 782
+  "NCAAF": 1323,
+  "NCAAB": 636,
+  "NBA": 953,
+  "NFL": 1172
  }
 }
