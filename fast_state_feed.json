@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T21:54:40.272104+00:00",
+ "generated_at": "2026-12-26T21:56:39.917223+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874418",
    "name": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "1:01 - 3rd Quarter",
+   "detail": "0:58 - 3rd Quarter",
    "period": 3,
-   "clock": "1:01",
+   "clock": "0:58",
    "teams": [
     {
      "name": "Pittsburgh Panthers",
@@ -25,24 +25,24 @@
      "id": "256"
     }
    ],
-   "possession": "Pittsburgh Panthers",
-   "down_distance": "4th & Goal at JMU 6",
-   "last_play": "Shotgun #12 B.Jackson pass incomplete short left to #87 D.McCray thrown to JMU00 broken up by #15 J.Hooten",
-   "last_play_id": "401874418616",
+   "possession": "James Madison Dukes",
+   "down_distance": "1st & 10 at JMU 30",
+   "last_play": "No Huddle-Shotgun #34 S.Cromwell rush left for 10 yards gain to the JMU30 (#15 T.Forney), out of bounds, 1ST DOWN",
+   "last_play_id": "401874418624",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1363,
-    "awayWinPercentage": 0.8637,
-    "secondsLeft": 966
+    "homeWinPercentage": 0.0708,
+    "awayWinPercentage": 0.9292,
+    "secondsLeft": 958
    }
   },
   {
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "1:09 - 2nd Quarter",
+   "detail": "0:55 - 2nd Quarter",
    "period": 2,
-   "clock": "1:09",
+   "clock": "0:55",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -59,15 +59,15 @@
      "id": "356"
     }
    ],
-   "possession": "Illinois Fighting Illini",
-   "down_distance": null,
-   "last_play": "Timeout North Carolina, clock 01:09",
-   "last_play_id": "401874419349",
+   "possession": "North Carolina Tar Heels",
+   "down_distance": "1st & 10 at UNC 10",
+   "last_play": "(01:06) #81 L.Rau punt 36 yards to the Heels10 fair catch by #2 T.Kekahuna at Heels10",
+   "last_play_id": "401874419347",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3145,
-    "awayWinPercentage": 0.6855,
-    "secondsLeft": 1869
+    "homeWinPercentage": 0.3006,
+    "awayWinPercentage": 0.6994,
+    "secondsLeft": 1862
    }
   },
   {
@@ -139,38 +139,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T21:50:39.925810+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "3:12 - 3rd Quarter",
-   "possession": "Pittsburgh Panthers",
-   "last_play": "Shotgun #12 B.Jackson pass incomplete short right to #9 J.Turner thrown to JMU08"
-  },
-  {
-   "ts": "2026-12-26T21:50:39.925887+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "1:42 - 2nd Quarter",
-   "possession": "Illinois Fighting Illini",
-   "last_play": "(01:46) No Huddle-Shotgun #12 D.Eisenmenger pass complete short left to #10 T.Robinson caught at Illini43, for 9 yards to the Illini46 (#30 J.Hart), out of bounds"
-  },
-  {
-   "ts": "2026-12-26T21:50:39.925901+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "11:02 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T21:50:39.925912+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "4:55 - 1st Quarter",
-   "possession": "Indianapolis Colts",
-   "last_play": " (Shotgun) A.Richardson pass short right to A.Gould to CIN 8 for 17 yards (J.Newton)."
-  },
   {
    "ts": "2026-12-26T21:52:41.099383+00:00",
    "type": "play",
@@ -266,6 +234,22 @@
    "detail": "4:09 - 1st Quarter",
    "possession": "Indianapolis Colts",
    "last_play": "Official Timeout at 04:09."
+  },
+  {
+   "ts": "2026-12-26T21:56:39.130822+00:00",
+   "type": "play",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "detail": "0:58 - 3rd Quarter",
+   "possession": "James Madison Dukes",
+   "last_play": "No Huddle-Shotgun #34 S.Cromwell rush left for 10 yards gain to the JMU30 (#15 T.Forney), out of bounds, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-26T21:56:39.130849+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "0:55 - 2nd Quarter",
+   "possession": "North Carolina Tar Heels",
+   "last_play": "(01:06) #81 L.Rau punt 36 yards to the Heels10 fair catch by #2 T.Kekahuna at Heels10"
   }
  ],
  "price_velocity": [],
@@ -274,18 +258,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T21:54:39.457721+00:00",
+   "ts": "2026-12-26T21:56:39.151194+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 160256.37,
-   "near_ask_usd": 2823375.58,
-   "near_bid_qty": 611766.61,
-   "near_ask_qty": 4034441.12,
+   "near_bid_usd": 160261.62,
+   "near_ask_usd": 2823389.86,
+   "near_bid_qty": 611787.61,
+   "near_ask_qty": 4034462.12,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2983631.94,
+   "total_near_usd": 2983651.47,
    "bid_share": 0.0537,
    "share_basis": "usd",
    "bid_share_usd": 0.0537,
@@ -293,12 +277,12 @@
    "dominant_side": "ask",
    "side_share": 0.9463,
    "one_sided": false,
-   "full_bid_share_usd": 0.0865,
-   "full_total_usd": 3525329.5,
+   "full_bid_share_usd": 0.0866,
+   "full_total_usd": 3525349.03,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 381,
+   "latency_ms": 765,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -314,31 +298,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T21:54:39.458192+00:00",
+   "ts": "2026-12-26T21:56:39.151658+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 57554.41,
-   "near_ask_usd": 122488.65,
-   "near_bid_qty": 213881.31,
-   "near_ask_qty": 175294.72,
+   "near_bid_usd": 57340.56,
+   "near_ask_usd": 118247.94,
+   "near_bid_qty": 213109.31,
+   "near_ask_qty": 169256.72,
    "near_bid_levels": 31,
-   "near_ask_levels": 26,
-   "total_near_usd": 180043.06,
-   "bid_share": 0.3197,
+   "near_ask_levels": 28,
+   "total_near_usd": 175588.5,
+   "bid_share": 0.3266,
    "share_basis": "usd",
-   "bid_share_usd": 0.3197,
-   "bid_share_qty": 0.5496,
+   "bid_share_usd": 0.3266,
+   "bid_share_qty": 0.5573,
    "dominant_side": "ask",
-   "side_share": 0.6803,
+   "side_share": 0.6734,
    "one_sided": false,
-   "full_bid_share_usd": 0.3248,
-   "full_total_usd": 269441.04,
+   "full_bid_share_usd": 0.3286,
+   "full_total_usd": 265663.69,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 813,
+   "latency_ms": 549,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -348,14 +332,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3197,
+   "candidate_side_share": 0.3266,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1306,
-  "NCAAB": 539,
-  "NBA": 531,
-  "NFL": 1253
+  "NCAAF": 806,
+  "NCAAB": 1258,
+  "NBA": 818,
+  "NFL": 611
  }
 }
