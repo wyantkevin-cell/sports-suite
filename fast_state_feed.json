@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T02:44:40.330264+00:00",
+ "generated_at": "2026-12-26T02:46:39.273705+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "3:03 - 3rd Quarter",
+   "detail": "2:50 - 3rd Quarter",
    "period": 3,
-   "clock": "3:03",
+   "clock": "2:50",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Aday Mara defensive rebound",
-   "last_play_id": "401909100444",
+   "last_play": "Thunder Full timeout",
+   "last_play_id": "401909100446",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.338,
-    "awayWinPercentage": 0.6619999999999999
+    "homeWinPercentage": 0.336,
+    "awayWinPercentage": 0.6639999999999999
    }
   },
   {
@@ -71,42 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:40:40.005678+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 66,
-   "to": 68,
-   "detail": "5:19 - 3rd Quarter",
-   "last_play": "Rudy Gobert lost ball turnover (Micah Peavy steals)"
-  },
-  {
-   "ts": "2026-12-26T02:40:40.005709+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 65,
-   "to": 72,
-   "detail": "5:19 - 3rd Quarter",
-   "last_play": "Rudy Gobert lost ball turnover (Micah Peavy steals)"
-  },
-  {
-   "ts": "2026-12-26T02:40:40.005713+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "5:19 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Rudy Gobert lost ball turnover (Micah Peavy steals)"
-  },
-  {
-   "ts": "2026-12-26T02:40:40.005719+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "0:07 - 2nd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " (Shotgun) M.Stafford pass incomplete short right to K.Mumpfield."
-  },
   {
    "ts": "2026-12-26T02:42:39.519646+00:00",
    "type": "score",
@@ -180,14 +144,22 @@
    "detail": "3:03 - 3rd Quarter",
    "possession": null,
    "last_play": "Aday Mara defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T02:46:39.265814+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "2:50 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Thunder Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1168,
-  "NCAAB": 658,
-  "NBA": 569,
-  "NFL": 668
+  "NCAAF": 1180,
+  "NCAAB": 634,
+  "NBA": 539,
+  "NFL": 695
  }
 }
