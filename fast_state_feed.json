@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T22:30:40.066380+00:00",
+ "generated_at": "2026-12-26T22:32:44.730136+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874418",
    "name": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "3:58 - 4th Quarter",
+   "detail": "2:15 - 4th Quarter",
    "period": 4,
-   "clock": "3:58",
+   "clock": "2:15",
    "teams": [
     {
      "name": "Pittsburgh Panthers",
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "Pittsburgh Panthers",
-   "down_distance": "1st & 10 at PITT 41",
-   "last_play": "No Huddle-Shotgun #16 C.Dailey pass complete short middle to #11 L.Wright caught at UP 34, for 12 yards to the UP 41 (#11 L.Dues), 1ST DOWN",
-   "last_play_id": "401874418752",
+   "down_distance": "3rd & 23 at PITT 16",
+   "last_play": "Shotgun #16 C.Dailey pass incomplete short middle to #86 C.Kent thrown to UP 30 broken up by #14 K.Flowe QB hurried by #8 A.Thomas and #9 K.Simpson",
+   "last_play_id": "401874418763",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0057,
-    "awayWinPercentage": 0.9943,
+    "homeWinPercentage": 0.001,
+    "awayWinPercentage": 0.999,
     "secondsLeft": 245
    }
   },
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "12:03 - 3rd Quarter",
+   "detail": "11:20 - 3rd Quarter",
    "period": 3,
-   "clock": "12:03",
+   "clock": "11:20",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -59,52 +59,57 @@
      "id": "356"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(E. Moczulski KICK)",
-   "last_play_id": "-90057820",
-   "win_prob": {}
+   "possession": "North Carolina Tar Heels",
+   "down_distance": "3rd & 3 at UNC 32",
+   "last_play": "(11:27) Shotgun #3 T.Burgess pass complete short left to #1 J.Shipp caught at Heels30, for 5 yards to the Heels32 (#26 I.Kante)",
+   "last_play_id": "401874419434",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.1281,
+    "awayWinPercentage": 0.8719,
+    "secondsLeft": 1580
+   }
   },
   {
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "7:39 - 4th Quarter",
+   "detail": "5:50 - 4th Quarter",
    "period": 4,
-   "clock": "7:39",
+   "clock": "5:50",
    "teams": [
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 99,
+     "score": 103,
      "home_away": "home",
      "id": "1"
     },
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 97,
+     "score": 100,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Hawks offensive team rebound",
-   "last_play_id": "401910188529",
+   "last_play": "Naz Reid misses shot",
+   "last_play_id": "401910188540",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.686,
-    "awayWinPercentage": 0.31399999999999995
+    "homeWinPercentage": 0.781,
+    "awayWinPercentage": 0.21899999999999997
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910189",
    "name": "Indiana Pacers at Utah Jazz",
-   "detail": "3:16 - 1st Quarter",
+   "detail": "2:46 - 1st Quarter",
    "period": 1,
-   "clock": "3:16",
+   "clock": "2:46",
    "teams": [
     {
      "name": "Utah Jazz",
@@ -116,19 +121,19 @@
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 20,
+     "score": 22,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Pacers Full timeout",
-   "last_play_id": "401910189134",
+   "last_play": "T.J. McConnell makes 14-foot pullup jump shot",
+   "last_play_id": "401910189137",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.242,
-    "awayWinPercentage": 0.758
+    "homeWinPercentage": 0.222,
+    "awayWinPercentage": 0.778
    }
   },
   {
@@ -167,86 +172,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T22:26:38.148014+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "3:58 - 4th Quarter",
-   "possession": "Pittsburgh Panthers",
-   "last_play": "Shotgun #12 B.Jackson pass incomplete short middle to #7 M.Knight thrown to UP 30 QB hurried by #98 T.Schmidt"
-  },
-  {
-   "ts": "2026-12-26T22:26:38.148043+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "team": "Illinois Fighting Illini",
-   "from": 14,
-   "to": 20,
-   "detail": "12:03 - 3rd Quarter",
-   "last_play": "(12:08) Shotgun #12 D.Eisenmenger pass complete short left to #88 D.Stoffel caught at Heels00, for 7 yards to the Heels00 TOUCHDOWN, clock 12:03"
-  },
-  {
-   "ts": "2026-12-26T22:26:38.148047+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "12:03 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(12:08) Shotgun #12 D.Eisenmenger pass complete short left to #88 D.Stoffel caught at Heels00, for 7 yards to the Heels00 TOUCHDOWN, clock 12:03"
-  },
-  {
-   "ts": "2026-12-26T22:26:38.148051+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 96,
-   "to": 98,
-   "detail": "8:01 - 4th Quarter",
-   "last_play": "Hornets Full timeout"
-  },
-  {
-   "ts": "2026-12-26T22:26:38.148055+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "8:01 - 4th Quarter",
-   "possession": null,
-   "last_play": "Hornets Full timeout"
-  },
-  {
-   "ts": "2026-12-26T22:26:38.148058+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Utah Jazz",
-   "team": "Utah Jazz",
-   "from": 6,
-   "to": 8,
-   "detail": "4:33 - 1st Quarter",
-   "last_play": "Johnny Furphy makes 3-foot shot"
-  },
-  {
-   "ts": "2026-12-26T22:26:38.148060+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Utah Jazz",
-   "team": "Indiana Pacers",
-   "from": 16,
-   "to": 18,
-   "detail": "4:33 - 1st Quarter",
-   "last_play": "Johnny Furphy makes 3-foot shot"
-  },
-  {
-   "ts": "2026-12-26T22:26:38.148062+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Utah Jazz",
-   "detail": "4:33 - 1st Quarter",
-   "possession": null,
-   "last_play": "Johnny Furphy makes 3-foot shot"
-  },
-  {
-   "ts": "2026-12-26T22:26:38.148065+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "5:44 - 2nd Quarter",
-   "possession": null,
-   "last_play": "S.Shrader kicks 64 yards from IND 35 to CIN 1. D.Meyers to 50 for 49 yards (J.Edwards)."
-  },
   {
    "ts": "2026-12-26T22:28:40.066180+00:00",
    "type": "score",
@@ -358,6 +283,68 @@
    "detail": "2:38 - 2nd Quarter",
    "possession": "Cincinnati Bengals",
    "last_play": "Official Timeout at 02:38."
+  },
+  {
+   "ts": "2026-12-26T22:32:44.036631+00:00",
+   "type": "play",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "detail": "2:15 - 4th Quarter",
+   "possession": "Pittsburgh Panthers",
+   "last_play": "Shotgun #16 C.Dailey pass incomplete short middle to #86 C.Kent thrown to UP 30 broken up by #14 K.Flowe QB hurried by #8 A.Thomas and #9 K.Simpson"
+  },
+  {
+   "ts": "2026-12-26T22:32:44.036668+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "11:20 - 3rd Quarter",
+   "possession": "North Carolina Tar Heels",
+   "last_play": "(11:27) Shotgun #3 T.Burgess pass complete short left to #1 J.Shipp caught at Heels30, for 5 yards to the Heels32 (#26 I.Kante)"
+  },
+  {
+   "ts": "2026-12-26T22:32:44.036673+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Atlanta Hawks",
+   "from": 99,
+   "to": 103,
+   "detail": "5:50 - 4th Quarter",
+   "last_play": "Naz Reid misses shot"
+  },
+  {
+   "ts": "2026-12-26T22:32:44.036689+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Charlotte Hornets",
+   "from": 97,
+   "to": 100,
+   "detail": "5:50 - 4th Quarter",
+   "last_play": "Naz Reid misses shot"
+  },
+  {
+   "ts": "2026-12-26T22:32:44.036693+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "5:50 - 4th Quarter",
+   "possession": null,
+   "last_play": "Naz Reid misses shot"
+  },
+  {
+   "ts": "2026-12-26T22:32:44.036697+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Utah Jazz",
+   "team": "Indiana Pacers",
+   "from": 20,
+   "to": 22,
+   "detail": "2:46 - 1st Quarter",
+   "last_play": "T.J. McConnell makes 14-foot pullup jump shot"
+  },
+  {
+   "ts": "2026-12-26T22:32:44.036700+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Utah Jazz",
+   "detail": "2:46 - 1st Quarter",
+   "possession": null,
+   "last_play": "T.J. McConnell makes 14-foot pullup jump shot"
   }
  ],
  "price_velocity": [],
@@ -366,31 +353,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T22:30:39.343564+00:00",
+   "ts": "2026-12-26T22:32:44.064826+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 160404.37,
-   "near_ask_usd": 2836521.68,
-   "near_bid_qty": 612299.91,
-   "near_ask_qty": 4052930.81,
+   "near_bid_usd": 160412.67,
+   "near_ask_usd": 2836463.19,
+   "near_bid_qty": 612331.91,
+   "near_ask_qty": 4052847.43,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2996926.05,
+   "total_near_usd": 2996875.86,
    "bid_share": 0.0535,
    "share_basis": "usd",
    "bid_share_usd": 0.0535,
-   "bid_share_qty": 0.1312,
+   "bid_share_qty": 0.1313,
    "dominant_side": "ask",
    "side_share": 0.9465,
    "one_sided": false,
    "full_bid_share_usd": 0.0863,
-   "full_total_usd": 3538586.56,
+   "full_total_usd": 3538536.36,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 652,
+   "latency_ms": 546,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -406,31 +393,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T22:30:39.343959+00:00",
+   "ts": "2026-12-26T22:32:44.065358+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 62977.21,
-   "near_ask_usd": 151682.22,
+   "near_bid_usd": 62977.66,
+   "near_ask_usd": 151675.15,
    "near_bid_qty": 233442.66,
-   "near_ask_qty": 216398.43,
+   "near_ask_qty": 216388.43,
    "near_bid_levels": 31,
-   "near_ask_levels": 29,
-   "total_near_usd": 214659.43,
+   "near_ask_levels": 27,
+   "total_near_usd": 214652.81,
    "bid_share": 0.2934,
    "share_basis": "usd",
    "bid_share_usd": 0.2934,
-   "bid_share_qty": 0.5189,
+   "bid_share_qty": 0.519,
    "dominant_side": "ask",
    "side_share": 0.7066,
    "one_sided": false,
    "full_bid_share_usd": 0.3041,
-   "full_total_usd": 306162.25,
+   "full_total_usd": 306155.63,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 721,
+   "latency_ms": 664,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -445,9 +432,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1018,
-  "NCAAB": 933,
-  "NBA": 1024,
-  "NFL": 1051
+  "NCAAF": 1476,
+  "NCAAB": 464,
+  "NBA": 447,
+  "NFL": 994
  }
 }
