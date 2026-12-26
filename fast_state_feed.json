@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T00:04:42.245782+00:00",
+ "generated_at": "2026-12-26T00:06:42.240352+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909099",
    "name": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "2:05 - 3rd Quarter",
+   "detail": "1:06 - 3rd Quarter",
    "period": 3,
-   "clock": "2:05",
+   "clock": "1:06",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -20,19 +20,19 @@
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 91,
+     "score": 93,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jaylen Brown misses shot",
-   "last_play_id": "401909099531",
+   "last_play": "Kentavious Caldwell-Pope misses shot",
+   "last_play_id": "401909099549",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.259,
-    "awayWinPercentage": 0.741
+    "homeWinPercentage": 0.122,
+    "awayWinPercentage": 0.878
    }
   },
   {
@@ -58,45 +58,19 @@
      "id": "2"
     }
    ],
-   "possession": "Denver Broncos",
-   "down_distance": null,
-   "last_play": "Official Timeout at 10:40.",
-   "last_play_id": "4018731423441",
+   "possession": null,
+   "down_distance": "1st & 10 at BUF 29",
+   "last_play": "W.Lutz kicks 59 yards from DEN 35 to BUF 6. R.Davis to BUF 29 for 23 yards (R.Murdock; D.Key).",
+   "last_play_id": "4018731423447",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7719,
-    "awayWinPercentage": 0.22809999999999997,
+    "homeWinPercentage": 0.7567,
+    "awayWinPercentage": 0.24329999999999996,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T00:00:41.980740+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "team": "Philadelphia 76ers",
-   "from": 82,
-   "to": 84,
-   "detail": "3:49 - 3rd Quarter",
-   "last_play": "Lakers Full timeout"
-  },
-  {
-   "ts": "2026-12-26T00:00:41.980785+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "3:49 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Lakers Full timeout"
-  },
-  {
-   "ts": "2026-12-26T00:00:41.980794+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "11:25 - 4th Quarter",
-   "possession": "Denver Broncos",
-   "last_play": " (Shotgun) B.Nix pass incomplete deep left to A.Trautman."
-  },
   {
    "ts": "2026-12-26T00:02:41.199002+00:00",
    "type": "score",
@@ -160,14 +134,40 @@
    "detail": "10:40 - 4th Quarter",
    "possession": "Denver Broncos",
    "last_play": "Official Timeout at 10:40."
+  },
+  {
+   "ts": "2026-12-26T00:06:42.229202+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "team": "Philadelphia 76ers",
+   "from": 91,
+   "to": 93,
+   "detail": "1:06 - 3rd Quarter",
+   "last_play": "Kentavious Caldwell-Pope misses shot"
+  },
+  {
+   "ts": "2026-12-26T00:06:42.229230+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at Los Angeles Lakers",
+   "detail": "1:06 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Kentavious Caldwell-Pope misses shot"
+  },
+  {
+   "ts": "2026-12-26T00:06:42.229239+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "10:40 - 4th Quarter",
+   "possession": null,
+   "last_play": "W.Lutz kicks 59 yards from DEN 35 to BUF 6. R.Davis to BUF 29 for 23 yards (R.Murdock; D.Key)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1876,
-  "NCAAB": 908,
-  "NBA": 1231,
-  "NFL": 1131
+  "NCAAF": 1248,
+  "NCAAB": 1102,
+  "NBA": 777,
+  "NFL": 1213
  }
 }
