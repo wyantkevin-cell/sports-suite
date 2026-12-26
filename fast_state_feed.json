@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:36:39.704940+00:00",
+ "generated_at": "2026-12-26T02:38:40.782954+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 65,
+     "score": 66,
      "home_away": "home",
      "id": "16"
     },
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Timberwolves Full timeout",
-   "last_play_id": "401909100396",
+   "last_play": "Timberwolves offensive team rebound",
+   "last_play_id": "401909100399",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.667,
-    "awayWinPercentage": 0.33299999999999996
+    "homeWinPercentage": 0.614,
+    "awayWinPercentage": 0.386
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "0:24 - 2nd Quarter",
+   "detail": "0:12 - 2nd Quarter",
    "period": 2,
-   "clock": "0:24",
+   "clock": "0:12",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "3rd & 11 at SEA 24",
-   "last_play": " (Shotgun) M.Stafford pass short left to B.Corum pushed ob at SEA 24 for 4 yards (T.Okada).",
-   "last_play_id": "4018731431925",
+   "down_distance": "1st & 10 at SEA 13",
+   "last_play": "Timeout #2 by SEA at 00:12.",
+   "last_play_id": "4018731431974",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5536,
-    "awayWinPercentage": 0.4464,
+    "homeWinPercentage": 0.5371,
+    "awayWinPercentage": 0.4629,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:32:38.845973+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 62,
-   "to": 65,
-   "detail": "7:30 - 3rd Quarter",
-   "last_play": "Alex Caruso defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:32:38.846001+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 60,
-   "to": 63,
-   "detail": "7:30 - 3rd Quarter",
-   "last_play": "Alex Caruso defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:32:38.846005+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "7:30 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Alex Caruso defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:32:38.846011+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "0:33 - 2nd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": "Timeout #1 by LA at 00:33."
-  },
   {
    "ts": "2026-12-26T02:34:39.325779+00:00",
    "type": "score",
@@ -140,14 +104,40 @@
    "detail": "0:24 - 2nd Quarter",
    "possession": "Los Angeles Rams",
    "last_play": " (Shotgun) M.Stafford pass short left to B.Corum pushed ob at SEA 24 for 4 yards (T.Okada)."
+  },
+  {
+   "ts": "2026-12-26T02:38:40.774981+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 65,
+   "to": 66,
+   "detail": "6:54 - 3rd Quarter",
+   "last_play": "Timberwolves offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T02:38:40.775018+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "6:54 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Timberwolves offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T02:38:40.775025+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "0:12 - 2nd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": "Timeout #2 by SEA at 00:12."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1155,
-  "NCAAB": 621,
-  "NBA": 589,
-  "NFL": 740
+  "NCAAF": 1075,
+  "NCAAB": 884,
+  "NBA": 772,
+  "NFL": 841
  }
 }
