@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:56:38.590004+00:00",
+ "generated_at": "2026-12-26T01:58:42.832464+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Timberwolves offensive team rebound",
-   "last_play_id": "401909100247",
+   "last_play": "Thunder Full timeout",
+   "last_play_id": "401909100249",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.765,
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "14:08 - 2nd Quarter",
+   "detail": "12:48 - 2nd Quarter",
    "period": 2,
-   "clock": "14:08",
+   "clock": "12:48",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,44 +59,18 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "1st & 10 at SEA 13",
-   "last_play": "Official Timeout at 14:08.",
-   "last_play_id": "401873143950",
+   "down_distance": "1st & 10 at SEA 28",
+   "last_play": " (Shotgun) E.Wilson up the middle to SEA 28 for 8 yards (Q.Lake).",
+   "last_play_id": "401873143998",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4283,
-    "awayWinPercentage": 0.5717,
+    "homeWinPercentage": 0.4484,
+    "awayWinPercentage": 0.5516,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:52:40.261842+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 40,
-   "to": 42,
-   "detail": "6:36 - 2nd Quarter",
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-26T01:52:40.261864+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "6:36 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-26T01:52:40.261871+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "15:00 - 2nd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": "END QUARTER 1"
-  },
   {
    "ts": "2026-12-26T01:54:39.360909+00:00",
    "type": "play",
@@ -130,14 +104,30 @@
    "detail": "14:08 - 2nd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": "Official Timeout at 14:08."
+  },
+  {
+   "ts": "2026-12-26T01:58:42.821898+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "5:36 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Thunder Full timeout"
+  },
+  {
+   "ts": "2026-12-26T01:58:42.821926+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "12:48 - 2nd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": " (Shotgun) E.Wilson up the middle to SEA 28 for 8 yards (Q.Lake)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1130,
-  "NCAAB": 497,
-  "NBA": 965,
-  "NFL": 750
+  "NCAAF": 897,
+  "NCAAB": 601,
+  "NBA": 609,
+  "NFL": 560
  }
 }
