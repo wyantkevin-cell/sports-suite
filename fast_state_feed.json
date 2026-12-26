@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:14:38.247216+00:00",
+ "generated_at": "2026-12-26T03:16:39.188964+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "6:34 - 3rd Quarter",
+   "detail": "4:30 - 3rd Quarter",
    "period": 3,
-   "clock": "6:34",
+   "clock": "4:30",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,36 +59,18 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "3rd & 2 at SEA 35",
-   "last_play": " (Shotgun) S.Darnold pass short right to V.Jones to SEA 35 for 7 yards (J.Wallace).",
-   "last_play_id": "4018731432529",
+   "down_distance": "2nd & 2 at LAR 38",
+   "last_play": " E.Wilson right tackle to LA 38 for 8 yards (N.Landman; Q.Lake).",
+   "last_play_id": "4018731432584",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5631,
-    "awayWinPercentage": 0.43689999999999996,
+    "homeWinPercentage": 0.6286,
+    "awayWinPercentage": 0.37139999999999995,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T03:10:39.944121+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 99,
-   "to": 100,
-   "detail": "6:16 - 4th Quarter",
-   "last_play": "Kenrich Williams defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T03:10:39.944149+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "6:16 - 4th Quarter",
-   "possession": null,
-   "last_play": "Kenrich Williams defensive rebound"
-  },
   {
    "ts": "2026-12-26T03:12:40.516996+00:00",
    "type": "score",
@@ -150,14 +132,22 @@
    "detail": "6:34 - 3rd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": " (Shotgun) S.Darnold pass short right to V.Jones to SEA 35 for 7 yards (J.Wallace)."
+  },
+  {
+   "ts": "2026-12-26T03:16:39.181798+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "4:30 - 3rd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": " E.Wilson right tackle to LA 38 for 8 yards (N.Landman; Q.Lake)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 965,
-  "NCAAB": 677,
-  "NBA": 740,
-  "NFL": 728
+  "NCAAF": 1030,
+  "NCAAB": 473,
+  "NBA": 517,
+  "NFL": 985
  }
 }
