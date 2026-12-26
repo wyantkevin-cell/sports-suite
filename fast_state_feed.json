@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T01:22:48.459314+00:00",
+ "generated_at": "2026-12-26T01:24:45.068065+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "5:57 - 1st Quarter",
+   "detail": "5:21 - 1st Quarter",
    "period": 1,
-   "clock": "5:57",
+   "clock": "5:21",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Timberwolves Full timeout",
-   "last_play_id": "40190910073",
+   "last_play": "Shai Gilgeous-Alexander defensive rebound",
+   "last_play_id": "40190910083",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.648,
-    "awayWinPercentage": 0.352
+    "homeWinPercentage": 0.623,
+    "awayWinPercentage": 0.377
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "10:46 - 1st Quarter",
+   "detail": "10:05 - 1st Quarter",
    "period": 1,
-   "clock": "10:46",
+   "clock": "10:05",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,54 +59,18 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "2nd & 9 at SEA 26",
-   "last_play": " B.Corum right tackle to SEA 26 for 1 yard (U.Nwosu; L.Williams).",
-   "last_play_id": "401873143256",
+   "down_distance": "2nd & 5 at SEA 6",
+   "last_play": " (Shotgun) B.Corum right guard to SEA 6 for 5 yards (J.Love; E.Jones).",
+   "last_play_id": "401873143311",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4736,
-    "awayWinPercentage": 0.5264,
+    "homeWinPercentage": 0.424,
+    "awayWinPercentage": 0.5760000000000001,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:18:44.175812+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 10,
-   "to": 12,
-   "detail": "7:12 - 1st Quarter",
-   "last_play": "Timberwolves offensive team rebound"
-  },
-  {
-   "ts": "2026-12-26T01:18:44.175856+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 9,
-   "to": 13,
-   "detail": "7:12 - 1st Quarter",
-   "last_play": "Timberwolves offensive team rebound"
-  },
-  {
-   "ts": "2026-12-26T01:18:44.175864+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "7:12 - 1st Quarter",
-   "possession": null,
-   "last_play": "Timberwolves offensive team rebound"
-  },
-  {
-   "ts": "2026-12-26T01:18:44.175872+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "13:37 - 1st Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " J.Dedich reported in as eligible.  M.Stafford pass incomplete short left to T.Higbee (D.Lawrence) [D.Lawrence]."
-  },
   {
    "ts": "2026-12-26T01:20:44.657064+00:00",
    "type": "score",
@@ -150,14 +114,30 @@
    "detail": "10:46 - 1st Quarter",
    "possession": "Los Angeles Rams",
    "last_play": " B.Corum right tackle to SEA 26 for 1 yard (U.Nwosu; L.Williams)."
+  },
+  {
+   "ts": "2026-12-26T01:24:45.061219+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "5:21 - 1st Quarter",
+   "possession": null,
+   "last_play": "Shai Gilgeous-Alexander defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T01:24:45.061249+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "10:05 - 1st Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " (Shotgun) B.Corum right guard to SEA 6 for 5 yards (J.Love; E.Jones)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2002,
-  "NCAAB": 2659,
-  "NBA": 2302,
-  "NFL": 3037
+  "NCAAF": 1553,
+  "NCAAB": 1226,
+  "NBA": 1654,
+  "NFL": 1802
  }
 }
