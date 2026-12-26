@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:32:39.995986+00:00",
+ "generated_at": "2026-12-26T05:34:42.963702+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,44 +27,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Warriors offensive team rebound",
-   "last_play_id": "401909101576",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401909101577",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.161,
-    "awayWinPercentage": 0.839
+    "homeWinPercentage": 0.148,
+    "awayWinPercentage": 0.852
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:28:38.956226+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 72,
-   "to": 75,
-   "detail": "2:05 - 3rd Quarter",
-   "last_play": "Yaxel Lendeborg defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T05:28:38.956252+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 83,
-   "to": 85,
-   "detail": "2:05 - 3rd Quarter",
-   "last_play": "Yaxel Lendeborg defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T05:28:38.956257+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "2:05 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Yaxel Lendeborg defensive rebound"
-  },
   {
    "ts": "2026-12-26T05:30:42.088277+00:00",
    "type": "score",
@@ -120,14 +92,22 @@
    "detail": "End of 3rd Quarter",
    "possession": null,
    "last_play": "Warriors offensive team rebound"
+  },
+  {
+   "ts": "2026-12-26T05:34:42.957021+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 943,
-  "NCAAB": 583,
-  "NBA": 696,
-  "NFL": 602
+  "NCAAF": 794,
+  "NCAAB": 868,
+  "NBA": 963,
+  "NFL": 636
  }
 }
