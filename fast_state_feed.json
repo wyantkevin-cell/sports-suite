@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T01:30:41.551060+00:00",
+ "generated_at": "2026-12-26T01:32:39.924466+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "3:38 - 1st Quarter",
+   "detail": "2:53 - 1st Quarter",
    "period": 1,
-   "clock": "3:38",
+   "clock": "2:53",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 20,
+     "score": 23,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 22,
+     "score": 24,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Thunder Full timeout",
-   "last_play_id": "401909100110",
+   "last_play": "Zyon Pullin loose ball foul",
+   "last_play_id": "401909100113",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.594,
-    "awayWinPercentage": 0.406
+    "homeWinPercentage": 0.568,
+    "awayWinPercentage": 0.43200000000000005
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "8:02 - 1st Quarter",
+   "detail": "7:12 - 1st Quarter",
    "period": 1,
-   "clock": "8:02",
+   "clock": "7:12",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -58,55 +58,19 @@
      "id": "14"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at SEA 20",
-   "last_play": "J.Karty kicks 65 yards from LA 35 to landing zone to end zone, Touchback to the SEA 20.",
-   "last_play_id": "401873143396",
+   "possession": "Seattle Seahawks",
+   "down_distance": "3rd & 1 at SEA 29",
+   "last_play": "Official Timeout at 07:12.",
+   "last_play_id": "401873143456",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3736,
-    "awayWinPercentage": 0.6264000000000001,
+    "homeWinPercentage": 0.3829,
+    "awayWinPercentage": 0.6171,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:26:41.791573+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 15,
-   "to": 20,
-   "detail": "4:25 - 1st Quarter",
-   "last_play": "Shai Gilgeous-Alexander makes 24-foot running pullup jump shot"
-  },
-  {
-   "ts": "2026-12-26T01:26:41.791604+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 15,
-   "to": 20,
-   "detail": "4:25 - 1st Quarter",
-   "last_play": "Shai Gilgeous-Alexander makes 24-foot running pullup jump shot"
-  },
-  {
-   "ts": "2026-12-26T01:26:41.791611+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "4:25 - 1st Quarter",
-   "possession": null,
-   "last_play": "Shai Gilgeous-Alexander makes 24-foot running pullup jump shot"
-  },
-  {
-   "ts": "2026-12-26T01:26:41.791620+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "8:07 - 1st Quarter",
-   "possession": null,
-   "last_play": " B.Corum up the middle for 1 yard, TOUCHDOWN."
-  },
   {
    "ts": "2026-12-26T01:28:44.806266+00:00",
    "type": "score",
@@ -150,14 +114,50 @@
    "detail": "8:02 - 1st Quarter",
    "possession": null,
    "last_play": "J.Karty kicks 65 yards from LA 35 to landing zone to end zone, Touchback to the SEA 20."
+  },
+  {
+   "ts": "2026-12-26T01:32:39.920908+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 20,
+   "to": 23,
+   "detail": "2:53 - 1st Quarter",
+   "last_play": "Zyon Pullin loose ball foul"
+  },
+  {
+   "ts": "2026-12-26T01:32:39.920936+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 22,
+   "to": 24,
+   "detail": "2:53 - 1st Quarter",
+   "last_play": "Zyon Pullin loose ball foul"
+  },
+  {
+   "ts": "2026-12-26T01:32:39.920941+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "2:53 - 1st Quarter",
+   "possession": null,
+   "last_play": "Zyon Pullin loose ball foul"
+  },
+  {
+   "ts": "2026-12-26T01:32:39.920946+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "7:12 - 1st Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": "Official Timeout at 07:12."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1786,
-  "NCAAB": 1260,
-  "NBA": 2325,
-  "NFL": 975
+  "NCAAF": 1131,
+  "NCAAB": 565,
+  "NBA": 769,
+  "NFL": 761
  }
 }
