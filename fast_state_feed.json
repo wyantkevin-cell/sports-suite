@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:48:41.177908+00:00",
+ "generated_at": "2026-12-26T18:50:43.888499+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -72,24 +72,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-26T18:44:39.559628+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 36,
-   "to": 40,
-   "detail": "10:46 - 2nd Quarter",
-   "last_play": "Donovan Clingan offensive rebound"
-  },
-  {
-   "ts": "2026-12-26T18:44:39.559658+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "detail": "10:46 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Donovan Clingan offensive rebound"
-  },
-  {
    "ts": "2026-12-26T18:46:40.569053+00:00",
    "type": "score",
    "game": "Portland Trail Blazers at Washington Wizards",
@@ -132,7 +114,7 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T18:48:40.686274+00:00",
+   "ts": "2026-12-26T18:50:43.429894+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
@@ -156,7 +138,7 @@
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 434,
+   "latency_ms": 458,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -172,18 +154,18 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T18:48:40.687039+00:00",
+   "ts": "2026-12-26T18:50:43.430339+00:00",
    "best_bid": 0.282,
    "best_ask": 0.285,
    "spread": 0.003,
    "band": 0.05,
-   "near_bid_usd": 58293.58,
-   "near_ask_usd": 131076.59,
-   "near_bid_qty": 215950.17,
-   "near_ask_qty": 187350.82,
+   "near_bid_usd": 58286.14,
+   "near_ask_usd": 131062.79,
+   "near_bid_qty": 215925.39,
+   "near_ask_qty": 187330.82,
    "near_bid_levels": 29,
    "near_ask_levels": 26,
-   "total_near_usd": 189370.18,
+   "total_near_usd": 189348.93,
    "bid_share": 0.3078,
    "share_basis": "usd",
    "bid_share_usd": 0.3078,
@@ -192,11 +174,11 @@
    "side_share": 0.6922,
    "one_sided": false,
    "full_bid_share_usd": 0.3089,
-   "full_total_usd": 286500.27,
+   "full_total_usd": 286479.02,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 490,
+   "latency_ms": 429,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -211,9 +193,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1079,
-  "NCAAB": 940,
-  "NBA": 1084,
-  "NFL": 1030
+  "NCAAF": 1338,
+  "NCAAB": 559,
+  "NBA": 723,
+  "NFL": 681
  }
 }
