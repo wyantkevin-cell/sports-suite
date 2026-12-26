@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-26T04:08:44.344621+00:00",
+ "generated_at": "2026-12-26T04:10:49.020928+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "55.5 - 1st Quarter",
+   "detail": "17.6 - 1st Quarter",
    "period": 1,
-   "clock": "55.5",
+   "clock": "17.6",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 26,
+     "score": 29,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 21,
+     "score": 24,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cameron Johnson defensive rebound",
-   "last_play_id": "401909101173",
+   "last_play": "Kris Dunn personal foul",
+   "last_play_id": "401909101185",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.589,
-    "awayWinPercentage": 0.41100000000000003
+    "homeWinPercentage": 0.633,
+    "awayWinPercentage": 0.367
    }
   },
   {
@@ -71,52 +71,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:04:40.216992+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 18,
-   "to": 21,
-   "detail": "2:40 - 1st Quarter",
-   "last_play": "Nuggets Full timeout"
-  },
-  {
-   "ts": "2026-12-26T04:04:40.217020+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 19,
-   "to": 21,
-   "detail": "2:40 - 1st Quarter",
-   "last_play": "Nuggets Full timeout"
-  },
-  {
-   "ts": "2026-12-26T04:04:40.217025+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "2:40 - 1st Quarter",
-   "possession": null,
-   "last_play": "Nuggets Full timeout"
-  },
-  {
-   "ts": "2026-12-26T04:04:40.217030+00:00",
-   "type": "score",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "team": "Seattle Seahawks",
-   "from": 17,
-   "to": 20,
-   "detail": "2:53 - 4th Quarter",
-   "last_play": " J.Myers 39 yard field goal is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson."
-  },
-  {
-   "ts": "2026-12-26T04:04:40.217033+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "2:53 - 4th Quarter",
-   "possession": null,
-   "last_play": " J.Myers 39 yard field goal is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson."
-  },
   {
    "ts": "2026-12-26T04:06:43.129415+00:00",
    "type": "play",
@@ -158,14 +112,42 @@
    "detail": "1:58 - 4th Quarter",
    "possession": "Los Angeles Rams",
    "last_play": "Two-Minute Warning"
+  },
+  {
+   "ts": "2026-12-26T04:10:49.015273+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 26,
+   "to": 29,
+   "detail": "17.6 - 1st Quarter",
+   "last_play": "Kris Dunn personal foul"
+  },
+  {
+   "ts": "2026-12-26T04:10:49.015305+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 21,
+   "to": 24,
+   "detail": "17.6 - 1st Quarter",
+   "last_play": "Kris Dunn personal foul"
+  },
+  {
+   "ts": "2026-12-26T04:10:49.015309+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "17.6 - 1st Quarter",
+   "possession": null,
+   "last_play": "Kris Dunn personal foul"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1055,
-  "NCAAB": 590,
-  "NBA": 899,
-  "NFL": 614
+  "NCAAF": 3745,
+  "NCAAB": 2374,
+  "NBA": 2095,
+  "NFL": 2012
  }
 }
