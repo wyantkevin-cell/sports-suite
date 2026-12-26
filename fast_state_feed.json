@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T23:42:48.045519+00:00",
+ "generated_at": "2026-12-26T23:44:48.013650+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874420",
    "name": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "4:20 - 2nd Quarter",
+   "detail": "2:42 - 2nd Quarter",
    "period": 2,
-   "clock": "4:20",
+   "clock": "2:42",
    "teams": [
     {
      "name": "Central Michigan Chippewas",
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "Central Michigan Chippewas",
-   "down_distance": "1st & Goal at MRSH 10",
-   "last_play": "Shotgun #10 M.Beamon pass incomplete deep right to #83 D.Febres thrown to MU01 PENALTY MU Roughing The Passer (#58 B.Ward) 11 yard from MU21 to MU10, 1ST DOWN. NO PLAY",
-   "last_play_id": "401874420238",
+   "down_distance": "3rd & Goal at MRSH 9",
+   "last_play": "Shotgun #31 J.Clerveaux rush middle for 1 yard gain to the MU09 (#0 C.Clark-Glover)",
+   "last_play_id": "401874420246",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3914,
-    "awayWinPercentage": 0.6086,
+    "homeWinPercentage": 0.5015,
+    "awayWinPercentage": 0.49850000000000005,
     "secondsLeft": 2108
    }
   },
@@ -40,75 +40,75 @@
    "sport": "NBA",
    "espn_id": "401910189",
    "name": "Indiana Pacers at Utah Jazz",
-   "detail": "5:01 - 3rd Quarter",
+   "detail": "4:06 - 3rd Quarter",
    "period": 3,
-   "clock": "5:01",
+   "clock": "4:06",
    "teams": [
     {
      "name": "Utah Jazz",
      "abbr": "UTAH",
-     "score": 65,
+     "score": 69,
      "home_away": "home",
      "id": "26"
     },
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 84,
+     "score": 86,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Aaron Nesmith away from play foul",
-   "last_play_id": "401910189442",
+   "last_play": "Pacers Full timeout",
+   "last_play_id": "401910189456",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.019,
-    "awayWinPercentage": 0.981
+    "homeWinPercentage": 0.028,
+    "awayWinPercentage": 0.972
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910190",
    "name": "New Orleans Pelicans at Brooklyn Nets",
-   "detail": "10:31 - 2nd Quarter",
+   "detail": "9:07 - 2nd Quarter",
    "period": 2,
-   "clock": "10:31",
+   "clock": "9:07",
    "teams": [
     {
      "name": "Brooklyn Nets",
      "abbr": "BKN",
-     "score": 28,
+     "score": 33,
      "home_away": "home",
      "id": "17"
     },
     {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "score": 29,
+     "score": 31,
      "home_away": "away",
      "id": "3"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tyler Bilodeau defensive rebound",
-   "last_play_id": "401910190186",
+   "last_play": "Bryce McGowens foul",
+   "last_play_id": "401910190196",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.553,
-    "awayWinPercentage": 0.44699999999999995
+    "homeWinPercentage": 0.638,
+    "awayWinPercentage": 0.362
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873145",
    "name": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "4:03 - 3rd Quarter",
+   "detail": "2:40 - 3rd Quarter",
    "period": 3,
-   "clock": "4:03",
+   "clock": "2:40",
    "teams": [
     {
      "name": "Indianapolis Colts",
@@ -125,71 +125,19 @@
      "id": "4"
     }
    ],
-   "possession": "Cincinnati Bengals",
-   "down_distance": "2nd & 5 at CIN 28",
-   "last_play": " J.Burrow pass short right to J.Chase to CIN 28 for 5 yards (A.Haulcy).",
-   "last_play_id": "4018731452973",
+   "possession": "Indianapolis Colts",
+   "down_distance": "1st & 10 at IND 21",
+   "last_play": " R.Rehkow punts 62 yards to IND 9, Center-W.Wagner. A.Gould pushed ob at IND 21 for 12 yards (P.Jules).",
+   "last_play_id": "4018731453090",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0796,
-    "awayWinPercentage": 0.9204,
+    "homeWinPercentage": 0.0908,
+    "awayWinPercentage": 0.9092,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T23:38:41.167515+00:00",
-   "type": "play",
-   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "6:10 - 2nd Quarter",
-   "possession": "Central Michigan Chippewas",
-   "last_play": "Shotgun #31 J.Clerveaux rush middle for 4 yards gain to the MU24 (#7 K.McBride; #27 C.Lewis)"
-  },
-  {
-   "ts": "2026-12-26T23:38:41.167537+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Utah Jazz",
-   "team": "Indiana Pacers",
-   "from": 77,
-   "to": 80,
-   "detail": "7:08 - 3rd Quarter",
-   "last_play": "Pascal Siakam makes 24-foot three point jumper (Andrew Nembhard assists)"
-  },
-  {
-   "ts": "2026-12-26T23:38:41.167541+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Utah Jazz",
-   "detail": "7:08 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Pascal Siakam makes 24-foot three point jumper (Andrew Nembhard assists)"
-  },
-  {
-   "ts": "2026-12-26T23:38:41.167545+00:00",
-   "type": "score",
-   "game": "New Orleans Pelicans at Brooklyn Nets",
-   "team": "Brooklyn Nets",
-   "from": 25,
-   "to": 28,
-   "detail": "End of 1st Quarter",
-   "last_play": "End of the 1st Quarter"
-  },
-  {
-   "ts": "2026-12-26T23:38:41.167547+00:00",
-   "type": "play",
-   "game": "New Orleans Pelicans at Brooklyn Nets",
-   "detail": "End of 1st Quarter",
-   "possession": null,
-   "last_play": "End of the 1st Quarter"
-  },
-  {
-   "ts": "2026-12-26T23:38:41.167551+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "4:15 - 3rd Quarter",
-   "possession": "Indianapolis Colts",
-   "last_play": " (No Huddle, Shotgun) A.Richardson pass incomplete deep left to L.Treadwell."
-  },
   {
    "ts": "2026-12-26T23:40:42.146623+00:00",
    "type": "play",
@@ -301,6 +249,78 @@
    "detail": "4:03 - 3rd Quarter",
    "possession": "Cincinnati Bengals",
    "last_play": " J.Burrow pass short right to J.Chase to CIN 28 for 5 yards (A.Haulcy)."
+  },
+  {
+   "ts": "2026-12-26T23:44:47.183095+00:00",
+   "type": "play",
+   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
+   "detail": "2:42 - 2nd Quarter",
+   "possession": "Central Michigan Chippewas",
+   "last_play": "Shotgun #31 J.Clerveaux rush middle for 1 yard gain to the MU09 (#0 C.Clark-Glover)"
+  },
+  {
+   "ts": "2026-12-26T23:44:47.183117+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Utah Jazz",
+   "team": "Utah Jazz",
+   "from": 65,
+   "to": 69,
+   "detail": "4:06 - 3rd Quarter",
+   "last_play": "Pacers Full timeout"
+  },
+  {
+   "ts": "2026-12-26T23:44:47.183121+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Utah Jazz",
+   "team": "Indiana Pacers",
+   "from": 84,
+   "to": 86,
+   "detail": "4:06 - 3rd Quarter",
+   "last_play": "Pacers Full timeout"
+  },
+  {
+   "ts": "2026-12-26T23:44:47.183124+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Utah Jazz",
+   "detail": "4:06 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Pacers Full timeout"
+  },
+  {
+   "ts": "2026-12-26T23:44:47.183127+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "team": "Brooklyn Nets",
+   "from": 28,
+   "to": 33,
+   "detail": "9:07 - 2nd Quarter",
+   "last_play": "Bryce McGowens foul"
+  },
+  {
+   "ts": "2026-12-26T23:44:47.183130+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "team": "New Orleans Pelicans",
+   "from": 29,
+   "to": 31,
+   "detail": "9:07 - 2nd Quarter",
+   "last_play": "Bryce McGowens foul"
+  },
+  {
+   "ts": "2026-12-26T23:44:47.183132+00:00",
+   "type": "play",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "detail": "9:07 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Bryce McGowens foul"
+  },
+  {
+   "ts": "2026-12-26T23:44:47.183135+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "detail": "2:40 - 3rd Quarter",
+   "possession": "Indianapolis Colts",
+   "last_play": " R.Rehkow punts 62 yards to IND 9, Center-W.Wagner. A.Gould pushed ob at IND 21 for 12 yards (P.Jules)."
   }
  ],
  "price_velocity": [],
@@ -309,18 +329,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T23:42:47.257376+00:00",
+   "ts": "2026-12-26T23:44:47.195829+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 176837.83,
-   "near_ask_usd": 2842280.76,
-   "near_bid_qty": 672074.95,
-   "near_ask_qty": 4052417.05,
+   "near_bid_usd": 176848.43,
+   "near_ask_usd": 2842269.1,
+   "near_bid_qty": 672114.95,
+   "near_ask_qty": 4052400.63,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 3019118.59,
+   "total_near_usd": 3019117.54,
    "bid_share": 0.0586,
    "share_basis": "usd",
    "bid_share_usd": 0.0586,
@@ -329,11 +349,11 @@
    "side_share": 0.9414,
    "one_sided": false,
    "full_bid_share_usd": 0.0906,
-   "full_total_usd": 3556453.83,
+   "full_total_usd": 3556324.08,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 787,
+   "latency_ms": 817,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -349,31 +369,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T23:42:47.257806+00:00",
+   "ts": "2026-12-26T23:44:47.196279+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 60712.98,
-   "near_ask_usd": 161054.96,
-   "near_bid_qty": 224360.51,
-   "near_ask_qty": 228805.67,
+   "near_bid_usd": 58092.96,
+   "near_ask_usd": 154024.53,
+   "near_bid_qty": 214360.51,
+   "near_ask_qty": 218649.42,
    "near_bid_levels": 29,
    "near_ask_levels": 25,
-   "total_near_usd": 221767.94,
-   "bid_share": 0.2738,
+   "total_near_usd": 212117.49,
+   "bid_share": 0.2739,
    "share_basis": "usd",
-   "bid_share_usd": 0.2738,
-   "bid_share_qty": 0.4951,
+   "bid_share_usd": 0.2739,
+   "bid_share_qty": 0.495,
    "dominant_side": "ask",
-   "side_share": 0.7262,
+   "side_share": 0.7261,
    "one_sided": false,
-   "full_bid_share_usd": 0.2901,
-   "full_total_usd": 316952.86,
+   "full_bid_share_usd": 0.2919,
+   "full_total_usd": 306003.38,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 697,
+   "latency_ms": 553,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -383,14 +403,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2738,
+   "candidate_side_share": 0.2739,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 2950,
-  "NCAAB": 993,
-  "NBA": 1070,
-  "NFL": 1386
+  "NCAAF": 1512,
+  "NCAAB": 2816,
+  "NBA": 2837,
+  "NFL": 2655
  }
 }
