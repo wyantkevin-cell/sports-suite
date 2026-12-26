@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:38:40.886575+00:00",
+ "generated_at": "2026-12-26T01:40:39.815197+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "4:37 - 1st Quarter",
+   "detail": "3:05 - 1st Quarter",
    "period": 1,
-   "clock": "4:37",
+   "clock": "3:05",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,46 +59,18 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "3rd & 10 at LAR 47",
-   "last_play": " (Shotgun) PENALTY on SEA-C.Cross, False Start, 5 yards, enforced at LA 42 - No Play.",
-   "last_play_id": "401873143598",
+   "down_distance": "4th & 4 at LAR 41",
+   "last_play": " (Shotgun) S.Darnold pass short right to A.Barner to LA 41 for 6 yards (K.Kinchens).",
+   "last_play_id": "401873143622",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3771,
-    "awayWinPercentage": 0.6229,
+    "homeWinPercentage": 0.3535,
+    "awayWinPercentage": 0.6465000000000001,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:34:39.002017+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 23,
-   "to": 28,
-   "detail": "1:18 - 1st Quarter",
-   "last_play": "Trey Lyles defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T01:34:39.002044+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 24,
-   "to": 26,
-   "detail": "1:18 - 1st Quarter",
-   "last_play": "Trey Lyles defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T01:34:39.002049+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "1:18 - 1st Quarter",
-   "possession": null,
-   "last_play": "Trey Lyles defensive rebound"
-  },
   {
    "ts": "2026-12-26T01:36:40.477151+00:00",
    "type": "score",
@@ -150,14 +122,22 @@
    "detail": "4:37 - 1st Quarter",
    "possession": "Seattle Seahawks",
    "last_play": " (Shotgun) PENALTY on SEA-C.Cross, False Start, 5 yards, enforced at LA 42 - No Play."
+  },
+  {
+   "ts": "2026-12-26T01:40:39.810063+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "3:05 - 1st Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": " (Shotgun) S.Darnold pass short right to A.Barner to LA 41 for 6 yards (K.Kinchens)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1094,
-  "NCAAB": 723,
-  "NBA": 597,
-  "NFL": 1195
+  "NCAAF": 886,
+  "NCAAB": 612,
+  "NBA": 829,
+  "NFL": 804
  }
 }
