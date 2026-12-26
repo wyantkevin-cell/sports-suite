@@ -1,50 +1,42 @@
 {
- "generated_at": "2026-12-26T05:10:42.834085+00:00",
+ "generated_at": "2026-12-26T05:12:43.873484+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "8:51 - 3rd Quarter",
+   "detail": "8:08 - 3rd Quarter",
    "period": 3,
-   "clock": "8:51",
+   "clock": "8:08",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 66,
+     "score": 68,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 64,
+     "score": 66,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Gui Santos defensive rebound",
-   "last_play_id": "401909101431",
+   "last_play": "Jamal Murray makes free throw 2 of 2",
+   "last_play_id": "401909101447",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.567,
-    "awayWinPercentage": 0.43300000000000005
+    "homeWinPercentage": 0.569,
+    "awayWinPercentage": 0.43100000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:06:41.976953+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "9:26 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Warriors Full timeout"
-  },
   {
    "ts": "2026-12-26T05:10:42.833260+00:00",
    "type": "score",
@@ -62,14 +54,42 @@
    "detail": "8:51 - 3rd Quarter",
    "possession": null,
    "last_play": "Gui Santos defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T05:12:43.872761+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 66,
+   "to": 68,
+   "detail": "8:08 - 3rd Quarter",
+   "last_play": "Jamal Murray makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T05:12:43.872790+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 64,
+   "to": 66,
+   "detail": "8:08 - 3rd Quarter",
+   "last_play": "Jamal Murray makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-26T05:12:43.872794+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "8:08 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Jamal Murray makes free throw 2 of 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
   "NCAAF": 1365,
-  "NCAAB": 650,
-  "NBA": 1025,
-  "NFL": 751
+  "NCAAB": 1122,
+  "NBA": 1556,
+  "NFL": 1186
  }
 }
