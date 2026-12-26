@@ -1,70 +1,42 @@
 {
- "generated_at": "2026-12-26T04:42:41.518733+00:00",
+ "generated_at": "2026-12-26T04:44:49.488146+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "43.4 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "43.4",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 58,
+     "score": 59,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 53,
+     "score": 55,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Derrick Jones Jr. makes 23-foot three point jumper (Jamal Murray assists)",
-   "last_play_id": "401909101365",
+   "last_play": "End of the 2nd Quarter",
+   "last_play_id": "401909101381",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.657,
-    "awayWinPercentage": 0.34299999999999997
+    "homeWinPercentage": 0.605,
+    "awayWinPercentage": 0.395
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:38:44.114470+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 52,
-   "to": 56,
-   "detail": "1:44 - 2nd Quarter",
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-26T04:38:44.114498+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 45,
-   "to": 50,
-   "detail": "1:44 - 2nd Quarter",
-   "last_play": "Warriors Full timeout"
-  },
-  {
-   "ts": "2026-12-26T04:38:44.114502+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "1:44 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Warriors Full timeout"
-  },
   {
    "ts": "2026-12-26T04:40:41.226566+00:00",
    "type": "play",
@@ -100,14 +72,42 @@
    "detail": "43.4 - 2nd Quarter",
    "possession": null,
    "last_play": "Derrick Jones Jr. makes 23-foot three point jumper (Jamal Murray assists)"
+  },
+  {
+   "ts": "2026-12-26T04:44:49.485304+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 58,
+   "to": 59,
+   "detail": "Halftime",
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-26T04:44:49.485333+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 53,
+   "to": 55,
+   "detail": "Halftime",
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-26T04:44:49.485338+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of the 2nd Quarter"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1286,
-  "NCAAB": 816,
-  "NBA": 1476,
-  "NFL": 1277
+  "NCAAF": 2773,
+  "NCAAB": 768,
+  "NBA": 904,
+  "NFL": 734
  }
 }
