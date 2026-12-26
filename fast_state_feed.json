@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T04:18:51.201685+00:00",
+ "generated_at": "2026-12-26T04:20:45.362690+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "9:06 - 2nd Quarter",
+   "detail": "8:00 - 2nd Quarter",
    "period": 2,
-   "clock": "9:06",
+   "clock": "8:00",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -20,31 +20,23 @@
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 29,
+     "score": 33,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Gary Payton II defensive rebound",
-   "last_play_id": "401909101244",
+   "last_play": "Cameron Johnson makes 16-foot pullup jump shot (Marvin Bagley III assists)",
+   "last_play_id": "401909101259",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.66,
-    "awayWinPercentage": 0.33999999999999997
+    "homeWinPercentage": 0.541,
+    "awayWinPercentage": 0.45899999999999996
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:14:40.714324+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "0:18 - 4th Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": "(No Huddle) M.Stafford spiked the ball to stop the clock."
-  },
   {
    "ts": "2026-12-26T04:16:41.446538+00:00",
    "type": "score",
@@ -108,14 +100,32 @@
    "detail": "9:06 - 2nd Quarter",
    "possession": null,
    "last_play": "Gary Payton II defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T04:20:45.354419+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 29,
+   "to": 33,
+   "detail": "8:00 - 2nd Quarter",
+   "last_play": "Cameron Johnson makes 16-foot pullup jump shot (Marvin Bagley III assists)"
+  },
+  {
+   "ts": "2026-12-26T04:20:45.354456+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "8:00 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Cameron Johnson makes 16-foot pullup jump shot (Marvin Bagley III assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2751,
-  "NCAAB": 1498,
-  "NBA": 2818,
-  "NFL": 2809
+  "NCAAF": 1942,
+  "NCAAB": 2134,
+  "NBA": 2752,
+  "NFL": 2244
  }
 }
