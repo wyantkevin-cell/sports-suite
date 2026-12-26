@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:02:46.024315+00:00",
+ "generated_at": "2026-12-26T21:04:41.768351+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "3:49 - 1st Quarter",
+   "detail": "3:04 - 1st Quarter",
    "period": 1,
-   "clock": "3:49",
+   "clock": "3:04",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -59,19 +59,24 @@
      "id": "356"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(E. Moczulski KICK)",
-   "last_play_id": "-90057191",
-   "win_prob": {}
+   "possession": "North Carolina Tar Heels",
+   "down_distance": "1st & 10 at ILL 43",
+   "last_play": "(03:13) Shotgun #3 T.Burgess pass complete short middle to #1 J.Shipp caught at Heels49, for 16 yards to the Illini43 (#29 J.Finley IV), 1ST DOWN",
+   "last_play_id": "401874419131",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.6299,
+    "awayWinPercentage": 0.3701,
+    "secondsLeft": 2884
+   }
   },
   {
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "1:39 - 1st Quarter",
+   "detail": "15.5 - 1st Quarter",
    "period": 1,
-   "clock": "1:39",
+   "clock": "15.5",
    "teams": [
     {
      "name": "Atlanta Hawks",
@@ -83,69 +88,23 @@
     {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "score": 29,
+     "score": 34,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zuby Ejiofor makes shot (RayJ Dennis assists)",
-   "last_play_id": "401910188134",
+   "last_play": "Naz Reid enters the game for Hannes Steinbach",
+   "last_play_id": "401910188151",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.856,
-    "awayWinPercentage": 0.14400000000000002
+    "homeWinPercentage": 0.737,
+    "awayWinPercentage": 0.263
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T20:58:40.176730+00:00",
-   "type": "score",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "team": "Illinois Fighting Illini",
-   "from": 0,
-   "to": 6,
-   "detail": "3:49 - 1st Quarter",
-   "last_play": "(03:51) Shotgun #21 A.Laughery rush middle for 4 yards gain to the Heels00 TOUCHDOWN, clock 03:49"
-  },
-  {
-   "ts": "2026-12-26T20:58:40.176762+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "3:49 - 1st Quarter",
-   "possession": null,
-   "last_play": "(03:51) Shotgun #21 A.Laughery rush middle for 4 yards gain to the Heels00 TOUCHDOWN, clock 03:49"
-  },
-  {
-   "ts": "2026-12-26T20:58:40.176784+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Atlanta Hawks",
-   "from": 29,
-   "to": 32,
-   "detail": "3:22 - 1st Quarter",
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T20:58:40.176790+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Charlotte Hornets",
-   "from": 21,
-   "to": 27,
-   "detail": "3:22 - 1st Quarter",
-   "last_play": "Hawks Full timeout"
-  },
-  {
-   "ts": "2026-12-26T20:58:40.176795+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "3:22 - 1st Quarter",
-   "possession": null,
-   "last_play": "Hawks Full timeout"
-  },
   {
    "ts": "2026-12-26T21:00:41.319410+00:00",
    "type": "score",
@@ -199,6 +158,32 @@
    "detail": "1:39 - 1st Quarter",
    "possession": null,
    "last_play": "Zuby Ejiofor makes shot (RayJ Dennis assists)"
+  },
+  {
+   "ts": "2026-12-26T21:04:41.040346+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "3:04 - 1st Quarter",
+   "possession": "North Carolina Tar Heels",
+   "last_play": "(03:13) Shotgun #3 T.Burgess pass complete short middle to #1 J.Shipp caught at Heels49, for 16 yards to the Illini43 (#29 J.Finley IV), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-26T21:04:41.040377+00:00",
+   "type": "score",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "team": "Charlotte Hornets",
+   "from": 29,
+   "to": 34,
+   "detail": "15.5 - 1st Quarter",
+   "last_play": "Naz Reid enters the game for Hannes Steinbach"
+  },
+  {
+   "ts": "2026-12-26T21:04:41.040384+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "15.5 - 1st Quarter",
+   "possession": null,
+   "last_play": "Naz Reid enters the game for Hannes Steinbach"
   }
  ],
  "price_velocity": [],
@@ -207,31 +192,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T21:02:45.373576+00:00",
+   "ts": "2026-12-26T21:04:41.065742+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 153570.84,
-   "near_ask_usd": 2797583.74,
-   "near_bid_qty": 586612.63,
-   "near_ask_qty": 3995810.37,
+   "near_bid_usd": 154827.55,
+   "near_ask_usd": 2800708.79,
+   "near_bid_qty": 591662.63,
+   "near_ask_qty": 4000274.81,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2951154.58,
-   "bid_share": 0.052,
+   "total_near_usd": 2955536.33,
+   "bid_share": 0.0524,
    "share_basis": "usd",
-   "bid_share_usd": 0.052,
-   "bid_share_qty": 0.128,
+   "bid_share_usd": 0.0524,
+   "bid_share_qty": 0.1288,
    "dominant_side": "ask",
-   "side_share": 0.948,
+   "side_share": 0.9476,
    "one_sided": false,
-   "full_bid_share_usd": 0.0882,
-   "full_total_usd": 3383833.4,
+   "full_bid_share_usd": 0.0884,
+   "full_total_usd": 3388215.15,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 649,
+   "latency_ms": 702,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -240,38 +225,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.052,
+   "candidate_side_share": 0.0524,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T21:02:45.374224+00:00",
+   "ts": "2026-12-26T21:04:41.066281+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 52532.05,
-   "near_ask_usd": 110272.27,
-   "near_bid_qty": 195111.66,
-   "near_ask_qty": 157847.43,
+   "near_bid_usd": 52956.08,
+   "near_ask_usd": 110253.59,
+   "near_bid_qty": 196654.66,
+   "near_ask_qty": 157821.11,
    "near_bid_levels": 29,
-   "near_ask_levels": 27,
-   "total_near_usd": 162804.32,
-   "bid_share": 0.3227,
+   "near_ask_levels": 25,
+   "total_near_usd": 163209.66,
+   "bid_share": 0.3245,
    "share_basis": "usd",
-   "bid_share_usd": 0.3227,
-   "bid_share_qty": 0.5528,
+   "bid_share_usd": 0.3245,
+   "bid_share_qty": 0.5548,
    "dominant_side": "ask",
-   "side_share": 0.6773,
+   "side_share": 0.6755,
    "one_sided": false,
-   "full_bid_share_usd": 0.3259,
-   "full_total_usd": 252302.58,
+   "full_bid_share_usd": 0.3269,
+   "full_total_usd": 252643.91,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 591,
+   "latency_ms": 699,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -281,14 +266,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3227,
+   "candidate_side_share": 0.3245,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1288,
-  "NCAAB": 793,
-  "NBA": 1030,
-  "NFL": 887
+  "NCAAF": 1260,
+  "NCAAB": 895,
+  "NBA": 803,
+  "NFL": 833
  }
 }
