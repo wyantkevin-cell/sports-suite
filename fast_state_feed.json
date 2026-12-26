@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T05:14:42.328319+00:00",
+ "generated_at": "2026-12-26T05:16:43.658962+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "7:06 - 3rd Quarter",
+   "detail": "6:56 - 3rd Quarter",
    "period": 3,
-   "clock": "7:06",
+   "clock": "6:56",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -20,41 +20,23 @@
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 70,
+     "score": 72,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jamal Murray makes driving layup",
-   "last_play_id": "401909101457",
+   "last_play": "Warriors Full timeout",
+   "last_play_id": "401909101462",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.341,
-    "awayWinPercentage": 0.659
+    "homeWinPercentage": 0.271,
+    "awayWinPercentage": 0.729
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:10:42.833260+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 63,
-   "to": 66,
-   "detail": "8:51 - 3rd Quarter",
-   "last_play": "Gui Santos defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T05:10:42.833298+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "8:51 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Gui Santos defensive rebound"
-  },
   {
    "ts": "2026-12-26T05:12:43.872761+00:00",
    "type": "score",
@@ -110,14 +92,32 @@
    "detail": "7:06 - 3rd Quarter",
    "possession": null,
    "last_play": "Jamal Murray makes driving layup"
+  },
+  {
+   "ts": "2026-12-26T05:16:43.649203+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 70,
+   "to": 72,
+   "detail": "6:56 - 3rd Quarter",
+   "last_play": "Warriors Full timeout"
+  },
+  {
+   "ts": "2026-12-26T05:16:43.649244+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "6:56 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Warriors Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1290,
-  "NCAAB": 1354,
-  "NBA": 1291,
-  "NFL": 1157
+  "NCAAF": 1504,
+  "NCAAB": 874,
+  "NBA": 806,
+  "NFL": 902
  }
 }
