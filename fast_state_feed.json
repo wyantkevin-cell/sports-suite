@@ -1,70 +1,42 @@
 {
- "generated_at": "2026-12-26T05:28:38.959536+00:00",
+ "generated_at": "2026-12-26T05:30:42.088990+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "2:05 - 3rd Quarter",
+   "detail": "57.8 - 3rd Quarter",
    "period": 3,
-   "clock": "2:05",
+   "clock": "57.8",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 75,
+     "score": 79,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 85,
+     "score": 87,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Yaxel Lendeborg defensive rebound",
-   "last_play_id": "401909101547",
+   "last_play": "Bryce Hopkins defensive rebound",
+   "last_play_id": "401909101557",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.124,
-    "awayWinPercentage": 0.876
+    "homeWinPercentage": 0.2,
+    "awayWinPercentage": 0.8
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T05:24:40.816804+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 69,
-   "to": 71,
-   "detail": "3:35 - 3rd Quarter",
-   "last_play": "Jamal Murray makes 25-foot shot"
-  },
-  {
-   "ts": "2026-12-26T05:24:40.816847+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 76,
-   "to": 81,
-   "detail": "3:35 - 3rd Quarter",
-   "last_play": "Jamal Murray makes 25-foot shot"
-  },
-  {
-   "ts": "2026-12-26T05:24:40.816852+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "3:35 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Jamal Murray makes 25-foot shot"
-  },
   {
    "ts": "2026-12-26T05:26:40.815965+00:00",
    "type": "score",
@@ -120,14 +92,42 @@
    "detail": "2:05 - 3rd Quarter",
    "possession": null,
    "last_play": "Yaxel Lendeborg defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T05:30:42.088277+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 75,
+   "to": 79,
+   "detail": "57.8 - 3rd Quarter",
+   "last_play": "Bryce Hopkins defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T05:30:42.088305+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 85,
+   "to": 87,
+   "detail": "57.8 - 3rd Quarter",
+   "last_play": "Bryce Hopkins defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T05:30:42.088309+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "57.8 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Bryce Hopkins defensive rebound"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1149,
-  "NCAAB": 429,
-  "NBA": 814,
-  "NFL": 470
+  "NCAAF": 1020,
+  "NCAAB": 550,
+  "NBA": 798,
+  "NFL": 694
  }
 }
