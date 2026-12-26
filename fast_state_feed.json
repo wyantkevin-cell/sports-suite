@@ -1,70 +1,42 @@
 {
- "generated_at": "2026-12-26T04:34:44.131073+00:00",
+ "generated_at": "2026-12-26T04:36:42.643317+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909101",
    "name": "Denver Nuggets at Golden State Warriors",
-   "detail": "4:33 - 2nd Quarter",
+   "detail": "3:28 - 2nd Quarter",
    "period": 2,
-   "clock": "4:33",
+   "clock": "3:28",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 47,
+     "score": 52,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 42,
+     "score": 45,
      "home_away": "away",
      "id": "7"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(04:33) [Nuggets] COACH'S CHALLENGE (CALL REPLAYCENTER)",
-   "last_play_id": "401909101322",
+   "last_play": "Julian Strawther makes 25-foot three point jumper (Nikola Jokic assists)",
+   "last_play_id": "401909101327",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.613,
-    "awayWinPercentage": 0.387
+    "homeWinPercentage": 0.645,
+    "awayWinPercentage": 0.355
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:30:45.944563+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 42,
-   "to": 47,
-   "detail": "5:10 - 2nd Quarter",
-   "last_play": "Nikola Jokic makes 17-foot jumper (Julian Strawther assists)"
-  },
-  {
-   "ts": "2026-12-26T04:30:45.944614+00:00",
-   "type": "score",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "team": "Denver Nuggets",
-   "from": 37,
-   "to": 39,
-   "detail": "5:10 - 2nd Quarter",
-   "last_play": "Nikola Jokic makes 17-foot jumper (Julian Strawther assists)"
-  },
-  {
-   "ts": "2026-12-26T04:30:45.944619+00:00",
-   "type": "play",
-   "game": "Denver Nuggets at Golden State Warriors",
-   "detail": "5:10 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Nikola Jokic makes 17-foot jumper (Julian Strawther assists)"
-  },
   {
    "ts": "2026-12-26T04:32:41.687673+00:00",
    "type": "score",
@@ -90,14 +62,42 @@
    "detail": "4:33 - 2nd Quarter",
    "possession": null,
    "last_play": "(04:33) [Nuggets] COACH'S CHALLENGE (CALL REPLAYCENTER)"
+  },
+  {
+   "ts": "2026-12-26T04:36:42.642698+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 47,
+   "to": 52,
+   "detail": "3:28 - 2nd Quarter",
+   "last_play": "Julian Strawther makes 25-foot three point jumper (Nikola Jokic assists)"
+  },
+  {
+   "ts": "2026-12-26T04:36:42.642727+00:00",
+   "type": "score",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "team": "Denver Nuggets",
+   "from": 42,
+   "to": 45,
+   "detail": "3:28 - 2nd Quarter",
+   "last_play": "Julian Strawther makes 25-foot three point jumper (Nikola Jokic assists)"
+  },
+  {
+   "ts": "2026-12-26T04:36:42.642731+00:00",
+   "type": "play",
+   "game": "Denver Nuggets at Golden State Warriors",
+   "detail": "3:28 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Julian Strawther makes 25-foot three point jumper (Nikola Jokic assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1710,
-  "NCAAB": 1733,
-  "NBA": 1564,
-  "NFL": 2035
+  "NCAAF": 2025,
+  "NCAAB": 1556,
+  "NBA": 1503,
+  "NFL": 1788
  }
 }
