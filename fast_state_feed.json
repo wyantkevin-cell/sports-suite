@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T02:08:38.221792+00:00",
+ "generated_at": "2026-12-26T02:10:40.042051+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "0.1 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0.1",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nique Clifford enters the game for Aday Mara",
-   "last_play_id": "401909100323",
+   "last_play": "End of the 2nd Quarter",
+   "last_play_id": "401909100328",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.786,
-    "awayWinPercentage": 0.21399999999999997
+    "homeWinPercentage": 0.726,
+    "awayWinPercentage": 0.274
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "9:24 - 2nd Quarter",
+   "detail": "8:08 - 2nd Quarter",
    "period": 2,
-   "clock": "9:24",
+   "clock": "8:08",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -58,55 +58,19 @@
      "id": "14"
     }
    ],
-   "possession": "Los Angeles Rams",
-   "down_distance": "1st & 10 at LAR 19",
-   "last_play": " (Shotgun) M.Stafford pass incomplete short middle to C.Parkinson (D.Thomas).\nPENALTY on SEA-J.Reed, Roughing the Passer, 15 yards, enforced at LA 4 - No Play.",
-   "last_play_id": "4018731431217",
+   "possession": "Seattle Seahawks",
+   "down_distance": "1st & 10 at SEA 41",
+   "last_play": "Official Timeout at 08:08.",
+   "last_play_id": "4018731431312",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4111,
-    "awayWinPercentage": 0.5889,
+    "homeWinPercentage": 0.4594,
+    "awayWinPercentage": 0.5406,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:04:39.868529+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 51,
-   "to": 54,
-   "detail": "2:37 - 2nd Quarter",
-   "last_play": "Jared McCain defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:04:39.868560+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Oklahoma City Thunder",
-   "from": 44,
-   "to": 48,
-   "detail": "2:37 - 2nd Quarter",
-   "last_play": "Jared McCain defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:04:39.868565+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "2:37 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Jared McCain defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:04:39.868570+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "9:48 - 2nd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": "Official Timeout at 09:48."
-  },
   {
    "ts": "2026-12-26T02:06:38.433153+00:00",
    "type": "play",
@@ -150,14 +114,30 @@
    "detail": "9:24 - 2nd Quarter",
    "possession": "Los Angeles Rams",
    "last_play": " (Shotgun) M.Stafford pass incomplete short middle to C.Parkinson (D.Thomas).\nPENALTY on SEA-J.Reed, Roughing the Passer, 15 yards, enforced at LA 4 - No Play."
+  },
+  {
+   "ts": "2026-12-26T02:10:40.041371+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-26T02:10:40.041416+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "8:08 - 2nd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": "Official Timeout at 08:08."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1386,
-  "NCAAB": 607,
-  "NBA": 576,
-  "NFL": 650
+  "NCAAF": 851,
+  "NCAAB": 771,
+  "NBA": 925,
+  "NFL": 734
  }
 }
