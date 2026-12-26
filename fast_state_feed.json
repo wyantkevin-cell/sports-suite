@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:44:42.549988+00:00",
+ "generated_at": "2026-12-26T00:46:43.181568+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,44 +26,18 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": " (Shotgun) J.Allen pass deep middle to D.Moore for 46 yards, TOUCHDOWN [M.Roach].",
-   "last_play_id": "4018731424316",
+   "down_distance": "1st & 10 at DEN 30",
+   "last_play": "T.Doman kicks 60 yards from BUF 35 to DEN 5. M.Mims to DEN 30 for 25 yards (D.Williams).",
+   "last_play_id": "4018731424357",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.0863,
-    "awayWinPercentage": 0.9137,
+    "homeWinPercentage": 0.1128,
+    "awayWinPercentage": 0.8872,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T00:40:42.503122+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "detail": "1:11 - 4th Quarter",
-   "possession": null,
-   "last_play": "Lakers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-26T00:40:42.503155+00:00",
-   "type": "score",
-   "game": "Buffalo Bills at Denver Broncos",
-   "team": "Denver Broncos",
-   "from": 17,
-   "to": 20,
-   "detail": "1:30 - 4th Quarter",
-   "last_play": " W.Lutz 32 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw."
-  },
-  {
-   "ts": "2026-12-26T00:40:42.503163+00:00",
-   "type": "play",
-   "game": "Buffalo Bills at Denver Broncos",
-   "detail": "1:30 - 4th Quarter",
-   "possession": null,
-   "last_play": " W.Lutz 32 yard field goal is GOOD, Center-M.Fraboni, Holder-J.Crawshaw."
-  },
   {
    "ts": "2026-12-26T00:42:45.710704+00:00",
    "type": "score",
@@ -117,14 +91,22 @@
    "detail": "1:10 - 4th Quarter",
    "possession": null,
    "last_play": " (Shotgun) J.Allen pass deep middle to D.Moore for 46 yards, TOUCHDOWN [M.Roach]."
+  },
+  {
+   "ts": "2026-12-26T00:46:43.174769+00:00",
+   "type": "play",
+   "game": "Buffalo Bills at Denver Broncos",
+   "detail": "1:10 - 4th Quarter",
+   "possession": null,
+   "last_play": "T.Doman kicks 60 yards from BUF 35 to DEN 5. M.Mims to DEN 30 for 25 yards (D.Williams)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 3209,
-  "NCAAB": 1107,
-  "NBA": 1116,
-  "NFL": 1046
+  "NCAAF": 1655,
+  "NCAAB": 1411,
+  "NBA": 1315,
+  "NFL": 1144
  }
 }
