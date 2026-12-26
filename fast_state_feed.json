@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T02:06:38.440012+00:00",
+ "generated_at": "2026-12-26T02:08:38.221792+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "1:14 - 2nd Quarter",
+   "detail": "0.1 - 2nd Quarter",
    "period": 2,
-   "clock": "1:14",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 54,
+     "score": 56,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 48,
+     "score": 52,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Isaiah Hartenstein enters the game for Kenrich Williams",
-   "last_play_id": "401909100307",
+   "last_play": "Nique Clifford enters the game for Aday Mara",
+   "last_play_id": "401909100323",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.794,
-    "awayWinPercentage": 0.20599999999999996
+    "homeWinPercentage": 0.786,
+    "awayWinPercentage": 0.21399999999999997
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "9:48 - 2nd Quarter",
+   "detail": "9:24 - 2nd Quarter",
    "period": 2,
-   "clock": "9:48",
+   "clock": "9:24",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,44 +59,18 @@
     }
    ],
    "possession": "Los Angeles Rams",
-   "down_distance": "1st & 10 at LAR 4",
-   "last_play": "Official Timeout at 09:48.",
-   "last_play_id": "4018731431188",
+   "down_distance": "1st & 10 at LAR 19",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short middle to C.Parkinson (D.Thomas).\nPENALTY on SEA-J.Reed, Roughing the Passer, 15 yards, enforced at LA 4 - No Play.",
+   "last_play_id": "4018731431217",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.432,
-    "awayWinPercentage": 0.5680000000000001,
+    "homeWinPercentage": 0.4111,
+    "awayWinPercentage": 0.5889,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:02:41.760423+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 47,
-   "to": 51,
-   "detail": "3:50 - 2nd Quarter",
-   "last_play": "Jaylen Clark defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:02:41.760458+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "3:50 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Jaylen Clark defensive rebound"
-  },
-  {
-   "ts": "2026-12-26T02:02:41.760465+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "10:21 - 2nd Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": "J.Mixon right tackle to 50 for 6 yards (B.Young; S.Dolac). ** Injury Update: LA-E.Forbes has returned to the game.   (Virtual Measurement)."
-  },
   {
    "ts": "2026-12-26T02:04:39.868529+00:00",
    "type": "score",
@@ -140,14 +114,50 @@
    "detail": "1:14 - 2nd Quarter",
    "possession": null,
    "last_play": "Isaiah Hartenstein enters the game for Kenrich Williams"
+  },
+  {
+   "ts": "2026-12-26T02:08:38.219240+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 54,
+   "to": 56,
+   "detail": "0.1 - 2nd Quarter",
+   "last_play": "Nique Clifford enters the game for Aday Mara"
+  },
+  {
+   "ts": "2026-12-26T02:08:38.219266+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 48,
+   "to": 52,
+   "detail": "0.1 - 2nd Quarter",
+   "last_play": "Nique Clifford enters the game for Aday Mara"
+  },
+  {
+   "ts": "2026-12-26T02:08:38.219270+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "0.1 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Nique Clifford enters the game for Aday Mara"
+  },
+  {
+   "ts": "2026-12-26T02:08:38.219275+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "9:24 - 2nd Quarter",
+   "possession": "Los Angeles Rams",
+   "last_play": " (Shotgun) M.Stafford pass incomplete short middle to C.Parkinson (D.Thomas).\nPENALTY on SEA-J.Reed, Roughing the Passer, 15 yards, enforced at LA 4 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 911,
-  "NCAAB": 401,
-  "NBA": 785,
-  "NFL": 553
+  "NCAAF": 1386,
+  "NCAAB": 607,
+  "NBA": 576,
+  "NFL": 650
  }
 }
