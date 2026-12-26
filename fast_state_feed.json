@@ -1,48 +1,111 @@
 {
- "generated_at": "2026-12-26T01:14:44.236805+00:00",
+ "generated_at": "2026-12-26T01:16:48.167032+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "10:35 - 1st Quarter",
+   "detail": "8:31 - 1st Quarter",
    "period": 1,
-   "clock": "10:35",
+   "clock": "8:31",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 6,
+     "score": 10,
      "home_away": "home",
      "id": "16"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 2,
+     "score": 9,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ayo Dosunmu defensive rebound",
-   "last_play_id": "40190910015",
+   "last_play": "Rudy Gobert defensive rebound",
+   "last_play_id": "40190910036",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.682,
-    "awayWinPercentage": 0.31799999999999995
+    "homeWinPercentage": 0.68,
+    "awayWinPercentage": 0.31999999999999995
+   }
+  },
+  {
+   "sport": "NFL",
+   "espn_id": "401873143",
+   "name": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "15:00 - 1st Quarter",
+   "period": 1,
+   "clock": "15:00",
+   "teams": [
+    {
+     "name": "Seattle Seahawks",
+     "abbr": "SEA",
+     "score": 0,
+     "home_away": "home",
+     "id": "26"
+    },
+    {
+     "name": "Los Angeles Rams",
+     "abbr": "LAR",
+     "score": 0,
+     "home_away": "away",
+     "id": "14"
+    }
+   ],
+   "possession": null,
+   "down_distance": "1st & 10 at LAR 29",
+   "last_play": "J.Myers kicks 64 yards from SEA 35 to LA 1. R.Rivers to LA 29 for 28 yards (P.O'Connell).",
+   "last_play_id": "40187314341",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.5269,
+    "awayWinPercentage": 0.47309999999999997,
+    "secondsLeft": 0
    }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "ts": "2026-12-26T01:16:48.166168+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 6,
+   "to": 10,
+   "detail": "8:31 - 1st Quarter",
+   "last_play": "Rudy Gobert defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T01:16:48.166199+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 2,
+   "to": 9,
+   "detail": "8:31 - 1st Quarter",
+   "last_play": "Rudy Gobert defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T01:16:48.166205+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "8:31 - 1st Quarter",
+   "possession": null,
+   "last_play": "Rudy Gobert defensive rebound"
+  }
+ ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1750,
-  "NCAAB": 1036,
-  "NBA": 792,
-  "NFL": 832
+  "NCAAF": 1262,
+  "NCAAB": 1806,
+  "NBA": 2747,
+  "NFL": 2026
  }
 }
