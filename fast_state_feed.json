@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:22:41.601411+00:00",
+ "generated_at": "2026-12-26T02:24:40.619465+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,14 +39,14 @@
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "2:00 - 2nd Quarter",
+   "detail": "1:57 - 2nd Quarter",
    "period": 2,
-   "clock": "2:00",
+   "clock": "1:57",
    "teams": [
     {
      "name": "Seattle Seahawks",
      "abbr": "SEA",
-     "score": 3,
+     "score": 10,
      "home_away": "home",
      "id": "26"
     },
@@ -59,26 +59,13 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "2nd & Goal at LAR 1",
-   "last_play": "Two-Minute Warning",
-   "last_play_id": "4018731431573",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5683,
-    "awayWinPercentage": 0.4317,
-    "secondsLeft": 0
-   }
+   "down_distance": null,
+   "last_play": "(Jason Myers Kick)",
+   "last_play_id": "-560412",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:18:44.144199+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "3:01 - 2nd Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": " (Shotgun) J.Smith-Njigba right end pushed ob at LA 20 for 1 yard (E.Forbes)."
-  },
   {
    "ts": "2026-12-26T02:20:41.460419+00:00",
    "type": "play",
@@ -86,14 +73,32 @@
    "detail": "2:00 - 2nd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": "Two-Minute Warning"
+  },
+  {
+   "ts": "2026-12-26T02:24:40.614282+00:00",
+   "type": "score",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "team": "Seattle Seahawks",
+   "from": 3,
+   "to": 10,
+   "detail": "1:57 - 2nd Quarter",
+   "last_play": "(Jason Myers Kick)"
+  },
+  {
+   "ts": "2026-12-26T02:24:40.614313+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "1:57 - 2nd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": "(Jason Myers Kick)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1120,
-  "NCAAB": 904,
-  "NBA": 754,
-  "NFL": 716
+  "NCAAF": 1446,
+  "NCAAB": 893,
+  "NBA": 871,
+  "NFL": 1043
  }
 }
