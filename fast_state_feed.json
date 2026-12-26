@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T21:44:40.516145+00:00",
+ "generated_at": "2026-12-26T21:46:41.321655+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874418",
    "name": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "6:01 - 3rd Quarter",
+   "detail": "5:18 - 3rd Quarter",
    "period": 3,
-   "clock": "6:01",
+   "clock": "5:18",
    "teams": [
     {
      "name": "Pittsburgh Panthers",
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "Pittsburgh Panthers",
-   "down_distance": "3rd & 4 at PITT 31",
-   "last_play": "Shotgun #12 B.Jackson pass incomplete short left",
-   "last_play_id": "401874418559",
+   "down_distance": "2nd & 5 at PITT 44",
+   "last_play": "No Huddle-Shotgun #12 B.Jackson pass complete short left to #86 C.Kent caught at UP 44, for 5 yards to the UP 44 (#16 T.McGill), out of bounds",
+   "last_play_id": "401874418567",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.122,
-    "awayWinPercentage": 0.878,
+    "homeWinPercentage": 0.1459,
+    "awayWinPercentage": 0.8541,
     "secondsLeft": 1294
    }
   },
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "3:38 - 2nd Quarter",
+   "detail": "2:00 - 2nd Quarter",
    "period": 2,
-   "clock": "3:38",
+   "clock": "2:00",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -60,14 +60,14 @@
     }
    ],
    "possession": "Illinois Fighting Illini",
-   "down_distance": "2nd & 8 at ILL 10",
-   "last_play": "(03:44) Shotgun #23 J.Anderson rush middle for 2 yards gain to the Illini10 (#12 C.Thomas)",
-   "last_play_id": "401874419305",
+   "down_distance": null,
+   "last_play": "Timeout Illinois, clock 02:00",
+   "last_play_id": "401874419320",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.356,
-    "awayWinPercentage": 0.644,
-    "secondsLeft": 2018
+    "homeWinPercentage": 0.3281,
+    "awayWinPercentage": 0.6718999999999999,
+    "secondsLeft": 1920
    }
   },
   {
@@ -107,9 +107,9 @@
    "sport": "NFL",
    "espn_id": "401873145",
    "name": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "9:53 - 1st Quarter",
+   "detail": "8:14 - 1st Quarter",
    "period": 1,
-   "clock": "9:53",
+   "clock": "8:14",
    "teams": [
     {
      "name": "Indianapolis Colts",
@@ -127,44 +127,18 @@
     }
    ],
    "possession": "Indianapolis Colts",
-   "down_distance": "4th & 1 at IND 38",
-   "last_play": " (Shotgun) A.Richardson pass short right to T.Warren to IND 38 for 8 yards (D.Turner).",
-   "last_play_id": "401873145337",
+   "down_distance": "3rd & 1 at IND 49",
+   "last_play": " A.Richardson pass incomplete deep right to Q.Watkins [T.Slaton].",
+   "last_play_id": "401873145414",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1822,
-    "awayWinPercentage": 0.8178,
+    "homeWinPercentage": 0.2299,
+    "awayWinPercentage": 0.7701,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T21:40:40.286759+00:00",
-   "type": "score",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "team": "James Madison Dukes",
-   "from": 21,
-   "to": 28,
-   "detail": "6:34 - 3rd Quarter",
-   "last_play": "(M. Suarez KICK)"
-  },
-  {
-   "ts": "2026-12-26T21:40:40.286794+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "6:34 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(M. Suarez KICK)"
-  },
-  {
-   "ts": "2026-12-26T21:40:40.286804+00:00",
-   "type": "play",
-   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "5:14 - 2nd Quarter",
-   "possession": "North Carolina Tar Heels",
-   "last_play": "(05:40) Shotgun #3 T.Burgess pass complete short right to #4 M.Humphrey caught at Heels41, for 16 yards to the Heels44 (#20 A.Thomas), 1ST DOWN"
-  },
   {
    "ts": "2026-12-26T21:42:41.460681+00:00",
    "type": "play",
@@ -204,6 +178,30 @@
    "detail": "9:53 - 1st Quarter",
    "possession": "Indianapolis Colts",
    "last_play": " (Shotgun) A.Richardson pass short right to T.Warren to IND 38 for 8 yards (D.Turner)."
+  },
+  {
+   "ts": "2026-12-26T21:46:40.578658+00:00",
+   "type": "play",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "detail": "5:18 - 3rd Quarter",
+   "possession": "Pittsburgh Panthers",
+   "last_play": "No Huddle-Shotgun #12 B.Jackson pass complete short left to #86 C.Kent caught at UP 44, for 5 yards to the UP 44 (#16 T.McGill), out of bounds"
+  },
+  {
+   "ts": "2026-12-26T21:46:40.578691+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "Illinois Fighting Illini",
+   "last_play": "Timeout Illinois, clock 02:00"
+  },
+  {
+   "ts": "2026-12-26T21:46:40.578700+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "detail": "8:14 - 1st Quarter",
+   "possession": "Indianapolis Colts",
+   "last_play": " A.Richardson pass incomplete deep right to Q.Watkins [T.Slaton]."
   }
  ],
  "price_velocity": [],
@@ -212,31 +210,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T21:44:39.657013+00:00",
+   "ts": "2026-12-26T21:46:40.604844+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 160245.02,
-   "near_ask_usd": 2796503.7,
-   "near_bid_qty": 611347.61,
-   "near_ask_qty": 3996170.69,
+   "near_bid_usd": 160298.02,
+   "near_ask_usd": 2798356.08,
+   "near_bid_qty": 611547.61,
+   "near_ask_qty": 3998858.15,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2956748.72,
+   "total_near_usd": 2958654.1,
    "bid_share": 0.0542,
    "share_basis": "usd",
    "bid_share_usd": 0.0542,
-   "bid_share_qty": 0.1327,
+   "bid_share_qty": 0.1326,
    "dominant_side": "ask",
    "side_share": 0.9458,
    "one_sided": false,
-   "full_bid_share_usd": 0.0861,
-   "full_total_usd": 3545170.42,
+   "full_bid_share_usd": 0.086,
+   "full_total_usd": 3547106.3,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 724,
+   "latency_ms": 519,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -252,31 +250,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T21:44:39.657719+00:00",
+   "ts": "2026-12-26T21:46:40.605766+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 57478.22,
-   "near_ask_usd": 118794.18,
-   "near_bid_qty": 213592.27,
-   "near_ask_qty": 170866.77,
+   "near_bid_usd": 57715.11,
+   "near_ask_usd": 101093.73,
+   "near_bid_qty": 214447.27,
+   "near_ask_qty": 145179.24,
    "near_bid_levels": 31,
-   "near_ask_levels": 28,
-   "total_near_usd": 176272.4,
-   "bid_share": 0.3261,
+   "near_ask_levels": 26,
+   "total_near_usd": 158808.84,
+   "bid_share": 0.3634,
    "share_basis": "usd",
-   "bid_share_usd": 0.3261,
-   "bid_share_qty": 0.5556,
+   "bid_share_usd": 0.3634,
+   "bid_share_qty": 0.5963,
    "dominant_side": "ask",
-   "side_share": 0.6739,
+   "side_share": 0.6366,
    "one_sided": false,
-   "full_bid_share_usd": 0.3292,
-   "full_total_usd": 264937.47,
+   "full_bid_share_usd": 0.3468,
+   "full_total_usd": 252776.47,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 857,
+   "latency_ms": 715,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -286,14 +284,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3261,
+   "candidate_side_share": 0.3634,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 987,
-  "NCAAB": 526,
-  "NBA": 974,
-  "NFL": 642
+  "NCAAF": 1383,
+  "NCAAB": 825,
+  "NBA": 921,
+  "NFL": 704
  }
 }
