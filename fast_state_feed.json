@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T17:24:43.019232+00:00",
+ "generated_at": "2026-12-26T17:26:40.418374+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874417",
    "name": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "8:06 - 1st Quarter",
+   "detail": "6:36 - 1st Quarter",
    "period": 1,
-   "clock": "8:06",
+   "clock": "6:36",
    "teams": [
     {
      "name": "Northwestern Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Northwestern Wildcats",
-   "down_distance": "1st & 10 at NU 43",
-   "last_play": "Shotgun #7 B.Pribula sacked for loss of 6 yards to the NU43 (#33 B.Brus, #47 M.Kilbane), TURNOVER ON DOWNS",
-   "last_play_id": "40187441782",
+   "down_distance": "1st & 10 at UVA 45",
+   "last_play": "#4 N.Marchiol rush middle for 3 yards gain to the UVA45 (#14 F.Camac; #55 A.Britton), 1ST DOWN",
+   "last_play_id": "40187441796",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6513,
-    "awayWinPercentage": 0.3487,
+    "homeWinPercentage": 0.6663,
+    "awayWinPercentage": 0.3337,
     "secondsLeft": 3186
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T17:20:40.388802+00:00",
-   "type": "play",
-   "game": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "9:08 - 1st Quarter",
-   "possession": "Virginia Cavaliers",
-   "last_play": "Shotgun #7 B.Pribula rush right for 3 yards gain to the NU37 (#21 D.Walters)"
-  },
   {
    "ts": "2026-12-26T17:22:42.166498+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "8:06 - 1st Quarter",
    "possession": "Northwestern Wildcats",
    "last_play": "Shotgun #7 B.Pribula sacked for loss of 6 yards to the NU43 (#33 B.Brus, #47 M.Kilbane), TURNOVER ON DOWNS"
+  },
+  {
+   "ts": "2026-12-26T17:26:40.410997+00:00",
+   "type": "play",
+   "game": "Virginia Cavaliers at Northwestern Wildcats",
+   "detail": "6:36 - 1st Quarter",
+   "possession": "Northwestern Wildcats",
+   "last_play": "#4 N.Marchiol rush middle for 3 yards gain to the UVA45 (#14 F.Camac; #55 A.Britton), 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1044,
-  "NCAAB": 796,
-  "NBA": 783,
-  "NFL": 863
+  "NCAAF": 1266,
+  "NCAAB": 692,
+  "NBA": 1014,
+  "NFL": 904
  }
 }
