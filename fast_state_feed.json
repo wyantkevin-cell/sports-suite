@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T01:58:42.832464+00:00",
+ "generated_at": "2026-12-26T02:00:38.252666+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "5:36 - 2nd Quarter",
+   "detail": "5:15 - 2nd Quarter",
    "period": 2,
-   "clock": "5:36",
+   "clock": "5:15",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
@@ -20,28 +20,28 @@
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 42,
+     "score": 44,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Thunder Full timeout",
-   "last_play_id": "401909100249",
+   "last_play": "Nique Clifford enters the game for Isaiah Hartenstein",
+   "last_play_id": "401909100254",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.765,
-    "awayWinPercentage": 0.235
+    "homeWinPercentage": 0.741,
+    "awayWinPercentage": 0.259
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "12:48 - 2nd Quarter",
+   "detail": "10:54 - 2nd Quarter",
    "period": 2,
-   "clock": "12:48",
+   "clock": "10:54",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,26 +59,18 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "1st & 10 at SEA 28",
-   "last_play": " (Shotgun) E.Wilson up the middle to SEA 28 for 8 yards (Q.Lake).",
-   "last_play_id": "401873143998",
+   "down_distance": "2nd & 7 at SEA 44",
+   "last_play": " J.Mixon up the middle to SEA 44 for 3 yards (N.Landman).",
+   "last_play_id": "4018731431067",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4484,
-    "awayWinPercentage": 0.5516,
+    "homeWinPercentage": 0.457,
+    "awayWinPercentage": 0.5429999999999999,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:54:39.360909+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "15:00 - 2nd Quarter",
-   "possession": "Los Angeles Rams",
-   "last_play": " (Shotgun) B.Corum right guard to LA 33 for 9 yards (U.Nwosu; E.Jones)."
-  },
   {
    "ts": "2026-12-26T01:56:38.584826+00:00",
    "type": "score",
@@ -120,14 +112,40 @@
    "detail": "12:48 - 2nd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": " (Shotgun) E.Wilson up the middle to SEA 28 for 8 yards (Q.Lake)."
+  },
+  {
+   "ts": "2026-12-26T02:00:38.246766+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Oklahoma City Thunder",
+   "from": 42,
+   "to": 44,
+   "detail": "5:15 - 2nd Quarter",
+   "last_play": "Nique Clifford enters the game for Isaiah Hartenstein"
+  },
+  {
+   "ts": "2026-12-26T02:00:38.246795+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "5:15 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Nique Clifford enters the game for Isaiah Hartenstein"
+  },
+  {
+   "ts": "2026-12-26T02:00:38.246801+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "10:54 - 2nd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": " J.Mixon up the middle to SEA 44 for 3 yards (N.Landman)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 897,
-  "NCAAB": 601,
-  "NBA": 609,
-  "NFL": 560
+  "NCAAF": 844,
+  "NCAAB": 773,
+  "NBA": 871,
+  "NFL": 1200
  }
 }
