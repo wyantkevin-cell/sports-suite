@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:20:40.975160+00:00",
+ "generated_at": "2026-12-26T22:22:40.995692+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874419",
    "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0:00",
+   "detail": "14:51 - 3rd Quarter",
+   "period": 3,
+   "clock": "14:51",
    "teams": [
     {
      "name": "North Carolina Tar Heels",
@@ -60,13 +60,13 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "End of Half.",
-   "last_play_id": "401874419383",
+   "down_distance": "1st & 10 at ILL 25",
+   "last_play": "(15:00) #92 A.Burrell kickoff 65 yards to the Illini00, Touchback",
+   "last_play_id": "401874419388",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4183,
-    "awayWinPercentage": 0.5817,
+    "homeWinPercentage": 0.2963,
+    "awayWinPercentage": 0.7037,
     "secondsLeft": 1800
    }
   },
@@ -74,9 +74,9 @@
    "sport": "NBA",
    "espn_id": "401910188",
    "name": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "11:23 - 4th Quarter",
+   "detail": "10:23 - 4th Quarter",
    "period": 4,
-   "clock": "11:23",
+   "clock": "10:23",
    "teams": [
     {
      "name": "Atlanta Hawks",
@@ -95,59 +95,59 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ryan Kalkbrenner offensive rebound",
-   "last_play_id": "401910188476",
+   "last_play": "Dyson Daniels defensive rebound",
+   "last_play_id": "401910188484",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.553,
-    "awayWinPercentage": 0.44699999999999995
+    "homeWinPercentage": 0.591,
+    "awayWinPercentage": 0.40900000000000003
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910189",
    "name": "Indiana Pacers at Utah Jazz",
-   "detail": "7:58 - 1st Quarter",
+   "detail": "6:44 - 1st Quarter",
    "period": 1,
-   "clock": "7:58",
+   "clock": "6:44",
    "teams": [
     {
      "name": "Utah Jazz",
      "abbr": "UTAH",
-     "score": 3,
+     "score": 4,
      "home_away": "home",
      "id": "26"
     },
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 10,
+     "score": 14,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Pascal Siakam shooting foul",
-   "last_play_id": "40191018950",
+   "last_play": "Keyonte George lost ball turnover (Andrew Nembhard steals)",
+   "last_play_id": "40191018965",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.333,
-    "awayWinPercentage": 0.667
+    "homeWinPercentage": 0.272,
+    "awayWinPercentage": 0.728
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873145",
    "name": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "7:53 - 2nd Quarter",
+   "detail": "5:44 - 2nd Quarter",
    "period": 2,
-   "clock": "7:53",
+   "clock": "5:44",
    "teams": [
     {
      "name": "Indianapolis Colts",
      "abbr": "IND",
-     "score": 6,
+     "score": 12,
      "home_away": "home",
      "id": "11"
     },
@@ -159,71 +159,19 @@
      "id": "4"
     }
    ],
-   "possession": "Indianapolis Colts",
-   "down_distance": "1st & 10 at CIN 17",
-   "last_play": " (Shotgun) A.Richardson pass short left to T.Warren to CIN 17 for 10 yards (B.Carter).",
-   "last_play_id": "4018731451227",
+   "possession": null,
+   "down_distance": null,
+   "last_play": " (Shotgun) A.Richardson right end for 1 yard, TOUCHDOWN.",
+   "last_play_id": "4018731451301",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3646,
-    "awayWinPercentage": 0.6354,
+    "homeWinPercentage": 0.4364,
+    "awayWinPercentage": 0.5636,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T22:16:38.623828+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "4:40 - 4th Quarter",
-   "possession": "James Madison Dukes",
-   "last_play": "Timeout Pittsburgh, clock 04:14"
-  },
-  {
-   "ts": "2026-12-26T22:16:38.623868+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "team": "Charlotte Hornets",
-   "from": 90,
-   "to": 92,
-   "detail": "6.9 - 3rd Quarter",
-   "last_play": "Brandon Miller makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-26T22:16:38.623876+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "detail": "6.9 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Brandon Miller makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-26T22:16:38.623883+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Utah Jazz",
-   "team": "Indiana Pacers",
-   "from": 4,
-   "to": 9,
-   "detail": "9:06 - 1st Quarter",
-   "last_play": "Jazz Full timeout"
-  },
-  {
-   "ts": "2026-12-26T22:16:38.623889+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Utah Jazz",
-   "detail": "9:06 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jazz Full timeout"
-  },
-  {
-   "ts": "2026-12-26T22:16:38.623938+00:00",
-   "type": "play",
-   "game": "Cincinnati Bengals at Indianapolis Colts",
-   "detail": "9:13 - 2nd Quarter",
-   "possession": "Indianapolis Colts",
-   "last_play": "Official Timeout at 09:13."
-  },
   {
    "ts": "2026-12-26T22:18:43.481202+00:00",
    "type": "play",
@@ -319,6 +267,68 @@
    "detail": "7:53 - 2nd Quarter",
    "possession": "Indianapolis Colts",
    "last_play": " (Shotgun) A.Richardson pass short left to T.Warren to CIN 17 for 10 yards (B.Carter)."
+  },
+  {
+   "ts": "2026-12-26T22:22:40.384148+00:00",
+   "type": "play",
+   "game": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "detail": "14:51 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(15:00) #92 A.Burrell kickoff 65 yards to the Illini00, Touchback"
+  },
+  {
+   "ts": "2026-12-26T22:22:40.384176+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "detail": "10:23 - 4th Quarter",
+   "possession": null,
+   "last_play": "Dyson Daniels defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T22:22:40.384181+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Utah Jazz",
+   "team": "Utah Jazz",
+   "from": 3,
+   "to": 4,
+   "detail": "6:44 - 1st Quarter",
+   "last_play": "Keyonte George lost ball turnover (Andrew Nembhard steals)"
+  },
+  {
+   "ts": "2026-12-26T22:22:40.384184+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Utah Jazz",
+   "team": "Indiana Pacers",
+   "from": 10,
+   "to": 14,
+   "detail": "6:44 - 1st Quarter",
+   "last_play": "Keyonte George lost ball turnover (Andrew Nembhard steals)"
+  },
+  {
+   "ts": "2026-12-26T22:22:40.384186+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Utah Jazz",
+   "detail": "6:44 - 1st Quarter",
+   "possession": null,
+   "last_play": "Keyonte George lost ball turnover (Andrew Nembhard steals)"
+  },
+  {
+   "ts": "2026-12-26T22:22:40.384190+00:00",
+   "type": "score",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "team": "Indianapolis Colts",
+   "from": 6,
+   "to": 12,
+   "detail": "5:44 - 2nd Quarter",
+   "last_play": " (Shotgun) A.Richardson right end for 1 yard, TOUCHDOWN."
+  },
+  {
+   "ts": "2026-12-26T22:22:40.384193+00:00",
+   "type": "play",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "detail": "5:44 - 2nd Quarter",
+   "possession": null,
+   "last_play": " (Shotgun) A.Richardson right end for 1 yard, TOUCHDOWN."
   }
  ],
  "price_velocity": [],
@@ -327,18 +337,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T22:20:40.235428+00:00",
+   "ts": "2026-12-26T22:22:40.405919+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 160420.59,
-   "near_ask_usd": 2836746.69,
-   "near_bid_qty": 612355.91,
-   "near_ask_qty": 4053258.75,
+   "near_bid_usd": 160350.07,
+   "near_ask_usd": 2836747.69,
+   "near_bid_qty": 612095.61,
+   "near_ask_qty": 4053260.22,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2997167.28,
+   "total_near_usd": 2997097.75,
    "bid_share": 0.0535,
    "share_basis": "usd",
    "bid_share_usd": 0.0535,
@@ -346,12 +356,12 @@
    "dominant_side": "ask",
    "side_share": 0.9465,
    "one_sided": false,
-   "full_bid_share_usd": 0.0863,
-   "full_total_usd": 3538887.99,
+   "full_bid_share_usd": 0.0862,
+   "full_total_usd": 3538876.96,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 502,
+   "latency_ms": 589,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -367,31 +377,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T22:20:40.235942+00:00",
+   "ts": "2026-12-26T22:22:40.406368+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 56863.91,
-   "near_ask_usd": 122363.67,
-   "near_bid_qty": 211594.01,
-   "near_ask_qty": 175060.43,
+   "near_bid_usd": 56863.53,
+   "near_ask_usd": 122356.6,
+   "near_bid_qty": 211592.66,
+   "near_ask_qty": 175050.43,
    "near_bid_levels": 31,
-   "near_ask_levels": 29,
-   "total_near_usd": 179227.59,
+   "near_ask_levels": 27,
+   "total_near_usd": 179220.14,
    "bid_share": 0.3173,
    "share_basis": "usd",
    "bid_share_usd": 0.3173,
-   "bid_share_qty": 0.5472,
+   "bid_share_qty": 0.5473,
    "dominant_side": "ask",
    "side_share": 0.6827,
    "one_sided": false,
    "full_bid_share_usd": 0.3222,
-   "full_total_usd": 269335.96,
+   "full_total_usd": 269328.6,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 738,
+   "latency_ms": 440,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -406,9 +416,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 999,
-  "NCAAB": 633,
-  "NBA": 947,
-  "NFL": 897
+  "NCAAF": 1692,
+  "NCAAB": 507,
+  "NBA": 675,
+  "NFL": 898
  }
 }
