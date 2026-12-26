@@ -1,14 +1,48 @@
 {
- "generated_at": "2026-12-26T01:12:51.634011+00:00",
+ "generated_at": "2026-12-26T01:14:44.236805+00:00",
  "source": "fast_state_espn",
- "live_games": [],
+ "live_games": [
+  {
+   "sport": "NBA",
+   "espn_id": "401909100",
+   "name": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "10:35 - 1st Quarter",
+   "period": 1,
+   "clock": "10:35",
+   "teams": [
+    {
+     "name": "Minnesota Timberwolves",
+     "abbr": "MIN",
+     "score": 6,
+     "home_away": "home",
+     "id": "16"
+    },
+    {
+     "name": "Oklahoma City Thunder",
+     "abbr": "OKC",
+     "score": 2,
+     "home_away": "away",
+     "id": "25"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Ayo Dosunmu defensive rebound",
+   "last_play_id": "40190910015",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.682,
+    "awayWinPercentage": 0.31799999999999995
+   }
+  }
+ ],
  "events": [],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2045,
-  "NCAAB": 1050,
-  "NBA": 1020,
-  "NFL": 934
+  "NCAAF": 1750,
+  "NCAAB": 1036,
+  "NBA": 792,
+  "NFL": 832
  }
 }
