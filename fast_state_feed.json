@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T19:54:40.371071+00:00",
+ "generated_at": "2026-12-26T19:56:43.413050+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874417",
    "name": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "4:36 - 4th Quarter",
+   "detail": "3:36 - 4th Quarter",
    "period": 4,
-   "clock": "4:36",
+   "clock": "3:36",
    "teams": [
     {
      "name": "Northwestern Wildcats",
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "Virginia Cavaliers",
-   "down_distance": "3rd & 1 at UVA 49",
-   "last_play": "#7 B.Pribula rush left for 11 yards gain to the UVA49 (#0 A.Jones)",
-   "last_play_id": "401874417651",
+   "down_distance": "2nd & 7 at NU 32",
+   "last_play": "Shotgun #7 B.Pribula rush middle for 3 yards gain to the NU32 (#95 M.Mayne)",
+   "last_play_id": "401874417668",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7692,
-    "awayWinPercentage": 0.2308,
+    "homeWinPercentage": 0.7293,
+    "awayWinPercentage": 0.27070000000000005,
     "secondsLeft": 433
    }
   },
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874418",
    "name": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "14:36 - 2nd Quarter",
+   "detail": "13:50 - 2nd Quarter",
    "period": 2,
-   "clock": "14:36",
+   "clock": "13:50",
    "teams": [
     {
      "name": "Pittsburgh Panthers",
@@ -59,96 +59,52 @@
      "id": "256"
     }
    ],
-   "possession": "Pittsburgh Panthers",
-   "down_distance": "1st & 5 at JMU 18",
-   "last_play": "PENALTY JMU Delay Of Game  5 yards from JMU23 to JMU18. NO PLAY",
-   "last_play_id": "401874418212",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "No Huddle-Shotgun #12 B.Jackson rush right for 2 yards gain to the JMU00 TOUCHDOWN, clock 13:41",
+   "last_play_id": "401874418232",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3694,
-    "awayWinPercentage": 0.6306,
-    "secondsLeft": 2700
+    "homeWinPercentage": 0.4221,
+    "awayWinPercentage": 0.5779000000000001,
+    "secondsLeft": 2621
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910187",
    "name": "Portland Trail Blazers at Washington Wizards",
-   "detail": "59.6 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "59.6",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "score": 91,
+     "score": 95,
      "home_away": "home",
      "id": "27"
     },
     {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "score": 80,
+     "score": 84,
      "home_away": "away",
      "id": "22"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Donovan Clingan shooting foul",
-   "last_play_id": "401910187590",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910187605",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.893,
-    "awayWinPercentage": 0.10699999999999998
+    "homeWinPercentage": 0.878,
+    "awayWinPercentage": 0.122
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T19:50:42.640468+00:00",
-   "type": "play",
-   "game": "Virginia Cavaliers at Northwestern Wildcats",
-   "detail": "7:13 - 4th Quarter",
-   "possession": "Northwestern Wildcats",
-   "last_play": "Timeout Northwestern, clock 07:13"
-  },
-  {
-   "ts": "2026-12-26T19:50:42.640499+00:00",
-   "type": "play",
-   "game": "James Madison Dukes at Pittsburgh Panthers",
-   "detail": "End of 1st Quarter",
-   "possession": "Pittsburgh Panthers",
-   "last_play": "End of 1st quarter."
-  },
-  {
-   "ts": "2026-12-26T19:50:42.640506+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "team": "Washington Wizards",
-   "from": 78,
-   "to": 82,
-   "detail": "2:43 - 3rd Quarter",
-   "last_play": "Deni Avdija enters the game for Gary Trent Jr."
-  },
-  {
-   "ts": "2026-12-26T19:50:42.640511+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "team": "Portland Trail Blazers",
-   "from": 73,
-   "to": 76,
-   "detail": "2:43 - 3rd Quarter",
-   "last_play": "Deni Avdija enters the game for Gary Trent Jr."
-  },
-  {
-   "ts": "2026-12-26T19:50:42.640515+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Washington Wizards",
-   "detail": "2:43 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Deni Avdija enters the game for Gary Trent Jr."
-  },
   {
    "ts": "2026-12-26T19:52:43.323520+00:00",
    "type": "play",
@@ -228,6 +184,50 @@
    "detail": "59.6 - 3rd Quarter",
    "possession": null,
    "last_play": "Donovan Clingan shooting foul"
+  },
+  {
+   "ts": "2026-12-26T19:56:42.467959+00:00",
+   "type": "play",
+   "game": "Virginia Cavaliers at Northwestern Wildcats",
+   "detail": "3:36 - 4th Quarter",
+   "possession": "Virginia Cavaliers",
+   "last_play": "Shotgun #7 B.Pribula rush middle for 3 yards gain to the NU32 (#95 M.Mayne)"
+  },
+  {
+   "ts": "2026-12-26T19:56:42.467994+00:00",
+   "type": "play",
+   "game": "James Madison Dukes at Pittsburgh Panthers",
+   "detail": "13:50 - 2nd Quarter",
+   "possession": null,
+   "last_play": "No Huddle-Shotgun #12 B.Jackson rush right for 2 yards gain to the JMU00 TOUCHDOWN, clock 13:41"
+  },
+  {
+   "ts": "2026-12-26T19:56:42.468001+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Washington Wizards",
+   "team": "Washington Wizards",
+   "from": 91,
+   "to": 95,
+   "detail": "End of 3rd Quarter",
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-26T19:56:42.468007+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Washington Wizards",
+   "team": "Portland Trail Blazers",
+   "from": 80,
+   "to": 84,
+   "detail": "End of 3rd Quarter",
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-26T19:56:42.468011+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Washington Wizards",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
   }
  ],
  "price_velocity": [],
@@ -236,18 +236,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-26T19:54:39.543291+00:00",
+   "ts": "2026-12-26T19:56:42.492997+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 146082.21,
-   "near_ask_usd": 2180324.09,
-   "near_bid_qty": 554823.66,
-   "near_ask_qty": 3114302.09,
+   "near_bid_usd": 146078.21,
+   "near_ask_usd": 2180375.59,
+   "near_bid_qty": 554807.96,
+   "near_ask_qty": 3114375.62,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2326406.29,
+   "total_near_usd": 2326453.8,
    "bid_share": 0.0628,
    "share_basis": "usd",
    "bid_share_usd": 0.0628,
@@ -256,11 +256,11 @@
    "side_share": 0.9372,
    "one_sided": false,
    "full_bid_share_usd": 0.0936,
-   "full_total_usd": 2810417.97,
+   "full_total_usd": 2810463.06,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 622,
+   "latency_ms": 577,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -276,7 +276,7 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-26T19:54:39.543901+00:00",
+   "ts": "2026-12-26T19:56:42.493981+00:00",
    "best_bid": 0.282,
    "best_ask": 0.284,
    "spread": 0.002,
@@ -300,7 +300,7 @@
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 826,
+   "latency_ms": 918,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -315,9 +315,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 974,
-  "NCAAB": 684,
-  "NBA": 828,
-  "NFL": 956
+  "NCAAF": 1396,
+  "NCAAB": 777,
+  "NBA": 1115,
+  "NFL": 1026
  }
 }
