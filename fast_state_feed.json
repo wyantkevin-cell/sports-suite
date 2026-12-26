@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T02:00:38.252666+00:00",
+ "generated_at": "2026-12-26T02:02:41.767633+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401909100",
    "name": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "5:15 - 2nd Quarter",
+   "detail": "3:50 - 2nd Quarter",
    "period": 2,
-   "clock": "5:15",
+   "clock": "3:50",
    "teams": [
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 47,
+     "score": 51,
      "home_away": "home",
      "id": "16"
     },
@@ -27,21 +27,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nique Clifford enters the game for Isaiah Hartenstein",
-   "last_play_id": "401909100254",
+   "last_play": "Jaylen Clark defensive rebound",
+   "last_play_id": "401909100268",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.741,
-    "awayWinPercentage": 0.259
+    "homeWinPercentage": 0.812,
+    "awayWinPercentage": 0.18799999999999994
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873143",
    "name": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "10:54 - 2nd Quarter",
+   "detail": "10:21 - 2nd Quarter",
    "period": 2,
-   "clock": "10:54",
+   "clock": "10:21",
    "teams": [
     {
      "name": "Seattle Seahawks",
@@ -59,44 +59,18 @@
     }
    ],
    "possession": "Seattle Seahawks",
-   "down_distance": "2nd & 7 at SEA 44",
-   "last_play": " J.Mixon up the middle to SEA 44 for 3 yards (N.Landman).",
-   "last_play_id": "4018731431067",
+   "down_distance": "3rd & 1 at 50",
+   "last_play": "J.Mixon right tackle to 50 for 6 yards (B.Young; S.Dolac). ** Injury Update: LA-E.Forbes has returned to the game.   (Virtual Measurement).",
+   "last_play_id": "4018731431089",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.457,
-    "awayWinPercentage": 0.5429999999999999,
+    "homeWinPercentage": 0.4786,
+    "awayWinPercentage": 0.5214,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T01:56:38.584826+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "team": "Minnesota Timberwolves",
-   "from": 44,
-   "to": 47,
-   "detail": "5:36 - 2nd Quarter",
-   "last_play": "Timberwolves offensive team rebound"
-  },
-  {
-   "ts": "2026-12-26T01:56:38.584852+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "detail": "5:36 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Timberwolves offensive team rebound"
-  },
-  {
-   "ts": "2026-12-26T01:56:38.584858+00:00",
-   "type": "play",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "detail": "14:08 - 2nd Quarter",
-   "possession": "Seattle Seahawks",
-   "last_play": "Official Timeout at 14:08."
-  },
   {
    "ts": "2026-12-26T01:58:42.821898+00:00",
    "type": "play",
@@ -138,14 +112,40 @@
    "detail": "10:54 - 2nd Quarter",
    "possession": "Seattle Seahawks",
    "last_play": " J.Mixon up the middle to SEA 44 for 3 yards (N.Landman)."
+  },
+  {
+   "ts": "2026-12-26T02:02:41.760423+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "team": "Minnesota Timberwolves",
+   "from": 47,
+   "to": 51,
+   "detail": "3:50 - 2nd Quarter",
+   "last_play": "Jaylen Clark defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T02:02:41.760458+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+   "detail": "3:50 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Jaylen Clark defensive rebound"
+  },
+  {
+   "ts": "2026-12-26T02:02:41.760465+00:00",
+   "type": "play",
+   "game": "Los Angeles Rams at Seattle Seahawks",
+   "detail": "10:21 - 2nd Quarter",
+   "possession": "Seattle Seahawks",
+   "last_play": "J.Mixon right tackle to 50 for 6 yards (B.Young; S.Dolac). ** Injury Update: LA-E.Forbes has returned to the game.   (Virtual Measurement)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 844,
-  "NCAAB": 773,
-  "NBA": 871,
-  "NFL": 1200
+  "NCAAF": 1224,
+  "NCAAB": 494,
+  "NBA": 577,
+  "NFL": 711
  }
 }
