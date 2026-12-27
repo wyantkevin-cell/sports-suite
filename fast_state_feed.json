@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-27T22:16:37.764329+00:00",
+ "generated_at": "2026-12-27T22:18:38.314418+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401928799",
    "name": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "detail": "1:47 - 2nd Half",
+   "detail": "0:51 - 2nd Half",
    "period": 2,
-   "clock": "1:47",
+   "clock": "0:51",
    "teams": [
     {
      "name": "Sam Houston Bearkats",
      "abbr": "SHSU",
-     "score": 90,
+     "score": 93,
      "home_away": "home",
      "id": "2534"
     },
     {
      "name": "Our Lady of the Lake Saints",
      "abbr": "OLLU",
-     "score": 66,
+     "score": 69,
      "home_away": "away",
      "id": "3158"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nathan Nguyen makes free throw 1 of 2",
-   "last_play_id": "401928799123495832",
+   "last_play": "Maleek Clark makes free throw 1 of 2",
+   "last_play_id": "401928799123495847",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,14 +39,14 @@
    "sport": "NCAAB",
    "espn_id": "401920083",
    "name": "McDaniel Green Terror at George Mason Patriots",
-   "detail": "12:08 - 2nd Half",
+   "detail": "11:21 - 2nd Half",
    "period": 2,
-   "clock": "12:08",
+   "clock": "11:21",
    "teams": [
     {
      "name": "George Mason Patriots",
      "abbr": "GMU",
-     "score": 66,
+     "score": 68,
      "home_away": "home",
      "id": "2244"
     },
@@ -60,8 +60,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Sekou Bangoura makes 15-foot shot",
-   "last_play_id": "401920083123495831",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401920083123495842",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -72,9 +72,9 @@
    "sport": "NBA",
    "espn_id": "401910195",
    "name": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "4:12 - 3rd Quarter",
+   "detail": "4:09 - 3rd Quarter",
    "period": 3,
-   "clock": "4:12",
+   "clock": "4:09",
    "teams": [
     {
      "name": "Houston Rockets",
@@ -93,8 +93,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Thunder Full timeout",
-   "last_play_id": "401910195465",
+   "last_play": "Josh Dix enters the game for Bennett Stirtz",
+   "last_play_id": "401910195477",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.744,
@@ -105,9 +105,9 @@
    "sport": "NFL",
    "espn_id": "401873152",
    "name": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "0:37 - 2nd Quarter",
+   "detail": "0:08 - 2nd Quarter",
    "period": 2,
-   "clock": "0:37",
+   "clock": "0:08",
    "teams": [
     {
      "name": "Las Vegas Raiders",
@@ -125,13 +125,13 @@
     }
    ],
    "possession": "Las Vegas Raiders",
-   "down_distance": "2nd & 7 at LV 49",
-   "last_play": "Timeout #2 by LV at 00:37.",
-   "last_play_id": "4018731521764",
+   "down_distance": "1st & 10 at TEN 30",
+   "last_play": " (No Huddle, Shotgun) F.Mendoza pass short left to T.Tucker ran ob at TEN 30 for 8 yards (Jo.Williams).",
+   "last_play_id": "4018731521837",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8015,
-    "awayWinPercentage": 0.1985,
+    "homeWinPercentage": 0.8295,
+    "awayWinPercentage": 0.17049999999999998,
     "secondsLeft": 0
    }
   },
@@ -158,79 +158,19 @@
      "id": "25"
     }
    ],
-   "possession": "San Francisco 49ers",
-   "down_distance": null,
-   "last_play": "Official Timeout at 08:12.",
-   "last_play_id": "4018731531327",
+   "possession": null,
+   "down_distance": "1st & 10 at KC 40",
+   "last_play": "C.Waitman kicks 60 yards from SF 35 to KC 5, out of bounds.\nPENALTY on SF-C.Waitman, Kickoff Out of Bounds, placed at KC 40.",
+   "last_play_id": "4018731531337",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3454,
-    "awayWinPercentage": 0.6546000000000001,
+    "homeWinPercentage": 0.369,
+    "awayWinPercentage": 0.631,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T22:12:37.667378+00:00",
-   "type": "score",
-   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "team": "Sam Houston Bearkats",
-   "from": 83,
-   "to": 85,
-   "detail": "2:56 - 2nd Half",
-   "last_play": "Zion Pipkin Steal."
-  },
-  {
-   "ts": "2026-12-27T22:12:37.667406+00:00",
-   "type": "play",
-   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "detail": "2:56 - 2nd Half",
-   "possession": null,
-   "last_play": "Zion Pipkin Steal."
-  },
-  {
-   "ts": "2026-12-27T22:12:37.667413+00:00",
-   "type": "play",
-   "game": "McDaniel Green Terror at George Mason Patriots",
-   "detail": "13:40 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T22:12:37.667417+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "team": "Oklahoma City Thunder",
-   "from": 71,
-   "to": 74,
-   "detail": "6:00 - 3rd Quarter",
-   "last_play": "Jared McCain makes free throw 3 of 3"
-  },
-  {
-   "ts": "2026-12-27T22:12:37.667420+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "6:00 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Jared McCain makes free throw 3 of 3"
-  },
-  {
-   "ts": "2026-12-27T22:12:37.667423+00:00",
-   "type": "play",
-   "game": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "1:53 - 2nd Quarter",
-   "possession": "Las Vegas Raiders",
-   "last_play": "Two-Minute Warning"
-  },
-  {
-   "ts": "2026-12-27T22:12:37.667426+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "10:25 - 2nd Quarter",
-   "possession": "San Francisco 49ers",
-   "last_play": " (Shotgun) B.Purdy pass short middle to K.Allen to KC 37 for 23 yards (N.Williams)."
-  },
   {
    "ts": "2026-12-27T22:14:40.521465+00:00",
    "type": "score",
@@ -390,14 +330,84 @@
    "detail": "8:12 - 2nd Quarter",
    "possession": "San Francisco 49ers",
    "last_play": "Official Timeout at 08:12."
+  },
+  {
+   "ts": "2026-12-27T22:18:38.313330+00:00",
+   "type": "score",
+   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "team": "Sam Houston Bearkats",
+   "from": 90,
+   "to": 93,
+   "detail": "0:51 - 2nd Half",
+   "last_play": "Maleek Clark makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-27T22:18:38.313367+00:00",
+   "type": "score",
+   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "team": "Our Lady of the Lake Saints",
+   "from": 66,
+   "to": 69,
+   "detail": "0:51 - 2nd Half",
+   "last_play": "Maleek Clark makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-27T22:18:38.313372+00:00",
+   "type": "play",
+   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "detail": "0:51 - 2nd Half",
+   "possession": null,
+   "last_play": "Maleek Clark makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-27T22:18:38.313380+00:00",
+   "type": "score",
+   "game": "McDaniel Green Terror at George Mason Patriots",
+   "team": "George Mason Patriots",
+   "from": 66,
+   "to": 68,
+   "detail": "11:21 - 2nd Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-27T22:18:38.313384+00:00",
+   "type": "play",
+   "game": "McDaniel Green Terror at George Mason Patriots",
+   "detail": "11:21 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-27T22:18:38.313389+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Houston Rockets",
+   "detail": "4:09 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Josh Dix enters the game for Bennett Stirtz"
+  },
+  {
+   "ts": "2026-12-27T22:18:38.313392+00:00",
+   "type": "play",
+   "game": "Tennessee Titans at Las Vegas Raiders",
+   "detail": "0:08 - 2nd Quarter",
+   "possession": "Las Vegas Raiders",
+   "last_play": " (No Huddle, Shotgun) F.Mendoza pass short left to T.Tucker ran ob at TEN 30 for 8 yards (Jo.Williams)."
+  },
+  {
+   "ts": "2026-12-27T22:18:38.313404+00:00",
+   "type": "play",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "detail": "8:12 - 2nd Quarter",
+   "possession": null,
+   "last_play": "C.Waitman kicks 60 yards from SF 35 to KC 5, out of bounds.\nPENALTY on SF-C.Waitman, Kickoff Out of Bounds, placed at KC 40."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1122,
-  "NCAAB": 759,
-  "NBA": 879,
-  "NFL": 655
+  "NCAAF": 1010,
+  "NCAAB": 578,
+  "NBA": 574,
+  "NFL": 680
  }
 }
