@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-27T19:32:42.221897+00:00",
+ "generated_at": "2026-12-27T19:34:40.112535+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401925784",
    "name": "Cleary University Cougars at Duquesne Dukes",
-   "detail": "7:16 - 1st Half",
+   "detail": "6:18 - 1st Half",
    "period": 1,
-   "clock": "7:16",
+   "clock": "6:18",
    "teams": [
     {
      "name": "Duquesne Dukes",
      "abbr": "DUQ",
-     "score": 22,
+     "score": 25,
      "home_away": "home",
      "id": "2184"
     },
     {
      "name": "Cleary University Cougars",
      "abbr": "CLRY",
-     "score": 31,
+     "score": 33,
      "home_away": "away",
      "id": "128438"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Ege Demir.",
-   "last_play_id": "401925784123492705",
+   "last_play": "Caleb Pennyfeather Defensive Rebound.",
+   "last_play_id": "401925784123492717",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.983,
@@ -242,74 +242,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-27T19:28:43.207468+00:00",
-   "type": "score",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "team": "Cleary University Cougars",
-   "from": 29,
-   "to": 31,
-   "detail": "7:53 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T19:28:43.207497+00:00",
-   "type": "play",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "detail": "7:53 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T19:28:43.207505+00:00",
-   "type": "play",
-   "game": "Los Angeles Chargers at Miami Dolphins",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
-  {
-   "ts": "2026-12-27T19:28:43.207511+00:00",
-   "type": "play",
-   "game": "Arizona Cardinals at New Orleans Saints",
-   "detail": "0:33 - 2nd Quarter",
-   "possession": null,
-   "last_play": "C.Smyth kicks 62 yards from NO 35 to ARZ 3. M.Melton to ARZ 28 for 25 yards (D.Richardson).\nPENALTY on NO-T.Wilson, Illegal Formation, 5 yards, enforced at ARZ 28."
-  },
-  {
-   "ts": "2026-12-27T19:28:43.207514+00:00",
-   "type": "score",
-   "game": "New England Patriots at New York Jets",
-   "team": "New York Jets",
-   "from": 14,
-   "to": 17,
-   "detail": "0:03 - 2nd Quarter",
-   "last_play": "J.Sanders 33 yard field goal is GOOD, Center-T.Hennessy, Holder-A.McNamara."
-  },
-  {
-   "ts": "2026-12-27T19:28:43.207517+00:00",
-   "type": "play",
-   "game": "New England Patriots at New York Jets",
-   "detail": "0:03 - 2nd Quarter",
-   "possession": null,
-   "last_play": "J.Sanders 33 yard field goal is GOOD, Center-T.Hennessy, Holder-A.McNamara."
-  },
-  {
-   "ts": "2026-12-27T19:28:43.207520+00:00",
-   "type": "play",
-   "game": "Carolina Panthers at Pittsburgh Steelers",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
-  {
-   "ts": "2026-12-27T19:28:43.207523+00:00",
-   "type": "play",
-   "game": "Cleveland Browns at Baltimore Ravens",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
-  {
    "ts": "2026-12-27T19:30:40.994391+00:00",
    "type": "play",
    "game": "Arizona Cardinals at New Orleans Saints",
@@ -360,6 +292,34 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-27T19:34:39.731614+00:00",
+   "type": "score",
+   "game": "Cleary University Cougars at Duquesne Dukes",
+   "team": "Duquesne Dukes",
+   "from": 22,
+   "to": 25,
+   "detail": "6:18 - 1st Half",
+   "last_play": "Caleb Pennyfeather Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-27T19:34:39.731642+00:00",
+   "type": "score",
+   "game": "Cleary University Cougars at Duquesne Dukes",
+   "team": "Cleary University Cougars",
+   "from": 31,
+   "to": 33,
+   "detail": "6:18 - 1st Half",
+   "last_play": "Caleb Pennyfeather Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-27T19:34:39.731647+00:00",
+   "type": "play",
+   "game": "Cleary University Cougars at Duquesne Dukes",
+   "detail": "6:18 - 1st Half",
+   "possession": null,
+   "last_play": "Caleb Pennyfeather Defensive Rebound."
   }
  ],
  "price_velocity": [],
@@ -368,31 +328,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-dal-mon-2026-12-27",
-   "ts": "2026-12-27T19:32:41.522228+00:00",
+   "ts": "2026-12-27T19:34:39.749689+00:00",
    "best_bid": 0.51,
    "best_ask": 0.52,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 59114.13,
-   "near_ask_usd": 61905.19,
-   "near_bid_qty": 118245.16,
-   "near_ask_qty": 135473.16,
+   "near_bid_usd": 59129.03,
+   "near_ask_usd": 61914.01,
+   "near_bid_qty": 118275.16,
+   "near_ask_qty": 135492.8,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 121019.32,
+   "total_near_usd": 121043.04,
    "bid_share": 0.4885,
    "share_basis": "usd",
    "bid_share_usd": 0.4885,
-   "bid_share_qty": 0.466,
+   "bid_share_qty": 0.4661,
    "dominant_side": "ask",
    "side_share": 0.5115,
    "one_sided": false,
    "full_bid_share_usd": 0.4928,
-   "full_total_usd": 181733.04,
+   "full_total_usd": 181756.76,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 699,
+   "latency_ms": 362,
    "game": "Dallas Stars @ Montr\u00e9al Canadiens",
    "side": "Dallas Stars",
    "sport": "icehockey_nhl",
@@ -407,9 +367,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1140,
-  "NCAAB": 888,
-  "NBA": 1072,
-  "NFL": 890
+  "NCAAF": 1082,
+  "NCAAB": 600,
+  "NBA": 797,
+  "NFL": 887
  }
 }
