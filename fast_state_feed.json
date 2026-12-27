@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T02:48:42.819180+00:00",
+ "generated_at": "2026-12-27T02:50:39.201804+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874422",
    "name": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "5:36 - 3rd Quarter",
+   "detail": "4:35 - 3rd Quarter",
    "period": 3,
-   "clock": "5:36",
+   "clock": "4:35",
    "teams": [
     {
      "name": "UCF Knights",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "UCF Knights",
-   "down_distance": "4th & 6 at UCF 26",
-   "last_play": "(05:43) No Huddle-Shotgun #14 A.Barnett III pass incomplete deep right to #5 J.Derry thrown to MIN47",
-   "last_play_id": "401874422464",
+   "down_distance": "2nd & 10 at MINN 35",
+   "last_play": "(04:37) No Huddle-Shotgun #4 T.Swint rush middle for 0 yards to the MIN35 (#4 Z.Harden)",
+   "last_play_id": "401874422483",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7524,
-    "awayWinPercentage": 0.24760000000000004,
-    "secondsLeft": 1237
+    "homeWinPercentage": 0.8425,
+    "awayWinPercentage": 0.15749999999999997,
+    "secondsLeft": 1175
    }
   },
   {
@@ -73,9 +73,9 @@
    "sport": "NBA",
    "espn_id": "401910193",
    "name": "Phoenix Suns at Dallas Mavericks",
-   "detail": "3:03 - 3rd Quarter",
+   "detail": "1:48 - 3rd Quarter",
    "period": 3,
-   "clock": "3:03",
+   "clock": "1:48",
    "teams": [
     {
      "name": "Dallas Mavericks",
@@ -87,19 +87,19 @@
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 85,
+     "score": 89,
      "home_away": "away",
      "id": "21"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mavericks Full timeout",
-   "last_play_id": "401910193433",
+   "last_play": "Oso Ighodaro makes running layup (Devin Booker assists)",
+   "last_play_id": "401910193442",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.161,
-    "awayWinPercentage": 0.839
+    "homeWinPercentage": 0.066,
+    "awayWinPercentage": 0.9339999999999999
    }
   },
   {
@@ -126,80 +126,18 @@
     }
    ],
    "possession": "Washington Commanders",
-   "down_distance": "1st & Goal at MIN 6",
-   "last_play": "Timeout #1 by WAS at 11:28.",
-   "last_play_id": "4018731472175",
+   "down_distance": "2nd & Goal at MIN 1",
+   "last_play": "(Shotgun) N.Allegretti reported in as eligible.  J.Croskey-Merritt right tackle to MIN 1 for 5 yards (B.Cashman; H.Smith).",
+   "last_play_id": "4018731472187",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7235,
-    "awayWinPercentage": 0.27649999999999997,
+    "homeWinPercentage": 0.7118,
+    "awayWinPercentage": 0.2882,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T02:44:51.044848+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "6:31 - 3rd Quarter",
-   "possession": "UCF Knights",
-   "last_play": "(06:40) #42 T.Weston punt 40 yards to the UCF19 #5 J.Derry return 3 yards to the UCF22 (#52 A.Soukup; #35 N.Cleveland)"
-  },
-  {
-   "ts": "2026-12-27T02:44:51.044878+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "team": "Detroit Pistons",
-   "from": 79,
-   "to": 80,
-   "detail": "4:31 - 3rd Quarter",
-   "last_play": "Caleb Wilson defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:44:51.044882+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "detail": "4:31 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Caleb Wilson defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:44:51.044886+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Dallas Mavericks",
-   "from": 73,
-   "to": 75,
-   "detail": "4:32 - 3rd Quarter",
-   "last_play": "Cooper Flagg makes tip shot"
-  },
-  {
-   "ts": "2026-12-27T02:44:51.044888+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Phoenix Suns",
-   "from": 75,
-   "to": 77,
-   "detail": "4:32 - 3rd Quarter",
-   "last_play": "Cooper Flagg makes tip shot"
-  },
-  {
-   "ts": "2026-12-27T02:44:51.044891+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "detail": "4:32 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Cooper Flagg makes tip shot"
-  },
-  {
-   "ts": "2026-12-27T02:44:51.044895+00:00",
-   "type": "play",
-   "game": "Washington Commanders at Minnesota Vikings",
-   "detail": "13:27 - 3rd Quarter",
-   "possession": "Washington Commanders",
-   "last_play": " J.Croskey-Merritt right guard to MIN 41 for 11 yards (J.Metellus)."
-  },
   {
    "ts": "2026-12-27T02:46:46.547118+00:00",
    "type": "play",
@@ -323,14 +261,48 @@
    "detail": "11:28 - 3rd Quarter",
    "possession": "Washington Commanders",
    "last_play": "Timeout #1 by WAS at 11:28."
+  },
+  {
+   "ts": "2026-12-27T02:50:39.198694+00:00",
+   "type": "play",
+   "game": "Minnesota Golden Gophers at UCF Knights",
+   "detail": "4:35 - 3rd Quarter",
+   "possession": "UCF Knights",
+   "last_play": "(04:37) No Huddle-Shotgun #4 T.Swint rush middle for 0 yards to the MIN35 (#4 Z.Harden)"
+  },
+  {
+   "ts": "2026-12-27T02:50:39.198724+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "team": "Phoenix Suns",
+   "from": 85,
+   "to": 89,
+   "detail": "1:48 - 3rd Quarter",
+   "last_play": "Oso Ighodaro makes running layup (Devin Booker assists)"
+  },
+  {
+   "ts": "2026-12-27T02:50:39.198728+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "detail": "1:48 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Oso Ighodaro makes running layup (Devin Booker assists)"
+  },
+  {
+   "ts": "2026-12-27T02:50:39.198733+00:00",
+   "type": "play",
+   "game": "Washington Commanders at Minnesota Vikings",
+   "detail": "11:28 - 3rd Quarter",
+   "possession": "Washington Commanders",
+   "last_play": "(Shotgun) N.Allegretti reported in as eligible.  J.Croskey-Merritt right tackle to MIN 1 for 5 yards (B.Cashman; H.Smith)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1150,
-  "NCAAB": 830,
-  "NBA": 986,
-  "NFL": 776
+  "NCAAF": 990,
+  "NCAAB": 790,
+  "NBA": 628,
+  "NFL": 778
  }
 }
