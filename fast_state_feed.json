@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:56:40.543052+00:00",
+ "generated_at": "2026-12-27T19:58:41.494656+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -73,9 +73,9 @@
    "sport": "NFL",
    "espn_id": "401873150",
    "name": "Los Angeles Chargers at Miami Dolphins",
-   "detail": "9:20 - 3rd Quarter",
+   "detail": "8:03 - 3rd Quarter",
    "period": 3,
-   "clock": "9:20",
+   "clock": "8:03",
    "teams": [
     {
      "name": "Miami Dolphins",
@@ -93,13 +93,13 @@
     }
    ],
    "possession": "Miami Dolphins",
-   "down_distance": "1st & 10 at MIA 44",
-   "last_play": "Official Timeout at 09:20.",
-   "last_play_id": "4018731502545",
+   "down_distance": "3rd & 9 at LAC 31",
+   "last_play": " (Shotgun) M.Willis sacked at LAC 31 for -5 yards (D.James).",
+   "last_play_id": "4018731502615",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3389,
-    "awayWinPercentage": 0.6611,
+    "homeWinPercentage": 0.3529,
+    "awayWinPercentage": 0.6471,
     "secondsLeft": 0
    }
   },
@@ -141,9 +141,9 @@
    "sport": "NFL",
    "espn_id": "401873151",
    "name": "New England Patriots at New York Jets",
-   "detail": "10:28 - 3rd Quarter",
+   "detail": "9:45 - 3rd Quarter",
    "period": 3,
-   "clock": "10:28",
+   "clock": "9:45",
    "teams": [
     {
      "name": "New York Jets",
@@ -161,13 +161,13 @@
     }
    ],
    "possession": "New England Patriots",
-   "down_distance": "2nd & 6 at NE 46",
-   "last_play": " (Shotgun) PENALTY on NE-K.Williams, False Start, 5 yards, enforced at NYJ 49 - No Play.",
-   "last_play_id": "4018731512561",
+   "down_distance": "4th & 6 at NE 46",
+   "last_play": " (Shotgun) T.DeVito pass incomplete short right to H.Henry.",
+   "last_play_id": "4018731512608",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.98,
-    "awayWinPercentage": 0.020000000000000018,
+    "homeWinPercentage": 0.9878,
+    "awayWinPercentage": 0.012199999999999989,
     "secondsLeft": 0
    }
   },
@@ -175,9 +175,9 @@
    "sport": "NFL",
    "espn_id": "401873144",
    "name": "Carolina Panthers at Pittsburgh Steelers",
-   "detail": "10:40 - 3rd Quarter",
+   "detail": "9:51 - 3rd Quarter",
    "period": 3,
-   "clock": "10:40",
+   "clock": "9:51",
    "teams": [
     {
      "name": "Pittsburgh Steelers",
@@ -195,13 +195,13 @@
     }
    ],
    "possession": "Carolina Panthers",
-   "down_distance": "1st & 10 at CAR 41",
-   "last_play": "Official Timeout at 10:40.",
-   "last_play_id": "4018731442560",
+   "down_distance": "1st & 10 at PIT 48",
+   "last_play": " (Shotgun) C.Hubbard up the middle to PIT 48 for 4 yards (P.Wilson).",
+   "last_play_id": "4018731442625",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1546,
-    "awayWinPercentage": 0.8454,
+    "homeWinPercentage": 0.1435,
+    "awayWinPercentage": 0.8565,
     "secondsLeft": 0
    }
   },
@@ -209,14 +209,14 @@
    "sport": "NFL",
    "espn_id": "401873149",
    "name": "Cleveland Browns at Baltimore Ravens",
-   "detail": "8:24 - 3rd Quarter",
+   "detail": "6:23 - 3rd Quarter",
    "period": 3,
-   "clock": "8:24",
+   "clock": "6:23",
    "teams": [
     {
      "name": "Baltimore Ravens",
      "abbr": "BAL",
-     "score": 13,
+     "score": 19,
      "home_away": "home",
      "id": "33"
     },
@@ -228,95 +228,19 @@
      "id": "5"
     }
    ],
-   "possession": "Baltimore Ravens",
-   "down_distance": "2nd & 4 at CLE 30",
-   "last_play": "D.Henry left end to CLV 30 for 6 yards (R.Hickman; A.Huntington).",
-   "last_play_id": "4018731492496",
+   "possession": null,
+   "down_distance": null,
+   "last_play": " J.Brissett pass deep right to E.Sarratt for 16 yards, TOUCHDOWN.",
+   "last_play_id": "4018731492567",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8357,
-    "awayWinPercentage": 0.1643,
+    "homeWinPercentage": 0.9128,
+    "awayWinPercentage": 0.08720000000000006,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T19:52:40.511808+00:00",
-   "type": "score",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "team": "Duquesne Dukes",
-   "from": 44,
-   "to": 47,
-   "detail": "0:23 - 1st Half",
-   "last_play": "Brian Everhart Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-27T19:52:40.511832+00:00",
-   "type": "play",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "detail": "0:23 - 1st Half",
-   "possession": null,
-   "last_play": "Brian Everhart Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-27T19:52:40.511838+00:00",
-   "type": "play",
-   "game": "Tampa Bay Buccaneers at Atlanta Falcons",
-   "detail": "10:00 - 3rd Quarter",
-   "possession": "Tampa Bay Buccaneers",
-   "last_play": " (Shotgun) B.Mayfield pass short middle to E.Egbuka to ATL 19 for 39 yards (X.Watts; H.Perkins)."
-  },
-  {
-   "ts": "2026-12-27T19:52:40.511842+00:00",
-   "type": "play",
-   "game": "Los Angeles Chargers at Miami Dolphins",
-   "detail": "10:02 - 3rd Quarter",
-   "possession": "Los Angeles Chargers",
-   "last_play": "Timeout #1 by LAC at 10:02."
-  },
-  {
-   "ts": "2026-12-27T19:52:40.511845+00:00",
-   "type": "play",
-   "game": "Arizona Cardinals at New Orleans Saints",
-   "detail": "13:55 - 3rd Quarter",
-   "possession": "New Orleans Saints",
-   "last_play": " S.Rattler pass short left to C.Olave to NO 25 for 9 yards (B.Baker; Ma.Wilson)."
-  },
-  {
-   "ts": "2026-12-27T19:52:40.511848+00:00",
-   "type": "score",
-   "game": "New England Patriots at New York Jets",
-   "team": "New York Jets",
-   "from": 17,
-   "to": 24,
-   "detail": "11:46 - 3rd Quarter",
-   "last_play": "Official Timeout at 11:46."
-  },
-  {
-   "ts": "2026-12-27T19:52:40.511850+00:00",
-   "type": "play",
-   "game": "New England Patriots at New York Jets",
-   "detail": "11:46 - 3rd Quarter",
-   "possession": "New York Jets",
-   "last_play": "Official Timeout at 11:46."
-  },
-  {
-   "ts": "2026-12-27T19:52:40.511854+00:00",
-   "type": "play",
-   "game": "Carolina Panthers at Pittsburgh Steelers",
-   "detail": "11:35 - 3rd Quarter",
-   "possession": "Pittsburgh Steelers",
-   "last_play": " W.Howard pass incomplete short right to R.Wilson."
-  },
-  {
-   "ts": "2026-12-27T19:52:40.511857+00:00",
-   "type": "play",
-   "game": "Cleveland Browns at Baltimore Ravens",
-   "detail": "10:50 - 3rd Quarter",
-   "possession": "Baltimore Ravens",
-   "last_play": " (Shotgun) J.Hill left guard to BLT 42 for 6 yards (Q.Williams; J.Verse)."
-  },
   {
    "ts": "2026-12-27T19:54:42.717942+00:00",
    "type": "play",
@@ -398,6 +322,48 @@
    "detail": "8:24 - 3rd Quarter",
    "possession": "Baltimore Ravens",
    "last_play": "D.Henry left end to CLV 30 for 6 yards (R.Hickman; A.Huntington)."
+  },
+  {
+   "ts": "2026-12-27T19:58:40.986334+00:00",
+   "type": "play",
+   "game": "Los Angeles Chargers at Miami Dolphins",
+   "detail": "8:03 - 3rd Quarter",
+   "possession": "Miami Dolphins",
+   "last_play": " (Shotgun) M.Willis sacked at LAC 31 for -5 yards (D.James)."
+  },
+  {
+   "ts": "2026-12-27T19:58:40.986360+00:00",
+   "type": "play",
+   "game": "New England Patriots at New York Jets",
+   "detail": "9:45 - 3rd Quarter",
+   "possession": "New England Patriots",
+   "last_play": " (Shotgun) T.DeVito pass incomplete short right to H.Henry."
+  },
+  {
+   "ts": "2026-12-27T19:58:40.986364+00:00",
+   "type": "play",
+   "game": "Carolina Panthers at Pittsburgh Steelers",
+   "detail": "9:51 - 3rd Quarter",
+   "possession": "Carolina Panthers",
+   "last_play": " (Shotgun) C.Hubbard up the middle to PIT 48 for 4 yards (P.Wilson)."
+  },
+  {
+   "ts": "2026-12-27T19:58:40.986367+00:00",
+   "type": "score",
+   "game": "Cleveland Browns at Baltimore Ravens",
+   "team": "Baltimore Ravens",
+   "from": 13,
+   "to": 19,
+   "detail": "6:23 - 3rd Quarter",
+   "last_play": " J.Brissett pass deep right to E.Sarratt for 16 yards, TOUCHDOWN."
+  },
+  {
+   "ts": "2026-12-27T19:58:40.986370+00:00",
+   "type": "play",
+   "game": "Cleveland Browns at Baltimore Ravens",
+   "detail": "6:23 - 3rd Quarter",
+   "possession": null,
+   "last_play": " J.Brissett pass deep right to E.Sarratt for 16 yards, TOUCHDOWN."
   }
  ],
  "price_velocity": [],
@@ -406,18 +372,18 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-dal-mon-2026-12-27",
-   "ts": "2026-12-27T19:56:40.064949+00:00",
+   "ts": "2026-12-27T19:58:41.003259+00:00",
    "best_bid": 0.51,
    "best_ask": 0.52,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 59080.59,
-   "near_ask_usd": 63472.99,
-   "near_bid_qty": 118177.83,
-   "near_ask_qty": 138882.5,
+   "near_bid_usd": 59089.28,
+   "near_ask_usd": 63483.67,
+   "near_bid_qty": 118194.87,
+   "near_ask_qty": 138906.58,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 122553.58,
+   "total_near_usd": 122572.95,
    "bid_share": 0.4821,
    "share_basis": "usd",
    "bid_share_usd": 0.4821,
@@ -426,11 +392,11 @@
    "side_share": 0.5179,
    "one_sided": false,
    "full_bid_share_usd": 0.4885,
-   "full_total_usd": 183267.29,
+   "full_total_usd": 183286.66,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 477,
+   "latency_ms": 491,
    "game": "Dallas Stars @ Montr\u00e9al Canadiens",
    "side": "Dallas Stars",
    "sport": "icehockey_nhl",
@@ -445,9 +411,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1056,
-  "NCAAB": 759,
-  "NBA": 741,
-  "NFL": 731
+  "NCAAF": 1330,
+  "NCAAB": 938,
+  "NBA": 841,
+  "NFL": 715
  }
 }
