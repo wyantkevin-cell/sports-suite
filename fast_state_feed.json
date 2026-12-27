@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:30:47.063373+00:00",
+ "generated_at": "2026-12-27T18:32:42.248595+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -94,13 +94,13 @@
     }
    ],
    "possession": "Arizona Cardinals",
-   "down_distance": "1st & 10 at ARI 22",
-   "last_play": "Official Timeout at 06:04.",
-   "last_play_id": "401873148659",
+   "down_distance": "2nd & 7 at ARI 23",
+   "last_play": " T.Allgeier right end to ARZ 23 for 3 yards (J.Ridgeway; C.Jordan).",
+   "last_play_id": "401873148669",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6607,
-    "awayWinPercentage": 0.33930000000000005,
+    "homeWinPercentage": 0.6716,
+    "awayWinPercentage": 0.3284,
     "secondsLeft": 0
    }
   },
@@ -108,9 +108,9 @@
    "sport": "NFL",
    "espn_id": "401873151",
    "name": "New England Patriots at New York Jets",
-   "detail": "2:09 - 1st Quarter",
+   "detail": "1:27 - 1st Quarter",
    "period": 1,
-   "clock": "2:09",
+   "clock": "1:27",
    "teams": [
     {
      "name": "New York Jets",
@@ -128,13 +128,13 @@
     }
    ],
    "possession": "New York Jets",
-   "down_distance": "2nd & 10 at NYJ 7",
-   "last_play": "B.Hall right tackle to NYJ 7 for no gain (M.Williams; C.Elliss).",
-   "last_play_id": "401873151660",
+   "down_distance": "2nd & 8 at NYJ 24",
+   "last_play": " (Shotgun) B.Hall up the middle to NYJ 24 for 2 yards (C.Elliss).",
+   "last_play_id": "401873151726",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6709,
-    "awayWinPercentage": 0.32909999999999995,
+    "homeWinPercentage": 0.7012,
+    "awayWinPercentage": 0.29879999999999995,
     "secondsLeft": 0
    }
   },
@@ -142,9 +142,9 @@
    "sport": "NFL",
    "espn_id": "401873144",
    "name": "Carolina Panthers at Pittsburgh Steelers",
-   "detail": "5:03 - 1st Quarter",
+   "detail": "3:24 - 1st Quarter",
    "period": 1,
-   "clock": "5:03",
+   "clock": "3:24",
    "teams": [
     {
      "name": "Pittsburgh Steelers",
@@ -161,14 +161,14 @@
      "id": "29"
     }
    ],
-   "possession": "Pittsburgh Steelers",
-   "down_distance": "4th & 1 at CAR 11",
-   "last_play": " (Shotgun) R.Dowdle left tackle to CAR 11 for no gain (D.Lloyd; N.Scott).",
-   "last_play_id": "401873144763",
+   "possession": "Carolina Panthers",
+   "down_distance": "1st & 10 at CAR 22",
+   "last_play": "(3:40) W.Howard pass short middle INTERCEPTED by D.Lloyd [J.Phillips] at CAR 3. D.Lloyd to CAR 22 for 19 yards (G.Bernard; B.Hoffman).\nPenalty on PIT-M.Iheanachor, Offensive Holding, declined.",
+   "last_play_id": "401873144807",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4008,
-    "awayWinPercentage": 0.5992,
+    "homeWinPercentage": 0.338,
+    "awayWinPercentage": 0.6619999999999999,
     "secondsLeft": 0
    }
   },
@@ -197,57 +197,17 @@
    ],
    "possession": "Cleveland Browns",
    "down_distance": "1st & 10 at CLE 16",
-   "last_play": "R.Eckley punts 51 yards to CLV 16, Center-N.Moore, fair catch by T.Wallace.",
-   "last_play_id": "401873149734",
+   "last_play": "Official Timeout at 04:37.",
+   "last_play_id": "401873149744",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6184,
-    "awayWinPercentage": 0.38160000000000005,
+    "homeWinPercentage": 0.6185,
+    "awayWinPercentage": 0.38149999999999995,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T18:26:41.615259+00:00",
-   "type": "play",
-   "game": "Tampa Bay Buccaneers at Atlanta Falcons",
-   "detail": "3:32 - 1st Quarter",
-   "possession": "Tampa Bay Buccaneers",
-   "last_play": " S.Tucker up the middle to TB 34 for 4 yards (C.Thomas; M.Smith)."
-  },
-  {
-   "ts": "2026-12-27T18:26:41.615288+00:00",
-   "type": "play",
-   "game": "Los Angeles Chargers at Miami Dolphins",
-   "detail": "2:56 - 1st Quarter",
-   "possession": "Los Angeles Chargers",
-   "last_play": " J.Herbert pass incomplete short right to D.Njoku."
-  },
-  {
-   "ts": "2026-12-27T18:26:41.615295+00:00",
-   "type": "play",
-   "game": "Arizona Cardinals at New Orleans Saints",
-   "detail": "7:41 - 1st Quarter",
-   "possession": "New Orleans Saints",
-   "last_play": " (No Huddle) S.Rattler pass incomplete short left to J.Tyson."
-  },
-  {
-   "ts": "2026-12-27T18:26:41.615299+00:00",
-   "type": "play",
-   "game": "New England Patriots at New York Jets",
-   "detail": "2:09 - 1st Quarter",
-   "possession": "New York Jets",
-   "last_play": "Official Timeout at 02:09."
-  },
-  {
-   "ts": "2026-12-27T18:26:41.615303+00:00",
-   "type": "play",
-   "game": "Carolina Panthers at Pittsburgh Steelers",
-   "detail": "7:49 - 1st Quarter",
-   "possession": "Pittsburgh Steelers",
-   "last_play": " W.Howard pass incomplete short left to D.Metcalf."
-  },
   {
    "ts": "2026-12-27T18:28:42.297168+00:00",
    "type": "play",
@@ -335,6 +295,38 @@
    "detail": "4:37 - 1st Quarter",
    "possession": "Cleveland Browns",
    "last_play": "R.Eckley punts 51 yards to CLV 16, Center-N.Moore, fair catch by T.Wallace."
+  },
+  {
+   "ts": "2026-12-27T18:32:41.521439+00:00",
+   "type": "play",
+   "game": "Arizona Cardinals at New Orleans Saints",
+   "detail": "6:04 - 1st Quarter",
+   "possession": "Arizona Cardinals",
+   "last_play": " T.Allgeier right end to ARZ 23 for 3 yards (J.Ridgeway; C.Jordan)."
+  },
+  {
+   "ts": "2026-12-27T18:32:41.521469+00:00",
+   "type": "play",
+   "game": "New England Patriots at New York Jets",
+   "detail": "1:27 - 1st Quarter",
+   "possession": "New York Jets",
+   "last_play": " (Shotgun) B.Hall up the middle to NYJ 24 for 2 yards (C.Elliss)."
+  },
+  {
+   "ts": "2026-12-27T18:32:41.521474+00:00",
+   "type": "play",
+   "game": "Carolina Panthers at Pittsburgh Steelers",
+   "detail": "3:24 - 1st Quarter",
+   "possession": "Carolina Panthers",
+   "last_play": "(3:40) W.Howard pass short middle INTERCEPTED by D.Lloyd [J.Phillips] at CAR 3. D.Lloyd to CAR 22 for 19 yards (G.Bernard; B.Hoffman).\nPenalty on PIT-M.Iheanachor, Offensive Holding, declined."
+  },
+  {
+   "ts": "2026-12-27T18:32:41.521478+00:00",
+   "type": "play",
+   "game": "Cleveland Browns at Baltimore Ravens",
+   "detail": "4:37 - 1st Quarter",
+   "possession": "Cleveland Browns",
+   "last_play": "Official Timeout at 04:37."
   }
  ],
  "price_velocity": [],
@@ -343,31 +335,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-dal-mon-2026-12-27",
-   "ts": "2026-12-27T18:30:46.661461+00:00",
+   "ts": "2026-12-27T18:32:41.533412+00:00",
    "best_bid": 0.51,
    "best_ask": 0.52,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 48290.93,
+   "near_bid_usd": 48441.93,
    "near_ask_usd": 54312.72,
-   "near_bid_qty": 96005.36,
+   "near_bid_qty": 96301.44,
    "near_ask_qty": 118402.94,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 102603.65,
-   "bid_share": 0.4707,
+   "total_near_usd": 102754.66,
+   "bid_share": 0.4714,
    "share_basis": "usd",
-   "bid_share_usd": 0.4707,
-   "bid_share_qty": 0.4478,
+   "bid_share_usd": 0.4714,
+   "bid_share_qty": 0.4485,
    "dominant_side": "ask",
-   "side_share": 0.5293,
+   "side_share": 0.5286,
    "one_sided": false,
-   "full_bid_share_usd": 0.4781,
-   "full_total_usd": 112801.91,
+   "full_bid_share_usd": 0.4788,
+   "full_total_usd": 112952.91,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 401,
+   "latency_ms": 714,
    "game": "Dallas Stars @ Montr\u00e9al Canadiens",
    "side": "Dallas Stars",
    "sport": "icehockey_nhl",
@@ -377,14 +369,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Stars",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.4707,
+   "candidate_side_share": 0.4714,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1050,
-  "NCAAB": 750,
-  "NBA": 1041,
-  "NFL": 1054
+  "NCAAF": 1457,
+  "NCAAB": 429,
+  "NBA": 590,
+  "NFL": 863
  }
 }
