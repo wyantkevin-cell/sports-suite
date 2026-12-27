@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-27T19:30:41.691951+00:00",
+ "generated_at": "2026-12-27T19:32:42.221897+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401925784",
    "name": "Cleary University Cougars at Duquesne Dukes",
-   "detail": "7:53 - 1st Half",
+   "detail": "7:16 - 1st Half",
    "period": 1,
-   "clock": "7:53",
+   "clock": "7:16",
    "teams": [
     {
      "name": "Duquesne Dukes",
      "abbr": "DUQ",
-     "score": 20,
+     "score": 22,
      "home_away": "home",
      "id": "2184"
     },
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401925784123492700",
+   "last_play": "Foul on Ege Demir.",
+   "last_play_id": "401925784123492705",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.981,
-    "awayWinPercentage": 0.019000000000000017
+    "homeWinPercentage": 0.983,
+    "awayWinPercentage": 0.017000000000000015
    }
   },
   {
@@ -107,9 +107,9 @@
    "sport": "NFL",
    "espn_id": "401873148",
    "name": "Arizona Cardinals at New Orleans Saints",
-   "detail": "0:12 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0:12",
+   "clock": "0:00",
    "teams": [
     {
      "name": "New Orleans Saints",
@@ -121,19 +121,19 @@
     {
      "name": "Arizona Cardinals",
      "abbr": "ARI",
-     "score": 13,
+     "score": 16,
      "home_away": "away",
      "id": "22"
     }
    ],
-   "possession": "Arizona Cardinals",
-   "down_distance": "1st & 10 at ARI 43",
-   "last_play": "Timeout #3 by ARZ at 00:12.",
-   "last_play_id": "4018731482125",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "END QUARTER 2",
+   "last_play_id": "4018731482217",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8692,
-    "awayWinPercentage": 0.13080000000000003,
+    "homeWinPercentage": 0.8111,
+    "awayWinPercentage": 0.18889999999999996,
     "secondsLeft": 0
    }
   },
@@ -242,102 +242,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-27T19:26:44.781446+00:00",
-   "type": "score",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "team": "Duquesne Dukes",
-   "from": 18,
-   "to": 20,
-   "detail": "8:38 - 1st Half",
-   "last_play": "Amare Slaughter makes layup (Derrick Miller assists)"
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781474+00:00",
-   "type": "score",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "team": "Cleary University Cougars",
-   "from": 27,
-   "to": 29,
-   "detail": "8:38 - 1st Half",
-   "last_play": "Amare Slaughter makes layup (Derrick Miller assists)"
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781479+00:00",
-   "type": "play",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "detail": "8:38 - 1st Half",
-   "possession": null,
-   "last_play": "Amare Slaughter makes layup (Derrick Miller assists)"
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781485+00:00",
-   "type": "play",
-   "game": "Tampa Bay Buccaneers at Atlanta Falcons",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781489+00:00",
-   "type": "play",
-   "game": "Los Angeles Chargers at Miami Dolphins",
-   "detail": "0:30 - 2nd Quarter",
-   "possession": "Los Angeles Chargers",
-   "last_play": "J.Browning punts 50 yards to LAC 18, Center-T.Addington, fair catch by D.Davis."
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781492+00:00",
-   "type": "score",
-   "game": "Arizona Cardinals at New Orleans Saints",
-   "team": "New Orleans Saints",
-   "from": 14,
-   "to": 21,
-   "detail": "0:33 - 2nd Quarter",
-   "last_play": "(Charlie Smyth Kick)"
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781495+00:00",
-   "type": "play",
-   "game": "Arizona Cardinals at New Orleans Saints",
-   "detail": "0:33 - 2nd Quarter",
-   "possession": "New Orleans Saints",
-   "last_play": "(Charlie Smyth Kick)"
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781499+00:00",
-   "type": "play",
-   "game": "New England Patriots at New York Jets",
-   "detail": "0:18 - 2nd Quarter",
-   "possession": "New York Jets",
-   "last_play": " (Shotgun) C.Klubnik pass incomplete short right."
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781502+00:00",
-   "type": "play",
-   "game": "Carolina Panthers at Pittsburgh Steelers",
-   "detail": "0:25 - 2nd Quarter",
-   "possession": "Carolina Panthers",
-   "last_play": " (Shotgun) B.Young pass incomplete deep left to T.Tremble."
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781505+00:00",
-   "type": "score",
-   "game": "Cleveland Browns at Baltimore Ravens",
-   "team": "Baltimore Ravens",
-   "from": 10,
-   "to": 13,
-   "detail": "End of 2nd Quarter",
-   "last_play": " T.Loop 28 yard field goal is GOOD, Center-N.Moore, Holder-R.Eckley."
-  },
-  {
-   "ts": "2026-12-27T19:26:44.781508+00:00",
-   "type": "play",
-   "game": "Cleveland Browns at Baltimore Ravens",
-   "detail": "End of 2nd Quarter",
-   "possession": null,
-   "last_play": " T.Loop 28 yard field goal is GOOD, Center-N.Moore, Holder-R.Eckley."
-  },
-  {
    "ts": "2026-12-27T19:28:43.207468+00:00",
    "type": "score",
    "game": "Cleary University Cougars at Duquesne Dukes",
@@ -420,6 +324,42 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-27T19:32:41.509846+00:00",
+   "type": "score",
+   "game": "Cleary University Cougars at Duquesne Dukes",
+   "team": "Duquesne Dukes",
+   "from": 20,
+   "to": 22,
+   "detail": "7:16 - 1st Half",
+   "last_play": "Foul on Ege Demir."
+  },
+  {
+   "ts": "2026-12-27T19:32:41.509875+00:00",
+   "type": "play",
+   "game": "Cleary University Cougars at Duquesne Dukes",
+   "detail": "7:16 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Ege Demir."
+  },
+  {
+   "ts": "2026-12-27T19:32:41.509885+00:00",
+   "type": "score",
+   "game": "Arizona Cardinals at New Orleans Saints",
+   "team": "Arizona Cardinals",
+   "from": 13,
+   "to": 16,
+   "detail": "Halftime",
+   "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-27T19:32:41.509888+00:00",
+   "type": "play",
+   "game": "Arizona Cardinals at New Orleans Saints",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "END QUARTER 2"
   }
  ],
  "price_velocity": [],
@@ -428,31 +368,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-dal-mon-2026-12-27",
-   "ts": "2026-12-27T19:30:41.015503+00:00",
+   "ts": "2026-12-27T19:32:41.522228+00:00",
    "best_bid": 0.51,
    "best_ask": 0.52,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 59124.13,
-   "near_ask_usd": 61914.23,
-   "near_bid_qty": 118265.16,
-   "near_ask_qty": 135492.8,
+   "near_bid_usd": 59114.13,
+   "near_ask_usd": 61905.19,
+   "near_bid_qty": 118245.16,
+   "near_ask_qty": 135473.16,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 121038.36,
+   "total_near_usd": 121019.32,
    "bid_share": 0.4885,
    "share_basis": "usd",
    "bid_share_usd": 0.4885,
-   "bid_share_qty": 0.4661,
+   "bid_share_qty": 0.466,
    "dominant_side": "ask",
    "side_share": 0.5115,
    "one_sided": false,
    "full_bid_share_usd": 0.4928,
-   "full_total_usd": 181752.08,
+   "full_total_usd": 181733.04,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 676,
+   "latency_ms": 699,
    "game": "Dallas Stars @ Montr\u00e9al Canadiens",
    "side": "Dallas Stars",
    "sport": "icehockey_nhl",
@@ -467,9 +407,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 927,
-  "NCAAB": 1024,
-  "NBA": 686,
-  "NFL": 581
+  "NCAAF": 1140,
+  "NCAAB": 888,
+  "NBA": 1072,
+  "NFL": 890
  }
 }
