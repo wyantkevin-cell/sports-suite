@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T02:38:42.568246+00:00",
+ "generated_at": "2026-12-27T02:40:39.287108+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874422",
    "name": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "7:35 - 3rd Quarter",
+   "detail": "7:22 - 3rd Quarter",
    "period": 3,
-   "clock": "7:35",
+   "clock": "7:22",
    "teams": [
     {
      "name": "UCF Knights",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Minnesota Golden Gophers",
-   "down_distance": null,
-   "last_play": "Timeout Minnesota, clock 07:35",
-   "last_play_id": "401874422438",
+   "down_distance": "1st & 10 at MINN 41",
+   "last_play": "(07:35) Shotgun #6 M.Shikenjanski pass complete short left to #8 J.Smith caught at MIN39, for 12 yards to the MIN41 (#5 D.Bell), 1ST DOWN",
+   "last_play_id": "401874422436",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7563,
-    "awayWinPercentage": 0.24370000000000003,
-    "secondsLeft": 1355
+    "homeWinPercentage": 0.7344,
+    "awayWinPercentage": 0.26559999999999995,
+    "secondsLeft": 1342
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910192",
    "name": "Detroit Pistons at Chicago Bulls",
-   "detail": "6:54 - 3rd Quarter",
+   "detail": "5:55 - 3rd Quarter",
    "period": 3,
-   "clock": "6:54",
+   "clock": "5:55",
    "teams": [
     {
      "name": "Chicago Bulls",
@@ -54,52 +54,52 @@
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 73,
+     "score": 77,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Paul Reed makes 7-foot turnaround jump shot (Daniss Jenkins assists)",
-   "last_play_id": "401910192437",
+   "last_play": "Isaiah Joe defensive rebound",
+   "last_play_id": "401910192455",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.205,
-    "awayWinPercentage": 0.795
+    "homeWinPercentage": 0.093,
+    "awayWinPercentage": 0.907
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910193",
    "name": "Phoenix Suns at Dallas Mavericks",
-   "detail": "7:21 - 3rd Quarter",
+   "detail": "5:31 - 3rd Quarter",
    "period": 3,
-   "clock": "7:21",
+   "clock": "5:31",
    "teams": [
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 63,
+     "score": 71,
      "home_away": "home",
      "id": "6"
     },
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 72,
+     "score": 75,
      "home_away": "away",
      "id": "21"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mavericks Full timeout",
-   "last_play_id": "401910193388",
+   "last_play": "Santi Aldama makes 22-foot three point jumper (Cooper Flagg assists)",
+   "last_play_id": "401910193396",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.227,
-    "awayWinPercentage": 0.773
+    "homeWinPercentage": 0.248,
+    "awayWinPercentage": 0.752
    }
   },
   {
@@ -138,42 +138,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T02:34:46.477527+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "9:27 - 3rd Quarter",
-   "possession": "Minnesota Golden Gophers",
-   "last_play": "(09:30) Shotgun #1 D.Taylor rush middle for 1 yard gain to the MIN19 (#5 D.Bell)"
-  },
-  {
-   "ts": "2026-12-27T02:34:46.477556+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Dallas Mavericks",
-   "from": 61,
-   "to": 63,
-   "detail": "7:35 - 3rd Quarter",
-   "last_play": "Daniel Gafford traveling turnover"
-  },
-  {
-   "ts": "2026-12-27T02:34:46.477560+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Phoenix Suns",
-   "from": 65,
-   "to": 70,
-   "detail": "7:35 - 3rd Quarter",
-   "last_play": "Daniel Gafford traveling turnover"
-  },
-  {
-   "ts": "2026-12-27T02:34:46.477563+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "detail": "7:35 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Daniel Gafford traveling turnover"
-  },
   {
    "ts": "2026-12-27T02:36:40.021582+00:00",
    "type": "play",
@@ -245,14 +209,68 @@
    "detail": "6:54 - 3rd Quarter",
    "possession": null,
    "last_play": "Paul Reed makes 7-foot turnaround jump shot (Daniss Jenkins assists)"
+  },
+  {
+   "ts": "2026-12-27T02:40:39.281852+00:00",
+   "type": "play",
+   "game": "Minnesota Golden Gophers at UCF Knights",
+   "detail": "7:22 - 3rd Quarter",
+   "possession": "Minnesota Golden Gophers",
+   "last_play": "(07:35) Shotgun #6 M.Shikenjanski pass complete short left to #8 J.Smith caught at MIN39, for 12 yards to the MIN41 (#5 D.Bell), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-27T02:40:39.281885+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "team": "Detroit Pistons",
+   "from": 73,
+   "to": 77,
+   "detail": "5:55 - 3rd Quarter",
+   "last_play": "Isaiah Joe defensive rebound"
+  },
+  {
+   "ts": "2026-12-27T02:40:39.281890+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "detail": "5:55 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Isaiah Joe defensive rebound"
+  },
+  {
+   "ts": "2026-12-27T02:40:39.281894+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "team": "Dallas Mavericks",
+   "from": 63,
+   "to": 71,
+   "detail": "5:31 - 3rd Quarter",
+   "last_play": "Santi Aldama makes 22-foot three point jumper (Cooper Flagg assists)"
+  },
+  {
+   "ts": "2026-12-27T02:40:39.281897+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "team": "Phoenix Suns",
+   "from": 72,
+   "to": 75,
+   "detail": "5:31 - 3rd Quarter",
+   "last_play": "Santi Aldama makes 22-foot three point jumper (Cooper Flagg assists)"
+  },
+  {
+   "ts": "2026-12-27T02:40:39.281899+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "detail": "5:31 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Santi Aldama makes 22-foot three point jumper (Cooper Flagg assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1219,
-  "NCAAB": 528,
-  "NBA": 1131,
-  "NFL": 1019
+  "NCAAF": 811,
+  "NCAAB": 990,
+  "NBA": 1124,
+  "NFL": 903
  }
 }
