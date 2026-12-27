@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:14:42.078485+00:00",
+ "generated_at": "2026-12-27T02:16:40.761042+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -139,9 +139,9 @@
    "sport": "NFL",
    "espn_id": "401873147",
    "name": "Washington Commanders at Minnesota Vikings",
-   "detail": "2:00 - 2nd Quarter",
+   "detail": "1:50 - 2nd Quarter",
    "period": 2,
-   "clock": "2:00",
+   "clock": "1:50",
    "teams": [
     {
      "name": "Minnesota Vikings",
@@ -159,82 +159,18 @@
     }
    ],
    "possession": "Washington Commanders",
-   "down_distance": "2nd & 14 at MIN 27",
-   "last_play": "Two-Minute Warning",
-   "last_play_id": "4018731471661",
+   "down_distance": "3rd & 1 at MIN 14",
+   "last_play": "Timeout #1 by WAS at 01:50.",
+   "last_play_id": "4018731471688",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8392,
-    "awayWinPercentage": 0.16080000000000005,
+    "homeWinPercentage": 0.7854,
+    "awayWinPercentage": 0.2146,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T02:10:40.620190+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Orlando Magic",
-   "detail": "6:27 - 4th Quarter",
-   "possession": null,
-   "last_play": "Anthony Black defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:10:40.620218+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "team": "Chicago Bulls",
-   "from": 53,
-   "to": 55,
-   "detail": "1:00 - 2nd Quarter",
-   "last_play": "Tolu Smith defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:10:40.620223+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "team": "Detroit Pistons",
-   "from": 56,
-   "to": 61,
-   "detail": "1:00 - 2nd Quarter",
-   "last_play": "Tolu Smith defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:10:40.620226+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "detail": "1:00 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Tolu Smith defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:10:40.620230+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Dallas Mavericks",
-   "from": 48,
-   "to": 50,
-   "detail": "1:04 - 2nd Quarter",
-   "last_play": "Devin Booker makes 27-foot three point jumper (Collin Gillespie assists)"
-  },
-  {
-   "ts": "2026-12-27T02:10:40.620232+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Phoenix Suns",
-   "from": 52,
-   "to": 55,
-   "detail": "1:04 - 2nd Quarter",
-   "last_play": "Devin Booker makes 27-foot three point jumper (Collin Gillespie assists)"
-  },
-  {
-   "ts": "2026-12-27T02:10:40.620235+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "detail": "1:04 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Devin Booker makes 27-foot three point jumper (Collin Gillespie assists)"
-  },
   {
    "ts": "2026-12-27T02:12:44.747210+00:00",
    "type": "score",
@@ -342,14 +278,22 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-27T02:16:40.760275+00:00",
+   "type": "play",
+   "game": "Washington Commanders at Minnesota Vikings",
+   "detail": "1:50 - 2nd Quarter",
+   "possession": "Washington Commanders",
+   "last_play": "Timeout #1 by WAS at 01:50."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1818,
-  "NCAAB": 876,
-  "NBA": 1056,
-  "NFL": 910
+  "NCAAF": 1298,
+  "NCAAB": 634,
+  "NBA": 1269,
+  "NFL": 1003
  }
 }
