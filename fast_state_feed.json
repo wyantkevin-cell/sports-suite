@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T02:46:46.547735+00:00",
+ "generated_at": "2026-12-27T02:48:42.819180+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874422",
    "name": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "6:30 - 3rd Quarter",
+   "detail": "5:36 - 3rd Quarter",
    "period": 3,
-   "clock": "6:30",
+   "clock": "5:36",
    "teams": [
     {
      "name": "UCF Knights",
@@ -26,56 +26,56 @@
     }
    ],
    "possession": "UCF Knights",
-   "down_distance": "2nd & 10 at UCF 22",
-   "last_play": "(06:31) No Huddle-Shotgun #14 A.Barnett III pass incomplete short left",
-   "last_play_id": "401874422457",
+   "down_distance": "4th & 6 at UCF 26",
+   "last_play": "(05:43) No Huddle-Shotgun #14 A.Barnett III pass incomplete deep right to #5 J.Derry thrown to MIN47",
+   "last_play_id": "401874422464",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7818,
-    "awayWinPercentage": 0.21819999999999995,
-    "secondsLeft": 1286
+    "homeWinPercentage": 0.7524,
+    "awayWinPercentage": 0.24760000000000004,
+    "secondsLeft": 1237
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910192",
    "name": "Detroit Pistons at Chicago Bulls",
-   "detail": "3:47 - 3rd Quarter",
+   "detail": "2:48 - 3rd Quarter",
    "period": 3,
-   "clock": "3:47",
+   "clock": "2:48",
    "teams": [
     {
      "name": "Chicago Bulls",
      "abbr": "CHI",
-     "score": 74,
+     "score": 76,
      "home_away": "home",
      "id": "4"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 84,
+     "score": 86,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tre Jones personal foul",
-   "last_play_id": "401910192502",
+   "last_play": "Bulls Full timeout",
+   "last_play_id": "401910192513",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.14,
-    "awayWinPercentage": 0.86
+    "homeWinPercentage": 0.112,
+    "awayWinPercentage": 0.888
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910193",
    "name": "Phoenix Suns at Dallas Mavericks",
-   "detail": "3:41 - 3rd Quarter",
+   "detail": "3:03 - 3rd Quarter",
    "period": 3,
-   "clock": "3:41",
+   "clock": "3:03",
    "teams": [
     {
      "name": "Dallas Mavericks",
@@ -87,28 +87,28 @@
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 79,
+     "score": 85,
      "home_away": "away",
      "id": "21"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Max Christie out of bounds bad pass turnover",
-   "last_play_id": "401910193424",
+   "last_play": "Mavericks Full timeout",
+   "last_play_id": "401910193433",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.343,
-    "awayWinPercentage": 0.657
+    "homeWinPercentage": 0.161,
+    "awayWinPercentage": 0.839
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873147",
    "name": "Washington Commanders at Minnesota Vikings",
-   "detail": "12:09 - 3rd Quarter",
+   "detail": "11:28 - 3rd Quarter",
    "period": 3,
-   "clock": "12:09",
+   "clock": "11:28",
    "teams": [
     {
      "name": "Minnesota Vikings",
@@ -126,80 +126,18 @@
     }
    ],
    "possession": "Washington Commanders",
-   "down_distance": "2nd & 4 at MIN 20",
-   "last_play": " (Shotgun) J.Croskey-Merritt right tackle to MIN 20 for 6 yards (B.Murphy).",
-   "last_play_id": "4018731472140",
+   "down_distance": "1st & Goal at MIN 6",
+   "last_play": "Timeout #1 by WAS at 11:28.",
+   "last_play_id": "4018731472175",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.738,
-    "awayWinPercentage": 0.262,
+    "homeWinPercentage": 0.7235,
+    "awayWinPercentage": 0.27649999999999997,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T02:42:38.348701+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "6:40 - 3rd Quarter",
-   "possession": "Minnesota Golden Gophers",
-   "last_play": "(06:45) Shotgun #6 M.Shikenjanski pass incomplete short left to #8 J.Smith thrown to UCF47"
-  },
-  {
-   "ts": "2026-12-27T02:42:38.348734+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "team": "Chicago Bulls",
-   "from": 66,
-   "to": 71,
-   "detail": "5:06 - 3rd Quarter",
-   "last_play": "Matas Buzelis makes free throw 1 of 1"
-  },
-  {
-   "ts": "2026-12-27T02:42:38.348741+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "team": "Detroit Pistons",
-   "from": 77,
-   "to": 79,
-   "detail": "5:06 - 3rd Quarter",
-   "last_play": "Matas Buzelis makes free throw 1 of 1"
-  },
-  {
-   "ts": "2026-12-27T02:42:38.348745+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "detail": "5:06 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Matas Buzelis makes free throw 1 of 1"
-  },
-  {
-   "ts": "2026-12-27T02:42:38.348750+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Dallas Mavericks",
-   "from": 71,
-   "to": 73,
-   "detail": "5:12 - 3rd Quarter",
-   "last_play": "Suns Full timeout"
-  },
-  {
-   "ts": "2026-12-27T02:42:38.348755+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "detail": "5:12 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Suns Full timeout"
-  },
-  {
-   "ts": "2026-12-27T02:42:38.348759+00:00",
-   "type": "play",
-   "game": "Washington Commanders at Minnesota Vikings",
-   "detail": "13:51 - 3rd Quarter",
-   "possession": "Washington Commanders",
-   "last_play": " (No Huddle) J.Croskey-Merritt right end to WAS 46 for 7 yards (B.Cashman)."
-  },
   {
    "ts": "2026-12-27T02:44:51.044848+00:00",
    "type": "play",
@@ -323,14 +261,76 @@
    "detail": "12:09 - 3rd Quarter",
    "possession": "Washington Commanders",
    "last_play": " (Shotgun) J.Croskey-Merritt right tackle to MIN 20 for 6 yards (B.Murphy)."
+  },
+  {
+   "ts": "2026-12-27T02:48:42.818558+00:00",
+   "type": "play",
+   "game": "Minnesota Golden Gophers at UCF Knights",
+   "detail": "5:36 - 3rd Quarter",
+   "possession": "UCF Knights",
+   "last_play": "(05:43) No Huddle-Shotgun #14 A.Barnett III pass incomplete deep right to #5 J.Derry thrown to MIN47"
+  },
+  {
+   "ts": "2026-12-27T02:48:42.818587+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "team": "Chicago Bulls",
+   "from": 74,
+   "to": 76,
+   "detail": "2:48 - 3rd Quarter",
+   "last_play": "Bulls Full timeout"
+  },
+  {
+   "ts": "2026-12-27T02:48:42.818591+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "team": "Detroit Pistons",
+   "from": 84,
+   "to": 86,
+   "detail": "2:48 - 3rd Quarter",
+   "last_play": "Bulls Full timeout"
+  },
+  {
+   "ts": "2026-12-27T02:48:42.818594+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "detail": "2:48 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Bulls Full timeout"
+  },
+  {
+   "ts": "2026-12-27T02:48:42.818597+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "team": "Phoenix Suns",
+   "from": 79,
+   "to": 85,
+   "detail": "3:03 - 3rd Quarter",
+   "last_play": "Mavericks Full timeout"
+  },
+  {
+   "ts": "2026-12-27T02:48:42.818600+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "detail": "3:03 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Mavericks Full timeout"
+  },
+  {
+   "ts": "2026-12-27T02:48:42.818603+00:00",
+   "type": "play",
+   "game": "Washington Commanders at Minnesota Vikings",
+   "detail": "11:28 - 3rd Quarter",
+   "possession": "Washington Commanders",
+   "last_play": "Timeout #1 by WAS at 11:28."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1401,
-  "NCAAB": 917,
-  "NBA": 907,
-  "NFL": 1061
+  "NCAAF": 1150,
+  "NCAAB": 830,
+  "NBA": 986,
+  "NFL": 776
  }
 }
