@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:36:40.033802+00:00",
+ "generated_at": "2026-12-27T02:38:42.568246+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,33 +40,33 @@
    "sport": "NBA",
    "espn_id": "401910192",
    "name": "Detroit Pistons at Chicago Bulls",
-   "detail": "8:54 - 3rd Quarter",
+   "detail": "6:54 - 3rd Quarter",
    "period": 3,
-   "clock": "8:54",
+   "clock": "6:54",
    "teams": [
     {
      "name": "Chicago Bulls",
      "abbr": "CHI",
-     "score": 62,
+     "score": 66,
      "home_away": "home",
      "id": "4"
     },
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 69,
+     "score": 73,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Daniss Jenkins makes free throw 2 of 3",
-   "last_play_id": "401910192419",
+   "last_play": "Paul Reed makes 7-foot turnaround jump shot (Daniss Jenkins assists)",
+   "last_play_id": "401910192437",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.191,
-    "awayWinPercentage": 0.8089999999999999
+    "homeWinPercentage": 0.205,
+    "awayWinPercentage": 0.795
    }
   },
   {
@@ -138,42 +138,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T02:32:39.422925+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "team": "Chicago Bulls",
-   "from": 58,
-   "to": 62,
-   "detail": "9:14 - 3rd Quarter",
-   "last_play": "Pistons Full timeout"
-  },
-  {
-   "ts": "2026-12-27T02:32:39.422953+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "detail": "9:14 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Pistons Full timeout"
-  },
-  {
-   "ts": "2026-12-27T02:32:39.422959+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Phoenix Suns",
-   "from": 63,
-   "to": 65,
-   "detail": "8:34 - 3rd Quarter",
-   "last_play": "Ryan Dunn personal foul"
-  },
-  {
-   "ts": "2026-12-27T02:32:39.422962+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "detail": "8:34 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Ryan Dunn personal foul"
-  },
   {
    "ts": "2026-12-27T02:34:46.477527+00:00",
    "type": "play",
@@ -253,14 +217,42 @@
    "detail": "7:21 - 3rd Quarter",
    "possession": null,
    "last_play": "Mavericks Full timeout"
+  },
+  {
+   "ts": "2026-12-27T02:38:42.564450+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "team": "Chicago Bulls",
+   "from": 62,
+   "to": 66,
+   "detail": "6:54 - 3rd Quarter",
+   "last_play": "Paul Reed makes 7-foot turnaround jump shot (Daniss Jenkins assists)"
+  },
+  {
+   "ts": "2026-12-27T02:38:42.564476+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "team": "Detroit Pistons",
+   "from": 69,
+   "to": 73,
+   "detail": "6:54 - 3rd Quarter",
+   "last_play": "Paul Reed makes 7-foot turnaround jump shot (Daniss Jenkins assists)"
+  },
+  {
+   "ts": "2026-12-27T02:38:42.564480+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "detail": "6:54 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Paul Reed makes 7-foot turnaround jump shot (Daniss Jenkins assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 955,
-  "NCAAB": 475,
-  "NBA": 555,
-  "NFL": 987
+  "NCAAF": 1219,
+  "NCAAB": 528,
+  "NBA": 1131,
+  "NFL": 1019
  }
 }
