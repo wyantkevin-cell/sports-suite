@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:28:43.888136+00:00",
+ "generated_at": "2026-12-27T19:30:41.691951+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -107,9 +107,9 @@
    "sport": "NFL",
    "espn_id": "401873148",
    "name": "Arizona Cardinals at New Orleans Saints",
-   "detail": "0:33 - 2nd Quarter",
+   "detail": "0:12 - 2nd Quarter",
    "period": 2,
-   "clock": "0:33",
+   "clock": "0:12",
    "teams": [
     {
      "name": "New Orleans Saints",
@@ -126,14 +126,14 @@
      "id": "22"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at ARI 33",
-   "last_play": "C.Smyth kicks 62 yards from NO 35 to ARZ 3. M.Melton to ARZ 28 for 25 yards (D.Richardson).\nPENALTY on NO-T.Wilson, Illegal Formation, 5 yards, enforced at ARZ 28.",
-   "last_play_id": "4018731482051",
+   "possession": "Arizona Cardinals",
+   "down_distance": "1st & 10 at ARI 43",
+   "last_play": "Timeout #3 by ARZ at 00:12.",
+   "last_play_id": "4018731482125",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8656,
-    "awayWinPercentage": 0.13439999999999996,
+    "homeWinPercentage": 0.8692,
+    "awayWinPercentage": 0.13080000000000003,
     "secondsLeft": 0
    }
   },
@@ -141,9 +141,9 @@
    "sport": "NFL",
    "espn_id": "401873151",
    "name": "New England Patriots at New York Jets",
-   "detail": "0:03 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0:03",
+   "clock": "0:00",
    "teams": [
     {
      "name": "New York Jets",
@@ -162,12 +162,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "J.Sanders 33 yard field goal is GOOD, Center-T.Hennessy, Holder-A.McNamara.",
-   "last_play_id": "4018731512171",
+   "last_play": "END QUARTER 2",
+   "last_play_id": "4018731512242",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9279,
-    "awayWinPercentage": 0.07210000000000005,
+    "homeWinPercentage": 0.9288,
+    "awayWinPercentage": 0.07120000000000004,
     "secondsLeft": 0
    }
   },
@@ -241,92 +241,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T19:24:45.665028+00:00",
-   "type": "score",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "team": "Duquesne Dukes",
-   "from": 17,
-   "to": 18,
-   "detail": "9:34 - 1st Half",
-   "last_play": "Cleary Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-27T19:24:45.665058+00:00",
-   "type": "score",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "team": "Cleary University Cougars",
-   "from": 25,
-   "to": 27,
-   "detail": "9:34 - 1st Half",
-   "last_play": "Cleary Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-27T19:24:45.665062+00:00",
-   "type": "play",
-   "game": "Cleary University Cougars at Duquesne Dukes",
-   "detail": "9:34 - 1st Half",
-   "possession": null,
-   "last_play": "Cleary Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-27T19:24:45.665067+00:00",
-   "type": "score",
-   "game": "Tampa Bay Buccaneers at Atlanta Falcons",
-   "team": "Atlanta Falcons",
-   "from": 3,
-   "to": 6,
-   "detail": "0:06 - 2nd Quarter",
-   "last_play": " J.Moody 64 yard field goal is GOOD, Center-L.McCullough, Holder-J.Bailey."
-  },
-  {
-   "ts": "2026-12-27T19:24:45.665071+00:00",
-   "type": "play",
-   "game": "Tampa Bay Buccaneers at Atlanta Falcons",
-   "detail": "0:06 - 2nd Quarter",
-   "possession": null,
-   "last_play": " J.Moody 64 yard field goal is GOOD, Center-L.McCullough, Holder-J.Bailey."
-  },
-  {
-   "ts": "2026-12-27T19:24:45.665075+00:00",
-   "type": "play",
-   "game": "Los Angeles Chargers at Miami Dolphins",
-   "detail": "0:45 - 2nd Quarter",
-   "possession": "Miami Dolphins",
-   "last_play": " (Shotgun) M.Willis pass incomplete short left to O.Gordon."
-  },
-  {
-   "ts": "2026-12-27T19:24:45.665079+00:00",
-   "type": "play",
-   "game": "Arizona Cardinals at New Orleans Saints",
-   "detail": "0:44 - 2nd Quarter",
-   "possession": "New Orleans Saints",
-   "last_play": "Timeout #2 by NO at 00:44."
-  },
-  {
-   "ts": "2026-12-27T19:24:45.665081+00:00",
-   "type": "play",
-   "game": "New England Patriots at New York Jets",
-   "detail": "0:50 - 2nd Quarter",
-   "possession": "New York Jets",
-   "last_play": "(Shotgun) C.Klubnik pass short right to G.Wilson to NE 18 for 9 yards (C.Gonzalez)."
-  },
-  {
-   "ts": "2026-12-27T19:24:45.665084+00:00",
-   "type": "play",
-   "game": "Carolina Panthers at Pittsburgh Steelers",
-   "detail": "0:31 - 2nd Quarter",
-   "possession": "Carolina Panthers",
-   "last_play": "Timeout #1 by PIT at 00:31."
-  },
-  {
-   "ts": "2026-12-27T19:24:45.665106+00:00",
-   "type": "play",
-   "game": "Cleveland Browns at Baltimore Ravens",
-   "detail": "0:16 - 2nd Quarter",
-   "possession": "Baltimore Ravens",
-   "last_play": "(Shotgun) J.Brissett scrambles left end ran ob at CLV 22 for 4 yards (R.Hickman)."
-  },
   {
    "ts": "2026-12-27T19:26:44.781446+00:00",
    "type": "score",
@@ -490,6 +404,22 @@
    "detail": "Halftime",
    "possession": null,
    "last_play": "END QUARTER 2"
+  },
+  {
+   "ts": "2026-12-27T19:30:40.994391+00:00",
+   "type": "play",
+   "game": "Arizona Cardinals at New Orleans Saints",
+   "detail": "0:12 - 2nd Quarter",
+   "possession": "Arizona Cardinals",
+   "last_play": "Timeout #3 by ARZ at 00:12."
+  },
+  {
+   "ts": "2026-12-27T19:30:40.994421+00:00",
+   "type": "play",
+   "game": "New England Patriots at New York Jets",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "END QUARTER 2"
   }
  ],
  "price_velocity": [],
@@ -498,18 +428,18 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-dal-mon-2026-12-27",
-   "ts": "2026-12-27T19:28:43.221350+00:00",
+   "ts": "2026-12-27T19:30:41.015503+00:00",
    "best_bid": 0.51,
    "best_ask": 0.52,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 59129.03,
+   "near_bid_usd": 59124.13,
    "near_ask_usd": 61914.23,
-   "near_bid_qty": 118275.16,
+   "near_bid_qty": 118265.16,
    "near_ask_qty": 135492.8,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 121043.26,
+   "total_near_usd": 121038.36,
    "bid_share": 0.4885,
    "share_basis": "usd",
    "bid_share_usd": 0.4885,
@@ -518,11 +448,11 @@
    "side_share": 0.5115,
    "one_sided": false,
    "full_bid_share_usd": 0.4928,
-   "full_total_usd": 181756.98,
+   "full_total_usd": 181752.08,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 666,
+   "latency_ms": 676,
    "game": "Dallas Stars @ Montr\u00e9al Canadiens",
    "side": "Dallas Stars",
    "sport": "icehockey_nhl",
@@ -537,9 +467,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1220,
-  "NCAAB": 566,
-  "NBA": 967,
-  "NFL": 578
+  "NCAAF": 927,
+  "NCAAB": 1024,
+  "NBA": 686,
+  "NFL": 581
  }
 }
