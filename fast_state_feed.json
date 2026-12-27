@@ -1,47 +1,14 @@
 {
- "generated_at": "2026-12-27T21:58:39.458633+00:00",
+ "generated_at": "2026-12-27T22:00:41.347488+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
-   "espn_id": "401911260",
-   "name": "Missouri Baptist Spartans at Saint Louis Billikens",
-   "detail": "0:31 - 2nd Half",
-   "period": 2,
-   "clock": "0:31",
-   "teams": [
-    {
-     "name": "Saint Louis Billikens",
-     "abbr": "SLU",
-     "score": 101,
-     "home_away": "home",
-     "id": "139"
-    },
-    {
-     "name": "Missouri Baptist Spartans",
-     "abbr": "MOBU",
-     "score": 62,
-     "home_away": "away",
-     "id": "2880"
-    }
-   ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "Yousaf Ahmad makes 24-foot three point jumper",
-   "last_play_id": "401911260123495543",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
-   }
-  },
-  {
-   "sport": "NCAAB",
    "espn_id": "401928799",
    "name": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "detail": "10:00 - 2nd Half",
+   "detail": "8:44 - 2nd Half",
    "period": 2,
-   "clock": "10:00",
+   "clock": "8:44",
    "teams": [
     {
      "name": "Sam Houston Bearkats",
@@ -53,15 +20,15 @@
     {
      "name": "Our Lady of the Lake Saints",
      "abbr": "OLLU",
-     "score": 56,
+     "score": 59,
      "home_away": "away",
      "id": "3158"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Arlind Kohnjuhi makes 12-foot jumper",
-   "last_play_id": "401928799123495542",
+   "last_play": "Arlind Kohnjuhi Defensive Rebound.",
+   "last_play_id": "401928799123495604",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -72,9 +39,9 @@
    "sport": "NCAAB",
    "espn_id": "401920083",
    "name": "McDaniel Green Terror at George Mason Patriots",
-   "detail": "Halftime",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "19:43 - 2nd Half",
+   "period": 2,
+   "clock": "19:43",
    "teams": [
     {
      "name": "George Mason Patriots",
@@ -93,8 +60,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Patrick Denisco subbing in for McDaniel",
-   "last_play_id": "401920083123495558",
+   "last_play": "Michael Marcus Jr. Defensive Rebound.",
+   "last_play_id": "401920083123495612",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -105,14 +72,14 @@
    "sport": "NBA",
    "espn_id": "401910195",
    "name": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "10:26 - 3rd Quarter",
+   "detail": "9:33 - 3rd Quarter",
    "period": 3,
-   "clock": "10:26",
+   "clock": "9:33",
    "teams": [
     {
      "name": "Houston Rockets",
      "abbr": "HOU",
-     "score": 60,
+     "score": 65,
      "home_away": "home",
      "id": "10"
     },
@@ -126,21 +93,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Micah Peavy personal foul",
-   "last_play_id": "401910195375",
+   "last_play": "Amen Thompson defensive rebound",
+   "last_play_id": "401910195387",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.895,
-    "awayWinPercentage": 0.10499999999999998
+    "homeWinPercentage": 0.918,
+    "awayWinPercentage": 0.08199999999999996
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873152",
    "name": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "8:07 - 2nd Quarter",
+   "detail": "7:29 - 2nd Quarter",
    "period": 2,
-   "clock": "8:07",
+   "clock": "7:29",
    "teams": [
     {
      "name": "Las Vegas Raiders",
@@ -158,13 +125,13 @@
     }
    ],
    "possession": "Las Vegas Raiders",
-   "down_distance": "1st & 10 at LV 18",
-   "last_play": "Official Timeout at 08:07.",
-   "last_play_id": "4018731521304",
+   "down_distance": "3rd & 5 at LV 23",
+   "last_play": " (Shotgun) A.Jeanty right tackle to LV 23 for 5 yards (J.Johnson; M.Harris).",
+   "last_play_id": "4018731521348",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7603,
-    "awayWinPercentage": 0.23970000000000002,
+    "homeWinPercentage": 0.75,
+    "awayWinPercentage": 0.25,
     "secondsLeft": 0
    }
   },
@@ -204,40 +171,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T21:54:38.707695+00:00",
-   "type": "play",
-   "game": "Missouri Baptist Spartans at Saint Louis Billikens",
-   "detail": "3:24 - 2nd Half",
-   "possession": null,
-   "last_play": "Isaiah Dixon Steal."
-  },
-  {
-   "ts": "2026-12-27T21:54:38.707721+00:00",
-   "type": "score",
-   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "team": "Sam Houston Bearkats",
-   "from": 66,
-   "to": 70,
-   "detail": "11:19 - 2nd Half",
-   "last_play": "Matt Dann misses tip in layup"
-  },
-  {
-   "ts": "2026-12-27T21:54:38.707726+00:00",
-   "type": "play",
-   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "detail": "11:19 - 2nd Half",
-   "possession": null,
-   "last_play": "Matt Dann misses tip in layup"
-  },
-  {
-   "ts": "2026-12-27T21:54:38.707733+00:00",
-   "type": "play",
-   "game": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "10:42 - 2nd Quarter",
-   "possession": "Tennessee Titans",
-   "last_play": " (Shotgun) C.Ward pass short middle to E.Ayomanor to 50 for 12 yards (D.Johnson)."
-  },
   {
    "ts": "2026-12-27T21:56:37.294350+00:00",
    "type": "score",
@@ -405,14 +338,66 @@
    "detail": "15:00 - 2nd Quarter",
    "possession": "Kansas City Chiefs",
    "last_play": "END QUARTER 1"
+  },
+  {
+   "ts": "2026-12-27T22:00:41.341127+00:00",
+   "type": "score",
+   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "team": "Our Lady of the Lake Saints",
+   "from": 56,
+   "to": 59,
+   "detail": "8:44 - 2nd Half",
+   "last_play": "Arlind Kohnjuhi Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-27T22:00:41.341154+00:00",
+   "type": "play",
+   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "detail": "8:44 - 2nd Half",
+   "possession": null,
+   "last_play": "Arlind Kohnjuhi Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-27T22:00:41.341161+00:00",
+   "type": "play",
+   "game": "McDaniel Green Terror at George Mason Patriots",
+   "detail": "19:43 - 2nd Half",
+   "possession": null,
+   "last_play": "Michael Marcus Jr. Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-27T22:00:41.341165+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Houston Rockets",
+   "team": "Houston Rockets",
+   "from": 60,
+   "to": 65,
+   "detail": "9:33 - 3rd Quarter",
+   "last_play": "Amen Thompson defensive rebound"
+  },
+  {
+   "ts": "2026-12-27T22:00:41.341169+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Houston Rockets",
+   "detail": "9:33 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Amen Thompson defensive rebound"
+  },
+  {
+   "ts": "2026-12-27T22:00:41.341172+00:00",
+   "type": "play",
+   "game": "Tennessee Titans at Las Vegas Raiders",
+   "detail": "7:29 - 2nd Quarter",
+   "possession": "Las Vegas Raiders",
+   "last_play": " (Shotgun) A.Jeanty right tackle to LV 23 for 5 yards (J.Johnson; M.Harris)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1202,
-  "NCAAB": 681,
-  "NBA": 1070,
-  "NFL": 797
+  "NCAAF": 1172,
+  "NCAAB": 840,
+  "NBA": 902,
+  "NFL": 977
  }
 }
