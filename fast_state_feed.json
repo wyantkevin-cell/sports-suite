@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-27T22:28:39.306204+00:00",
+ "generated_at": "2026-12-27T22:30:40.742790+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401920083",
    "name": "McDaniel Green Terror at George Mason Patriots",
-   "detail": "7:36 - 2nd Half",
+   "detail": "5:55 - 2nd Half",
    "period": 2,
-   "clock": "7:36",
+   "clock": "5:55",
    "teams": [
     {
      "name": "George Mason Patriots",
      "abbr": "GMU",
-     "score": 74,
+     "score": 78,
      "home_away": "home",
      "id": "2244"
     },
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Elijah Jones subbing in for George Mason",
-   "last_play_id": "401920083123495909",
+   "last_play": "Shay Rawlings subbing in for McDaniel",
+   "last_play_id": "401920083123495925",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,9 +39,9 @@
    "sport": "NBA",
    "espn_id": "401910195",
    "name": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "0.1 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "0.1",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Houston Rockets",
@@ -60,12 +60,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nikola Topic turnover Marcus Smart",
-   "last_play_id": "401910195534",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910195536",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.385,
-    "awayWinPercentage": 0.615
+    "homeWinPercentage": 0.353,
+    "awayWinPercentage": 0.647
    }
   },
   {
@@ -106,9 +106,9 @@
    "sport": "NFL",
    "espn_id": "401873153",
    "name": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "2:55 - 2nd Quarter",
+   "detail": "1:57 - 2nd Quarter",
    "period": 2,
-   "clock": "2:55",
+   "clock": "1:57",
    "teams": [
     {
      "name": "Kansas City Chiefs",
@@ -125,63 +125,19 @@
      "id": "25"
     }
    ],
-   "possession": "San Francisco 49ers",
-   "down_distance": "3rd & 6 at SF 37",
-   "last_play": " (Shotgun) B.Purdy scrambles up the middle to SF 37 for 6 yards (C.Roland-Wallace).",
-   "last_play_id": "4018731531642",
+   "possession": "Kansas City Chiefs",
+   "down_distance": "1st & 10 at KC 17",
+   "last_play": "Two-Minute Warning",
+   "last_play_id": "4018731531700",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4077,
-    "awayWinPercentage": 0.5923,
+    "homeWinPercentage": 0.4297,
+    "awayWinPercentage": 0.5703,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T22:24:38.536861+00:00",
-   "type": "score",
-   "game": "McDaniel Green Terror at George Mason Patriots",
-   "team": "McDaniel Green Terror",
-   "from": 28,
-   "to": 29,
-   "detail": "8:43 - 2nd Half",
-   "last_play": "George Mason Deadball Team Rebound."
-  },
-  {
-   "ts": "2026-12-27T22:24:38.536885+00:00",
-   "type": "play",
-   "game": "McDaniel Green Terror at George Mason Patriots",
-   "detail": "8:43 - 2nd Half",
-   "possession": null,
-   "last_play": "George Mason Deadball Team Rebound."
-  },
-  {
-   "ts": "2026-12-27T22:24:38.536893+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "2:05 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Marcus Smart personal foul"
-  },
-  {
-   "ts": "2026-12-27T22:24:38.536898+00:00",
-   "type": "score",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "team": "Kansas City Chiefs",
-   "from": 3,
-   "to": 6,
-   "detail": "3:44 - 2nd Quarter",
-   "last_play": "Official Timeout at 03:44."
-  },
-  {
-   "ts": "2026-12-27T22:24:38.536901+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "3:44 - 2nd Quarter",
-   "possession": "Kansas City Chiefs",
-   "last_play": "Official Timeout at 03:44."
-  },
   {
    "ts": "2026-12-27T22:26:39.270486+00:00",
    "type": "score",
@@ -271,14 +227,48 @@
    "detail": "2:55 - 2nd Quarter",
    "possession": "San Francisco 49ers",
    "last_play": " (Shotgun) B.Purdy scrambles up the middle to SF 37 for 6 yards (C.Roland-Wallace)."
+  },
+  {
+   "ts": "2026-12-27T22:30:40.742042+00:00",
+   "type": "score",
+   "game": "McDaniel Green Terror at George Mason Patriots",
+   "team": "George Mason Patriots",
+   "from": 74,
+   "to": 78,
+   "detail": "5:55 - 2nd Half",
+   "last_play": "Shay Rawlings subbing in for McDaniel"
+  },
+  {
+   "ts": "2026-12-27T22:30:40.742068+00:00",
+   "type": "play",
+   "game": "McDaniel Green Terror at George Mason Patriots",
+   "detail": "5:55 - 2nd Half",
+   "possession": null,
+   "last_play": "Shay Rawlings subbing in for McDaniel"
+  },
+  {
+   "ts": "2026-12-27T22:30:40.742075+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Houston Rockets",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-27T22:30:40.742080+00:00",
+   "type": "play",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "detail": "1:57 - 2nd Quarter",
+   "possession": "Kansas City Chiefs",
+   "last_play": "Two-Minute Warning"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1006,
-  "NCAAB": 1077,
-  "NBA": 1013,
-  "NFL": 656
+  "NCAAF": 759,
+  "NCAAB": 614,
+  "NBA": 891,
+  "NFL": 391
  }
 }
