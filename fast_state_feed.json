@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T23:00:38.984459+00:00",
+ "generated_at": "2026-12-27T23:02:44.590046+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NFL",
    "espn_id": "401873152",
    "name": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "7:37 - 3rd Quarter",
+   "detail": "6:58 - 3rd Quarter",
    "period": 3,
-   "clock": "7:37",
+   "clock": "6:58",
    "teams": [
     {
      "name": "Las Vegas Raiders",
@@ -26,13 +26,13 @@
     }
    ],
    "possession": "Las Vegas Raiders",
-   "down_distance": "1st & 10 at TEN 44",
-   "last_play": "Official Timeout at 07:37.",
-   "last_play_id": "4018731522456",
+   "down_distance": "3rd & 3 at TEN 37",
+   "last_play": " F.Mendoza pass short left to B.Bowers to TEN 37 for 1 yard (M.Robinson).",
+   "last_play_id": "4018731522509",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9534,
-    "awayWinPercentage": 0.046599999999999975,
+    "homeWinPercentage": 0.9551,
+    "awayWinPercentage": 0.04490000000000005,
     "secondsLeft": 0
    }
   },
@@ -40,14 +40,14 @@
    "sport": "NFL",
    "espn_id": "401873153",
    "name": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "9:52 - 3rd Quarter",
+   "detail": "9:15 - 3rd Quarter",
    "period": 3,
-   "clock": "9:52",
+   "clock": "9:15",
    "teams": [
     {
      "name": "Kansas City Chiefs",
      "abbr": "KC",
-     "score": 6,
+     "score": 13,
      "home_away": "home",
      "id": "12"
     },
@@ -60,62 +60,18 @@
     }
    ],
    "possession": "Kansas City Chiefs",
-   "down_distance": "3rd & Goal at SF 4",
-   "last_play": "(Shotgun) K.Walker up the middle to SF 4 for 1 yard (F.Warner).",
-   "last_play_id": "4018731532163",
+   "down_distance": null,
+   "last_play": "Official Timeout at 09:15.",
+   "last_play_id": "4018731532219",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5693,
-    "awayWinPercentage": 0.43069999999999997,
+    "homeWinPercentage": 0.6681,
+    "awayWinPercentage": 0.3319,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T22:56:41.495885+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "team": "Houston Rockets",
-   "from": 97,
-   "to": 99,
-   "detail": "56.6 - 4th Quarter",
-   "last_play": "Kenrich Williams makes free throw 1 of 1"
-  },
-  {
-   "ts": "2026-12-27T22:56:41.495914+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "team": "Oklahoma City Thunder",
-   "from": 113,
-   "to": 117,
-   "detail": "56.6 - 4th Quarter",
-   "last_play": "Kenrich Williams makes free throw 1 of 1"
-  },
-  {
-   "ts": "2026-12-27T22:56:41.495918+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "56.6 - 4th Quarter",
-   "possession": null,
-   "last_play": "Kenrich Williams makes free throw 1 of 1"
-  },
-  {
-   "ts": "2026-12-27T22:56:41.495923+00:00",
-   "type": "play",
-   "game": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "9:13 - 3rd Quarter",
-   "possession": null,
-   "last_play": "M.Gay kicks 65 yards from LV 35 to end zone, Touchback to the TEN 35."
-  },
-  {
-   "ts": "2026-12-27T22:56:41.495927+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "13:03 - 3rd Quarter",
-   "possession": "Kansas City Chiefs",
-   "last_play": " K.Walker up the middle to KC 44 for 7 yards (K.White; R.Green)."
-  },
   {
    "ts": "2026-12-27T22:58:39.252869+00:00",
    "type": "score",
@@ -175,14 +131,40 @@
    "detail": "9:52 - 3rd Quarter",
    "possession": "Kansas City Chiefs",
    "last_play": "(Shotgun) K.Walker up the middle to SF 4 for 1 yard (F.Warner)."
+  },
+  {
+   "ts": "2026-12-27T23:02:44.589203+00:00",
+   "type": "play",
+   "game": "Tennessee Titans at Las Vegas Raiders",
+   "detail": "6:58 - 3rd Quarter",
+   "possession": "Las Vegas Raiders",
+   "last_play": " F.Mendoza pass short left to B.Bowers to TEN 37 for 1 yard (M.Robinson)."
+  },
+  {
+   "ts": "2026-12-27T23:02:44.589232+00:00",
+   "type": "score",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "team": "Kansas City Chiefs",
+   "from": 6,
+   "to": 13,
+   "detail": "9:15 - 3rd Quarter",
+   "last_play": "Official Timeout at 09:15."
+  },
+  {
+   "ts": "2026-12-27T23:02:44.589238+00:00",
+   "type": "play",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "detail": "9:15 - 3rd Quarter",
+   "possession": "Kansas City Chiefs",
+   "last_play": "Official Timeout at 09:15."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1422,
-  "NCAAB": 461,
-  "NBA": 561,
-  "NFL": 405
+  "NCAAF": 1449,
+  "NCAAB": 1025,
+  "NBA": 746,
+  "NFL": 665
  }
 }
