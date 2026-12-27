@@ -46,7 +46,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-27T17:32:38.468086+00:00",
+  "generated_at": "2026-12-27T17:47:33.649562+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -54,9 +54,9 @@
       "25-35": 1
     },
     "buckets_before_cap": {
-      "20-25": 2,
+      "20-25": 3,
       "25-35": 1,
-      "<20": 4
+      "<20": 3
     },
     "dropped_lt25_fair": 6,
     "favorites_gt50_kept": 0,
@@ -70,7 +70,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-27T17:32:32.808120+00:00",
+  "snapshot_generated_at": "2026-12-27T17:47:31.052045+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
