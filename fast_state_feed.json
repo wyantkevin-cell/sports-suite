@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-27T21:46:41.977690+00:00",
+ "generated_at": "2026-12-27T21:48:38.630112+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401911260",
    "name": "Missouri Baptist Spartans at Saint Louis Billikens",
-   "detail": "6:45 - 2nd Half",
+   "detail": "5:24 - 2nd Half",
    "period": 2,
-   "clock": "6:45",
+   "clock": "5:24",
    "teams": [
     {
      "name": "Saint Louis Billikens",
      "abbr": "SLU",
-     "score": 88,
+     "score": 93,
      "home_away": "home",
      "id": "139"
     },
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Jayden Banks.",
-   "last_play_id": "401911260123495282",
+   "last_play": "Jamison White Defensive Rebound.",
+   "last_play_id": "401911260123495339",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,9 +39,9 @@
    "sport": "NCAAB",
    "espn_id": "401928799",
    "name": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "detail": "14:43 - 2nd Half",
+   "detail": "13:59 - 2nd Half",
    "period": 2,
-   "clock": "14:43",
+   "clock": "13:59",
    "teams": [
     {
      "name": "Sam Houston Bearkats",
@@ -53,15 +53,15 @@
     {
      "name": "Our Lady of the Lake Saints",
      "abbr": "OLLU",
-     "score": 42,
+     "score": 45,
      "home_away": "away",
      "id": "3158"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cheikh Sadibou Ndiaye makes free throw 1 of 2",
-   "last_play_id": "401928799123495284",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401928799123495331",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -134,9 +134,9 @@
    "sport": "NFL",
    "espn_id": "401873152",
    "name": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "13:13 - 2nd Quarter",
+   "detail": "12:11 - 2nd Quarter",
    "period": 2,
-   "clock": "13:13",
+   "clock": "12:11",
    "teams": [
     {
      "name": "Las Vegas Raiders",
@@ -154,13 +154,13 @@
     }
    ],
    "possession": "Las Vegas Raiders",
-   "down_distance": "2nd & 5 at TEN 23",
-   "last_play": " M.Washington up the middle to TEN 23 for 5 yards (J.Johnson).",
-   "last_play_id": "401873152987",
+   "down_distance": "3rd & 3 at TEN 7",
+   "last_play": " (Shotgun) F.Mendoza pass short left to B.Bowers pushed ob at TEN 7 for 7 yards (Jo.Williams).",
+   "last_play_id": "4018731521059",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6556,
-    "awayWinPercentage": 0.34440000000000004,
+    "homeWinPercentage": 0.6777,
+    "awayWinPercentage": 0.32230000000000003,
     "secondsLeft": 0
    }
   },
@@ -168,9 +168,9 @@
    "sport": "NFL",
    "espn_id": "401873153",
    "name": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "4:50 - 1st Quarter",
+   "detail": "4:40 - 1st Quarter",
    "period": 1,
-   "clock": "4:50",
+   "clock": "4:40",
    "teams": [
     {
      "name": "Kansas City Chiefs",
@@ -187,71 +187,19 @@
      "id": "25"
     }
    ],
-   "possession": "San Francisco 49ers",
-   "down_distance": "4th & 9 at SF 34",
-   "last_play": "(Shotgun) B.Purdy pass short left to D.Robinson to SF 45 for 11 yards (M.Delane) [X.Nwankpa]. Kansas City challenged the pass completion ruling, and the play was REVERSED. (Shotgun) B.Purdy pass incomplete short left to D.Robinson (M.Delane) [X.Nwankpa].",
-   "last_play_id": "401873153564",
+   "possession": "Kansas City Chiefs",
+   "down_distance": "1st & 10 at KC 31",
+   "last_play": " C.Waitman punts 49 yards to KC 17, Center-J.Weeks. J.Downs pushed ob at KC 31 for 14 yards (A.Davis).",
+   "last_play_id": "401873153589",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2874,
-    "awayWinPercentage": 0.7126,
+    "homeWinPercentage": 0.3524,
+    "awayWinPercentage": 0.6476,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T21:42:37.801825+00:00",
-   "type": "score",
-   "game": "Missouri Baptist Spartans at Saint Louis Billikens",
-   "team": "Saint Louis Billikens",
-   "from": 83,
-   "to": 86,
-   "detail": "7:21 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T21:42:37.801850+00:00",
-   "type": "score",
-   "game": "Missouri Baptist Spartans at Saint Louis Billikens",
-   "team": "Missouri Baptist Spartans",
-   "from": 46,
-   "to": 48,
-   "detail": "7:21 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T21:42:37.801855+00:00",
-   "type": "play",
-   "game": "Missouri Baptist Spartans at Saint Louis Billikens",
-   "detail": "7:21 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T21:42:37.801863+00:00",
-   "type": "play",
-   "game": "McDaniel Green Terror at George Mason Patriots",
-   "detail": "1:09 - 1st Half",
-   "possession": null,
-   "last_play": "James Nnaji turnover"
-  },
-  {
-   "ts": "2026-12-27T21:42:37.801868+00:00",
-   "type": "play",
-   "game": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "End of 1st Quarter",
-   "possession": "Las Vegas Raiders",
-   "last_play": "END QUARTER 1"
-  },
-  {
-   "ts": "2026-12-27T21:42:37.801871+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "6:15 - 1st Quarter",
-   "possession": "San Francisco 49ers",
-   "last_play": " K.Black right end to SF 34 for 1 yard (N.Bolton)."
-  },
   {
    "ts": "2026-12-27T21:44:41.124760+00:00",
    "type": "play",
@@ -377,14 +325,66 @@
    "detail": "13:13 - 2nd Quarter",
    "possession": "Las Vegas Raiders",
    "last_play": " M.Washington up the middle to TEN 23 for 5 yards (J.Johnson)."
+  },
+  {
+   "ts": "2026-12-27T21:48:38.629420+00:00",
+   "type": "score",
+   "game": "Missouri Baptist Spartans at Saint Louis Billikens",
+   "team": "Saint Louis Billikens",
+   "from": 88,
+   "to": 93,
+   "detail": "5:24 - 2nd Half",
+   "last_play": "Jamison White Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-27T21:48:38.629454+00:00",
+   "type": "play",
+   "game": "Missouri Baptist Spartans at Saint Louis Billikens",
+   "detail": "5:24 - 2nd Half",
+   "possession": null,
+   "last_play": "Jamison White Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-27T21:48:38.629461+00:00",
+   "type": "score",
+   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "team": "Our Lady of the Lake Saints",
+   "from": 42,
+   "to": 45,
+   "detail": "13:59 - 2nd Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-27T21:48:38.629466+00:00",
+   "type": "play",
+   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "detail": "13:59 - 2nd Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-27T21:48:38.629475+00:00",
+   "type": "play",
+   "game": "Tennessee Titans at Las Vegas Raiders",
+   "detail": "12:11 - 2nd Quarter",
+   "possession": "Las Vegas Raiders",
+   "last_play": " (Shotgun) F.Mendoza pass short left to B.Bowers pushed ob at TEN 7 for 7 yards (Jo.Williams)."
+  },
+  {
+   "ts": "2026-12-27T21:48:38.629481+00:00",
+   "type": "play",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "detail": "4:40 - 1st Quarter",
+   "possession": "Kansas City Chiefs",
+   "last_play": " C.Waitman punts 49 yards to KC 17, Center-J.Weeks. J.Downs pushed ob at KC 31 for 14 yards (A.Davis)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1277,
-  "NCAAB": 346,
-  "NBA": 1080,
-  "NFL": 416
+  "NCAAF": 840,
+  "NCAAB": 650,
+  "NBA": 977,
+  "NFL": 744
  }
 }
