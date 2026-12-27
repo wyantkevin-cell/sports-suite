@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T22:22:38.903604+00:00",
+ "generated_at": "2026-12-27T22:24:38.537589+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401920083",
    "name": "McDaniel Green Terror at George Mason Patriots",
-   "detail": "9:28 - 2nd Half",
+   "detail": "8:43 - 2nd Half",
    "period": 2,
-   "clock": "9:28",
+   "clock": "8:43",
    "teams": [
     {
      "name": "George Mason Patriots",
@@ -20,15 +20,15 @@
     {
      "name": "McDaniel Green Terror",
      "abbr": "MCD",
-     "score": 28,
+     "score": 29,
      "home_away": "away",
      "id": "14632"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Malik Presley makes layup",
-   "last_play_id": "401920083123495884",
+   "last_play": "George Mason Deadball Team Rebound.",
+   "last_play_id": "401920083123495897",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,9 +39,9 @@
    "sport": "NBA",
    "espn_id": "401910195",
    "name": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "2:21 - 3rd Quarter",
+   "detail": "2:05 - 3rd Quarter",
    "period": 3,
-   "clock": "2:21",
+   "clock": "2:05",
    "teams": [
     {
      "name": "Houston Rockets",
@@ -60,12 +60,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nikola Topic makes 2-foot shot",
-   "last_play_id": "401910195501",
+   "last_play": "Marcus Smart personal foul",
+   "last_play_id": "401910195504",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.552,
-    "awayWinPercentage": 0.44799999999999995
+    "homeWinPercentage": 0.489,
+    "awayWinPercentage": 0.511
    }
   },
   {
@@ -106,14 +106,14 @@
    "sport": "NFL",
    "espn_id": "401873153",
    "name": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "5:14 - 2nd Quarter",
+   "detail": "3:44 - 2nd Quarter",
    "period": 2,
-   "clock": "5:14",
+   "clock": "3:44",
    "teams": [
     {
      "name": "Kansas City Chiefs",
      "abbr": "KC",
-     "score": 3,
+     "score": 6,
      "home_away": "home",
      "id": "12"
     },
@@ -126,88 +126,18 @@
     }
    ],
    "possession": "Kansas City Chiefs",
-   "down_distance": "3rd & 2 at SF 11",
-   "last_play": " (Shotgun) P.Mahomes pass short middle to T.Kelce to SF 11 for 8 yards (J.Brown; N.Hobbs).",
-   "last_play_id": "4018731531518",
+   "down_distance": null,
+   "last_play": "Official Timeout at 03:44.",
+   "last_play_id": "4018731531575",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4682,
-    "awayWinPercentage": 0.5318,
+    "homeWinPercentage": 0.4045,
+    "awayWinPercentage": 0.5954999999999999,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T22:18:38.313330+00:00",
-   "type": "score",
-   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "team": "Sam Houston Bearkats",
-   "from": 90,
-   "to": 93,
-   "detail": "0:51 - 2nd Half",
-   "last_play": "Maleek Clark makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-27T22:18:38.313367+00:00",
-   "type": "score",
-   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "team": "Our Lady of the Lake Saints",
-   "from": 66,
-   "to": 69,
-   "detail": "0:51 - 2nd Half",
-   "last_play": "Maleek Clark makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-27T22:18:38.313372+00:00",
-   "type": "play",
-   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "detail": "0:51 - 2nd Half",
-   "possession": null,
-   "last_play": "Maleek Clark makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-27T22:18:38.313380+00:00",
-   "type": "score",
-   "game": "McDaniel Green Terror at George Mason Patriots",
-   "team": "George Mason Patriots",
-   "from": 66,
-   "to": 68,
-   "detail": "11:21 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T22:18:38.313384+00:00",
-   "type": "play",
-   "game": "McDaniel Green Terror at George Mason Patriots",
-   "detail": "11:21 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T22:18:38.313389+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "4:09 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Josh Dix enters the game for Bennett Stirtz"
-  },
-  {
-   "ts": "2026-12-27T22:18:38.313392+00:00",
-   "type": "play",
-   "game": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "0:08 - 2nd Quarter",
-   "possession": "Las Vegas Raiders",
-   "last_play": " (No Huddle, Shotgun) F.Mendoza pass short left to T.Tucker ran ob at TEN 30 for 8 yards (Jo.Williams)."
-  },
-  {
-   "ts": "2026-12-27T22:18:38.313404+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "8:12 - 2nd Quarter",
-   "possession": null,
-   "last_play": "C.Waitman kicks 60 yards from SF 35 to KC 5, out of bounds.\nPENALTY on SF-C.Waitman, Kickoff Out of Bounds, placed at KC 40."
-  },
   {
    "ts": "2026-12-27T22:20:37.342075+00:00",
    "type": "score",
@@ -359,14 +289,58 @@
    "detail": "5:14 - 2nd Quarter",
    "possession": "Kansas City Chiefs",
    "last_play": " (Shotgun) P.Mahomes pass short middle to T.Kelce to SF 11 for 8 yards (J.Brown; N.Hobbs)."
+  },
+  {
+   "ts": "2026-12-27T22:24:38.536861+00:00",
+   "type": "score",
+   "game": "McDaniel Green Terror at George Mason Patriots",
+   "team": "McDaniel Green Terror",
+   "from": 28,
+   "to": 29,
+   "detail": "8:43 - 2nd Half",
+   "last_play": "George Mason Deadball Team Rebound."
+  },
+  {
+   "ts": "2026-12-27T22:24:38.536885+00:00",
+   "type": "play",
+   "game": "McDaniel Green Terror at George Mason Patriots",
+   "detail": "8:43 - 2nd Half",
+   "possession": null,
+   "last_play": "George Mason Deadball Team Rebound."
+  },
+  {
+   "ts": "2026-12-27T22:24:38.536893+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Houston Rockets",
+   "detail": "2:05 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Marcus Smart personal foul"
+  },
+  {
+   "ts": "2026-12-27T22:24:38.536898+00:00",
+   "type": "score",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "team": "Kansas City Chiefs",
+   "from": 3,
+   "to": 6,
+   "detail": "3:44 - 2nd Quarter",
+   "last_play": "Official Timeout at 03:44."
+  },
+  {
+   "ts": "2026-12-27T22:24:38.536901+00:00",
+   "type": "play",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "detail": "3:44 - 2nd Quarter",
+   "possession": "Kansas City Chiefs",
+   "last_play": "Official Timeout at 03:44."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 976,
-  "NCAAB": 511,
-  "NBA": 1070,
-  "NFL": 1178
+  "NCAAF": 921,
+  "NCAAB": 699,
+  "NBA": 586,
+  "NFL": 763
  }
 }
