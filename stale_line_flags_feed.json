@@ -6,42 +6,41 @@
     {
       "admission": "ev",
       "commence_time": "2026-12-27T18:00:00Z",
-      "edge_pp": 2.3,
-      "edge_pp_shrunk": 1.15,
+      "edge_pp": 1.25,
+      "edge_pp_shrunk": 0.62,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.1846,
-        "novig_taker": 0.578,
-        "prophetx_taker": 0.6734
+        "kalshi_taker": -0.7467,
+        "novig_taker": 0.0343,
+        "prophetx_taker": 0.1319
       },
-      "ev_pct": 8.95,
+      "ev_pct": 4.69,
       "event_id": "8fd00347b6d77ce384d83cba814430d7",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": 3.74,
-        "novig_taker": 6.72,
-        "prophetx_taker": 7.09
+        "kalshi_taker": -0.45,
+        "novig_taker": 2.49,
+        "prophetx_taker": 2.86
       },
-      "flagged_at": "2026-12-27T03:02:32.551618+00:00",
+      "flagged_at": "2026-12-27T03:17:28.308446+00:00",
       "game": "Arizona Cardinals @ New Orleans Saints",
       "gate_qualifies_pp": false,
-      "id": "532bedabb969e6e6",
-      "last_flagged_at": "2026-12-27T03:02:32.551618+00:00",
+      "id": "c2d934fa51df62a4",
+      "last_flagged_at": "2026-12-27T03:17:28.308446+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.2794,
-      "pinnacle_last_update": "2026-12-27T03:02:31Z",
-      "pinnacle_quote_age_secs": 1.6,
+      "pinnacle_fair_prob": 0.2784,
+      "pinnacle_last_update": "2026-12-27T03:17:25Z",
+      "pinnacle_quote_age_secs": 3.3,
       "point": null,
-      "rank_score_pp": 0.6734,
+      "rank_score_pp": 0.1319,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
       "side": "Arizona Cardinals",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.2564,
-      "soft_price_american": 290,
+      "soft_book": "draftkings",
+      "soft_implied_prob": 0.266,
+      "soft_price_american": 276,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
-        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
@@ -49,39 +48,39 @@
     {
       "admission": "ev",
       "commence_time": "2026-12-27T18:00:00Z",
-      "edge_pp": 0.91,
-      "edge_pp_shrunk": 0.455,
+      "edge_pp": 1.18,
+      "edge_pp_shrunk": 0.585,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9257,
-        "novig_taker": -0.1367,
-        "prophetx_taker": -0.0381
+        "kalshi_taker": -0.784,
+        "novig_taker": -0.0017,
+        "prophetx_taker": 0.0961
       },
-      "ev_pct": 3.36,
+      "ev_pct": 4.41,
       "event_id": "8fd00347b6d77ce384d83cba814430d7",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -1.75,
-        "novig_taker": 1.17,
-        "prophetx_taker": 1.54
+        "kalshi_taker": -0.72,
+        "novig_taker": 2.21,
+        "prophetx_taker": 2.58
       },
-      "flagged_at": "2026-12-27T03:02:32.551618+00:00",
+      "flagged_at": "2026-12-27T03:17:28.308446+00:00",
       "game": "Arizona Cardinals @ New Orleans Saints",
       "gate_qualifies_pp": false,
-      "id": "30c3c7d50ffd86f0",
-      "last_flagged_at": "2026-12-27T03:02:32.551618+00:00",
+      "id": "b095abbfff0f184e",
+      "last_flagged_at": "2026-12-27T03:17:28.308446+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.2794,
-      "pinnacle_last_update": "2026-12-27T03:02:31Z",
-      "pinnacle_quote_age_secs": 1.6,
+      "pinnacle_fair_prob": 0.2784,
+      "pinnacle_last_update": "2026-12-27T03:17:25Z",
+      "pinnacle_quote_age_secs": 3.3,
       "point": null,
-      "rank_score_pp": -0.0381,
+      "rank_score_pp": 0.0961,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
       "side": "Arizona Cardinals",
-      "soft_book": "draftkings",
-      "soft_implied_prob": 0.2703,
-      "soft_price_american": 270,
+      "soft_book": "fanduel",
+      "soft_implied_prob": 0.2667,
+      "soft_price_american": 275,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
         "novig_taker",
@@ -89,7 +88,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-27T03:02:36.688737+00:00",
+  "generated_at": "2026-12-27T03:17:33.775933+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -97,14 +96,14 @@
       "25-35": 2
     },
     "buckets_before_cap": {
-      "20-25": 1,
+      "20-25": 2,
       "25-35": 2,
       "<20": 2
     },
-    "dropped_lt25_fair": 3,
+    "dropped_lt25_fair": 4,
     "favorites_gt50_kept": 0,
     "flags_after_cap": 2,
-    "flags_before_cap": 5,
+    "flags_before_cap": 6,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": 0.0,
@@ -113,7 +112,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-27T03:02:34.764016+00:00",
+  "snapshot_generated_at": "2026-12-27T03:17:31.218434+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
