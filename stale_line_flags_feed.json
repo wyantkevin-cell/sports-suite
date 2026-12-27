@@ -6,33 +6,33 @@
     {
       "admission": "ev",
       "commence_time": "2026-12-27T18:00:00Z",
-      "edge_pp": 1.19,
-      "edge_pp_shrunk": 0.6,
+      "edge_pp": 2.03,
+      "edge_pp_shrunk": 1.02,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.8285,
-        "novig_taker": -0.0122,
-        "prophetx_taker": 0.0898
+        "kalshi_taker": -0.4085,
+        "novig_taker": 0.4078,
+        "prophetx_taker": 0.5098
       },
-      "ev_pct": 4.18,
+      "ev_pct": 7.12,
       "event_id": "8fd00347b6d77ce384d83cba814430d7",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -0.82,
-        "novig_taker": 2.04,
-        "prophetx_taker": 2.39
+        "kalshi_taker": 2.12,
+        "novig_taker": 4.98,
+        "prophetx_taker": 5.33
       },
       "flagged_at": "2026-12-25T14:02:29.387221+00:00",
       "game": "Arizona Cardinals @ New Orleans Saints",
       "gate_qualifies_pp": false,
-      "id": "c3caa123f6267ded",
-      "last_flagged_at": "2026-12-27T01:17:32.644449+00:00",
+      "id": "433a53e18df08cc2",
+      "last_flagged_at": "2026-12-27T01:32:33.537654+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.2977,
-      "pinnacle_last_update": "2026-12-27T01:17:30Z",
-      "pinnacle_quote_age_secs": 2.6,
+      "pinnacle_fair_prob": 0.3061,
+      "pinnacle_last_update": "2026-12-27T01:32:33Z",
+      "pinnacle_quote_age_secs": 0.5,
       "point": null,
-      "rank_score_pp": 0.0898,
+      "rank_score_pp": 0.5098,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
       "side": "Arizona Cardinals",
@@ -41,12 +41,13 @@
       "soft_price_american": 250,
       "sport": "americanfootball_nfl",
       "taker_viable_venues": [
+        "kalshi_taker",
         "novig_taker",
         "prophetx_taker"
       ]
     }
   ],
-  "generated_at": "2026-12-27T01:17:37.163296+00:00",
+  "generated_at": "2026-12-27T01:33:00.940712+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -68,7 +69,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-27T01:17:34.911334+00:00",
+  "snapshot_generated_at": "2026-12-27T01:32:36.724789+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
