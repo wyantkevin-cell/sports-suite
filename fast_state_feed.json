@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T02:54:39.430472+00:00",
+ "generated_at": "2026-12-27T02:56:42.137364+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874422",
    "name": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "1:21 - 3rd Quarter",
+   "detail": "1:14 - 3rd Quarter",
    "period": 3,
-   "clock": "1:21",
+   "clock": "1:14",
    "teams": [
     {
      "name": "UCF Knights",
@@ -26,18 +26,23 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(W. Stone KICK)",
-   "last_play_id": "-90059470",
-   "win_prob": {}
+   "down_distance": "1st & 10 at MINN 9",
+   "last_play": "(01:21) #15 W.Stone kickoff 65 yards to the MIN00 #89 Q.Hendryx return 35 yards to the MIN35 (#19 R.Henry) PENALTY MIN Holding 9 yards from MIN18 to MIN09",
+   "last_play_id": "401874422512",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9574,
+    "awayWinPercentage": 0.04259999999999997,
+    "secondsLeft": 974
+   }
   },
   {
    "sport": "NBA",
    "espn_id": "401910192",
    "name": "Detroit Pistons at Chicago Bulls",
-   "detail": "58.0 - 3rd Quarter",
+   "detail": "6.5 - 3rd Quarter",
    "period": 3,
-   "clock": "58.0",
+   "clock": "6.5",
    "teams": [
     {
      "name": "Chicago Bulls",
@@ -49,28 +54,28 @@
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 90,
+     "score": 91,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zach Collins loose ball foul",
-   "last_play_id": "401910192543",
+   "last_play": "Zach Collins defensive rebound",
+   "last_play_id": "401910192552",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.073,
-    "awayWinPercentage": 0.927
+    "homeWinPercentage": 0.096,
+    "awayWinPercentage": 0.904
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910193",
    "name": "Phoenix Suns at Dallas Mavericks",
-   "detail": "0.1 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "0.1",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Dallas Mavericks",
@@ -89,21 +94,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Morez Johnson Jr. makes 1-foot running dunk (Cooper Flagg assists)",
-   "last_play_id": "401910193469",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910193478",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.274,
-    "awayWinPercentage": 0.726
+    "homeWinPercentage": 0.3,
+    "awayWinPercentage": 0.7
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873147",
    "name": "Washington Commanders at Minnesota Vikings",
-   "detail": "10:46 - 3rd Quarter",
+   "detail": "10:06 - 3rd Quarter",
    "period": 3,
-   "clock": "10:46",
+   "clock": "10:06",
    "teams": [
     {
      "name": "Minnesota Vikings",
@@ -120,48 +125,19 @@
      "id": "28"
     }
    ],
-   "possession": "Washington Commanders",
-   "down_distance": null,
-   "last_play": "(Riley Patterson Kick)",
-   "last_play_id": "-561891",
-   "win_prob": {}
+   "possession": "Minnesota Vikings",
+   "down_distance": "3rd & 2 at MIN 48",
+   "last_play": " A.Jones right guard to MIN 48 for 3 yards (O.Oweh; T.Settle).",
+   "last_play_id": "4018731472359",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.6971,
+    "awayWinPercentage": 0.30289999999999995,
+    "secondsLeft": 0
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T02:50:39.198694+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "4:35 - 3rd Quarter",
-   "possession": "UCF Knights",
-   "last_play": "(04:37) No Huddle-Shotgun #4 T.Swint rush middle for 0 yards to the MIN35 (#4 Z.Harden)"
-  },
-  {
-   "ts": "2026-12-27T02:50:39.198724+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Phoenix Suns",
-   "from": 85,
-   "to": 89,
-   "detail": "1:48 - 3rd Quarter",
-   "last_play": "Oso Ighodaro makes running layup (Devin Booker assists)"
-  },
-  {
-   "ts": "2026-12-27T02:50:39.198728+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "detail": "1:48 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Oso Ighodaro makes running layup (Devin Booker assists)"
-  },
-  {
-   "ts": "2026-12-27T02:50:39.198733+00:00",
-   "type": "play",
-   "game": "Washington Commanders at Minnesota Vikings",
-   "detail": "11:28 - 3rd Quarter",
-   "possession": "Washington Commanders",
-   "last_play": "(Shotgun) N.Allegretti reported in as eligible.  J.Croskey-Merritt right tackle to MIN 1 for 5 yards (B.Cashman; H.Smith)."
-  },
   {
    "ts": "2026-12-27T02:52:38.373355+00:00",
    "type": "play",
@@ -315,14 +291,56 @@
    "detail": "10:46 - 3rd Quarter",
    "possession": "Washington Commanders",
    "last_play": "(Riley Patterson Kick)"
+  },
+  {
+   "ts": "2026-12-27T02:56:42.136653+00:00",
+   "type": "play",
+   "game": "Minnesota Golden Gophers at UCF Knights",
+   "detail": "1:14 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(01:21) #15 W.Stone kickoff 65 yards to the MIN00 #89 Q.Hendryx return 35 yards to the MIN35 (#19 R.Henry) PENALTY MIN Holding 9 yards from MIN18 to MIN09"
+  },
+  {
+   "ts": "2026-12-27T02:56:42.136682+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "team": "Detroit Pistons",
+   "from": 90,
+   "to": 91,
+   "detail": "6.5 - 3rd Quarter",
+   "last_play": "Zach Collins defensive rebound"
+  },
+  {
+   "ts": "2026-12-27T02:56:42.136687+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "detail": "6.5 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Zach Collins defensive rebound"
+  },
+  {
+   "ts": "2026-12-27T02:56:42.136691+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-27T02:56:42.136695+00:00",
+   "type": "play",
+   "game": "Washington Commanders at Minnesota Vikings",
+   "detail": "10:06 - 3rd Quarter",
+   "possession": "Minnesota Vikings",
+   "last_play": " A.Jones right guard to MIN 48 for 3 yards (O.Oweh; T.Settle)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1357,
-  "NCAAB": 748,
-  "NBA": 796,
-  "NFL": 806
+  "NCAAF": 1131,
+  "NCAAB": 540,
+  "NBA": 1031,
+  "NFL": 817
  }
 }
