@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T23:04:41.702917+00:00",
+ "generated_at": "2026-12-27T23:06:42.043907+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NFL",
    "espn_id": "401873152",
    "name": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "5:00 - 3rd Quarter",
+   "detail": "4:19 - 3rd Quarter",
    "period": 3,
-   "clock": "5:00",
+   "clock": "4:19",
    "teams": [
     {
      "name": "Las Vegas Raiders",
@@ -27,7 +27,7 @@
    ],
    "possession": "Las Vegas Raiders",
    "down_distance": "3rd & 13 at TEN 23",
-   "last_play": " (Shotgun) F.Mendoza pass short right to C.Runyon to TEN 23 for 3 yards (C.Gray).",
+   "last_play": "(Shotgun) F.Mendoza pass short right to C.Runyon to TEN 23 for 3 yards (C.Gray).",
    "last_play_id": "4018731522584",
    "win_prob": {
     "tiePercentage": 0.0,
@@ -40,9 +40,9 @@
    "sport": "NFL",
    "espn_id": "401873153",
    "name": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "9:15 - 3rd Quarter",
+   "detail": "7:51 - 3rd Quarter",
    "period": 3,
-   "clock": "9:15",
+   "clock": "7:51",
    "teams": [
     {
      "name": "Kansas City Chiefs",
@@ -59,35 +59,19 @@
      "id": "25"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at SF 25",
-   "last_play": "J.Tucker kicks 63 yards from KC 35 to SF 2. K.Black to SF 25 for 23 yards (D.Perkins-McAllister).",
-   "last_play_id": "4018731532226",
+   "possession": "San Francisco 49ers",
+   "down_distance": "3rd & 8 at SF 27",
+   "last_play": " (Shotgun) PENALTY on SF-V.Lowe, False Start, 5 yards, enforced at SF 32 - No Play.",
+   "last_play_id": "4018731532300",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.663,
-    "awayWinPercentage": 0.33699999999999997,
+    "homeWinPercentage": 0.6997,
+    "awayWinPercentage": 0.3003,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T23:00:38.972198+00:00",
-   "type": "play",
-   "game": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "7:37 - 3rd Quarter",
-   "possession": "Las Vegas Raiders",
-   "last_play": "Official Timeout at 07:37."
-  },
-  {
-   "ts": "2026-12-27T23:00:38.972234+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "9:52 - 3rd Quarter",
-   "possession": "Kansas City Chiefs",
-   "last_play": "(Shotgun) K.Walker up the middle to SF 4 for 1 yard (F.Warner)."
-  },
   {
    "ts": "2026-12-27T23:02:44.589203+00:00",
    "type": "play",
@@ -129,14 +113,22 @@
    "detail": "9:15 - 3rd Quarter",
    "possession": null,
    "last_play": "J.Tucker kicks 63 yards from KC 35 to SF 2. K.Black to SF 25 for 23 yards (D.Perkins-McAllister)."
+  },
+  {
+   "ts": "2026-12-27T23:06:42.043337+00:00",
+   "type": "play",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "detail": "7:51 - 3rd Quarter",
+   "possession": "San Francisco 49ers",
+   "last_play": " (Shotgun) PENALTY on SF-V.Lowe, False Start, 5 yards, enforced at SF 32 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1130,
-  "NCAAB": 592,
-  "NBA": 1460,
-  "NFL": 638
+  "NCAAF": 1193,
+  "NCAAB": 687,
+  "NBA": 705,
+  "NFL": 915
  }
 }
