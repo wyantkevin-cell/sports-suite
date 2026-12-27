@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:18:42.606050+00:00",
+ "generated_at": "2026-12-27T01:20:43.509308+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -55,14 +55,14 @@
     }
    ],
    "possession": "UCF Knights",
-   "down_distance": "3rd & 6 at MINN 15",
-   "last_play": "(00:12) No Huddle-Shotgun #8 R.Marriott rush middle for 5 yards gain to the MIN15 (#49 M.Kingsbury)",
-   "last_play_id": "401874422182",
+   "down_distance": "3rd & 11 at MINN 15",
+   "last_play": "End of 1st quarter.",
+   "last_play_id": "401874422188",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5517,
-    "awayWinPercentage": 0.44830000000000003,
-    "secondsLeft": 2703
+    "homeWinPercentage": 0.5516,
+    "awayWinPercentage": 0.4484,
+    "secondsLeft": 2700
    }
   },
   {
@@ -90,12 +90,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nets Full timeout",
-   "last_play_id": "401910190645",
+   "last_play": "Pelicans Full timeout",
+   "last_play_id": "401910190646",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.418,
-    "awayWinPercentage": 0.5820000000000001
+    "homeWinPercentage": 0.565,
+    "awayWinPercentage": 0.43500000000000005
    }
   },
   {
@@ -135,14 +135,14 @@
    "sport": "NBA",
    "espn_id": "401910192",
    "name": "Detroit Pistons at Chicago Bulls",
-   "detail": "8:07 - 1st Quarter",
+   "detail": "7:19 - 1st Quarter",
    "period": 1,
-   "clock": "8:07",
+   "clock": "7:19",
    "teams": [
     {
      "name": "Chicago Bulls",
      "abbr": "CHI",
-     "score": 10,
+     "score": 15,
      "home_away": "home",
      "id": "4"
     },
@@ -156,12 +156,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Paul Reed makes 7-foot two point shot",
-   "last_play_id": "40191019254",
+   "last_play": "Isaiah Joe misses shot",
+   "last_play_id": "40191019270",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4,
-    "awayWinPercentage": 0.6
+    "homeWinPercentage": 0.524,
+    "awayWinPercentage": 0.476
    }
   },
   {
@@ -201,14 +201,14 @@
    "sport": "NFL",
    "espn_id": "401873147",
    "name": "Washington Commanders at Minnesota Vikings",
-   "detail": "8:32 - 1st Quarter",
+   "detail": "7:33 - 1st Quarter",
    "period": 1,
-   "clock": "8:32",
+   "clock": "7:33",
    "teams": [
     {
      "name": "Minnesota Vikings",
      "abbr": "MIN",
-     "score": 0,
+     "score": 7,
      "home_away": "home",
      "id": "16"
     },
@@ -221,130 +221,18 @@
     }
    ],
    "possession": "Minnesota Vikings",
-   "down_distance": "3rd & Goal at WSH 1",
-   "last_play": " (Shotgun) J.Mason right end to WAS 1 for 4 yards (O.Oweh).",
-   "last_play_id": "401873147305",
+   "down_distance": null,
+   "last_play": "Official Timeout at 07:33.",
+   "last_play_id": "401873147393",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7993,
-    "awayWinPercentage": 0.2007,
+    "homeWinPercentage": 0.8248,
+    "awayWinPercentage": 0.17520000000000002,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T01:14:42.696134+00:00",
-   "type": "play",
-   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "12:13 - 4th Quarter",
-   "possession": null,
-   "last_play": "#91 C.Heimbach kickoff 63 yards to the CMU02 #45 J.Stapleton return 42 yards to the CMU44 (#9 B.Hall)"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696163+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "1:48 - 1st Quarter",
-   "possession": "Minnesota Golden Gophers",
-   "last_play": "(02:05) Shotgun #6 M.Shikenjanski pass incomplete short right to #11 J.Tracy thrown to MIN50 QB hurried by #94 L.Harrold"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696167+00:00",
-   "type": "score",
-   "game": "New Orleans Pelicans at Brooklyn Nets",
-   "team": "New Orleans Pelicans",
-   "from": 91,
-   "to": 93,
-   "detail": "4:44 - 4th Quarter",
-   "last_play": "Yves Missi makes 7-foot two point shot (Saddiq Bey assists)"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696171+00:00",
-   "type": "play",
-   "game": "New Orleans Pelicans at Brooklyn Nets",
-   "detail": "4:44 - 4th Quarter",
-   "possession": null,
-   "last_play": "Yves Missi makes 7-foot two point shot (Saddiq Bey assists)"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696174+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Orlando Magic",
-   "team": "Orlando Magic",
-   "from": 42,
-   "to": 43,
-   "detail": "Halftime",
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696177+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Orlando Magic",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696180+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "team": "Detroit Pistons",
-   "from": 0,
-   "to": 2,
-   "detail": "10:18 - 1st Quarter",
-   "last_play": "Josh Giddey defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696182+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "detail": "10:18 - 1st Quarter",
-   "possession": null,
-   "last_play": "Josh Giddey defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696185+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Dallas Mavericks",
-   "from": 4,
-   "to": 6,
-   "detail": "9:11 - 1st Quarter",
-   "last_play": "Suns defensive team rebound"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696187+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "detail": "9:11 - 1st Quarter",
-   "possession": null,
-   "last_play": "Suns defensive team rebound"
-  },
-  {
-   "ts": "2026-12-27T01:14:42.696190+00:00",
-   "type": "play",
-   "game": "Washington Commanders at Minnesota Vikings",
-   "detail": "13:01 - 1st Quarter",
-   "possession": "Minnesota Vikings",
-   "last_play": "(Shotgun) J.Mason right guard to WAS 46 for 5 yards (S.Styles)."
-  },
-  {
-   "ts": "2026-12-27T01:14:43.615189+00:00",
-   "type": "orderbook_imbalance",
-   "venue": "polymarket_us",
-   "market_id": "aec-nfl-was-min-2026-12-26-v2",
-   "game": "Washington Commanders @ Minnesota Vikings",
-   "side": "Washington Commanders",
-   "dominant_side": "ask",
-   "side_share": 0.7052,
-   "bid_share": 0.2948,
-   "total_near_usd": 10441.5,
-   "best_bid": 0.209,
-   "best_ask": 0.225,
-   "favors_candidate": false,
-   "candidate_side_share": 0.2948
-  },
   {
    "ts": "2026-12-27T01:16:43.512778+00:00",
    "type": "play",
@@ -574,80 +462,91 @@
    "best_ask": 0.164,
    "favors_candidate": false,
    "candidate_side_share": 0.296
+  },
+  {
+   "ts": "2026-12-27T01:20:42.744610+00:00",
+   "type": "play",
+   "game": "Minnesota Golden Gophers at UCF Knights",
+   "detail": "End of 1st Quarter",
+   "possession": "UCF Knights",
+   "last_play": "End of 1st quarter."
+  },
+  {
+   "ts": "2026-12-27T01:20:42.744637+00:00",
+   "type": "play",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "detail": "3:20 - 4th Quarter",
+   "possession": null,
+   "last_play": "Pelicans Full timeout"
+  },
+  {
+   "ts": "2026-12-27T01:20:42.744644+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "team": "Chicago Bulls",
+   "from": 10,
+   "to": 15,
+   "detail": "7:19 - 1st Quarter",
+   "last_play": "Isaiah Joe misses shot"
+  },
+  {
+   "ts": "2026-12-27T01:20:42.744647+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "detail": "7:19 - 1st Quarter",
+   "possession": null,
+   "last_play": "Isaiah Joe misses shot"
+  },
+  {
+   "ts": "2026-12-27T01:20:42.744653+00:00",
+   "type": "score",
+   "game": "Washington Commanders at Minnesota Vikings",
+   "team": "Minnesota Vikings",
+   "from": 0,
+   "to": 7,
+   "detail": "7:33 - 1st Quarter",
+   "last_play": "Official Timeout at 07:33."
+  },
+  {
+   "ts": "2026-12-27T01:20:42.744656+00:00",
+   "type": "play",
+   "game": "Washington Commanders at Minnesota Vikings",
+   "detail": "7:33 - 1st Quarter",
+   "possession": "Minnesota Vikings",
+   "last_play": "Official Timeout at 07:33."
   }
  ],
  "price_velocity": [],
  "book_signals": [
   {
    "type": "orderbook_imbalance",
-   "venue": "polymarket_us",
-   "market_id": "aec-nfl-was-min-2026-12-26-v2",
-   "ts": "2026-12-27T01:18:41.745039+00:00",
-   "best_bid": 0.163,
-   "best_ask": 0.164,
-   "spread": 0.001,
-   "band": 0.05,
-   "near_bid_usd": 28866.91,
-   "near_ask_usd": 68662.18,
-   "near_bid_qty": 194809.15,
-   "near_ask_qty": 82905.76,
-   "near_bid_levels": 31,
-   "near_ask_levels": 35,
-   "total_near_usd": 97529.09,
-   "bid_share": 0.296,
-   "share_basis": "usd",
-   "bid_share_usd": 0.296,
-   "bid_share_qty": 0.7015,
-   "dominant_side": "ask",
-   "side_share": 0.704,
-   "one_sided": false,
-   "full_bid_share_usd": 0.2363,
-   "full_total_usd": 246133.06,
-   "signal": true,
-   "min_notional": 50.0,
-   "threshold": 0.7,
-   "latency_ms": 751,
-   "game": "Washington Commanders @ Minnesota Vikings",
-   "side": "Washington Commanders",
-   "sport": "americanfootball_nfl",
-   "commence_time": "2026-12-27T01:05:00Z",
-   "fair": 0.2575,
-   "source": "flag_feed",
-   "match": "matched_search+moneyline",
-   "long_team": "Commanders",
-   "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.296,
-   "favors_candidate": false
-  },
-  {
-   "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-27T01:18:41.745630+00:00",
+   "ts": "2026-12-27T01:20:42.764990+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 170406.3,
-   "near_ask_usd": 2797883.72,
-   "near_bid_qty": 643553.3,
-   "near_ask_qty": 3988193.77,
+   "near_bid_usd": 167685.59,
+   "near_ask_usd": 2792970.07,
+   "near_bid_qty": 633820.89,
+   "near_ask_qty": 3981538.21,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 2968290.02,
-   "bid_share": 0.0574,
+   "total_near_usd": 2960655.66,
+   "bid_share": 0.0566,
    "share_basis": "usd",
-   "bid_share_usd": 0.0574,
-   "bid_share_qty": 0.1389,
+   "bid_share_usd": 0.0566,
+   "bid_share_qty": 0.1373,
    "dominant_side": "ask",
-   "side_share": 0.9426,
+   "side_share": 0.9434,
    "one_sided": false,
-   "full_bid_share_usd": 0.0899,
-   "full_total_usd": 3567638.02,
+   "full_bid_share_usd": 0.0892,
+   "full_total_usd": 3559995.24,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 859,
+   "latency_ms": 743,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -656,38 +555,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0574,
+   "candidate_side_share": 0.0566,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-27T01:18:41.746390+00:00",
+   "ts": "2026-12-27T01:20:42.765532+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 61206.66,
-   "near_ask_usd": 162344.04,
-   "near_bid_qty": 226493.21,
-   "near_ask_qty": 231816.8,
-   "near_bid_levels": 29,
-   "near_ask_levels": 29,
-   "total_near_usd": 223550.7,
-   "bid_share": 0.2738,
+   "near_bid_usd": 63388.62,
+   "near_ask_usd": 163626.54,
+   "near_bid_qty": 233292.88,
+   "near_ask_qty": 234260.81,
+   "near_bid_levels": 27,
+   "near_ask_levels": 25,
+   "total_near_usd": 227015.17,
+   "bid_share": 0.2792,
    "share_basis": "usd",
-   "bid_share_usd": 0.2738,
-   "bid_share_qty": 0.4942,
+   "bid_share_usd": 0.2792,
+   "bid_share_qty": 0.499,
    "dominant_side": "ask",
-   "side_share": 0.7262,
+   "side_share": 0.7208,
    "one_sided": false,
-   "full_bid_share_usd": 0.2601,
-   "full_total_usd": 361968.99,
+   "full_bid_share_usd": 0.2631,
+   "full_total_usd": 366219.39,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 364,
+   "latency_ms": 641,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -697,14 +596,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2738,
+   "candidate_side_share": 0.2792,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1171,
-  "NCAAB": 1083,
-  "NBA": 1225,
-  "NFL": 1441
+  "NCAAF": 2121,
+  "NCAAB": 1341,
+  "NBA": 1756,
+  "NFL": 1946
  }
 }
