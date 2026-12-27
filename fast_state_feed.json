@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:26:39.271134+00:00",
+ "generated_at": "2026-12-27T22:28:39.306204+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401920083123495907",
+   "last_play": "Elijah Jones subbing in for George Mason",
+   "last_play_id": "401920083123495909",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,33 +39,33 @@
    "sport": "NBA",
    "espn_id": "401910195",
    "name": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "54.1 - 3rd Quarter",
+   "detail": "0.1 - 3rd Quarter",
    "period": 3,
-   "clock": "54.1",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Houston Rockets",
      "abbr": "HOU",
-     "score": 77,
+     "score": 79,
      "home_away": "home",
      "id": "10"
     },
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 86,
+     "score": 88,
      "home_away": "away",
      "id": "25"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Kevin Durant makes 21-foot jumper (Alperen Sengun assists)",
-   "last_play_id": "401910195520",
+   "last_play": "Nikola Topic turnover Marcus Smart",
+   "last_play_id": "401910195534",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.357,
-    "awayWinPercentage": 0.643
+    "homeWinPercentage": 0.385,
+    "awayWinPercentage": 0.615
    }
   },
   {
@@ -106,9 +106,9 @@
    "sport": "NFL",
    "espn_id": "401873153",
    "name": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "3:44 - 2nd Quarter",
+   "detail": "2:55 - 2nd Quarter",
    "period": 2,
-   "clock": "3:44",
+   "clock": "2:55",
    "teams": [
     {
      "name": "Kansas City Chiefs",
@@ -125,81 +125,19 @@
      "id": "25"
     }
    ],
-   "possession": "Kansas City Chiefs",
-   "down_distance": null,
-   "last_play": "Official Timeout at 03:44.",
-   "last_play_id": "4018731531575",
+   "possession": "San Francisco 49ers",
+   "down_distance": "3rd & 6 at SF 37",
+   "last_play": " (Shotgun) B.Purdy scrambles up the middle to SF 37 for 6 yards (C.Roland-Wallace).",
+   "last_play_id": "4018731531642",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4045,
-    "awayWinPercentage": 0.5954999999999999,
+    "homeWinPercentage": 0.4077,
+    "awayWinPercentage": 0.5923,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T22:22:38.890293+00:00",
-   "type": "score",
-   "game": "McDaniel Green Terror at George Mason Patriots",
-   "team": "George Mason Patriots",
-   "from": 70,
-   "to": 72,
-   "detail": "9:28 - 2nd Half",
-   "last_play": "Malik Presley makes layup"
-  },
-  {
-   "ts": "2026-12-27T22:22:38.890339+00:00",
-   "type": "play",
-   "game": "McDaniel Green Terror at George Mason Patriots",
-   "detail": "9:28 - 2nd Half",
-   "possession": null,
-   "last_play": "Malik Presley makes layup"
-  },
-  {
-   "ts": "2026-12-27T22:22:38.890348+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "team": "Houston Rockets",
-   "from": 74,
-   "to": 75,
-   "detail": "2:21 - 3rd Quarter",
-   "last_play": "Nikola Topic makes 2-foot shot"
-  },
-  {
-   "ts": "2026-12-27T22:22:38.890352+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "team": "Oklahoma City Thunder",
-   "from": 79,
-   "to": 82,
-   "detail": "2:21 - 3rd Quarter",
-   "last_play": "Nikola Topic makes 2-foot shot"
-  },
-  {
-   "ts": "2026-12-27T22:22:38.890356+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "2:21 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Nikola Topic makes 2-foot shot"
-  },
-  {
-   "ts": "2026-12-27T22:22:38.890362+00:00",
-   "type": "play",
-   "game": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
-  {
-   "ts": "2026-12-27T22:22:38.890393+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "5:14 - 2nd Quarter",
-   "possession": "Kansas City Chiefs",
-   "last_play": " (Shotgun) P.Mahomes pass short middle to T.Kelce to SF 11 for 8 yards (J.Brown; N.Hobbs)."
-  },
   {
    "ts": "2026-12-27T22:24:38.536861+00:00",
    "type": "score",
@@ -289,14 +227,58 @@
    "detail": "54.1 - 3rd Quarter",
    "possession": null,
    "last_play": "Kevin Durant makes 21-foot jumper (Alperen Sengun assists)"
+  },
+  {
+   "ts": "2026-12-27T22:28:39.305489+00:00",
+   "type": "play",
+   "game": "McDaniel Green Terror at George Mason Patriots",
+   "detail": "7:36 - 2nd Half",
+   "possession": null,
+   "last_play": "Elijah Jones subbing in for George Mason"
+  },
+  {
+   "ts": "2026-12-27T22:28:39.305530+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Houston Rockets",
+   "team": "Houston Rockets",
+   "from": 77,
+   "to": 79,
+   "detail": "0.1 - 3rd Quarter",
+   "last_play": "Nikola Topic turnover Marcus Smart"
+  },
+  {
+   "ts": "2026-12-27T22:28:39.305535+00:00",
+   "type": "score",
+   "game": "Oklahoma City Thunder at Houston Rockets",
+   "team": "Oklahoma City Thunder",
+   "from": 86,
+   "to": 88,
+   "detail": "0.1 - 3rd Quarter",
+   "last_play": "Nikola Topic turnover Marcus Smart"
+  },
+  {
+   "ts": "2026-12-27T22:28:39.305538+00:00",
+   "type": "play",
+   "game": "Oklahoma City Thunder at Houston Rockets",
+   "detail": "0.1 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Nikola Topic turnover Marcus Smart"
+  },
+  {
+   "ts": "2026-12-27T22:28:39.305543+00:00",
+   "type": "play",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "detail": "2:55 - 2nd Quarter",
+   "possession": "San Francisco 49ers",
+   "last_play": " (Shotgun) B.Purdy scrambles up the middle to SF 37 for 6 yards (C.Roland-Wallace)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1178,
-  "NCAAB": 581,
-  "NBA": 759,
-  "NFL": 571
+  "NCAAF": 1006,
+  "NCAAB": 1077,
+  "NBA": 1013,
+  "NFL": 656
  }
 }
