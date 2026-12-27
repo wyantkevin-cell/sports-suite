@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:30:41.267226+00:00",
+ "generated_at": "2026-12-27T02:32:39.423596+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,14 +40,14 @@
    "sport": "NBA",
    "espn_id": "401910192",
    "name": "Detroit Pistons at Chicago Bulls",
-   "detail": "10:16 - 3rd Quarter",
+   "detail": "9:14 - 3rd Quarter",
    "period": 3,
-   "clock": "10:16",
+   "clock": "9:14",
    "teams": [
     {
      "name": "Chicago Bulls",
      "abbr": "CHI",
-     "score": 58,
+     "score": 62,
      "home_away": "home",
      "id": "4"
     },
@@ -61,21 +61,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Matas Buzelis defensive rebound",
-   "last_play_id": "401910192402",
+   "last_play": "Pistons Full timeout",
+   "last_play_id": "401910192415",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.19,
-    "awayWinPercentage": 0.81
+    "homeWinPercentage": 0.269,
+    "awayWinPercentage": 0.731
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910193",
    "name": "Phoenix Suns at Dallas Mavericks",
-   "detail": "9:24 - 3rd Quarter",
+   "detail": "8:34 - 3rd Quarter",
    "period": 3,
-   "clock": "9:24",
+   "clock": "8:34",
    "teams": [
     {
      "name": "Dallas Mavericks",
@@ -87,19 +87,19 @@
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 63,
+     "score": 65,
      "home_away": "away",
      "id": "21"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zaccharie Risacher makes 25-foot three point jumper (Caleb Martin assists)",
-   "last_play_id": "401910193358",
+   "last_play": "Ryan Dunn personal foul",
+   "last_play_id": "401910193370",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.449,
-    "awayWinPercentage": 0.5509999999999999
+    "homeWinPercentage": 0.408,
+    "awayWinPercentage": 0.5920000000000001
    }
   },
   {
@@ -138,40 +138,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T02:26:41.595586+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "13:00 - 3rd Quarter",
-   "possession": "UCF Knights",
-   "last_play": "(13:03) #42 T.Weston punt 35 yards to the UCF45 fair catch by #5 J.Derry at UCF45"
-  },
-  {
-   "ts": "2026-12-27T02:26:41.595613+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Orlando Magic",
-   "team": "Orlando Magic",
-   "from": 91,
-   "to": 94,
-   "detail": "39.5 - 4th Quarter",
-   "last_play": "Jalen Suggs defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:26:41.595618+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Orlando Magic",
-   "detail": "39.5 - 4th Quarter",
-   "possession": null,
-   "last_play": "Jalen Suggs defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:26:41.595626+00:00",
-   "type": "play",
-   "game": "Washington Commanders at Minnesota Vikings",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "END QUARTER 2"
-  },
   {
    "ts": "2026-12-27T02:28:40.969835+00:00",
    "type": "play",
@@ -269,14 +235,50 @@
    "detail": "9:24 - 3rd Quarter",
    "possession": null,
    "last_play": "Zaccharie Risacher makes 25-foot three point jumper (Caleb Martin assists)"
+  },
+  {
+   "ts": "2026-12-27T02:32:39.422925+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "team": "Chicago Bulls",
+   "from": 58,
+   "to": 62,
+   "detail": "9:14 - 3rd Quarter",
+   "last_play": "Pistons Full timeout"
+  },
+  {
+   "ts": "2026-12-27T02:32:39.422953+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "detail": "9:14 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Pistons Full timeout"
+  },
+  {
+   "ts": "2026-12-27T02:32:39.422959+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "team": "Phoenix Suns",
+   "from": 63,
+   "to": 65,
+   "detail": "8:34 - 3rd Quarter",
+   "last_play": "Ryan Dunn personal foul"
+  },
+  {
+   "ts": "2026-12-27T02:32:39.422962+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "detail": "8:34 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Ryan Dunn personal foul"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1312,
-  "NCAAB": 514,
-  "NBA": 707,
-  "NFL": 621
+  "NCAAF": 1279,
+  "NCAAB": 562,
+  "NBA": 876,
+  "NFL": 900
  }
 }
