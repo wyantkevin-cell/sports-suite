@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T00:50:46.978159+00:00",
+ "generated_at": "2026-12-27T00:52:43.934831+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874420",
    "name": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "5:13 - 3rd Quarter",
+   "detail": "5:01 - 3rd Quarter",
    "period": 3,
-   "clock": "5:13",
+   "clock": "5:01",
    "teams": [
     {
      "name": "Central Michigan Chippewas",
@@ -20,19 +20,19 @@
     {
      "name": "Marshall Thundering Herd",
      "abbr": "MRSH",
-     "score": 21,
+     "score": 24,
      "home_away": "away",
      "id": "276"
     }
    ],
-   "possession": "Marshall Thundering Herd",
-   "down_distance": "3rd & 8 at CMU 10",
-   "last_play": "Shotgun #1 Z.Turner pass incomplete short middle to #20 O.Sweeney thrown to CMU04 broken up by #14 J.Taylor",
-   "last_play_id": "401874420445",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "#41 J.Diaz Nicolas field goal attempt from 27 yards GOOD (H: #91 C.Heimbach, LS: #43 C.Ortiz), clock 05:01",
+   "last_play_id": "401874420451",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5069,
-    "awayWinPercentage": 0.4931,
+    "homeWinPercentage": 0.5448,
+    "awayWinPercentage": 0.45520000000000005,
     "secondsLeft": 1430
    }
   },
@@ -40,9 +40,9 @@
    "sport": "NCAAF",
    "espn_id": "401874422",
    "name": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "9:05 - 1st Quarter",
+   "detail": "8:43 - 1st Quarter",
    "period": 1,
-   "clock": "9:05",
+   "clock": "8:43",
    "teams": [
     {
      "name": "UCF Knights",
@@ -59,24 +59,24 @@
      "id": "135"
     }
    ],
-   "possession": "Minnesota Golden Gophers",
-   "down_distance": "4th & 15 at MINN 16",
-   "last_play": "(09:09) Shotgun #6 M.Shikenjanski pass incomplete short right to #19 P.Walsh thrown to MIN20",
-   "last_play_id": "40187442267",
+   "possession": "UCF Knights",
+   "down_distance": "1st & 10 at UCF 48",
+   "last_play": "(08:54) #42 T.Weston punt 52 yards to the UCF27 #5 J.Derry return 21 yards to the UCF48 (#82 J.Johnson)",
+   "last_play_id": "40187442276",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5879,
-    "awayWinPercentage": 0.4121,
-    "secondsLeft": 3246
+    "homeWinPercentage": 0.5893,
+    "awayWinPercentage": 0.41069999999999995,
+    "secondsLeft": 3223
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910190",
    "name": "New Orleans Pelicans at Brooklyn Nets",
-   "detail": "23.2 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "23.2",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Brooklyn Nets",
@@ -88,19 +88,19 @@
     {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "score": 74,
+     "score": 77,
      "home_away": "away",
      "id": "3"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Derik Queen defensive rebound",
-   "last_play_id": "401910190501",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910190519",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.812,
-    "awayWinPercentage": 0.18799999999999994
+    "homeWinPercentage": 0.724,
+    "awayWinPercentage": 0.276
    }
   },
   {
@@ -121,15 +121,15 @@
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 29,
+     "score": 31,
      "home_away": "away",
      "id": "28"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Malachi Smith makes shot",
-   "last_play_id": "401910191227",
+   "last_play": "Magic Full timeout",
+   "last_play_id": "401910191229",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.462,
@@ -138,60 +138,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T00:46:43.971772+00:00",
-   "type": "play",
-   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "detail": "8:09 - 3rd Quarter",
-   "possession": "Marshall Thundering Herd",
-   "last_play": "Shotgun #1 Z.Turner pass complete short middle to #3 C.Culliver caught at MU50, for 20 yards to the CMU43 (#19 D.Bryant, Jr.), 1ST DOWN"
-  },
-  {
-   "ts": "2026-12-27T00:46:43.971803+00:00",
-   "type": "score",
-   "game": "New Orleans Pelicans at Brooklyn Nets",
-   "team": "Brooklyn Nets",
-   "from": 72,
-   "to": 73,
-   "detail": "3:00 - 3rd Quarter",
-   "last_play": "Trey Murphy III makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-27T00:46:43.971808+00:00",
-   "type": "play",
-   "game": "New Orleans Pelicans at Brooklyn Nets",
-   "detail": "3:00 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Trey Murphy III makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-27T00:46:43.971811+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Orlando Magic",
-   "team": "Orlando Magic",
-   "from": 25,
-   "to": 27,
-   "detail": "10:14 - 2nd Quarter",
-   "last_play": "Nikola Vucevic defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T00:46:43.971814+00:00",
-   "type": "score",
-   "game": "Toronto Raptors at Orlando Magic",
-   "team": "Toronto Raptors",
-   "from": 24,
-   "to": 27,
-   "detail": "10:14 - 2nd Quarter",
-   "last_play": "Nikola Vucevic defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T00:46:43.971817+00:00",
-   "type": "play",
-   "game": "Toronto Raptors at Orlando Magic",
-   "detail": "10:14 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Nikola Vucevic defensive rebound"
-  },
   {
    "ts": "2026-12-27T00:48:43.872194+00:00",
    "type": "play",
@@ -295,6 +241,68 @@
    "detail": "8:39 - 2nd Quarter",
    "possession": null,
    "last_play": "Malachi Smith makes shot"
+  },
+  {
+   "ts": "2026-12-27T00:52:43.315366+00:00",
+   "type": "score",
+   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
+   "team": "Marshall Thundering Herd",
+   "from": 21,
+   "to": 24,
+   "detail": "5:01 - 3rd Quarter",
+   "last_play": "#41 J.Diaz Nicolas field goal attempt from 27 yards GOOD (H: #91 C.Heimbach, LS: #43 C.Ortiz), clock 05:01"
+  },
+  {
+   "ts": "2026-12-27T00:52:43.315402+00:00",
+   "type": "play",
+   "game": "Marshall Thundering Herd at Central Michigan Chippewas",
+   "detail": "5:01 - 3rd Quarter",
+   "possession": null,
+   "last_play": "#41 J.Diaz Nicolas field goal attempt from 27 yards GOOD (H: #91 C.Heimbach, LS: #43 C.Ortiz), clock 05:01"
+  },
+  {
+   "ts": "2026-12-27T00:52:43.315408+00:00",
+   "type": "play",
+   "game": "Minnesota Golden Gophers at UCF Knights",
+   "detail": "8:43 - 1st Quarter",
+   "possession": "UCF Knights",
+   "last_play": "(08:54) #42 T.Weston punt 52 yards to the UCF27 #5 J.Derry return 21 yards to the UCF48 (#82 J.Johnson)"
+  },
+  {
+   "ts": "2026-12-27T00:52:43.315413+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "team": "New Orleans Pelicans",
+   "from": 74,
+   "to": 77,
+   "detail": "End of 3rd Quarter",
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-27T00:52:43.315415+00:00",
+   "type": "play",
+   "game": "New Orleans Pelicans at Brooklyn Nets",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-27T00:52:43.315418+00:00",
+   "type": "score",
+   "game": "Toronto Raptors at Orlando Magic",
+   "team": "Toronto Raptors",
+   "from": 29,
+   "to": 31,
+   "detail": "8:39 - 2nd Quarter",
+   "last_play": "Magic Full timeout"
+  },
+  {
+   "ts": "2026-12-27T00:52:43.315421+00:00",
+   "type": "play",
+   "game": "Toronto Raptors at Orlando Magic",
+   "detail": "8:39 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Magic Full timeout"
   }
  ],
  "price_velocity": [],
@@ -303,31 +311,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-27T00:50:46.249715+00:00",
+   "ts": "2026-12-27T00:52:43.338471+00:00",
    "best_bid": 0.28,
    "best_ask": 0.29000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 176322.44,
-   "near_ask_usd": 2872256.84,
-   "near_bid_qty": 669991.56,
-   "near_ask_qty": 4094914.35,
+   "near_bid_usd": 175847.69,
+   "near_ask_usd": 2870909.96,
+   "near_bid_qty": 668012.56,
+   "near_ask_qty": 4092933.71,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 3048579.28,
-   "bid_share": 0.0578,
+   "total_near_usd": 3046757.65,
+   "bid_share": 0.0577,
    "share_basis": "usd",
-   "bid_share_usd": 0.0578,
-   "bid_share_qty": 0.1406,
+   "bid_share_usd": 0.0577,
+   "bid_share_qty": 0.1403,
    "dominant_side": "ask",
-   "side_share": 0.9422,
+   "side_share": 0.9423,
    "one_sided": false,
-   "full_bid_share_usd": 0.0896,
-   "full_total_usd": 3595636.13,
+   "full_bid_share_usd": 0.0895,
+   "full_total_usd": 3592132.19,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 691,
+   "latency_ms": 595,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -336,38 +344,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0578,
+   "candidate_side_share": 0.0577,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-27T00:50:46.250225+00:00",
+   "ts": "2026-12-27T00:52:43.338992+00:00",
    "best_bid": 0.283,
    "best_ask": 0.284,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 70326.7,
-   "near_ask_usd": 165826.91,
-   "near_bid_qty": 259892.59,
-   "near_ask_qty": 235555.95,
+   "near_bid_usd": 70326.32,
+   "near_ask_usd": 172732.94,
+   "near_bid_qty": 259891.24,
+   "near_ask_qty": 245535.95,
    "near_bid_levels": 28,
-   "near_ask_levels": 29,
-   "total_near_usd": 236153.61,
-   "bid_share": 0.2978,
+   "near_ask_levels": 25,
+   "total_near_usd": 243059.26,
+   "bid_share": 0.2893,
    "share_basis": "usd",
-   "bid_share_usd": 0.2978,
-   "bid_share_qty": 0.5246,
+   "bid_share_usd": 0.2893,
+   "bid_share_qty": 0.5142,
    "dominant_side": "ask",
-   "side_share": 0.7022,
+   "side_share": 0.7107,
    "one_sided": false,
-   "full_bid_share_usd": 0.3097,
-   "full_total_usd": 334437.6,
+   "full_bid_share_usd": 0.3033,
+   "full_total_usd": 341464.6,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 727,
+   "latency_ms": 407,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -377,14 +385,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2978,
+   "candidate_side_share": 0.2893,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 3013,
-  "NCAAB": 2443,
-  "NBA": 1887,
-  "NFL": 2534
+  "NCAAF": 3378,
+  "NCAAB": 834,
+  "NBA": 1136,
+  "NFL": 804
  }
 }
