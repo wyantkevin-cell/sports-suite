@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T21:52:39.103389+00:00",
+ "generated_at": "2026-12-27T21:54:38.710867+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAB",
    "espn_id": "401911260",
    "name": "Missouri Baptist Spartans at Saint Louis Billikens",
-   "detail": "3:36 - 2nd Half",
+   "detail": "3:24 - 2nd Half",
    "period": 2,
-   "clock": "3:36",
+   "clock": "3:24",
    "teams": [
     {
      "name": "Saint Louis Billikens",
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401911260123495411",
+   "last_play": "Isaiah Dixon Steal.",
+   "last_play_id": "401911260123495479",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,14 +39,14 @@
    "sport": "NCAAB",
    "espn_id": "401928799",
    "name": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "detail": "12:47 - 2nd Half",
+   "detail": "11:19 - 2nd Half",
    "period": 2,
-   "clock": "12:47",
+   "clock": "11:19",
    "teams": [
     {
      "name": "Sam Houston Bearkats",
      "abbr": "SHSU",
-     "score": 66,
+     "score": 70,
      "home_away": "home",
      "id": "2534"
     },
@@ -60,8 +60,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Sam Houston Timeout",
-   "last_play_id": "401928799123495406",
+   "last_play": "Matt Dann misses tip in layup",
+   "last_play_id": "401928799123495477",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -134,9 +134,9 @@
    "sport": "NFL",
    "espn_id": "401873152",
    "name": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "11:36 - 2nd Quarter",
+   "detail": "10:42 - 2nd Quarter",
    "period": 2,
-   "clock": "11:36",
+   "clock": "10:42",
    "teams": [
     {
      "name": "Las Vegas Raiders",
@@ -153,14 +153,14 @@
      "id": "10"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at TEN 33",
-   "last_play": "M.Gay kicks 59 yards from LV 35 to TEN 6. J.Chestnut to TEN 33 for 27 yards (C.Heyward).",
-   "last_play_id": "4018731521127",
+   "possession": "Tennessee Titans",
+   "down_distance": "1st & 10 at 50",
+   "last_play": " (Shotgun) C.Ward pass short middle to E.Ayomanor to 50 for 12 yards (D.Johnson).",
+   "last_play_id": "4018731521202",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7198,
-    "awayWinPercentage": 0.2802,
+    "homeWinPercentage": 0.6995,
+    "awayWinPercentage": 0.3005,
     "secondsLeft": 0
    }
   },
@@ -200,58 +200,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T21:48:38.629420+00:00",
-   "type": "score",
-   "game": "Missouri Baptist Spartans at Saint Louis Billikens",
-   "team": "Saint Louis Billikens",
-   "from": 88,
-   "to": 93,
-   "detail": "5:24 - 2nd Half",
-   "last_play": "Jamison White Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-27T21:48:38.629454+00:00",
-   "type": "play",
-   "game": "Missouri Baptist Spartans at Saint Louis Billikens",
-   "detail": "5:24 - 2nd Half",
-   "possession": null,
-   "last_play": "Jamison White Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-27T21:48:38.629461+00:00",
-   "type": "score",
-   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "team": "Our Lady of the Lake Saints",
-   "from": 42,
-   "to": 45,
-   "detail": "13:59 - 2nd Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T21:48:38.629466+00:00",
-   "type": "play",
-   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-   "detail": "13:59 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-27T21:48:38.629475+00:00",
-   "type": "play",
-   "game": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "12:11 - 2nd Quarter",
-   "possession": "Las Vegas Raiders",
-   "last_play": " (Shotgun) F.Mendoza pass short left to B.Bowers pushed ob at TEN 7 for 7 yards (Jo.Williams)."
-  },
-  {
-   "ts": "2026-12-27T21:48:38.629481+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "4:40 - 1st Quarter",
-   "possession": "Kansas City Chiefs",
-   "last_play": " C.Waitman punts 49 yards to KC 17, Center-J.Weeks. J.Downs pushed ob at KC 31 for 14 yards (A.Davis)."
-  },
   {
    "ts": "2026-12-27T21:50:40.435376+00:00",
    "type": "score",
@@ -385,14 +333,48 @@
    "detail": "2:05 - 1st Quarter",
    "possession": "San Francisco 49ers",
    "last_play": "Official Timeout at 02:05."
+  },
+  {
+   "ts": "2026-12-27T21:54:38.707695+00:00",
+   "type": "play",
+   "game": "Missouri Baptist Spartans at Saint Louis Billikens",
+   "detail": "3:24 - 2nd Half",
+   "possession": null,
+   "last_play": "Isaiah Dixon Steal."
+  },
+  {
+   "ts": "2026-12-27T21:54:38.707721+00:00",
+   "type": "score",
+   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "team": "Sam Houston Bearkats",
+   "from": 66,
+   "to": 70,
+   "detail": "11:19 - 2nd Half",
+   "last_play": "Matt Dann misses tip in layup"
+  },
+  {
+   "ts": "2026-12-27T21:54:38.707726+00:00",
+   "type": "play",
+   "game": "Our Lady of the Lake Saints at Sam Houston Bearkats",
+   "detail": "11:19 - 2nd Half",
+   "possession": null,
+   "last_play": "Matt Dann misses tip in layup"
+  },
+  {
+   "ts": "2026-12-27T21:54:38.707733+00:00",
+   "type": "play",
+   "game": "Tennessee Titans at Las Vegas Raiders",
+   "detail": "10:42 - 2nd Quarter",
+   "possession": "Tennessee Titans",
+   "last_play": " (Shotgun) C.Ward pass short middle to E.Ayomanor to 50 for 12 yards (D.Johnson)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1605,
-  "NCAAB": 605,
-  "NBA": 847,
-  "NFL": 766
+  "NCAAF": 960,
+  "NCAAB": 849,
+  "NBA": 651,
+  "NFL": 988
  }
 }
