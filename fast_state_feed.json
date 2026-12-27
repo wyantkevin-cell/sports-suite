@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T02:32:39.423596+00:00",
+ "generated_at": "2026-12-27T02:34:46.483112+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874422",
    "name": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "11:02 - 3rd Quarter",
+   "detail": "9:27 - 3rd Quarter",
    "period": 3,
-   "clock": "11:02",
+   "clock": "9:27",
    "teams": [
     {
      "name": "UCF Knights",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Minnesota Golden Gophers",
-   "down_distance": "1st & 10 at MINN 3",
-   "last_play": "(11:09) #49 A.Bertrams punt 37 yards to the MIN03",
-   "last_play_id": "401874422409",
+   "down_distance": "2nd & 9 at MINN 19",
+   "last_play": "(09:30) Shotgun #1 D.Taylor rush middle for 1 yard gain to the MIN19 (#5 D.Bell)",
+   "last_play_id": "401874422424",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7744,
-    "awayWinPercentage": 0.22560000000000002,
-    "secondsLeft": 1562
+    "homeWinPercentage": 0.7731,
+    "awayWinPercentage": 0.2269,
+    "secondsLeft": 1467
    }
   },
   {
@@ -73,34 +73,30 @@
    "sport": "NBA",
    "espn_id": "401910193",
    "name": "Phoenix Suns at Dallas Mavericks",
-   "detail": "8:34 - 3rd Quarter",
+   "detail": "7:35 - 3rd Quarter",
    "period": 3,
-   "clock": "8:34",
+   "clock": "7:35",
    "teams": [
     {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "score": 61,
+     "score": 63,
      "home_away": "home",
      "id": "6"
     },
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 65,
+     "score": 70,
      "home_away": "away",
      "id": "21"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ryan Dunn personal foul",
-   "last_play_id": "401910193370",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.408,
-    "awayWinPercentage": 0.5920000000000001
-   }
+   "last_play": "Daniel Gafford traveling turnover",
+   "last_play_id": "401910193383",
+   "win_prob": {}
   },
   {
    "sport": "NFL",
@@ -138,50 +134,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T02:28:40.969835+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "11:11 - 3rd Quarter",
-   "possession": "UCF Knights",
-   "last_play": "(11:17) No Huddle-Shotgun #14 A.Barnett III pass incomplete deep left to #5 J.Derry thrown to MIN03"
-  },
-  {
-   "ts": "2026-12-27T02:28:40.969859+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "detail": "11:42 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Paul Reed enters the game for Kevin Huerter"
-  },
-  {
-   "ts": "2026-12-27T02:28:40.969864+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Dallas Mavericks",
-   "from": 52,
-   "to": 54,
-   "detail": "11:13 - 3rd Quarter",
-   "last_play": "Cooper Flagg makes 19-foot pullup jump shot"
-  },
-  {
-   "ts": "2026-12-27T02:28:40.969867+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Phoenix Suns",
-   "from": 55,
-   "to": 58,
-   "detail": "11:13 - 3rd Quarter",
-   "last_play": "Cooper Flagg makes 19-foot pullup jump shot"
-  },
-  {
-   "ts": "2026-12-27T02:28:40.969870+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "detail": "11:13 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Cooper Flagg makes 19-foot pullup jump shot"
-  },
   {
    "ts": "2026-12-27T02:30:41.266558+00:00",
    "type": "play",
@@ -271,14 +223,50 @@
    "detail": "8:34 - 3rd Quarter",
    "possession": null,
    "last_play": "Ryan Dunn personal foul"
+  },
+  {
+   "ts": "2026-12-27T02:34:46.477527+00:00",
+   "type": "play",
+   "game": "Minnesota Golden Gophers at UCF Knights",
+   "detail": "9:27 - 3rd Quarter",
+   "possession": "Minnesota Golden Gophers",
+   "last_play": "(09:30) Shotgun #1 D.Taylor rush middle for 1 yard gain to the MIN19 (#5 D.Bell)"
+  },
+  {
+   "ts": "2026-12-27T02:34:46.477556+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "team": "Dallas Mavericks",
+   "from": 61,
+   "to": 63,
+   "detail": "7:35 - 3rd Quarter",
+   "last_play": "Daniel Gafford traveling turnover"
+  },
+  {
+   "ts": "2026-12-27T02:34:46.477560+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "team": "Phoenix Suns",
+   "from": 65,
+   "to": 70,
+   "detail": "7:35 - 3rd Quarter",
+   "last_play": "Daniel Gafford traveling turnover"
+  },
+  {
+   "ts": "2026-12-27T02:34:46.477563+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "detail": "7:35 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Daniel Gafford traveling turnover"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1279,
-  "NCAAB": 562,
-  "NBA": 876,
-  "NFL": 900
+  "NCAAF": 1287,
+  "NCAAB": 607,
+  "NBA": 834,
+  "NFL": 929
  }
 }
