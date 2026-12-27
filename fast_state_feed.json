@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T02:34:46.483112+00:00",
+ "generated_at": "2026-12-27T02:36:40.033802+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874422",
    "name": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "9:27 - 3rd Quarter",
+   "detail": "7:35 - 3rd Quarter",
    "period": 3,
-   "clock": "9:27",
+   "clock": "7:35",
    "teams": [
     {
      "name": "UCF Knights",
@@ -26,23 +26,23 @@
     }
    ],
    "possession": "Minnesota Golden Gophers",
-   "down_distance": "2nd & 9 at MINN 19",
-   "last_play": "(09:30) Shotgun #1 D.Taylor rush middle for 1 yard gain to the MIN19 (#5 D.Bell)",
-   "last_play_id": "401874422424",
+   "down_distance": null,
+   "last_play": "Timeout Minnesota, clock 07:35",
+   "last_play_id": "401874422438",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7731,
-    "awayWinPercentage": 0.2269,
-    "secondsLeft": 1467
+    "homeWinPercentage": 0.7563,
+    "awayWinPercentage": 0.24370000000000003,
+    "secondsLeft": 1355
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910192",
    "name": "Detroit Pistons at Chicago Bulls",
-   "detail": "9:14 - 3rd Quarter",
+   "detail": "8:54 - 3rd Quarter",
    "period": 3,
-   "clock": "9:14",
+   "clock": "8:54",
    "teams": [
     {
      "name": "Chicago Bulls",
@@ -54,28 +54,28 @@
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 66,
+     "score": 69,
      "home_away": "away",
      "id": "8"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Pistons Full timeout",
-   "last_play_id": "401910192415",
+   "last_play": "Daniss Jenkins makes free throw 2 of 3",
+   "last_play_id": "401910192419",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.269,
-    "awayWinPercentage": 0.731
+    "homeWinPercentage": 0.191,
+    "awayWinPercentage": 0.8089999999999999
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910193",
    "name": "Phoenix Suns at Dallas Mavericks",
-   "detail": "7:35 - 3rd Quarter",
+   "detail": "7:21 - 3rd Quarter",
    "period": 3,
-   "clock": "7:35",
+   "clock": "7:21",
    "teams": [
     {
      "name": "Dallas Mavericks",
@@ -87,16 +87,20 @@
     {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "score": 70,
+     "score": 72,
      "home_away": "away",
      "id": "21"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Daniel Gafford traveling turnover",
-   "last_play_id": "401910193383",
-   "win_prob": {}
+   "last_play": "Mavericks Full timeout",
+   "last_play_id": "401910193388",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.227,
+    "awayWinPercentage": 0.773
+   }
   },
   {
    "sport": "NFL",
@@ -134,60 +138,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T02:30:41.266558+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "11:02 - 3rd Quarter",
-   "possession": "Minnesota Golden Gophers",
-   "last_play": "(11:09) #49 A.Bertrams punt 37 yards to the MIN03"
-  },
-  {
-   "ts": "2026-12-27T02:30:41.266584+00:00",
-   "type": "score",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "team": "Detroit Pistons",
-   "from": 63,
-   "to": 66,
-   "detail": "10:16 - 3rd Quarter",
-   "last_play": "Matas Buzelis defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:30:41.266589+00:00",
-   "type": "play",
-   "game": "Detroit Pistons at Chicago Bulls",
-   "detail": "10:16 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Matas Buzelis defensive rebound"
-  },
-  {
-   "ts": "2026-12-27T02:30:41.266593+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Dallas Mavericks",
-   "from": 54,
-   "to": 61,
-   "detail": "9:24 - 3rd Quarter",
-   "last_play": "Zaccharie Risacher makes 25-foot three point jumper (Caleb Martin assists)"
-  },
-  {
-   "ts": "2026-12-27T02:30:41.266595+00:00",
-   "type": "score",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "team": "Phoenix Suns",
-   "from": 58,
-   "to": 63,
-   "detail": "9:24 - 3rd Quarter",
-   "last_play": "Zaccharie Risacher makes 25-foot three point jumper (Caleb Martin assists)"
-  },
-  {
-   "ts": "2026-12-27T02:30:41.266598+00:00",
-   "type": "play",
-   "game": "Phoenix Suns at Dallas Mavericks",
-   "detail": "9:24 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Zaccharie Risacher makes 25-foot three point jumper (Caleb Martin assists)"
-  },
   {
    "ts": "2026-12-27T02:32:39.422925+00:00",
    "type": "score",
@@ -259,14 +209,58 @@
    "detail": "7:35 - 3rd Quarter",
    "possession": null,
    "last_play": "Daniel Gafford traveling turnover"
+  },
+  {
+   "ts": "2026-12-27T02:36:40.021582+00:00",
+   "type": "play",
+   "game": "Minnesota Golden Gophers at UCF Knights",
+   "detail": "7:35 - 3rd Quarter",
+   "possession": "Minnesota Golden Gophers",
+   "last_play": "Timeout Minnesota, clock 07:35"
+  },
+  {
+   "ts": "2026-12-27T02:36:40.021610+00:00",
+   "type": "score",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "team": "Detroit Pistons",
+   "from": 66,
+   "to": 69,
+   "detail": "8:54 - 3rd Quarter",
+   "last_play": "Daniss Jenkins makes free throw 2 of 3"
+  },
+  {
+   "ts": "2026-12-27T02:36:40.021615+00:00",
+   "type": "play",
+   "game": "Detroit Pistons at Chicago Bulls",
+   "detail": "8:54 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Daniss Jenkins makes free throw 2 of 3"
+  },
+  {
+   "ts": "2026-12-27T02:36:40.021619+00:00",
+   "type": "score",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "team": "Phoenix Suns",
+   "from": 70,
+   "to": 72,
+   "detail": "7:21 - 3rd Quarter",
+   "last_play": "Mavericks Full timeout"
+  },
+  {
+   "ts": "2026-12-27T02:36:40.021622+00:00",
+   "type": "play",
+   "game": "Phoenix Suns at Dallas Mavericks",
+   "detail": "7:21 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Mavericks Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1287,
-  "NCAAB": 607,
-  "NBA": 834,
-  "NFL": 929
+  "NCAAF": 955,
+  "NCAAB": 475,
+  "NBA": 555,
+  "NFL": 987
  }
 }
