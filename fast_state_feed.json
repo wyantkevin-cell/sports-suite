@@ -1,41 +1,7 @@
 {
- "generated_at": "2026-12-27T03:48:40.579336+00:00",
+ "generated_at": "2026-12-27T03:50:41.210290+00:00",
  "source": "fast_state_espn",
  "live_games": [
-  {
-   "sport": "NCAAF",
-   "espn_id": "401874422",
-   "name": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "End of 4th Quarter",
-   "period": 4,
-   "clock": "0:00",
-   "teams": [
-    {
-     "name": "UCF Knights",
-     "abbr": "UCF",
-     "score": 24,
-     "home_away": "home",
-     "id": "2116"
-    },
-    {
-     "name": "Minnesota Golden Gophers",
-     "abbr": "MINN",
-     "score": 3,
-     "home_away": "away",
-     "id": "135"
-    }
-   ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "End of 4th quarter.",
-   "last_play_id": "401874422733",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 1.0,
-    "awayWinPercentage": 0.0,
-    "secondsLeft": 0
-   }
-  },
   {
    "sport": "NBA",
    "espn_id": "401910194",
@@ -73,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873147",
    "name": "Washington Commanders at Minnesota Vikings",
-   "detail": "3:48 - 4th Quarter",
+   "detail": "3:42 - 4th Quarter",
    "period": 4,
-   "clock": "3:48",
+   "clock": "3:42",
    "teams": [
     {
      "name": "Minnesota Vikings",
@@ -93,72 +59,18 @@
     }
    ],
    "possession": "Washington Commanders",
-   "down_distance": "3rd & 1 at WSH 24",
-   "last_play": "Timeout #2 by MIN at 03:48.",
-   "last_play_id": "4018731473613",
+   "down_distance": "4th & 1 at WSH 24",
+   "last_play": "Timeout #3 by MIN at 03:42.",
+   "last_play_id": "4018731473643",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1005,
-    "awayWinPercentage": 0.8995,
+    "homeWinPercentage": 0.1609,
+    "awayWinPercentage": 0.8391,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T03:44:40.258435+00:00",
-   "type": "score",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "team": "UCF Knights",
-   "from": 17,
-   "to": 24,
-   "detail": "0:21 - 4th Quarter",
-   "last_play": "(00:27) Shotgun #14 A.Barnett III pass complete short right to #13 C.Rollerson caught at UCF35, for 63 yards to the MIN00 TOUCHDOWN, clock 00:21, 1ST DOWN #15 W.Stone kick attempt good (H: #97 M.Denaburg, LS: #44 K.Hicks)"
-  },
-  {
-   "ts": "2026-12-27T03:44:40.258464+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "0:21 - 4th Quarter",
-   "possession": null,
-   "last_play": "(00:27) Shotgun #14 A.Barnett III pass complete short right to #13 C.Rollerson caught at UCF35, for 63 yards to the MIN00 TOUCHDOWN, clock 00:21, 1ST DOWN #15 W.Stone kick attempt good (H: #97 M.Denaburg, LS: #44 K.Hicks)"
-  },
-  {
-   "ts": "2026-12-27T03:44:40.258470+00:00",
-   "type": "score",
-   "game": "Memphis Grizzlies at LA Clippers",
-   "team": "LA Clippers",
-   "from": 1,
-   "to": 5,
-   "detail": "10:09 - 1st Quarter",
-   "last_play": "Cam Spencer makes free throw 1 of 1"
-  },
-  {
-   "ts": "2026-12-27T03:44:40.258473+00:00",
-   "type": "score",
-   "game": "Memphis Grizzlies at LA Clippers",
-   "team": "Memphis Grizzlies",
-   "from": 2,
-   "to": 8,
-   "detail": "10:09 - 1st Quarter",
-   "last_play": "Cam Spencer makes free throw 1 of 1"
-  },
-  {
-   "ts": "2026-12-27T03:44:40.258477+00:00",
-   "type": "play",
-   "game": "Memphis Grizzlies at LA Clippers",
-   "detail": "10:09 - 1st Quarter",
-   "possession": null,
-   "last_play": "Cam Spencer makes free throw 1 of 1"
-  },
-  {
-   "ts": "2026-12-27T03:44:40.258481+00:00",
-   "type": "play",
-   "game": "Washington Commanders at Minnesota Vikings",
-   "detail": "5:03 - 4th Quarter",
-   "possession": "Minnesota Vikings",
-   "last_play": " K.Cousins pass incomplete deep middle to J.Addison (N.Cross)."
-  },
   {
    "ts": "2026-12-27T03:46:40.987017+00:00",
    "type": "play",
@@ -246,6 +158,14 @@
    "detail": "3:48 - 4th Quarter",
    "possession": "Washington Commanders",
    "last_play": "Timeout #2 by MIN at 03:48."
+  },
+  {
+   "ts": "2026-12-27T03:50:40.655483+00:00",
+   "type": "play",
+   "game": "Washington Commanders at Minnesota Vikings",
+   "detail": "3:42 - 4th Quarter",
+   "possession": "Washington Commanders",
+   "last_play": "Timeout #3 by MIN at 03:42."
   }
  ],
  "price_velocity": [],
@@ -254,31 +174,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-27T03:48:39.953879+00:00",
+   "ts": "2026-12-27T03:50:40.679500+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 159789.63,
-   "near_ask_usd": 3585046.83,
-   "near_bid_qty": 631640.6,
-   "near_ask_qty": 5039408.68,
+   "near_bid_usd": 155276.12,
+   "near_ask_usd": 3585039.49,
+   "near_bid_qty": 612747.6,
+   "near_ask_qty": 5039398.48,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 3744836.46,
-   "bid_share": 0.0427,
+   "total_near_usd": 3740315.61,
+   "bid_share": 0.0415,
    "share_basis": "usd",
-   "bid_share_usd": 0.0427,
-   "bid_share_qty": 0.1114,
+   "bid_share_usd": 0.0415,
+   "bid_share_qty": 0.1084,
    "dominant_side": "ask",
-   "side_share": 0.9573,
+   "side_share": 0.9585,
    "one_sided": false,
-   "full_bid_share_usd": 0.0743,
-   "full_total_usd": 4304313.13,
+   "full_bid_share_usd": 0.0742,
+   "full_total_usd": 4304012.05,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 535,
+   "latency_ms": 530,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -287,38 +207,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0427,
+   "candidate_side_share": 0.0415,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-27T03:48:39.954347+00:00",
+   "ts": "2026-12-27T03:50:40.679971+00:00",
    "best_bid": 0.265,
    "best_ask": 0.266,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 54199.75,
-   "near_ask_usd": 272871.72,
-   "near_bid_qty": 216556.64,
-   "near_ask_qty": 380199.48,
-   "near_bid_levels": 26,
-   "near_ask_levels": 37,
-   "total_near_usd": 327071.47,
-   "bid_share": 0.1657,
+   "near_bid_usd": 49674.35,
+   "near_ask_usd": 272847.7,
+   "near_bid_qty": 203948.64,
+   "near_ask_qty": 380165.48,
+   "near_bid_levels": 32,
+   "near_ask_levels": 33,
+   "total_near_usd": 322522.04,
+   "bid_share": 0.154,
    "share_basis": "usd",
-   "bid_share_usd": 0.1657,
-   "bid_share_qty": 0.3629,
+   "bid_share_usd": 0.154,
+   "bid_share_qty": 0.3492,
    "dominant_side": "ask",
-   "side_share": 0.8343,
+   "side_share": 0.846,
    "one_sided": false,
-   "full_bid_share_usd": 0.1841,
-   "full_total_usd": 466510.51,
+   "full_bid_share_usd": 0.1805,
+   "full_total_usd": 464577.08,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 624,
+   "latency_ms": 359,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -328,14 +248,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1657,
+   "candidate_side_share": 0.154,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1386,
-  "NCAAB": 453,
-  "NBA": 821,
-  "NFL": 786
+  "NCAAF": 781,
+  "NCAAB": 918,
+  "NBA": 660,
+  "NFL": 1234
  }
 }
