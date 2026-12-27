@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:14:40.004712+00:00",
+ "generated_at": "2026-12-27T18:16:40.567285+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -59,14 +59,14 @@
      "id": "24"
     }
    ],
-   "possession": "Los Angeles Chargers",
-   "down_distance": null,
-   "last_play": "Official Timeout at 07:38.",
-   "last_play_id": "401873150438",
+   "possession": null,
+   "down_distance": "1st & 10 at MIA 37",
+   "last_play": "C.Dicker kicks 60 yards from LAC 35 to MIA 5. J.Wright to MIA 37 for 32 yards (G.Smith; T.Dye).",
+   "last_play_id": "401873150448",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3628,
-    "awayWinPercentage": 0.6372,
+    "homeWinPercentage": 0.3812,
+    "awayWinPercentage": 0.6188,
     "secondsLeft": 0
    }
   },
@@ -108,14 +108,14 @@
    "sport": "NFL",
    "espn_id": "401873151",
    "name": "New England Patriots at New York Jets",
-   "detail": "8:54 - 1st Quarter",
+   "detail": "7:22 - 1st Quarter",
    "period": 1,
-   "clock": "8:54",
+   "clock": "7:22",
    "teams": [
     {
      "name": "New York Jets",
      "abbr": "NYJ",
-     "score": 0,
+     "score": 7,
      "home_away": "home",
      "id": "20"
     },
@@ -128,23 +128,18 @@
     }
    ],
    "possession": "New York Jets",
-   "down_distance": "1st & 10 at NE 23",
-   "last_play": " B.Allen up the middle to NE 23 for 10 yards (C.Woodson; R.Spillane).",
-   "last_play_id": "401873151336",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6145,
-    "awayWinPercentage": 0.38549999999999995,
-    "secondsLeft": 0
-   }
+   "down_distance": null,
+   "last_play": "(Jason Sanders Kick)",
+   "last_play_id": "-562608",
+   "win_prob": {}
   },
   {
    "sport": "NFL",
    "espn_id": "401873144",
    "name": "Carolina Panthers at Pittsburgh Steelers",
-   "detail": "11:06 - 1st Quarter",
+   "detail": "10:50 - 1st Quarter",
    "period": 1,
-   "clock": "11:06",
+   "clock": "10:50",
    "teams": [
     {
      "name": "Pittsburgh Steelers",
@@ -161,14 +156,14 @@
      "id": "29"
     }
    ],
-   "possession": "Pittsburgh Steelers",
-   "down_distance": "3rd & 6 at PIT 7",
-   "last_play": " (Shotgun) W.Howard pass incomplete short right to G.Bernard.",
-   "last_play_id": "401873144340",
+   "possession": "Carolina Panthers",
+   "down_distance": "1st & 10 at CAR 43",
+   "last_play": "Official Timeout at 10:50.",
+   "last_play_id": "401873144396",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3158,
-    "awayWinPercentage": 0.6841999999999999,
+    "homeWinPercentage": 0.3053,
+    "awayWinPercentage": 0.6947,
     "secondsLeft": 0
    }
   },
@@ -197,60 +192,17 @@
    ],
    "possession": "Baltimore Ravens",
    "down_distance": null,
-   "last_play": "(Tyler Loop Kick)",
-   "last_play_id": "-562543",
-   "win_prob": {}
+   "last_play": "Official Timeout at 10:15.",
+   "last_play_id": "401873149363",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.6799,
+    "awayWinPercentage": 0.32010000000000005,
+    "secondsLeft": 0
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T18:10:39.168736+00:00",
-   "type": "play",
-   "game": "Tampa Bay Buccaneers at Atlanta Falcons",
-   "detail": "9:54 - 1st Quarter",
-   "possession": "Tampa Bay Buccaneers",
-   "last_play": " (Shotgun) B.Mayfield pass short right to T.Hurst to ATL 24 for 5 yards (Av.Terrell; S.Ebukam)."
-  },
-  {
-   "ts": "2026-12-27T18:10:39.168766+00:00",
-   "type": "play",
-   "game": "Los Angeles Chargers at Miami Dolphins",
-   "detail": "8:52 - 1st Quarter",
-   "possession": "Los Angeles Chargers",
-   "last_play": " O.Hampton right guard to MIA 5 for 3 yards (W.Gay; D.Trader)."
-  },
-  {
-   "ts": "2026-12-27T18:10:39.168771+00:00",
-   "type": "play",
-   "game": "Arizona Cardinals at New Orleans Saints",
-   "detail": "12:42 - 1st Quarter",
-   "possession": "Arizona Cardinals",
-   "last_play": "T.Allgeier right guard to NO 38 for 3 yards (J.Blackmon; D.Stutsman)."
-  },
-  {
-   "ts": "2026-12-27T18:10:39.168775+00:00",
-   "type": "play",
-   "game": "New England Patriots at New York Jets",
-   "detail": "11:38 - 1st Quarter",
-   "possession": "New York Jets",
-   "last_play": " (Shotgun) G.Smith pass short middle to K.Sadiq to NYJ 16 for 5 yards (C.Elliss)."
-  },
-  {
-   "ts": "2026-12-27T18:10:39.168778+00:00",
-   "type": "play",
-   "game": "Carolina Panthers at Pittsburgh Steelers",
-   "detail": "11:53 - 1st Quarter",
-   "possession": "Pittsburgh Steelers",
-   "last_play": " C.Hubbard up the middle to PIT 3 for 1 yard (T.Watt). FUMBLES (T.Watt), RECOVERED by PIT-A.Highsmith at PIT 2."
-  },
-  {
-   "ts": "2026-12-27T18:10:39.168781+00:00",
-   "type": "play",
-   "game": "Cleveland Browns at Baltimore Ravens",
-   "detail": "11:11 - 1st Quarter",
-   "possession": "Baltimore Ravens",
-   "last_play": "Official Timeout at 11:11."
-  },
   {
    "ts": "2026-12-27T18:12:41.725006+00:00",
    "type": "play",
@@ -384,6 +336,48 @@
    "detail": "10:15 - 1st Quarter",
    "possession": "Baltimore Ravens",
    "last_play": "(Tyler Loop Kick)"
+  },
+  {
+   "ts": "2026-12-27T18:16:39.822350+00:00",
+   "type": "play",
+   "game": "Los Angeles Chargers at Miami Dolphins",
+   "detail": "7:38 - 1st Quarter",
+   "possession": null,
+   "last_play": "C.Dicker kicks 60 yards from LAC 35 to MIA 5. J.Wright to MIA 37 for 32 yards (G.Smith; T.Dye)."
+  },
+  {
+   "ts": "2026-12-27T18:16:39.822379+00:00",
+   "type": "score",
+   "game": "New England Patriots at New York Jets",
+   "team": "New York Jets",
+   "from": 0,
+   "to": 7,
+   "detail": "7:22 - 1st Quarter",
+   "last_play": "(Jason Sanders Kick)"
+  },
+  {
+   "ts": "2026-12-27T18:16:39.822384+00:00",
+   "type": "play",
+   "game": "New England Patriots at New York Jets",
+   "detail": "7:22 - 1st Quarter",
+   "possession": "New York Jets",
+   "last_play": "(Jason Sanders Kick)"
+  },
+  {
+   "ts": "2026-12-27T18:16:39.822388+00:00",
+   "type": "play",
+   "game": "Carolina Panthers at Pittsburgh Steelers",
+   "detail": "10:50 - 1st Quarter",
+   "possession": "Carolina Panthers",
+   "last_play": "Official Timeout at 10:50."
+  },
+  {
+   "ts": "2026-12-27T18:16:39.822391+00:00",
+   "type": "play",
+   "game": "Cleveland Browns at Baltimore Ravens",
+   "detail": "10:15 - 1st Quarter",
+   "possession": "Baltimore Ravens",
+   "last_play": "Official Timeout at 10:15."
   }
  ],
  "price_velocity": [],
@@ -392,31 +386,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC27WASCLE-WAS",
-   "ts": "2026-12-27T18:14:39.266444+00:00",
+   "ts": "2026-12-27T18:16:39.834171+00:00",
    "best_bid": 0.23,
    "best_ask": 0.24,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 13993.12,
-   "near_ask_usd": 252394.5,
-   "near_bid_qty": 68942.09,
-   "near_ask_qty": 337828.74,
+   "near_bid_usd": 17650.86,
+   "near_ask_usd": 309193.54,
+   "near_bid_qty": 86955.21,
+   "near_ask_qty": 413420.98,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 266387.62,
-   "bid_share": 0.0525,
+   "total_near_usd": 326844.39,
+   "bid_share": 0.054,
    "share_basis": "usd",
-   "bid_share_usd": 0.0525,
-   "bid_share_qty": 0.1695,
+   "bid_share_usd": 0.054,
+   "bid_share_qty": 0.1738,
    "dominant_side": "ask",
-   "side_share": 0.9475,
+   "side_share": 0.946,
    "one_sided": false,
-   "full_bid_share_usd": 0.1124,
-   "full_total_usd": 556739.8,
+   "full_bid_share_usd": 0.1073,
+   "full_total_usd": 617232.38,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 661,
+   "latency_ms": 411,
    "game": "Washington Wizards @ Cleveland Cavaliers",
    "side": "Washington Wizards",
    "sport": "basketball_nba",
@@ -425,38 +419,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0525,
+   "candidate_side_share": 0.054,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-was-cle-2026-12-27-v2",
-   "ts": "2026-12-27T18:14:39.266976+00:00",
+   "ts": "2026-12-27T18:16:39.834863+00:00",
    "best_bid": 0.23,
-   "best_ask": 0.231,
-   "spread": 0.001,
+   "best_ask": 0.232,
+   "spread": 0.002,
    "band": 0.05,
-   "near_bid_usd": 18470.81,
-   "near_ask_usd": 35298.38,
-   "near_bid_qty": 87401.46,
-   "near_ask_qty": 46472.6,
+   "near_bid_usd": 18447.7,
+   "near_ask_usd": 38372.24,
+   "near_bid_qty": 87310.9,
+   "near_ask_qty": 50505.71,
    "near_bid_levels": 24,
    "near_ask_levels": 19,
-   "total_near_usd": 53769.19,
-   "bid_share": 0.3435,
+   "total_near_usd": 56819.93,
+   "bid_share": 0.3247,
    "share_basis": "usd",
-   "bid_share_usd": 0.3435,
-   "bid_share_qty": 0.6529,
+   "bid_share_usd": 0.3247,
+   "bid_share_qty": 0.6335,
    "dominant_side": "ask",
-   "side_share": 0.6565,
+   "side_share": 0.6753,
    "one_sided": false,
-   "full_bid_share_usd": 0.3244,
-   "full_total_usd": 98038.26,
+   "full_bid_share_usd": 0.3358,
+   "full_total_usd": 94489.5,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 737,
+   "latency_ms": 725,
    "game": "Washington Wizards @ Cleveland Cavaliers",
    "side": "Washington Wizards",
    "sport": "basketball_nba",
@@ -466,38 +460,38 @@
    "match": "matched_search+moneyline",
    "long_team": "Wizards",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3435,
+   "candidate_side_share": 0.3247,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nhl-dal-mon-2026-12-27",
-   "ts": "2026-12-27T18:14:39.267624+00:00",
+   "ts": "2026-12-27T18:16:39.835476+00:00",
    "best_bid": 0.51,
    "best_ask": 0.52,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 40359.18,
-   "near_ask_usd": 54234.6,
-   "near_bid_qty": 80443.67,
-   "near_ask_qty": 118227.94,
+   "near_bid_usd": 40423.93,
+   "near_ask_usd": 54293.35,
+   "near_bid_qty": 80570.63,
+   "near_ask_qty": 118352.94,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 94593.78,
-   "bid_share": 0.4267,
+   "total_near_usd": 94717.28,
+   "bid_share": 0.4268,
    "share_basis": "usd",
-   "bid_share_usd": 0.4267,
-   "bid_share_qty": 0.4049,
+   "bid_share_usd": 0.4268,
+   "bid_share_qty": 0.405,
    "dominant_side": "ask",
-   "side_share": 0.5733,
+   "side_share": 0.5732,
    "one_sided": false,
-   "full_bid_share_usd": 0.439,
-   "full_total_usd": 104792.04,
+   "full_bid_share_usd": 0.4391,
+   "full_total_usd": 104915.54,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 544,
+   "latency_ms": 731,
    "game": "Dallas Stars @ Montr\u00e9al Canadiens",
    "side": "Dallas Stars",
    "sport": "icehockey_nhl",
@@ -507,14 +501,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Stars",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.4267,
+   "candidate_side_share": 0.4268,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1434,
-  "NCAAB": 744,
-  "NBA": 1099,
-  "NFL": 953
+  "NCAAF": 1131,
+  "NCAAB": 1031,
+  "NBA": 738,
+  "NFL": 726
  }
 }
