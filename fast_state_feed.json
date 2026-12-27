@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:48:39.674329+00:00",
+ "generated_at": "2026-12-27T22:50:37.924990+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NFL",
    "espn_id": "401873152",
    "name": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "10:49 - 3rd Quarter",
+   "detail": "10:09 - 3rd Quarter",
    "period": 3,
-   "clock": "10:49",
+   "clock": "10:09",
    "teams": [
     {
      "name": "Las Vegas Raiders",
@@ -59,13 +59,13 @@
     }
    ],
    "possession": "Las Vegas Raiders",
-   "down_distance": "3rd & Goal at TEN 1",
-   "last_play": "A.Jeanty up the middle to TEN 1 for 5 yards (J.Martin; J.Laulu).",
-   "last_play_id": "4018731522199",
+   "down_distance": "3rd & Goal at TEN 6",
+   "last_play": " C.Grant and C.Rogers reported in as eligible.  PENALTY on LV-T.Zuhn, False Start, 5 yards, enforced at TEN 1 - No Play.",
+   "last_play_id": "4018731522221",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9375,
-    "awayWinPercentage": 0.0625,
+    "homeWinPercentage": 0.9271,
+    "awayWinPercentage": 0.07289999999999996,
     "secondsLeft": 0
    }
   },
@@ -105,42 +105,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T22:44:37.992667+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "team": "Houston Rockets",
-   "from": 88,
-   "to": 93,
-   "detail": "5:20 - 4th Quarter",
-   "last_play": "Kenrich Williams makes 23-foot three point jumper (Micah Peavy assists)"
-  },
-  {
-   "ts": "2026-12-27T22:44:37.992693+00:00",
-   "type": "score",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "team": "Oklahoma City Thunder",
-   "from": 103,
-   "to": 108,
-   "detail": "5:20 - 4th Quarter",
-   "last_play": "Kenrich Williams makes 23-foot three point jumper (Micah Peavy assists)"
-  },
-  {
-   "ts": "2026-12-27T22:44:37.992697+00:00",
-   "type": "play",
-   "game": "Oklahoma City Thunder at Houston Rockets",
-   "detail": "5:20 - 4th Quarter",
-   "possession": null,
-   "last_play": "Kenrich Williams makes 23-foot three point jumper (Micah Peavy assists)"
-  },
-  {
-   "ts": "2026-12-27T22:44:37.992703+00:00",
-   "type": "play",
-   "game": "Tennessee Titans at Las Vegas Raiders",
-   "detail": "11:35 - 3rd Quarter",
-   "possession": "Las Vegas Raiders",
-   "last_play": "Official Timeout at 11:35."
-  },
   {
    "ts": "2026-12-27T22:46:39.711140+00:00",
    "type": "score",
@@ -184,14 +148,22 @@
    "detail": "10:49 - 3rd Quarter",
    "possession": "Las Vegas Raiders",
    "last_play": "A.Jeanty up the middle to TEN 1 for 5 yards (J.Martin; J.Laulu)."
+  },
+  {
+   "ts": "2026-12-27T22:50:37.917481+00:00",
+   "type": "play",
+   "game": "Tennessee Titans at Las Vegas Raiders",
+   "detail": "10:09 - 3rd Quarter",
+   "possession": "Las Vegas Raiders",
+   "last_play": " C.Grant and C.Rogers reported in as eligible.  PENALTY on LV-T.Zuhn, False Start, 5 yards, enforced at TEN 1 - No Play."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1690,
-  "NCAAB": 774,
-  "NBA": 896,
-  "NFL": 723
+  "NCAAF": 930,
+  "NCAAB": 566,
+  "NBA": 579,
+  "NFL": 610
  }
 }
