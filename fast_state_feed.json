@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T03:44:40.934257+00:00",
+ "generated_at": "2026-12-27T03:46:41.481494+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874422",
    "name": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "0:21 - 4th Quarter",
+   "detail": "0:15 - 4th Quarter",
    "period": 4,
-   "clock": "0:21",
+   "clock": "0:15",
    "teams": [
     {
      "name": "UCF Knights",
@@ -27,55 +27,50 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(00:27) Shotgun #14 A.Barnett III pass complete short right to #13 C.Rollerson caught at UCF35, for 63 yards to the MIN00 TOUCHDOWN, clock 00:21, 1ST DOWN #15 W.Stone kick attempt good (H: #97 M.Denaburg, LS: #44 K.Hicks)",
-   "last_play_id": "401874422709",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009,
-    "secondsLeft": 27
-   }
+   "last_play": "(W. Stone KICK)",
+   "last_play_id": "-90059707",
+   "win_prob": {}
   },
   {
    "sport": "NBA",
    "espn_id": "401910194",
    "name": "Memphis Grizzlies at LA Clippers",
-   "detail": "10:09 - 1st Quarter",
+   "detail": "8:53 - 1st Quarter",
    "period": 1,
-   "clock": "10:09",
+   "clock": "8:53",
    "teams": [
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 5,
+     "score": 6,
      "home_away": "home",
      "id": "12"
     },
     {
      "name": "Memphis Grizzlies",
      "abbr": "MEM",
-     "score": 8,
+     "score": 11,
      "home_away": "away",
      "id": "29"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cam Spencer makes free throw 1 of 1",
-   "last_play_id": "40191019436",
+   "last_play": "Yanic Konan Niederhauser makes free throw 2 of 2",
+   "last_play_id": "40191019446",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.238,
-    "awayWinPercentage": 0.762
+    "homeWinPercentage": 0.186,
+    "awayWinPercentage": 0.8140000000000001
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873147",
    "name": "Washington Commanders at Minnesota Vikings",
-   "detail": "5:03 - 4th Quarter",
+   "detail": "3:59 - 4th Quarter",
    "period": 4,
-   "clock": "5:03",
+   "clock": "3:59",
    "teams": [
     {
      "name": "Minnesota Vikings",
@@ -92,27 +87,19 @@
      "id": "28"
     }
    ],
-   "possession": "Minnesota Vikings",
-   "down_distance": "2nd & 10 at MIN 29",
-   "last_play": " K.Cousins pass incomplete deep middle to J.Addison (N.Cross).",
-   "last_play_id": "4018731473481",
+   "possession": "Washington Commanders",
+   "down_distance": "1st & 10 at WSH 15",
+   "last_play": " B.Thorson punts 58 yards to WAS 9, Center-A.DePaola. N.DeGennaro to WAS 15 for 6 yards (D.Dallas).",
+   "last_play_id": "4018731473549",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1591,
-    "awayWinPercentage": 0.8409,
+    "homeWinPercentage": 0.1221,
+    "awayWinPercentage": 0.8779,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T03:40:37.982834+00:00",
-   "type": "play",
-   "game": "Minnesota Golden Gophers at UCF Knights",
-   "detail": "2:00 - 4th Quarter",
-   "possession": "UCF Knights",
-   "last_play": "Timeout UCF, clock 02:00"
-  },
   {
    "ts": "2026-12-27T03:42:38.225413+00:00",
    "type": "play",
@@ -210,6 +197,50 @@
    "detail": "5:03 - 4th Quarter",
    "possession": "Minnesota Vikings",
    "last_play": " K.Cousins pass incomplete deep middle to J.Addison (N.Cross)."
+  },
+  {
+   "ts": "2026-12-27T03:46:40.987017+00:00",
+   "type": "play",
+   "game": "Minnesota Golden Gophers at UCF Knights",
+   "detail": "0:15 - 4th Quarter",
+   "possession": null,
+   "last_play": "(W. Stone KICK)"
+  },
+  {
+   "ts": "2026-12-27T03:46:40.987047+00:00",
+   "type": "score",
+   "game": "Memphis Grizzlies at LA Clippers",
+   "team": "LA Clippers",
+   "from": 5,
+   "to": 6,
+   "detail": "8:53 - 1st Quarter",
+   "last_play": "Yanic Konan Niederhauser makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-27T03:46:40.987052+00:00",
+   "type": "score",
+   "game": "Memphis Grizzlies at LA Clippers",
+   "team": "Memphis Grizzlies",
+   "from": 8,
+   "to": 11,
+   "detail": "8:53 - 1st Quarter",
+   "last_play": "Yanic Konan Niederhauser makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-27T03:46:40.987069+00:00",
+   "type": "play",
+   "game": "Memphis Grizzlies at LA Clippers",
+   "detail": "8:53 - 1st Quarter",
+   "possession": null,
+   "last_play": "Yanic Konan Niederhauser makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-27T03:46:40.987073+00:00",
+   "type": "play",
+   "game": "Washington Commanders at Minnesota Vikings",
+   "detail": "3:59 - 4th Quarter",
+   "possession": "Washington Commanders",
+   "last_play": " B.Thorson punts 58 yards to WAS 9, Center-A.DePaola. N.DeGennaro to WAS 15 for 6 yards (D.Dallas)."
   }
  ],
  "price_velocity": [],
@@ -218,31 +249,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNFLGAME-26DEC27ARINO-ARI",
-   "ts": "2026-12-27T03:44:40.280128+00:00",
+   "ts": "2026-12-27T03:46:41.011350+00:00",
    "best_bid": 0.27,
    "best_ask": 0.28,
    "spread": 0.01,
    "band": 0.05,
    "near_bid_usd": 159789.63,
-   "near_ask_usd": 3587210.62,
+   "near_ask_usd": 3585092.91,
    "near_bid_qty": 631640.6,
-   "near_ask_qty": 5042413.94,
+   "near_ask_qty": 5039472.68,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 3747000.25,
-   "bid_share": 0.0426,
+   "total_near_usd": 3744882.54,
+   "bid_share": 0.0427,
    "share_basis": "usd",
-   "bid_share_usd": 0.0426,
-   "bid_share_qty": 0.1113,
+   "bid_share_usd": 0.0427,
+   "bid_share_qty": 0.1114,
    "dominant_side": "ask",
-   "side_share": 0.9574,
+   "side_share": 0.9573,
    "one_sided": false,
    "full_bid_share_usd": 0.0743,
-   "full_total_usd": 4306583.79,
+   "full_total_usd": 4304358.81,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 653,
+   "latency_ms": 355,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -251,38 +282,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0426,
+   "candidate_side_share": 0.0427,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nfl-ari-no-2026-12-27-v2",
-   "ts": "2026-12-27T03:44:40.280697+00:00",
+   "ts": "2026-12-27T03:46:41.011910+00:00",
    "best_bid": 0.265,
    "best_ask": 0.266,
    "spread": 0.001,
    "band": 0.05,
-   "near_bid_usd": 55242.79,
-   "near_ask_usd": 272944.82,
-   "near_bid_qty": 220492.64,
-   "near_ask_qty": 380298.84,
+   "near_bid_usd": 54199.75,
+   "near_ask_usd": 272934.23,
+   "near_bid_qty": 216556.64,
+   "near_ask_qty": 380283.84,
    "near_bid_levels": 26,
-   "near_ask_levels": 36,
-   "total_near_usd": 328187.61,
-   "bid_share": 0.1683,
+   "near_ask_levels": 33,
+   "total_near_usd": 327133.98,
+   "bid_share": 0.1657,
    "share_basis": "usd",
-   "bid_share_usd": 0.1683,
-   "bid_share_qty": 0.367,
+   "bid_share_usd": 0.1657,
+   "bid_share_qty": 0.3628,
    "dominant_side": "ask",
-   "side_share": 0.8317,
+   "side_share": 0.8343,
    "one_sided": false,
-   "full_bid_share_usd": 0.1857,
-   "full_total_usd": 467509.82,
+   "full_bid_share_usd": 0.1839,
+   "full_total_usd": 466456.19,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 389,
+   "latency_ms": 468,
    "game": "Arizona Cardinals @ New Orleans Saints",
    "side": "Arizona Cardinals",
    "sport": "americanfootball_nfl",
@@ -292,14 +323,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Cardinals",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1683,
+   "candidate_side_share": 0.1657,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1346,
-  "NCAAB": 691,
-  "NBA": 971,
-  "NFL": 773
+  "NCAAF": 1132,
+  "NCAAB": 656,
+  "NBA": 973,
+  "NFL": 1160
  }
 }
