@@ -2,75 +2,29 @@
   "armed_families": [],
   "entries_note": "STRICT PULSE PAUSE: armed NONE, no new entries; flags are shadow-logging only",
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-27T21:25:00Z",
-      "edge_pp": 1.15,
-      "edge_pp_shrunk": 0.58,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -1.1484,
-        "novig_taker": -0.1607,
-        "prophetx_taker": -0.0373
-      },
-      "ev_pct": 2.59,
-      "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "35-55",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.3,
-        "novig_taker": 0.92,
-        "prophetx_taker": 1.2
-      },
-      "flagged_at": "2026-12-27T20:32:31.050332+00:00",
-      "game": "San Francisco 49ers @ Kansas City Chiefs",
-      "gate_qualifies_pp": false,
-      "id": "5f42748e72df5c2b",
-      "last_flagged_at": "2026-12-27T20:32:31.050332+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.456,
-      "pinnacle_last_update": "2026-12-27T20:32:24Z",
-      "pinnacle_quote_age_secs": 7.1,
-      "point": null,
-      "rank_score_pp": -0.0373,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "Kansas City Chiefs",
-      "soft_book": "hardrockbet",
-      "soft_implied_prob": 0.4444,
-      "soft_price_american": 125,
-      "sport": "americanfootball_nfl",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    }
-  ],
-  "generated_at": "2026-12-27T20:32:37.104282+00:00",
+  "flags": [],
+  "generated_at": "2026-12-27T20:47:46.305011+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {
-      "35-55": 1
-    },
+    "buckets_after_cap": {},
     "buckets_before_cap": {
       "20-25": 2,
-      "35-55": 1,
-      "<20": 5
+      "<20": 3
     },
-    "dropped_lt25_fair": 7,
+    "dropped_lt25_fair": 5,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 1,
-    "flags_before_cap": 8,
+    "flags_after_cap": 0,
+    "flags_before_cap": 5,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.0,
+    "lt25_frac_after_cap": null,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-27T20:32:33.697033+00:00",
+  "snapshot_generated_at": "2026-12-27T20:47:39.611097+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
