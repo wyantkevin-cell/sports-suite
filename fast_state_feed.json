@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T22:50:46.519504+00:00",
+ "generated_at": "2026-12-28T22:52:45.951388+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "14:15 - 2nd Quarter",
+   "detail": "12:52 - 2nd Quarter",
    "period": 2,
-   "clock": "14:15",
+   "clock": "12:52",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -25,27 +25,19 @@
      "id": "150"
     }
    ],
-   "possession": "Arizona Wildcats",
-   "down_distance": "4th & 18 at ARIZ 26",
-   "last_play": "(14:59) Shotgun #1 N.Fifita sacked for loss of 10 yards to the ARIZ26 (#95 P.Watson)",
-   "last_play_id": "401915453171",
+   "possession": "Duke Blue Devils",
+   "down_distance": "1st & 10 at DUKE 47",
+   "last_play": "(13:32) Shotgun #10 D.Mahan pass complete short right to #1 J.Little caught at DUKE47, for 14 yards to the DUKE47 (#12 D.Bootle II), out of bounds, 1ST DOWN",
+   "last_play_id": "401915453185",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5765,
-    "awayWinPercentage": 0.4235,
-    "secondsLeft": 2693
+    "homeWinPercentage": 0.5564,
+    "awayWinPercentage": 0.4436,
+    "secondsLeft": 2600
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T22:46:42.756037+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "End of 1st Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "End of 1st quarter."
-  },
   {
    "ts": "2026-12-28T22:50:46.513294+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "14:15 - 2nd Quarter",
    "possession": "Arizona Wildcats",
    "last_play": "(14:59) Shotgun #1 N.Fifita sacked for loss of 10 yards to the ARIZ26 (#95 P.Watson)"
+  },
+  {
+   "ts": "2026-12-28T22:52:45.938522+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "12:52 - 2nd Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(13:32) Shotgun #10 D.Mahan pass complete short right to #1 J.Little caught at DUKE47, for 14 yards to the DUKE47 (#12 D.Bootle II), out of bounds, 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2516,
-  "NCAAB": 1654,
-  "NBA": 2079,
-  "NFL": 2088
+  "NCAAF": 1492,
+  "NCAAB": 2016,
+  "NBA": 2746,
+  "NFL": 2833
  }
 }
