@@ -1,34 +1,67 @@
 {
- "generated_at": "2026-12-28T02:26:39.873036+00:00",
+ "generated_at": "2026-12-28T02:28:39.202607+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910201",
    "name": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "3:02 - 4th Quarter",
+   "detail": "1:16 - 4th Quarter",
    "period": 4,
-   "clock": "3:02",
+   "clock": "1:16",
    "teams": [
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 98,
+     "score": 102,
      "home_away": "home",
      "id": "8"
     },
     {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "score": 88,
+     "score": 94,
      "home_away": "away",
      "id": "22"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "makes dunk",
-   "last_play_id": "401910201734",
+   "last_play": "Kevin Huerter defensive rebound",
+   "last_play_id": "401910201744",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.985,
+    "awayWinPercentage": 0.015000000000000013
+   }
+  },
+  {
+   "sport": "NBA",
+   "espn_id": "401910203",
+   "name": "Indiana Pacers at Denver Nuggets",
+   "detail": "End of 3rd Quarter",
+   "period": 3,
+   "clock": "9:21",
+   "teams": [
+    {
+     "name": "Denver Nuggets",
+     "abbr": "DEN",
+     "score": 67,
+     "home_away": "home",
+     "id": "7"
+    },
+    {
+     "name": "Indiana Pacers",
+     "abbr": "IND",
+     "score": 47,
+     "home_away": "away",
+     "id": "11"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Kris Dunn makes 2-foot shot (Nikola Jokic assists)",
+   "last_play_id": "401910203367",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.982,
@@ -37,44 +70,11 @@
   },
   {
    "sport": "NBA",
-   "espn_id": "401910203",
-   "name": "Indiana Pacers at Denver Nuggets",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0.0",
-   "teams": [
-    {
-     "name": "Denver Nuggets",
-     "abbr": "DEN",
-     "score": 58,
-     "home_away": "home",
-     "id": "7"
-    },
-    {
-     "name": "Indiana Pacers",
-     "abbr": "IND",
-     "score": 42,
-     "home_away": "away",
-     "id": "11"
-    }
-   ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "Kris Dunn enters the game for Christian Braun",
-   "last_play_id": "401910203352",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.97,
-    "awayWinPercentage": 0.030000000000000027
-   }
-  },
-  {
-   "sport": "NBA",
    "espn_id": "401910204",
    "name": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "4:44 - 2nd Quarter",
+   "detail": "4:32 - 2nd Quarter",
    "period": 2,
-   "clock": "4:44",
+   "clock": "4:32",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -93,26 +93,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Timberwolves Full timeout",
-   "last_play_id": "401910204285",
+   "last_play": "foul",
+   "last_play_id": "401910204288",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.851,
-    "awayWinPercentage": 0.14900000000000002
+    "homeWinPercentage": 0.852,
+    "awayWinPercentage": 0.14800000000000002
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910205",
    "name": "Philadelphia 76ers at LA Clippers",
-   "detail": "3:57 - 1st Quarter",
+   "detail": "3:40 - 1st Quarter",
    "period": 1,
-   "clock": "3:57",
+   "clock": "3:40",
    "teams": [
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 25,
+     "score": 27,
      "home_away": "home",
      "id": "12"
     },
@@ -126,21 +126,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Joel Embiid lost ball turnover (Max Strus steals)",
-   "last_play_id": "401910205100",
+   "last_play": "76ers Full timeout",
+   "last_play_id": "401910205106",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.388,
-    "awayWinPercentage": 0.612
+    "homeWinPercentage": 0.416,
+    "awayWinPercentage": 0.5840000000000001
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910206",
    "name": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "5:00 - 1st Quarter",
+   "detail": "4:10 - 1st Quarter",
    "period": 1,
-   "clock": "5:00",
+   "clock": "4:10",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -159,8 +159,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Lakers defensive team rebound",
-   "last_play_id": "401910206101",
+   "last_play": "Adou Thiero defensive rebound",
+   "last_play_id": "401910206120",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.318,
@@ -171,14 +171,14 @@
    "sport": "NFL",
    "espn_id": "401873154",
    "name": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "7:42 - 2nd Quarter",
+   "detail": "6:50 - 2nd Quarter",
    "period": 2,
-   "clock": "7:42",
+   "clock": "6:50",
    "teams": [
     {
      "name": "Dallas Cowboys",
      "abbr": "DAL",
-     "score": 3,
+     "score": 9,
      "home_away": "home",
      "id": "6"
     },
@@ -190,81 +190,19 @@
      "id": "30"
     }
    ],
-   "possession": "Dallas Cowboys",
-   "down_distance": "2nd & Goal at JAX 4",
-   "last_play": " (Shotgun) J.Williams up the middle to JAX 4 for 2 yards (V.Miller).",
-   "last_play_id": "4018731541564",
+   "possession": null,
+   "down_distance": null,
+   "last_play": " (Shotgun) D.Prescott pass short right to G.Pickens for 4 yards, TOUCHDOWN.",
+   "last_play_id": "4018731541632",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2384,
-    "awayWinPercentage": 0.7616,
+    "homeWinPercentage": 0.275,
+    "awayWinPercentage": 0.725,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T02:22:40.935717+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "5:01 - 4th Quarter",
-   "possession": null,
-   "last_play": "Ausar Thompson enters the game for Isaac Jones"
-  },
-  {
-   "ts": "2026-12-28T02:22:40.935749+00:00",
-   "type": "score",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 43,
-   "to": 48,
-   "detail": "6:15 - 2nd Quarter",
-   "last_play": "Trey Lyles defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:22:40.935754+00:00",
-   "type": "score",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "team": "Minnesota Timberwolves",
-   "from": 26,
-   "to": 28,
-   "detail": "6:15 - 2nd Quarter",
-   "last_play": "Trey Lyles defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:22:40.935758+00:00",
-   "type": "play",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "6:15 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Trey Lyles defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:22:40.935761+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "team": "LA Clippers",
-   "from": 13,
-   "to": 18,
-   "detail": "6:05 - 1st Quarter",
-   "last_play": "Max Strus defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:22:40.935764+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "detail": "6:05 - 1st Quarter",
-   "possession": null,
-   "last_play": "Max Strus defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:22:40.935769+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "9:00 - 2nd Quarter",
-   "possession": "Dallas Cowboys",
-   "last_play": " T.Goodson right end to JAX 7 for 4 yards (D.Godchaux; T.Walker)."
-  },
   {
    "ts": "2026-12-28T02:24:39.554656+00:00",
    "type": "score",
@@ -460,14 +398,122 @@
    "detail": "7:42 - 2nd Quarter",
    "possession": "Dallas Cowboys",
    "last_play": " (Shotgun) J.Williams up the middle to JAX 4 for 2 yards (V.Miller)."
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197534+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "team": "Detroit Pistons",
+   "from": 98,
+   "to": 102,
+   "detail": "1:16 - 4th Quarter",
+   "last_play": "Kevin Huerter defensive rebound"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197567+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "team": "Portland Trail Blazers",
+   "from": 88,
+   "to": 94,
+   "detail": "1:16 - 4th Quarter",
+   "last_play": "Kevin Huerter defensive rebound"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197572+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "detail": "1:16 - 4th Quarter",
+   "possession": null,
+   "last_play": "Kevin Huerter defensive rebound"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197577+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Denver Nuggets",
+   "team": "Denver Nuggets",
+   "from": 58,
+   "to": 67,
+   "detail": "End of 3rd Quarter",
+   "last_play": "Kris Dunn makes 2-foot shot (Nikola Jokic assists)"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197581+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Denver Nuggets",
+   "team": "Indiana Pacers",
+   "from": 42,
+   "to": 47,
+   "detail": "End of 3rd Quarter",
+   "last_play": "Kris Dunn makes 2-foot shot (Nikola Jokic assists)"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197584+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Denver Nuggets",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "Kris Dunn makes 2-foot shot (Nikola Jokic assists)"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197589+00:00",
+   "type": "play",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "detail": "4:32 - 2nd Quarter",
+   "possession": null,
+   "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197593+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "team": "LA Clippers",
+   "from": 25,
+   "to": 27,
+   "detail": "3:40 - 1st Quarter",
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197596+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "detail": "3:40 - 1st Quarter",
+   "possession": null,
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197602+00:00",
+   "type": "play",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "detail": "4:10 - 1st Quarter",
+   "possession": null,
+   "last_play": "Adou Thiero defensive rebound"
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197606+00:00",
+   "type": "score",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "team": "Dallas Cowboys",
+   "from": 3,
+   "to": 9,
+   "detail": "6:50 - 2nd Quarter",
+   "last_play": " (Shotgun) D.Prescott pass short right to G.Pickens for 4 yards, TOUCHDOWN."
+  },
+  {
+   "ts": "2026-12-28T02:28:39.197609+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "detail": "6:50 - 2nd Quarter",
+   "possession": null,
+   "last_play": " (Shotgun) D.Prescott pass short right to G.Pickens for 4 yards, TOUCHDOWN."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 957,
-  "NCAAB": 561,
-  "NBA": 609,
-  "NFL": 872
+  "NCAAF": 1184,
+  "NCAAB": 498,
+  "NBA": 853,
+  "NFL": 757
  }
 }
