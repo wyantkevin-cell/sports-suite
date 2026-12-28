@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T19:16:43.933278+00:00",
+ "generated_at": "2026-12-28T19:18:38.718487+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "8:17 - 1st Quarter",
+   "detail": "7:34 - 1st Quarter",
    "period": 1,
-   "clock": "8:17",
+   "clock": "7:34",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -25,39 +25,34 @@
      "id": "349"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(D. Jones KICK)",
-   "last_play_id": "-90059798",
-   "win_prob": {}
+   "possession": "Virginia Tech Hokies",
+   "down_distance": "1st & 10 at ARMY 43",
+   "last_play": "(07:42) Shotgun #16 J.Overton, Jr. rush middle for 16 yards gain to the Army43 (#99 J.Bousum; #50 D.Miller), 1ST DOWN",
+   "last_play_id": "40187442374",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.4648,
+    "awayWinPercentage": 0.5352,
+    "secondsLeft": 3154
+   }
   }
  ],
  "events": [
   {
-   "ts": "2026-12-28T19:12:40.294842+00:00",
-   "type": "score",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "team": "Army Black Knights",
-   "from": 0,
-   "to": 7,
-   "detail": "8:17 - 1st Quarter",
-   "last_play": "(D. Jones KICK)"
-  },
-  {
-   "ts": "2026-12-28T19:12:40.294871+00:00",
+   "ts": "2026-12-28T19:18:38.717918+00:00",
    "type": "play",
    "game": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "8:17 - 1st Quarter",
-   "possession": null,
-   "last_play": "(D. Jones KICK)"
+   "detail": "7:34 - 1st Quarter",
+   "possession": "Virginia Tech Hokies",
+   "last_play": "(07:42) Shotgun #16 J.Overton, Jr. rush middle for 16 yards gain to the Army43 (#99 J.Bousum; #50 D.Miller), 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1287,
-  "NCAAB": 712,
-  "NBA": 524,
-  "NFL": 647
+  "NCAAF": 1053,
+  "NCAAB": 856,
+  "NBA": 933,
+  "NFL": 578
  }
 }
