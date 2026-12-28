@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T23:26:42.368682+00:00",
+ "generated_at": "2026-12-28T23:28:42.493790+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "1:24 - 2nd Quarter",
+   "detail": "1:17 - 2nd Quarter",
    "period": 2,
-   "clock": "1:24",
+   "clock": "1:17",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Arizona Wildcats",
-   "down_distance": "1st & 10 at DUKE 24",
-   "last_play": "(01:29) No Huddle-Shotgun #1 N.Fifita pass complete short right to #17 I.Mizell caught at DUKE26, for 5 yards to the DUKE24 (#30 W.Felder Jr.), out of bounds, 1ST DOWN",
-   "last_play_id": "401915453308",
+   "down_distance": null,
+   "last_play": "Timeout Arizona, clock 01:17",
+   "last_play_id": "401915453320",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6852,
-    "awayWinPercentage": 0.31479999999999997,
-    "secondsLeft": 1886
+    "homeWinPercentage": 0.708,
+    "awayWinPercentage": 0.29200000000000004,
+    "secondsLeft": 1877
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T23:22:45.824238+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "2:00 - 2nd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(02:28) Shotgun #1 N.Fifita pass complete deep right to #18 B.Phelps caught at DUKE38, for 21 yards to the DUKE38, out of bounds at DUKE38, 1ST DOWN"
-  },
   {
    "ts": "2026-12-28T23:26:42.360501+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "1:24 - 2nd Quarter",
    "possession": "Arizona Wildcats",
    "last_play": "(01:29) No Huddle-Shotgun #1 N.Fifita pass complete short right to #17 I.Mizell caught at DUKE26, for 5 yards to the DUKE24 (#30 W.Felder Jr.), out of bounds, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-28T23:28:42.490804+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "1:17 - 2nd Quarter",
+   "possession": "Arizona Wildcats",
+   "last_play": "Timeout Arizona, clock 01:17"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1311,
-  "NCAAB": 615,
-  "NBA": 1153,
-  "NFL": 973
+  "NCAAF": 1474,
+  "NCAAB": 747,
+  "NBA": 1050,
+  "NFL": 1056
  }
 }
