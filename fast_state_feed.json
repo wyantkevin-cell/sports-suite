@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T20:32:40.271088+00:00",
+ "generated_at": "2026-12-28T20:34:39.706899+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "0:02 - 2nd Quarter",
+   "detail": "End of 2nd Quarter",
    "period": 2,
-   "clock": "0:02",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -27,20 +27,17 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(D. Jones KICK)",
-   "last_play_id": "-90060085",
-   "win_prob": {}
+   "last_play": "End of Half.",
+   "last_play_id": "401874423351",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.145,
+    "awayWinPercentage": 0.855,
+    "secondsLeft": 1800
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T20:28:45.601663+00:00",
-   "type": "play",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "0:01 - 2nd Quarter",
-   "possession": "Army Black Knights",
-   "last_play": "(00:21) #3 C.Hellums rush right for 1 yard gain to the VT01 (#94 E.Fall)"
-  },
   {
    "ts": "2026-12-28T20:30:44.135865+00:00",
    "type": "score",
@@ -76,14 +73,22 @@
    "detail": "0:02 - 2nd Quarter",
    "possession": null,
    "last_play": "(D. Jones KICK)"
+  },
+  {
+   "ts": "2026-12-28T20:34:39.706170+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "End of 2nd Quarter",
+   "possession": null,
+   "last_play": "End of Half."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 985,
-  "NCAAB": 826,
-  "NBA": 1144,
-  "NFL": 457
+  "NCAAF": 1226,
+  "NCAAB": 672,
+  "NBA": 777,
+  "NFL": 523
  }
 }
