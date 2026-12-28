@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T00:08:40.406414+00:00",
+ "generated_at": "2026-12-28T00:10:39.661901+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910196",
    "name": "Washington Wizards at Cleveland Cavaliers",
-   "detail": "52.3 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "52.3",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Cleveland Cavaliers",
@@ -20,28 +20,28 @@
     {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "score": 50,
+     "score": 52,
      "home_away": "away",
      "id": "27"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Anthony Davis makes tip in dunk",
-   "last_play_id": "401910196345",
+   "last_play": "End of the 2nd Quarter",
+   "last_play_id": "401910196356",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.743,
-    "awayWinPercentage": 0.257
+    "homeWinPercentage": 0.727,
+    "awayWinPercentage": 0.273
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910197",
    "name": "Charlotte Hornets at Miami Heat",
-   "detail": "22.1 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "22.1",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Miami Heat",
@@ -60,21 +60,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Andrew Wiggins defensive rebound",
-   "last_play_id": "401910197291",
+   "last_play": "End of the 2nd Quarter",
+   "last_play_id": "401910197296",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.792,
-    "awayWinPercentage": 0.20799999999999996
+    "homeWinPercentage": 0.774,
+    "awayWinPercentage": 0.22599999999999998
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910198",
    "name": "Brooklyn Nets at New York Knicks",
-   "detail": "3:08 - 2nd Quarter",
+   "detail": "2:44 - 2nd Quarter",
    "period": 2,
-   "clock": "3:08",
+   "clock": "2:44",
    "teams": [
     {
      "name": "New York Knicks",
@@ -93,8 +93,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nets Full timeout",
-   "last_play_id": "401910198313",
+   "last_play": "Jose Alvarado enters the game for Landry Shamet",
+   "last_play_id": "401910198317",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.775,
@@ -105,9 +105,9 @@
    "sport": "NBA",
    "espn_id": "401910199",
    "name": "Milwaukee Bucks at Orlando Magic",
-   "detail": "3.5 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "3.5",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Orlando Magic",
@@ -119,19 +119,19 @@
     {
      "name": "Milwaukee Bucks",
      "abbr": "MIL",
-     "score": 45,
+     "score": 47,
      "home_away": "away",
      "id": "15"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ryan Rollins misses free throw 1 of 3",
-   "last_play_id": "401910199314",
+   "last_play": "End of the 2nd Quarter",
+   "last_play_id": "401910199326",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.838,
-    "awayWinPercentage": 0.16200000000000003
+    "homeWinPercentage": 0.819,
+    "awayWinPercentage": 0.18100000000000005
    }
   },
   {
@@ -171,9 +171,9 @@
    "sport": "NFL",
    "espn_id": "401873153",
    "name": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "3:22 - 4th Quarter",
+   "detail": "2:35 - 4th Quarter",
    "period": 4,
-   "clock": "3:22",
+   "clock": "2:35",
    "teams": [
     {
      "name": "Kansas City Chiefs",
@@ -191,106 +191,18 @@
     }
    ],
    "possession": "San Francisco 49ers",
-   "down_distance": "1st & 10 at SF 35",
-   "last_play": " (Shotgun) B.Purdy pass short right to D.Robinson to SF 35 for 6 yards (C.Roland-Wallace).",
-   "last_play_id": "4018731533799",
+   "down_distance": "3rd & 25 at SF 20",
+   "last_play": " (No Huddle, Shotgun) B.Purdy sacked at SF 20 for -10 yards (X.Nwankpa).",
+   "last_play_id": "4018731533905",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9874,
-    "awayWinPercentage": 0.012599999999999945,
+    "homeWinPercentage": 0.9976,
+    "awayWinPercentage": 0.0023999999999999577,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T00:04:38.756435+00:00",
-   "type": "play",
-   "game": "Washington Wizards at Cleveland Cavaliers",
-   "detail": "2:41 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Cavaliers Full timeout"
-  },
-  {
-   "ts": "2026-12-28T00:04:38.756465+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Miami Heat",
-   "team": "Charlotte Hornets",
-   "from": 57,
-   "to": 59,
-   "detail": "2:01 - 2nd Quarter",
-   "last_play": "Christian Anderson makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-28T00:04:38.756471+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Miami Heat",
-   "detail": "2:01 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Christian Anderson makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-28T00:04:38.756475+00:00",
-   "type": "play",
-   "game": "Brooklyn Nets at New York Knicks",
-   "detail": "4:29 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Nets offensive team rebound"
-  },
-  {
-   "ts": "2026-12-28T00:04:38.756478+00:00",
-   "type": "score",
-   "game": "Milwaukee Bucks at Orlando Magic",
-   "team": "Orlando Magic",
-   "from": 50,
-   "to": 52,
-   "detail": "2:36 - 2nd Quarter",
-   "last_play": "Bucks offensive team rebound"
-  },
-  {
-   "ts": "2026-12-28T00:04:38.756481+00:00",
-   "type": "play",
-   "game": "Milwaukee Bucks at Orlando Magic",
-   "detail": "2:36 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Bucks offensive team rebound"
-  },
-  {
-   "ts": "2026-12-28T00:04:38.756484+00:00",
-   "type": "score",
-   "game": "Utah Jazz at Sacramento Kings",
-   "team": "Sacramento Kings",
-   "from": 53,
-   "to": 58,
-   "detail": "53.7 - 2nd Quarter",
-   "last_play": "Domantas Sabonis makes layup"
-  },
-  {
-   "ts": "2026-12-28T00:04:38.756486+00:00",
-   "type": "score",
-   "game": "Utah Jazz at Sacramento Kings",
-   "team": "Utah Jazz",
-   "from": 70,
-   "to": 73,
-   "detail": "53.7 - 2nd Quarter",
-   "last_play": "Domantas Sabonis makes layup"
-  },
-  {
-   "ts": "2026-12-28T00:04:38.756488+00:00",
-   "type": "play",
-   "game": "Utah Jazz at Sacramento Kings",
-   "detail": "53.7 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Domantas Sabonis makes layup"
-  },
-  {
-   "ts": "2026-12-28T00:04:38.756491+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "3:32 - 4th Quarter",
-   "possession": "San Francisco 49ers",
-   "last_play": " J.Tucker 33 yard field goal is No Good, Wide Right, Center-J.Winchester, Holder-M.Araiza."
-  },
   {
    "ts": "2026-12-28T00:06:40.180123+00:00",
    "type": "score",
@@ -526,14 +438,74 @@
    "detail": "3:22 - 4th Quarter",
    "possession": "San Francisco 49ers",
    "last_play": " (Shotgun) B.Purdy pass short right to D.Robinson to SF 35 for 6 yards (C.Roland-Wallace)."
+  },
+  {
+   "ts": "2026-12-28T00:10:39.659111+00:00",
+   "type": "score",
+   "game": "Washington Wizards at Cleveland Cavaliers",
+   "team": "Washington Wizards",
+   "from": 50,
+   "to": 52,
+   "detail": "Halftime",
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-28T00:10:39.659140+00:00",
+   "type": "play",
+   "game": "Washington Wizards at Cleveland Cavaliers",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-28T00:10:39.659148+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Miami Heat",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-28T00:10:39.659152+00:00",
+   "type": "play",
+   "game": "Brooklyn Nets at New York Knicks",
+   "detail": "2:44 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Jose Alvarado enters the game for Landry Shamet"
+  },
+  {
+   "ts": "2026-12-28T00:10:39.659155+00:00",
+   "type": "score",
+   "game": "Milwaukee Bucks at Orlando Magic",
+   "team": "Milwaukee Bucks",
+   "from": 45,
+   "to": 47,
+   "detail": "Halftime",
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-28T00:10:39.659158+00:00",
+   "type": "play",
+   "game": "Milwaukee Bucks at Orlando Magic",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-28T00:10:39.659162+00:00",
+   "type": "play",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "detail": "2:35 - 4th Quarter",
+   "possession": "San Francisco 49ers",
+   "last_play": " (No Huddle, Shotgun) B.Purdy sacked at SF 20 for -10 yards (X.Nwankpa)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 931,
-  "NCAAB": 633,
-  "NBA": 1034,
-  "NFL": 1027
+  "NCAAF": 1074,
+  "NCAAB": 676,
+  "NBA": 679,
+  "NFL": 684
  }
 }
