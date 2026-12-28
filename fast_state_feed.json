@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T23:00:44.270301+00:00",
+ "generated_at": "2026-12-28T23:02:44.664195+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "9:41 - 2nd Quarter",
+   "detail": "9:36 - 2nd Quarter",
    "period": 2,
-   "clock": "9:41",
+   "clock": "9:36",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Arizona Wildcats",
-   "down_distance": "1st & 10 at ARIZ 2",
-   "last_play": "(09:47) #41 K.Reynoldson punt 35 yards to the ARIZ02",
-   "last_play_id": "401915453213",
+   "down_distance": "2nd & 7 at ARIZ 5",
+   "last_play": "(09:40) Shotgun #24 Q.Craig rush middle for 3 yards gain to the ARIZ05 (#24 B.Gompers)",
+   "last_play_id": "401915453217",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5905,
-    "awayWinPercentage": 0.4095,
-    "secondsLeft": 2381
+    "homeWinPercentage": 0.5746,
+    "awayWinPercentage": 0.4254,
+    "secondsLeft": 2376
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T22:56:45.117817+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "9:49 - 2nd Quarter",
-   "possession": "Duke Blue Devils",
-   "last_play": "(10:04) Shotgun #10 D.Mahan pass incomplete short left broken up by #48 C.Blomstrom QB hurried by #48 C.Blomstrom"
-  },
   {
    "ts": "2026-12-28T22:58:50.789743+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "9:41 - 2nd Quarter",
    "possession": "Arizona Wildcats",
    "last_play": "(09:47) #41 K.Reynoldson punt 35 yards to the ARIZ02"
+  },
+  {
+   "ts": "2026-12-28T23:02:44.661287+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "9:36 - 2nd Quarter",
+   "possession": "Arizona Wildcats",
+   "last_play": "(09:40) Shotgun #24 Q.Craig rush middle for 3 yards gain to the ARIZ05 (#24 B.Gompers)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1628,
-  "NCAAB": 1049,
-  "NBA": 1180,
-  "NFL": 1305
+  "NCAAF": 1683,
+  "NCAAB": 1616,
+  "NBA": 2070,
+  "NFL": 1558
  }
 }
