@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:52:43.424496+00:00",
+ "generated_at": "2026-12-28T02:54:41.231005+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NBA",
    "espn_id": "401910204",
    "name": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "Halftime",
-   "period": 2,
-   "clock": "0.0",
+   "detail": "12:00 - 3rd Quarter",
+   "period": 3,
+   "clock": "12:00",
    "teams": [
     {
      "name": "Golden State Warriors",
@@ -60,8 +60,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "End of the 2nd Quarter",
-   "last_play_id": "401910204366",
+   "last_play": "LaMelo Ball enters the game for Isaiah Evans",
+   "last_play_id": "401910204368",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.617,
@@ -72,42 +72,42 @@
    "sport": "NBA",
    "espn_id": "401910205",
    "name": "Philadelphia 76ers at LA Clippers",
-   "detail": "3:30 - 2nd Quarter",
+   "detail": "2:57 - 2nd Quarter",
    "period": 2,
-   "clock": "3:30",
+   "clock": "2:57",
    "teams": [
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 49,
+     "score": 51,
      "home_away": "home",
      "id": "12"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 47,
+     "score": 49,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Aaron Gordon makes free throw 2 of 2",
-   "last_play_id": "401910205261",
+   "last_play": "76ers Full timeout",
+   "last_play_id": "401910205275",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.371,
-    "awayWinPercentage": 0.629
+    "homeWinPercentage": 0.297,
+    "awayWinPercentage": 0.7030000000000001
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910206",
    "name": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "6:14 - 2nd Quarter",
+   "detail": "6:11 - 2nd Quarter",
    "period": 2,
-   "clock": "6:14",
+   "clock": "6:11",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -119,19 +119,19 @@
     {
      "name": "Memphis Grizzlies",
      "abbr": "MEM",
-     "score": 40,
+     "score": 42,
      "home_away": "away",
      "id": "29"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Walker Kessler defensive rebound",
-   "last_play_id": "401910206258",
+   "last_play": "Lakers Full timeout",
+   "last_play_id": "401910206263",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.269,
-    "awayWinPercentage": 0.731
+    "homeWinPercentage": 0.222,
+    "awayWinPercentage": 0.778
    }
   },
   {
@@ -170,60 +170,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T02:48:44.032776+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "team": "Denver Nuggets",
-   "from": 80,
-   "to": 82,
-   "detail": "1:35 - 3rd Quarter",
-   "last_play": "Braden Smith makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-28T02:48:44.032806+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "team": "Indiana Pacers",
-   "from": 68,
-   "to": 70,
-   "detail": "1:35 - 3rd Quarter",
-   "last_play": "Braden Smith makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-28T02:48:44.032811+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "detail": "1:35 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Braden Smith makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-28T02:48:44.032818+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "team": "LA Clippers",
-   "from": 41,
-   "to": 44,
-   "detail": "5:48 - 2nd Quarter",
-   "last_play": "Aaron Gordon defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:48:44.032821+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "detail": "5:48 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Aaron Gordon defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:48:44.032826+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "1:09 - 2nd Quarter",
-   "possession": "Dallas Cowboys",
-   "last_play": " (No Huddle, Shotgun) D.Prescott pass incomplete short left to J.Williams."
-  },
   {
    "ts": "2026-12-28T02:50:40.396118+00:00",
    "type": "score",
@@ -403,6 +349,60 @@
    "detail": "0:23 - 2nd Quarter",
    "possession": "Dallas Cowboys",
    "last_play": "Official Timeout at 00:23."
+  },
+  {
+   "ts": "2026-12-28T02:54:40.748470+00:00",
+   "type": "play",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "detail": "12:00 - 3rd Quarter",
+   "possession": null,
+   "last_play": "LaMelo Ball enters the game for Isaiah Evans"
+  },
+  {
+   "ts": "2026-12-28T02:54:40.748497+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "team": "LA Clippers",
+   "from": 49,
+   "to": 51,
+   "detail": "2:57 - 2nd Quarter",
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-28T02:54:40.748502+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "team": "Philadelphia 76ers",
+   "from": 47,
+   "to": 49,
+   "detail": "2:57 - 2nd Quarter",
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-28T02:54:40.748505+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "detail": "2:57 - 2nd Quarter",
+   "possession": null,
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-28T02:54:40.748509+00:00",
+   "type": "score",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "team": "Memphis Grizzlies",
+   "from": 40,
+   "to": 42,
+   "detail": "6:11 - 2nd Quarter",
+   "last_play": "Lakers Full timeout"
+  },
+  {
+   "ts": "2026-12-28T02:54:40.748526+00:00",
+   "type": "play",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "detail": "6:11 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Lakers Full timeout"
   }
  ],
  "price_velocity": [],
@@ -411,31 +411,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNBAGAME-26DEC28NOPTOR-NOP",
-   "ts": "2026-12-28T02:52:42.952040+00:00",
+   "ts": "2026-12-28T02:54:40.775726+00:00",
    "best_bid": 0.33,
    "best_ask": 0.35,
    "spread": 0.02,
    "band": 0.05,
-   "near_bid_usd": 10144.13,
+   "near_bid_usd": 10178.59,
    "near_ask_usd": 82570.1,
-   "near_bid_qty": 32146.11,
+   "near_bid_qty": 32206.11,
    "near_ask_qty": 129447.48,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 92714.22,
-   "bid_share": 0.1094,
+   "total_near_usd": 92748.68,
+   "bid_share": 0.1097,
    "share_basis": "usd",
-   "bid_share_usd": 0.1094,
-   "bid_share_qty": 0.1989,
+   "bid_share_usd": 0.1097,
+   "bid_share_qty": 0.1992,
    "dominant_side": "ask",
-   "side_share": 0.8906,
+   "side_share": 0.8903,
    "one_sided": false,
-   "full_bid_share_usd": 0.2591,
-   "full_total_usd": 284285.45,
+   "full_bid_share_usd": 0.2592,
+   "full_total_usd": 284284.91,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 382,
+   "latency_ms": 447,
    "game": "New Orleans Pelicans @ Toronto Raptors",
    "side": "New Orleans Pelicans",
    "sport": "basketball_nba",
@@ -444,25 +444,25 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1094,
+   "candidate_side_share": 0.1097,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-nba-no-tor-2026-12-28-v2",
-   "ts": "2026-12-28T02:52:42.952598+00:00",
+   "ts": "2026-12-28T02:54:40.776221+00:00",
    "best_bid": 0.338,
    "best_ask": 0.34,
    "spread": 0.002,
    "band": 0.05,
-   "near_bid_usd": 11679.1,
-   "near_ask_usd": 22745.5,
-   "near_bid_qty": 36345.99,
-   "near_ask_qty": 35281.14,
-   "near_bid_levels": 19,
+   "near_bid_usd": 12640.21,
+   "near_ask_usd": 24617.5,
+   "near_bid_qty": 39328.99,
+   "near_ask_qty": 38181.14,
+   "near_bid_levels": 20,
    "near_ask_levels": 19,
-   "total_near_usd": 34424.6,
+   "total_near_usd": 37257.71,
    "bid_share": 0.3393,
    "share_basis": "usd",
    "bid_share_usd": 0.3393,
@@ -470,12 +470,12 @@
    "dominant_side": "ask",
    "side_share": 0.6607,
    "one_sided": false,
-   "full_bid_share_usd": 0.3833,
-   "full_total_usd": 47859.73,
+   "full_bid_share_usd": 0.3664,
+   "full_total_usd": 53079.8,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 471,
+   "latency_ms": 454,
    "game": "New Orleans Pelicans @ Toronto Raptors",
    "side": "New Orleans Pelicans",
    "sport": "basketball_nba",
@@ -490,9 +490,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1097,
-  "NCAAB": 610,
-  "NBA": 740,
-  "NFL": 716
+  "NCAAF": 790,
+  "NCAAB": 577,
+  "NBA": 1016,
+  "NFL": 1043
  }
 }
