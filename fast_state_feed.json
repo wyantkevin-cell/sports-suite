@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:48:42.061368+00:00",
+ "generated_at": "2026-12-28T23:50:48.925124+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -37,13 +37,71 @@
    }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "ts": "2026-12-28T23:50:48.925099+00:00",
+   "type": "orderbook_imbalance",
+   "venue": "kalshi",
+   "market_id": "KXNCAAMBGAME-26DEC28UWFLTARL-UWFL",
+   "game": "West Florida Argonauts @ Tarleton State Texans",
+   "side": "West Florida Argonauts",
+   "dominant_side": "ask",
+   "side_share": 0.7978,
+   "bid_share": 0.2022,
+   "total_near_usd": 52533.76,
+   "best_bid": 0.23,
+   "best_ask": 0.24,
+   "favors_candidate": false,
+   "candidate_side_share": 0.2022
+  }
+ ],
  "price_velocity": [],
- "book_signals": [],
+ "book_signals": [
+  {
+   "type": "orderbook_imbalance",
+   "venue": "kalshi",
+   "market_id": "KXNCAAMBGAME-26DEC28UWFLTARL-UWFL",
+   "ts": "2026-12-28T23:50:48.347594+00:00",
+   "best_bid": 0.23,
+   "best_ask": 0.24,
+   "spread": 0.01,
+   "band": 0.05,
+   "near_bid_usd": 10619.74,
+   "near_ask_usd": 41914.02,
+   "near_bid_qty": 50377.58,
+   "near_ask_qty": 56950.04,
+   "near_bid_levels": 6,
+   "near_ask_levels": 6,
+   "total_near_usd": 52533.76,
+   "bid_share": 0.2022,
+   "share_basis": "usd",
+   "bid_share_usd": 0.2022,
+   "bid_share_qty": 0.4694,
+   "dominant_side": "ask",
+   "side_share": 0.7978,
+   "one_sided": false,
+   "full_bid_share_usd": 0.1568,
+   "full_total_usd": 230374.97,
+   "signal": true,
+   "min_notional": 50.0,
+   "threshold": 0.7,
+   "latency_ms": 571,
+   "game": "West Florida Argonauts @ Tarleton State Texans",
+   "side": "West Florida Argonauts",
+   "sport": "basketball_ncaab",
+   "commence_time": "2026-12-29T01:00:00Z",
+   "fair": 0.2603,
+   "source": "flag_feed",
+   "match": "matched_both_teams+side",
+   "candidate_is_yes_or_long": true,
+   "candidate_side_share": 0.2022,
+   "favors_candidate": false
+  }
+ ],
  "espn_latency_ms": {
-  "NCAAF": 1260,
-  "NCAAB": 709,
-  "NBA": 1135,
-  "NFL": 1018
+  "NCAAF": 1506,
+  "NCAAB": 802,
+  "NBA": 677,
+  "NFL": 979
  }
 }
