@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T20:58:42.138064+00:00",
+ "generated_at": "2026-12-28T21:00:39.792860+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "12:33 - 3rd Quarter",
+   "detail": "12:19 - 3rd Quarter",
    "period": 3,
-   "clock": "12:33",
+   "clock": "12:19",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Virginia Tech Hokies",
-   "down_distance": "1st & 10 at VT 6",
-   "last_play": "(12:43) #46 J.Wagenseller punt 58 yards to the VT06",
-   "last_play_id": "401874423381",
+   "down_distance": "2nd & 8 at VT 8",
+   "last_play": "(12:31) Shotgun #16 J.Overton, Jr. rush middle for 2 yards gain to the VT08 (#52 K.Harris-Miller; #13 C.Williams). #52 K.Harris-Miller injured on the play",
+   "last_play_id": "401874423385",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1042,
-    "awayWinPercentage": 0.8958,
-    "secondsLeft": 1653
+    "homeWinPercentage": 0.0979,
+    "awayWinPercentage": 0.9021,
+    "secondsLeft": 1639
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "12:33 - 3rd Quarter",
    "possession": "Virginia Tech Hokies",
    "last_play": "(12:43) #46 J.Wagenseller punt 58 yards to the VT06"
+  },
+  {
+   "ts": "2026-12-28T21:00:39.781001+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "12:19 - 3rd Quarter",
+   "possession": "Virginia Tech Hokies",
+   "last_play": "(12:31) Shotgun #16 J.Overton, Jr. rush middle for 2 yards gain to the VT08 (#52 K.Harris-Miller; #13 C.Williams). #52 K.Harris-Miller injured on the play"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 780,
-  "NCAAB": 640,
-  "NBA": 622,
-  "NFL": 1280
+  "NCAAF": 1432,
+  "NCAAB": 631,
+  "NBA": 682,
+  "NFL": 808
  }
 }
