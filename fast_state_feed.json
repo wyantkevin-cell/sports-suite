@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T23:06:42.852519+00:00",
+ "generated_at": "2026-12-28T23:08:44.105882+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "7:22 - 2nd Quarter",
+   "detail": "5:34 - 2nd Quarter",
    "period": 2,
-   "clock": "7:22",
+   "clock": "5:34",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Duke Blue Devils",
-   "down_distance": "3rd & 1 at ARIZ 9",
-   "last_play": "(07:23) Shotgun #10 D.Mahan rush left for 7 yards gain to the ARIZ09 (#30 X.Hiler), out of bounds",
-   "last_play_id": "401915453242",
+   "down_distance": "2nd & Goal at ARIZ 7",
+   "last_play": "(05:40) Shotgun #10 D.Mahan pass incomplete short left to #20 N.Sheppard thrown to ARIZ13 QB hurried by #16 E.Roussaw Jr.",
+   "last_play_id": "401915453254",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4603,
-    "awayWinPercentage": 0.5397000000000001,
-    "secondsLeft": 2242
+    "homeWinPercentage": 0.4615,
+    "awayWinPercentage": 0.5385,
+    "secondsLeft": 2134
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T23:02:44.661287+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "9:36 - 2nd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(09:40) Shotgun #24 Q.Craig rush middle for 3 yards gain to the ARIZ05 (#24 B.Gompers)"
-  },
   {
    "ts": "2026-12-28T23:04:42.660074+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "7:22 - 2nd Quarter",
    "possession": "Duke Blue Devils",
    "last_play": "(07:23) Shotgun #10 D.Mahan rush left for 7 yards gain to the ARIZ09 (#30 X.Hiler), out of bounds"
+  },
+  {
+   "ts": "2026-12-28T23:08:44.102836+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "5:34 - 2nd Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(05:40) Shotgun #10 D.Mahan pass incomplete short left to #20 N.Sheppard thrown to ARIZ13 QB hurried by #16 E.Roussaw Jr."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1389,
-  "NCAAB": 1478,
-  "NBA": 893,
-  "NFL": 1801
+  "NCAAF": 1189,
+  "NCAAB": 2351,
+  "NBA": 1840,
+  "NFL": 2871
  }
 }
