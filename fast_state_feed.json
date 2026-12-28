@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T01:52:41.876700+00:00",
+ "generated_at": "2026-12-28T01:54:41.656182+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910201",
    "name": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "3:24 - 3rd Quarter",
+   "detail": "2:37 - 3rd Quarter",
    "period": 3,
-   "clock": "3:24",
+   "clock": "2:37",
    "teams": [
     {
      "name": "Detroit Pistons",
@@ -20,15 +20,15 @@
     {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "score": 54,
+     "score": 56,
      "home_away": "away",
      "id": "22"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Pistons Full timeout",
-   "last_play_id": "401910201536",
+   "last_play": "Scoot Henderson personal foul",
+   "last_play_id": "401910201549",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -60,8 +60,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Spurs Full timeout",
-   "last_play_id": "401910202535",
+   "last_play": "Devin Vassell enters the game for Tobias Harris",
+   "last_play_id": "401910202541",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -72,14 +72,14 @@
    "sport": "NBA",
    "espn_id": "401910203",
    "name": "Indiana Pacers at Denver Nuggets",
-   "detail": "7:03 - 2nd Quarter",
+   "detail": "6:35 - 2nd Quarter",
    "period": 2,
-   "clock": "7:03",
+   "clock": "6:35",
    "teams": [
     {
      "name": "Denver Nuggets",
      "abbr": "DEN",
-     "score": 40,
+     "score": 41,
      "home_away": "home",
      "id": "7"
     },
@@ -93,26 +93,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Cameron Johnson defensive rebound",
-   "last_play_id": "401910203225",
+   "last_play": "Cameron Johnson makes technical free throw",
+   "last_play_id": "401910203232",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.893,
-    "awayWinPercentage": 0.10699999999999998
+    "homeWinPercentage": 0.905,
+    "awayWinPercentage": 0.09499999999999997
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910204",
    "name": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "7:35 - 1st Quarter",
+   "detail": "6:25 - 1st Quarter",
    "period": 1,
-   "clock": "7:35",
+   "clock": "6:25",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 11,
+     "score": 13,
      "home_away": "home",
      "id": "9"
     },
@@ -126,12 +126,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(07:35) [Timberwolves] COACH'S CHALLENGE (CALL OVERTURNED) [Timberwolves] retain their timeout",
-   "last_play_id": "40191020449",
+   "last_play": "Jonathan Kuminga offensive foul turnover",
+   "last_play_id": "40191020472",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.417,
-    "awayWinPercentage": 0.583
+    "homeWinPercentage": 0.502,
+    "awayWinPercentage": 0.498
    }
   },
   {
@@ -170,86 +170,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T01:48:40.626013+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Detroit Pistons",
-   "team": "Detroit Pistons",
-   "from": 78,
-   "to": 81,
-   "detail": "4:19 - 3rd Quarter",
-   "last_play": "Ausar Thompson defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T01:48:40.626046+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "4:19 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Ausar Thompson defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T01:48:40.626052+00:00",
-   "type": "score",
-   "game": "Atlanta Hawks at San Antonio Spurs",
-   "team": "San Antonio Spurs",
-   "from": 103,
-   "to": 104,
-   "detail": "11:00 - 4th Quarter",
-   "last_play": "Zuby Ejiofor personal foul"
-  },
-  {
-   "ts": "2026-12-28T01:48:40.626056+00:00",
-   "type": "play",
-   "game": "Atlanta Hawks at San Antonio Spurs",
-   "detail": "11:00 - 4th Quarter",
-   "possession": null,
-   "last_play": "Zuby Ejiofor personal foul"
-  },
-  {
-   "ts": "2026-12-28T01:48:40.626059+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "detail": "9:36 - 2nd Quarter",
-   "possession": null,
-   "last_play": "T.J. McConnell defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T01:48:40.626063+00:00",
-   "type": "score",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "team": "Golden State Warriors",
-   "from": 3,
-   "to": 11,
-   "detail": "8:28 - 1st Quarter",
-   "last_play": "Jonathan Kuminga makes 10-foot pullup jump shot (LaMelo Ball assists)"
-  },
-  {
-   "ts": "2026-12-28T01:48:40.626065+00:00",
-   "type": "score",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "team": "Minnesota Timberwolves",
-   "from": 5,
-   "to": 7,
-   "detail": "8:28 - 1st Quarter",
-   "last_play": "Jonathan Kuminga makes 10-foot pullup jump shot (LaMelo Ball assists)"
-  },
-  {
-   "ts": "2026-12-28T01:48:40.626067+00:00",
-   "type": "play",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "8:28 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jonathan Kuminga makes 10-foot pullup jump shot (LaMelo Ball assists)"
-  },
-  {
-   "ts": "2026-12-28T01:48:40.626071+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "8:00 - 1st Quarter",
-   "possession": "Jacksonville Jaguars",
-   "last_play": " (Shotgun) B.Tuten right tackle to DAL 29 for 4 yards (S.James)."
-  },
   {
    "ts": "2026-12-28T01:50:41.494471+00:00",
    "type": "score",
@@ -429,14 +349,76 @@
    "detail": "4:45 - 1st Quarter",
    "possession": "Jacksonville Jaguars",
    "last_play": "Official Timeout at 04:45."
+  },
+  {
+   "ts": "2026-12-28T01:54:41.653851+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "team": "Portland Trail Blazers",
+   "from": 54,
+   "to": 56,
+   "detail": "2:37 - 3rd Quarter",
+   "last_play": "Scoot Henderson personal foul"
+  },
+  {
+   "ts": "2026-12-28T01:54:41.653879+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "detail": "2:37 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Scoot Henderson personal foul"
+  },
+  {
+   "ts": "2026-12-28T01:54:41.653886+00:00",
+   "type": "play",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "detail": "8:58 - 4th Quarter",
+   "possession": null,
+   "last_play": "Devin Vassell enters the game for Tobias Harris"
+  },
+  {
+   "ts": "2026-12-28T01:54:41.653889+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Denver Nuggets",
+   "team": "Denver Nuggets",
+   "from": 40,
+   "to": 41,
+   "detail": "6:35 - 2nd Quarter",
+   "last_play": "Cameron Johnson makes technical free throw"
+  },
+  {
+   "ts": "2026-12-28T01:54:41.653893+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Denver Nuggets",
+   "detail": "6:35 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Cameron Johnson makes technical free throw"
+  },
+  {
+   "ts": "2026-12-28T01:54:41.653895+00:00",
+   "type": "score",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 11,
+   "to": 13,
+   "detail": "6:25 - 1st Quarter",
+   "last_play": "Jonathan Kuminga offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-28T01:54:41.653898+00:00",
+   "type": "play",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "detail": "6:25 - 1st Quarter",
+   "possession": null,
+   "last_play": "Jonathan Kuminga offensive foul turnover"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 884,
-  "NCAAB": 627,
-  "NBA": 685,
-  "NFL": 990
+  "NCAAF": 1073,
+  "NCAAB": 671,
+  "NBA": 858,
+  "NFL": 744
  }
 }
