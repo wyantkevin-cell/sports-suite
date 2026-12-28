@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T23:24:43.615635+00:00",
+ "generated_at": "2026-12-28T23:26:42.368682+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "2:00 - 2nd Quarter",
+   "detail": "1:24 - 2nd Quarter",
    "period": 2,
-   "clock": "2:00",
+   "clock": "1:24",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Arizona Wildcats",
-   "down_distance": "1st & 10 at DUKE 38",
-   "last_play": "(02:28) Shotgun #1 N.Fifita pass complete deep right to #18 B.Phelps caught at DUKE38, for 21 yards to the DUKE38, out of bounds at DUKE38, 1ST DOWN",
-   "last_play_id": "401915453296",
+   "down_distance": "1st & 10 at DUKE 24",
+   "last_play": "(01:29) No Huddle-Shotgun #1 N.Fifita pass complete short right to #17 I.Mizell caught at DUKE26, for 5 yards to the DUKE24 (#30 W.Felder Jr.), out of bounds, 1ST DOWN",
+   "last_play_id": "401915453308",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6577,
-    "awayWinPercentage": 0.34230000000000005,
-    "secondsLeft": 1939
+    "homeWinPercentage": 0.6852,
+    "awayWinPercentage": 0.31479999999999997,
+    "secondsLeft": 1886
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T23:20:44.776396+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "3:38 - 2nd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(03:47) Shotgun #1 N.Fifita pass complete short right to #20 C.Smith caught at ARIZ10, for 8 yards to the ARIZ20 (#0 D.Flowers)"
-  },
   {
    "ts": "2026-12-28T23:22:45.824238+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "2:00 - 2nd Quarter",
    "possession": "Arizona Wildcats",
    "last_play": "(02:28) Shotgun #1 N.Fifita pass complete deep right to #18 B.Phelps caught at DUKE38, for 21 yards to the DUKE38, out of bounds at DUKE38, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-28T23:26:42.360501+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "1:24 - 2nd Quarter",
+   "possession": "Arizona Wildcats",
+   "last_play": "(01:29) No Huddle-Shotgun #1 N.Fifita pass complete short right to #17 I.Mizell caught at DUKE26, for 5 yards to the DUKE24 (#30 W.Felder Jr.), out of bounds, 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1839,
-  "NCAAB": 1343,
-  "NBA": 1128,
-  "NFL": 1076
+  "NCAAF": 1311,
+  "NCAAB": 615,
+  "NBA": 1153,
+  "NFL": 973
  }
 }
