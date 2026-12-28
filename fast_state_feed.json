@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T23:34:42.965396+00:00",
+ "generated_at": "2026-12-28T23:36:41.239714+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "0:23 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "0:23",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -25,27 +25,19 @@
      "id": "150"
     }
    ],
-   "possession": "Duke Blue Devils",
-   "down_distance": "3rd & 2 at DUKE 10",
-   "last_play": "(00:25) Shotgun #20 N.Sheppard rush middle for 9 yards gain to the DUKE10 ()",
-   "last_play_id": "401915453343",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "End of Half.",
+   "last_play_id": "401915453350",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6951,
-    "awayWinPercentage": 0.30489999999999995,
-    "secondsLeft": 1823
+    "homeWinPercentage": 0.694,
+    "awayWinPercentage": 0.30600000000000005,
+    "secondsLeft": 1800
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T23:30:46.599894+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "0:38 - 2nd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(00:38) Shotgun #1 N.Fifita pass incomplete short middle thrown to DUKE05 broken up by #9 C.Ojarikre"
-  },
   {
    "ts": "2026-12-28T23:32:41.797671+00:00",
    "type": "score",
@@ -71,14 +63,22 @@
    "detail": "0:23 - 2nd Quarter",
    "possession": "Duke Blue Devils",
    "last_play": "(00:25) Shotgun #20 N.Sheppard rush middle for 9 yards gain to the DUKE10 ()"
+  },
+  {
+   "ts": "2026-12-28T23:36:41.225668+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of Half."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1727,
-  "NCAAB": 1261,
-  "NBA": 1231,
-  "NFL": 1197
+  "NCAAF": 1687,
+  "NCAAB": 930,
+  "NBA": 913,
+  "NFL": 930
  }
 }
