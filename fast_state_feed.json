@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T19:30:39.325854+00:00",
+ "generated_at": "2026-12-28T19:32:42.329042+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "4:02 - 1st Quarter",
+   "detail": "1:59 - 1st Quarter",
    "period": 1,
-   "clock": "4:02",
+   "clock": "1:59",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -26,36 +26,18 @@
     }
    ],
    "possession": "Army Black Knights",
-   "down_distance": "3rd & 9 at ARMY 26",
-   "last_play": "(04:06) Shotgun #7 G.Nwawuihe rush middle for 1 yard gain to the Army26 (#56 D.Jennings; #45 E.Mensah)",
-   "last_play_id": "401874423111",
+   "down_distance": "1st & 10 at ARMY 38",
+   "last_play": "(02:47) #3 C.Hellums rush middle for 4 yards gain to the Army38 (#3 K.Spencer), 1ST DOWN",
+   "last_play_id": "401874423119",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5924,
-    "awayWinPercentage": 0.40759999999999996,
-    "secondsLeft": 2942
+    "homeWinPercentage": 0.5456,
+    "awayWinPercentage": 0.4544,
+    "secondsLeft": 2863
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T19:26:40.412408+00:00",
-   "type": "score",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "team": "Virginia Tech Hokies",
-   "from": 0,
-   "to": 7,
-   "detail": "4:49 - 1st Quarter",
-   "last_play": "(J. Love KICK)"
-  },
-  {
-   "ts": "2026-12-28T19:26:40.412441+00:00",
-   "type": "play",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "4:49 - 1st Quarter",
-   "possession": null,
-   "last_play": "(J. Love KICK)"
-  },
   {
    "ts": "2026-12-28T19:30:39.325204+00:00",
    "type": "play",
@@ -63,14 +45,22 @@
    "detail": "4:02 - 1st Quarter",
    "possession": "Army Black Knights",
    "last_play": "(04:06) Shotgun #7 G.Nwawuihe rush middle for 1 yard gain to the Army26 (#56 D.Jennings; #45 E.Mensah)"
+  },
+  {
+   "ts": "2026-12-28T19:32:42.275945+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "1:59 - 1st Quarter",
+   "possession": "Army Black Knights",
+   "last_play": "(02:47) #3 C.Hellums rush middle for 4 yards gain to the Army38 (#3 K.Spencer), 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1016,
-  "NCAAB": 552,
-  "NBA": 583,
-  "NFL": 1005
+  "NCAAF": 1292,
+  "NCAAB": 696,
+  "NBA": 708,
+  "NFL": 1090
  }
 }
