@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T22:48:46.148246+00:00",
+ "generated_at": "2026-12-28T22:50:46.519504+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "End of 1st Quarter",
-   "period": 1,
-   "clock": "0:00",
+   "detail": "14:15 - 2nd Quarter",
+   "period": 2,
+   "clock": "14:15",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Arizona Wildcats",
-   "down_distance": "3rd & 8 at ARIZ 36",
-   "last_play": "End of 1st quarter.",
-   "last_play_id": "401915453167",
+   "down_distance": "4th & 18 at ARIZ 26",
+   "last_play": "(14:59) Shotgun #1 N.Fifita sacked for loss of 10 yards to the ARIZ26 (#95 P.Watson)",
+   "last_play_id": "401915453171",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.614,
-    "awayWinPercentage": 0.386,
-    "secondsLeft": 2700
+    "homeWinPercentage": 0.5765,
+    "awayWinPercentage": 0.4235,
+    "secondsLeft": 2693
    }
   }
  ],
@@ -45,14 +45,22 @@
    "detail": "End of 1st Quarter",
    "possession": "Arizona Wildcats",
    "last_play": "End of 1st quarter."
+  },
+  {
+   "ts": "2026-12-28T22:50:46.513294+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "14:15 - 2nd Quarter",
+   "possession": "Arizona Wildcats",
+   "last_play": "(14:59) Shotgun #1 N.Fifita sacked for loss of 10 yards to the ARIZ26 (#95 P.Watson)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1610,
-  "NCAAB": 2689,
-  "NBA": 2120,
-  "NFL": 1208
+  "NCAAF": 2516,
+  "NCAAB": 1654,
+  "NBA": 2079,
+  "NFL": 2088
  }
 }
