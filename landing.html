@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>thesimsays — Build your own model.</title>
+<meta name="description" content="thesimsays: build your own basketball model from forward-tested buckets. Not yet launched — proof gate not met. Sample data only.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06090a; --bg2:#0a0f10; --panel:#0d1415; --panel2:#10191a;
+  --line:#1d2b2c; --line2:#2a3d3e;
+  --ink:#f2f7f4; --muted:#9db3ad; --faint:#6d837d;
+  --teal:#00e5c7; --teal-dim:#0a3d36; --lime:#c6f135; --lime-ink:#16210a;
+  --amber:#ffb454; --red:#ff7a6b;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));-webkit-font-smoothing:antialiased}
+::selection{background:var(--lime);color:var(--lime-ink)}
+a{color:inherit}
+button{font:inherit;cursor:pointer;min-height:40px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+@media(min-width:760px){.wrap{padding:0 32px}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(720px 420px at 85% -10%,rgba(0,229,199,.14),transparent 60%),
+    radial-gradient(560px 380px at -10% 110%,rgba(198,241,53,.09),transparent 60%),
+    linear-gradient(var(--bg2),var(--bg))}
+.hero::before{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(0,229,199,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,199,.045) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(900px 560px at 50% 0%,#000 30%,transparent 100%)}
+.hero-in{position:relative;display:grid;gap:40px;padding-top:56px;padding-bottom:64px}
+@media(min-width:960px){.hero-in{grid-template-columns:1.05fr .95fr;align-items:center;padding-top:84px;padding-bottom:92px}}
+.hero h1{font-size:clamp(2.6rem,7.2vw,4.9rem);line-height:.98;letter-spacing:-.035em;font-weight:900;margin:18px 0 20px}
+.hero h1 .hl{color:var(--teal)}
+.hero h1 .hl2{color:var(--lime)}
+.lede{font-size:clamp(1.05rem,2.4vw,1.25rem);color:var(--muted);max-width:34rem;margin:0 0 28px}
+.lede strong{color:var(--ink)}
+.gate-strip{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:"IBM Plex Mono",monospace;font-size:.78rem;
+  border:1px solid var(--line2);background:rgba(13,20,21,.8);border-radius:12px;padding:10px 14px;color:var(--muted)}
+.gate-strip b{color:var(--amber);font-weight:600}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;border-radius:14px;
+  padding:14px 22px;border:1px solid transparent;font-size:1rem;min-height:52px}
+.btn-lime{background:var(--lime);color:var(--lime-ink)}
+.btn-lime:hover{background:#d4f75e}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+.hero-note{color:var(--faint);font-size:.88rem;max-width:32rem;margin:0}
+
+/* hero panel */
+.stack-panel{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line2);border-radius:22px;padding:20px;
+  box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.stack-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.stack-head .t{font-weight:800;letter-spacing:-.01em}
+.sample-tag{font-family:"IBM Plex Mono",monospace;font-size:.64rem;font-weight:600;letter-spacing:.13em;color:var(--amber);
+  border:1px dashed #5a471e;padding:4px 8px;border-radius:999px;white-space:nowrap}
+.stack-sub{color:var(--faint);font-size:.84rem;margin:0 0 14px}
+.chart-box{background:#08100f;border:1px solid var(--line);border-radius:14px;padding:12px 12px 6px}
+.chart-box svg{display:block;width:100%;height:auto}
+.chart-cap{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:.68rem;color:var(--faint);padding:6px 2px 4px}
+.mini-buckets{display:grid;gap:8px;margin-top:14px}
+.mini-bucket{display:flex;align-items:center;gap:10px;background:#0a1213;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:.9rem}
+.mini-bucket .sw{width:10px;height:10px;border-radius:3px;flex:none}
+.mini-bucket .nm{font-weight:700}
+.mini-bucket .lg{color:var(--faint);font-size:.8rem}
+.mini-bucket .val{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:.84rem;color:var(--teal)}
+.mini-bucket.off{opacity:.45}
+.mini-bucket.off .val{color:var(--faint)}
+
+/* ticker */
+.ticker{border-bottom:1px solid var(--line);background:#080d0e;overflow:hidden}
+.ticker-in{display:flex;gap:34px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;font-family:"IBM Plex Mono",monospace;font-size:.76rem;color:var(--faint);letter-spacing:.06em}
+.ticker-in b{color:var(--muted);font-weight:600}
+.ticker-in .up{color:var(--teal)}
+
+/* ---------- sections ---------- */
+section{padding:72px 0}
+@media(max-width:640px){section{padding:52px 0}}
+.sec-head{max-width:44rem;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.9rem,4.6vw,2.9rem);letter-spacing:-.03em;line-height:1.05;font-weight:900;margin:0 0 14px}
+.sec-head h2 .hl{color:var(--teal)}
+.sec-head p{color:var(--muted);font-size:1.05rem;margin:0}
+.sec-num{font-family:"IBM Plex Mono",monospace;color:var(--teal);font-size:.82rem;font-weight:600;display:block;margin-bottom:12px}
+
+/* how it works */
+.steps{display:grid;gap:0;border-top:1px solid var(--line)}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{padding:26px 22px 26px 0;border-bottom:1px solid var(--line)}
+@media(min-width:860px){.step{border-bottom:none;border-right:1px solid var(--line);padding:28px 28px 8px}.step:first-child{padding-left:0}.step:last-child{border-right:none}}
+.step .n{font-family:"IBM Plex Mono",monospace;font-size:2rem;font-weight:600;color:var(--teal-dim);-webkit-text-stroke:1px var(--teal);color:transparent}
+.step h3{margin:10px 0 8px;font-size:1.2rem;letter-spacing:-.01em}
+.step p{color:var(--muted);margin:0;font-size:.97rem}
+
+/* ---------- builder ---------- */
+.builder-sec{background:linear-gradient(180deg,var(--bg),#081110 30%,var(--bg));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.filter-btn{background:var(--panel);color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:10px 18px;font-weight:700;font-size:.92rem}
+.filter-btn[aria-pressed="true"]{background:var(--teal);color:#04231d;border-color:var(--teal)}
+.builder-grid{display:grid;gap:22px;align-items:start}
+@media(min-width:1020px){.builder-grid{grid-template-columns:1fr 360px}}
+.bucket-grid{display:grid;gap:14px}
+@media(min-width:640px){.bucket-grid{grid-template-columns:1fr 1fr}}
+.bucket-card{text-align:left;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px;color:var(--ink);
+  transition:border-color .15s,background .15s;position:relative}
+.bucket-card:hover{border-color:var(--line2)}
+.bucket-card[aria-pressed="true"]{border-color:var(--teal);background:linear-gradient(180deg,#0d1d1b,var(--panel))}
+.bucket-card .top{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.league-tag{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;letter-spacing:.1em;color:var(--teal);
+  background:var(--teal-dim);padding:4px 8px;border-radius:6px}
+.bucket-card .check{margin-left:auto;width:26px;height:26px;border-radius:8px;border:1.5px solid var(--line2);display:grid;place-items:center;
+  font-size:.85rem;color:transparent;flex:none}
+.bucket-card[aria-pressed="true"] .check{background:var(--lime);border-color:var(--lime);color:var(--lime-ink);font-weight:900}
+.bucket-card h3{margin:0 0 4px;font-size:1.08rem;letter-spacing:-.01em}
+.bucket-card .desc{color:var(--muted);font-size:.88rem;margin:0 0 14px;min-height:2.6em}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;border-top:1px solid var(--line);padding-top:12px}
+.stat .k{font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.1em;color:var(--faint);display:block}
+.stat .v{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.98rem}
+.stat .v.pos{color:var(--teal)}
+.gate-flag{margin-top:12px;font-size:.78rem;color:var(--amber);font-family:"IBM Plex Mono",monospace}
+.gate-flag.ok{color:var(--faint)}
+
+/* model panel */
+.model-panel{background:linear-gradient(180deg,#0e1a19,var(--panel));border:1px solid var(--line2);border-radius:22px;padding:22px;position:sticky;top:84px}
+@media(max-width:1019px){.model-panel{position:static}}
+.model-panel h3{margin:0;font-size:1.25rem;letter-spacing:-.01em}
+.model-panel .sub{color:var(--faint);font-size:.85rem;margin:4px 0 18px}
+.big-roi{font-family:"IBM Plex Mono",monospace;font-size:3rem;font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--lime)}
+.big-roi small{font-size:.8rem;color:var(--faint);letter-spacing:.08em;display:block;margin-top:6px}
+.model-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.model-stats .cell{background:#0a1213;border:1px solid var(--line);border-radius:12px;padding:12px}
+.model-stats .k{font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.1em;color:var(--faint);display:block;margin-bottom:3px}
+.model-stats .v{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px;padding:0;list-style:none}
+.chips li{display:inline-flex;align-items:center;gap:6px;background:var(--teal-dim);color:#b8fff2;border-radius:999px;
+  padding:5px 6px 5px 11px;font-size:.82rem;font-weight:600}
+.chips button{background:rgba(0,0,0,.35);border:none;color:#fff;width:24px;height:24px;min-height:24px;border-radius:50%;font-size:.8rem;line-height:1;padding:0}
+.empty-model{color:var(--muted);border:1px dashed var(--line2);border-radius:12px;padding:16px;font-size:.92rem}
+.model-warn{font-size:.84rem;color:var(--amber);background:#1d170b;border:1px solid #4a3a1c;border-radius:12px;padding:11px 13px;margin:0 0 14px}
+.reset-btn{width:100%;background:transparent;border:1px solid var(--line2);color:var(--muted);border-radius:12px;padding:12px;font-weight:700}
+.reset-btn:hover{color:var(--ink);border-color:var(--teal)}
+.sample-note{font-size:.8rem;color:var(--faint);margin:14px 0 0}
+
+/* ---------- transparency ---------- */
+.metric-grid{display:grid;gap:14px}
+@media(min-width:860px){.metric-grid{grid-template-columns:repeat(3,1fr)}}
+.metric{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.metric .abbr{font-family:"IBM Plex Mono",monospace;font-size:1.6rem;font-weight:600;color:var(--teal)}
+.metric h3{margin:6px 0 8px;font-size:1.12rem}
+.metric p{color:var(--muted);margin:0;font-size:.95rem}
+.metric .formula{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--lime);background:#0a1213;border:1px solid var(--line);
+  border-radius:10px;padding:10px 12px;margin-top:16px;overflow-wrap:anywhere}
+.pct-visual{margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.pct-visual h3{margin:0 0 6px}
+.pct-visual p{color:var(--muted);margin:0 0 18px;max-width:46rem}
+.pct-bar{position:relative;height:14px;border-radius:999px;background:linear-gradient(90deg,#3a2b2b,#3d3a22 45%,var(--teal-dim) 75%,var(--teal))}
+.pct-marker{position:absolute;top:-7px;width:3px;height:28px;background:var(--lime);border-radius:2px}
+.pct-marker::after{content:attr(data-label);position:absolute;top:-24px;left:50%;transform:translateX(-50%);white-space:nowrap;
+  font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--lime)}
+.pct-scale{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--faint);margin-top:10px}
+.honesty{display:grid;gap:14px;margin-top:14px}
+@media(min-width:860px){.honesty{grid-template-columns:1fr 1fr}}
+.honesty .box{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:#0a0f10}
+.honesty h3{margin:0 0 8px;font-size:1.05rem}
+.honesty p{color:var(--muted);margin:0;font-size:.95rem}
+.honesty .no{color:var(--red)} .honesty .yes{color:var(--lime)}
+
+/* ---------- proof gate ---------- */
+.gate-sec{background:#0a0f10;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gate-grid{display:grid;gap:28px;align-items:start}
+@media(min-width:960px){.gate-grid{grid-template-columns:1fr 1fr}}
+.gate-card{background:var(--panel);border:1px solid #4a3a1c;border-radius:22px;padding:26px}
+.gate-status{display:inline-flex;align-items:center;gap:9px;font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.82rem;
+  color:var(--amber);letter-spacing:.08em;margin-bottom:18px}
+.gate-status .pulse{width:10px;height:10px;border-radius:50%;background:var(--amber)}
+.gate-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.gate-list li{display:flex;gap:14px;padding:15px 0;border-top:1px solid var(--line);align-items:flex-start}
+.gate-list li:first-child{border-top:none;padding-top:2px}
+.gate-box{width:26px;height:26px;flex:none;border:1.5px solid var(--line2);border-radius:8px;display:grid;place-items:center;color:var(--faint);font-size:.8rem;margin-top:1px}
+.gate-list b{display:block}
+.gate-list span{color:var(--muted);font-size:.92rem}
+.gate-copy p{color:var(--muted);font-size:1.02rem}
+.gate-copy p strong{color:var(--ink)}
+.gate-quote{font-size:clamp(1.4rem,3.4vw,2rem);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin:0 0 18px}
+.gate-quote .hl{color:var(--amber)}
+
+/* ---------- pricing ---------- */
+.tier-grid{display:grid;gap:16px;align-items:stretch}
+@media(min-width:920px){.tier-grid{grid-template-columns:repeat(3,1fr)}}
+.tier{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.tier.featured{border-color:var(--teal);background:linear-gradient(180deg,#0d201d,var(--panel))}
+.tier .tag{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.13em;color:var(--teal);font-weight:600}
+.tier h3{font-size:1.7rem;margin:8px 0 4px;letter-spacing:-.02em}
+.tier .who{color:var(--muted);font-size:.94rem;margin:0 0 20px}
+.price{font-family:"IBM Plex Mono",monospace;font-size:1.5rem;font-weight:600}
+.price small{font-size:.8rem;color:var(--faint)}
+.tier ul{list-style:none;margin:20px 0 26px;padding:0;display:grid;gap:11px;color:var(--muted);font-size:.96rem}
+.tier li{display:flex;gap:10px}
+.tier li::before{content:"→";color:var(--lime);font-weight:800;flex:none}
+.tier li.off{color:var(--faint)} .tier li.off::before{content:"—";color:var(--faint)}
+.tier .btn{margin-top:auto;width:100%}
+.btn[disabled]{background:#141d1e;color:var(--faint);border:1px solid var(--line);cursor:not-allowed}
+.pricing-note{color:var(--faint);font-size:.9rem;margin-top:18px;max-width:46rem}
+
+/* ---------- waitlist / faq ---------- */
+.waitlist{background:linear-gradient(135deg,#0d201d,#0a0f10 60%);border:1px solid var(--teal-dim);border-radius:24px;padding:34px}
+@media(max-width:640px){.waitlist{padding:24px}}
+.waitlist h2{font-size:clamp(1.7rem,4.4vw,2.5rem);letter-spacing:-.03em;margin:0 0 10px}
+.waitlist p{color:var(--muted);max-width:38rem;margin:0 0 22px}
+.wl-form{display:flex;gap:10px;flex-wrap:wrap}
+.wl-form input{flex:1 1 260px;background:#08100f;border:1px solid var(--line2);border-radius:14px;color:var(--faint);
+  padding:15px 17px;font:inherit;min-height:52px}
+.faq{display:grid;gap:10px;margin-top:10px}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:4px 20px}
+.faq summary{cursor:pointer;font-weight:800;padding:16px 0;min-height:52px;display:flex;align-items:center}
+.faq details p{color:var(--muted);margin:0 0 18px}
+
+/* pricing: two cards */
+@media(min-width:920px){.tier-grid.two{grid-template-columns:1fr 1fr;max-width:880px}}
+.tier .price{font-size:2.6rem;line-height:1}
+.tier .price small{font-size:.85rem}
+.legal-note{margin-top:44px;border:1px solid #4a3a1c;background:#14100a;border-radius:16px;padding:20px 22px;color:#e8d5ae;font-size:.92rem}
+.legal-note b{color:var(--amber)}
+.legal-note p{margin:0 0 10px}.legal-note p:last-child{margin:0}
+</style>
+</head>
+<body>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="preview-pill">COMING SOON — NOT YET FOR SALE · SAMPLE DATA ONLY</span>
+      <h1>Don’t buy picks.<br><span class="hl">Build your</span> <span class="hl2">own model.</span></h1>
+      <p class="lede">thesimsays will list <strong>forward-tested betting buckets</strong> — each with its ROI, CLV and exact percentile on the label — and let you stack the ones you trust into <strong>your</strong> daily model. Only buckets that clear the proof gate get listed. No tout. No lock of the day. Just the sim, and what it says.</p>
+      <div class="cta-row">
+        <a class="btn btn-lime" href="#builder">Try the builder demo ↓</a>
+        <a class="btn btn-ghost" href="#gate">See the proof gate</a>
+      </div>
+      <div class="gate-strip"><span>LAUNCH GATE</span><b>n ≥ 100 forward graded</b><span>·</span><b>ROI &gt; 0 after fees</b><span>· not met yet — nothing is for sale</span></div>
+      <p class="hero-note" style="margin-top:18px">Every number on this page is sample data for illustration — not a record, not a pick, not a promise. Nothing is for sale until the proof gate below is met.</p>
+    </div>
+
+    <div class="stack-panel" aria-label="Sample model stack illustration">
+      <div class="stack-head">
+        <span class="t">Your model stack</span>
+        <span class="sample-tag">SAMPLE DATA</span>
+      </div>
+      <p class="stack-sub">Illustrative cumulative curve for a hand-built bucket stack. Shape only — not performance.</p>
+      <div class="chart-box">
+        <svg viewBox="0 0 520 190" role="img" aria-label="Sample cumulative ROI curve illustration">
+          <defs><linearGradient id="fillg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#00e5c7" stop-opacity=".32"/><stop offset="1" stop-color="#00e5c7" stop-opacity="0"/>
+          </linearGradient></defs>
+          <g stroke="#1d2b2c" stroke-width="1">
+            <line x1="0" y1="48" x2="520" y2="48"/><line x1="0" y1="96" x2="520" y2="96"/><line x1="0" y1="144" x2="520" y2="144"/>
+          </g>
+          <line x1="0" y1="132" x2="520" y2="132" stroke="#3a4a4b" stroke-dasharray="5 5"/>
+          <path d="M0,132 L52,126 L104,134 L156,112 L208,118 L260,94 L312,102 L364,76 L416,84 L468,52 L520,38 L520,190 L0,190 Z" fill="url(#fillg)"/>
+          <path d="M0,132 L52,126 L104,134 L156,112 L208,118 L260,94 L312,102 L364,76 L416,84 L468,52 L520,38" fill="none" stroke="#00e5c7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+          <circle cx="520" cy="38" r="5" fill="#c6f135"/>
+        </svg>
+        <div class="chart-cap"><span>FORWARD GRADED →</span><span>BREAK-EVEN - -</span><span>SAMPLE</span></div>
+      </div>
+      <div class="mini-buckets">
+        <div class="mini-bucket"><span class="sw" style="background:var(--teal)"></span><span><span class="nm">Sample Bucket B</span> <span class="lg">Women’s</span></span><span class="val">in stack</span></div>
+        <div class="mini-bucket"><span class="sw" style="background:var(--lime)"></span><span><span class="nm">Sample Bucket A</span> <span class="lg">NBA</span></span><span class="val">in stack</span></div>
+        <div class="mini-bucket off"><span class="sw" style="background:var(--faint)"></span><span><span class="nm">Sample Bucket E</span> <span class="lg">WNBA · below gate</span></span><span class="val">excluded</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="ticker" aria-hidden="true">
+  <div class="wrap ticker-in">
+    <span><b>BASKETBALL FIRST</b></span><span>NBA</span><span>MEN’S NCAA</span><span>WOMEN’S NCAA</span><span>WNBA</span>
+    <span>ROI <span class="up">IS THE METRIC</span></span><span>WIN RATE IS VANITY</span><span>LOSERS SHOWN TOO</span>
+  </div>
+</div>
+
+<!-- ================= HOW ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01 — THE IDEA</span>
+      <h2>Every tout sells picks. <span class="hl">Nobody sells the parts.</span></h2>
+      <p>A bucket is a repeatable situation the sim keeps finding value in — an edge band, a league, a signal. thesimsays publishes each bucket’s full forward record and lets you choose which ones make your model.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><h3>Browse the buckets</h3><p>Every listed bucket carries its forward ROI, CLV, sample size and exact percentile. If it hasn’t cleared the proof gate, it isn’t listed. Period.</p></div>
+      <div class="step"><span class="n">02</span><h3>Stack your model</h3><p>Pick the buckets you believe in — one league or all of them, favourites or underdogs. Your stack, your risk profile, your call.</p></div>
+      <div class="step"><span class="n">03</span><h3>Get your daily slate</h3><p>Each day your model produces its plays from your buckets, priced against the market, with the edge shown before you bet a cent.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BUILDER ================= -->
+<section class="builder-sec" id="builder">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02 — BUCKET BUILDER DEMO</span>
+      <h2>Try stacking buckets. <span class="hl">Sample data, real concept.</span></h2>
+      <p>Tap buckets to add or remove them and watch your model’s blended sample stats update. These buckets and numbers are invented for this preview — they are <strong>not</strong> real buckets, real records or real picks.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter sample buckets by league">
+      <button class="filter-btn" data-filter="all" aria-pressed="true">All leagues</button>
+      <button class="filter-btn" data-filter="NBA" aria-pressed="false">NBA</button>
+      <button class="filter-btn" data-filter="Men’s" aria-pressed="false">Men’s NCAA</button>
+      <button class="filter-btn" data-filter="Women’s" aria-pressed="false">Women’s NCAA</button>
+      <button class="filter-btn" data-filter="WNBA" aria-pressed="false">WNBA</button>
+    </div>
+
+    <div class="builder-grid">
+      <div class="bucket-grid" id="bucketGrid"></div>
+
+      <aside class="model-panel" aria-live="polite">
+        <div class="stack-head"><h3>Your model</h3><span class="sample-tag">SAMPLE</span></div>
+        <p class="sub">Blended from your selected sample buckets, weighted by graded sample size.</p>
+        <div id="modelBody"></div>
+        <button class="reset-btn" id="resetBtn" type="button">Reset demo stack</button>
+        <p class="sample-note">Illustrative arithmetic only. In the real product, overlapping plays across buckets would be de-duplicated before grading, and only gate-cleared buckets could be selected.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRANSPARENCY ================= -->
+<section id="transparency">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03 — TRANSPARENCY</span>
+      <h2>Three numbers on every bucket. <span class="hl">No hiding.</span></h2>
+      <p>Win–loss records flatter everyone. thesimsays grades buckets the way money actually moves — and publishes the losers alongside the winners.</p>
+    </div>
+
+    <div class="metric-grid">
+      <div class="metric">
+        <span class="abbr">ROI</span>
+        <h3>Forward return on investment</h3>
+        <p>Profit divided by amount wagered, after fees, on plays graded <em>after</em> the bucket was defined — never backtested into existence. Win rate is vanity; ROI is the metric.</p>
+        <div class="formula">ROI = profit after fees ÷ total wagered</div>
+      </div>
+      <div class="metric">
+        <span class="abbr">CLV</span>
+        <h3>Closing line value</h3>
+        <p>Did the price you got beat the price at tip-off? Consistently beating the close is the market admitting you were right early — the strongest early signal an edge is real.</p>
+        <div class="formula">CLV = your price vs closing price</div>
+      </div>
+      <div class="metric">
+        <span class="abbr">%ile</span>
+        <h3>Exact percentile</h3>
+        <p>Every bucket is ranked against every possible outcome of the same plays. A 25th-percentile bucket is losing to luck; a 90th-percentile bucket is beating almost all of it.</p>
+        <div class="formula">percentile vs all possible outcomes</div>
+      </div>
+    </div>
+
+    <div class="pct-visual">
+      <h3>Reading a percentile <span class="sample-tag">SAMPLE MARKER</span></h3>
+      <p>The marker below is illustrative. It shows how a bucket’s exact percentile would be displayed — where its actual result sits among every outcome those same plays could have produced.</p>
+      <div style="padding-top:30px">
+        <div class="pct-bar"><span class="pct-marker" style="left:82%" data-label="sample · 82nd %ile"></span></div>
+        <div class="pct-scale"><span>0th — worst outcomes</span><span>50th — break-even luck</span><span>100th — best outcomes</span></div>
+      </div>
+    </div>
+
+    <div class="honesty">
+      <div class="box"><h3><span class="yes">Shown, always</span></h3><p>Forward record, sample size, ROI after fees, CLV, exact percentile, walk-forward stability — including buckets that decayed, got retired, or never cleared the gate.</p></div>
+      <div class="box"><h3><span class="no">Never shown</span></h3><p>“Locks”, guaranteed winners, cherry-picked streaks, backtests dressed up as records, or a win–loss record with the prices quietly removed.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROOF GATE ================= -->
+<section class="gate-sec" id="gate">
+  <div class="wrap gate-grid">
+    <div class="gate-copy">
+      <span class="sec-num">04 — THE PROOF GATE</span>
+      <p class="gate-quote">We don’t sell anything until the sim <span class="hl">proves it forward.</span></p>
+      <p>Most pick sellers launch first and find out later — with your money. thesimsays is being built in the open, but <strong>the product launches only after the model clears a public gate</strong>: at least 100 forward-graded plays with ROI above zero after fees.</p>
+      <p>Until then this page is a preview of the concept and demo. <strong>No picks are being sold, no subscriptions are open, and no result on this page is a real record.</strong></p>
+    </div>
+    <div class="gate-card">
+      <span class="gate-status"><span class="pulse"></span>STATUS: PRE-LAUNCH · GATE NOT YET MET</span>
+      <ul class="gate-list">
+        <li><span class="gate-box">○</span><div><b>n ≥ 100 forward graded</b><span>Plays graded after the model is frozen — no backtest credit.</span></div></li>
+        <li><span class="gate-box">○</span><div><b>ROI &gt; 0 after fees</b><span>Profitable at real prices, with real costs deducted.</span></div></li>
+        <li><span class="gate-box">○</span><div><b>CLV tracked &amp; published</b><span>Closing-line value reported whether it flatters us or not.</span></div></li>
+        <li><span class="gate-box">○</span><div><b>Exact percentile disclosed</b><span>Ranked against every possible outcome, losers included.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05 — DAILY SUBSCRIPTION</span>
+      <h2>$5 a day. <span class="hl">$1 a day for friends.</span></h2>
+      <p>Betting is daily, so access is daily — no annual lock-in, stop any day. Regular access will be <strong>$5/day</strong>; friends get a friend discount at <strong>$1/day</strong> once it’s ready. Same buckets, same record, same tools — the discount is just the price.</p>
+    </div>
+
+    <div class="tier-grid two">
+      <div class="tier featured">
+        <span class="tag">REGULAR</span><h3>Regular access</h3>
+        <p class="who">For anyone who wants to build their own model once thesimsays launches.</p>
+        <div class="price">$5 <small>/ day · once ready</small></div>
+        <ul>
+          <li>Daily slate from your own bucket stack</li>
+          <li>Bucket library with forward ROI / CLV / exact percentile</li>
+          <li>Edge vs market shown on every play</li>
+          <li>Full forward record — losers included</li>
+          <li>Pay by the day, stop any day</li>
+        </ul>
+        <button class="btn" disabled>Not open yet — proof gate not met</button>
+      </div>
+      <div class="tier">
+        <span class="tag">FRIEND DISCOUNT</span><h3>Friend rate</h3>
+        <p class="who">A friend discount for friends of the house, once it’s ready.</p>
+        <div class="price">$1 <small>/ day · once ready</small></div>
+        <ul>
+          <li>Everything in regular access</li>
+          <li>Same buckets — no second-class set</li>
+          <li>Same daily slate and forward record</li>
+          <li>Pay by the day, stop any day</li>
+        </ul>
+        <button class="btn" disabled>Not open yet — proof gate not met</button>
+      </div>
+    </div>
+    <p class="pricing-note">There is no checkout and nothing to buy today: subscriptions only open if and when the proof gate is met (n ≥ 100 forward graded, ROI &gt; 0 after fees). Prices above are the planned launch prices, not a charge, a reservation, or a guarantee of profit.</p>
+  </div>
+</section>
+
+<!-- ================= WAITLIST + FAQ ================= -->
+<section>
+  <div class="wrap">
+    <div class="waitlist">
+      <span class="preview-pill">WAITLIST — PREVIEW ONLY</span>
+      <h2 style="margin-top:14px">First to know when the gate clears.</h2>
+      <p>The waitlist isn’t collecting anything yet — this form is disabled on purpose. When the proof gate passes, this is where daily access opens.</p>
+      <form class="wl-form" aria-label="Waitlist preview (disabled)">
+        <input type="email" placeholder="you@example.com — disabled in preview" disabled aria-label="Email (disabled in preview)">
+        <button class="btn" type="button" disabled>Join waitlist — not open</button>
+      </form>
+    </div>
+
+    <div class="sec-head" style="margin-top:64px;margin-bottom:22px">
+      <h2 style="font-size:clamp(1.6rem,4vw,2.2rem)">Straight answers</h2>
+    </div>
+    <div class="faq">
+      <details><summary>When does thesimsays launch?</summary><p>Only after the proof gate: at least 100 forward-graded plays with ROI above zero after fees. If the model doesn’t clear it, there’s nothing to sell — and we’ll say so.</p></details>
+      <details><summary>Are the buckets on this page real?</summary><p>No. Every bucket, number and curve on this page is sample data illustrating the concept. Real buckets will only be listed once they’ve cleared the gate, with their full forward record attached.</p></details>
+      <details><summary>How much will it cost?</summary><p>Regular access will be $5/day, and friends get a friend discount at $1/day once it’s ready. Betting slates are daily, so access is daily — pay for the days you use, stop any time. Everyone sees the same gate-cleared buckets; the friend rate is just a lower price.</p></details>
+      <details><summary>Is any of this guaranteed?</summary><p>No. Nothing here is a guarantee of profit, and past performance — even a real, forward-graded record — does not guarantee future results. Only bet what you can afford to lose.</p></details>
+    </div>
+    <div class="legal-note">
+      <p><b>Responsible gambling.</b> Betting involves risk and is not a way to make money. Only bet what you can afford to lose, and only where it is legal for you to do so (21+ in most US jurisdictions). If gambling stops being fun, call or text <b>1-800-GAMBLER</b> for free, confidential help.</p>
+      <p><b>No guarantee.</b> thesimsays does not guarantee profits or outcomes. All figures on this page are clearly labelled sample data for illustration; they are not a track record and do not represent real buckets, picks or results. Nothing is for sale until the proof gate is met (n ≥ 100 forward graded, ROI &gt; 0 after fees) — and even a real forward record would not guarantee future results. This page does not offer gambling services, accept wagers, or process payments.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  "use strict";
+  /* ---------- sample bucket data (invented for preview) ---------- */
+  var BUCKETS = [
+    {id:"A", league:"NBA",       name:"Sample Bucket A", desc:"NBA favourite edge band — sample description.",        roi:6.2, n:184, clv:1.8, pct:82},
+    {id:"B", league:"Women’s",   name:"Sample Bucket B", desc:"Women’s NCAA edge band — sample description.",          roi:8.4, n:142, clv:2.4, pct:88},
+    {id:"C", league:"Men’s",     name:"Sample Bucket C", desc:"Men’s NCAA volume signal — sample description.",        roi:4.1, n:210, clv:0.9, pct:74},
+    {id:"D", league:"NBA",       name:"Sample Bucket D", desc:"NBA underdog price band — sample description.",         roi:5.5, n:128, clv:1.2, pct:79},
+    {id:"E", league:"WNBA",      name:"Sample Bucket E", desc:"WNBA signal, still proving out — sample description.",  roi:3.8, n:96,  clv:0.6, pct:71},
+    {id:"F", league:"Men’s",     name:"Sample Bucket F", desc:"Men’s NCAA momentum signal — sample description.",      roi:7.1, n:167, clv:2.0, pct:85},
+    {id:"G", league:"Women’s",   name:"Sample Bucket G", desc:"Women’s NCAA favourite band — sample description.",     roi:5.9, n:153, clv:1.5, pct:80},
+    {id:"H", league:"NBA",       name:"Sample Bucket H", desc:"NBA live-signal concept — sample description.",         roi:2.9, n:88,  clv:0.4, pct:68}
+  ];
+  var DEFAULTS = ["A","B","F"];
+  var selected = {};
+  var filter = "all";
+
+  var grid = document.getElementById("bucketGrid");
+  var modelBody = document.getElementById("modelBody");
+
+  function fmt(n, d){ return n.toFixed(d); }
+  function signed(n, d){ return (n >= 0 ? "+" : "") + n.toFixed(d); }
+  function ordinal(n){
+    n = Math.round(n);
+    var mod100 = Math.abs(n) % 100, mod10 = Math.abs(n) % 10, suffix = "th";
+    if (mod100 < 11 || mod100 > 13){
+      if (mod10 === 1) suffix = "st";
+      else if (mod10 === 2) suffix = "nd";
+      else if (mod10 === 3) suffix = "rd";
+    }
+    return n + suffix;
+  }
+
+  function renderBuckets(){
+    grid.innerHTML = "";
+    BUCKETS.forEach(function(b){
+      if (filter !== "all" && b.league !== filter) return;
+      var on = !!selected[b.id];
+      var below = b.n < 100;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "bucket-card";
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.setAttribute("aria-label", b.name + ", sample data, " + (on ? "in your model. Tap to remove." : "not in your model. Tap to add."));
+      btn.innerHTML =
+        '<span class="top"><span class="league-tag">' + b.league.toUpperCase() + '</span>' +
+        '<span class="sample-tag">SAMPLE</span>' +
+        '<span class="check" aria-hidden="true">✓</span></span>' +
+        '<h3>' + b.name + '</h3>' +
+        '<p class="desc">' + b.desc + '</p>' +
+        '<span class="stat-row">' +
+          '<span class="stat"><span class="k">ROI*</span><span class="v pos">' + signed(b.roi,1) + '%</span></span>' +
+          '<span class="stat"><span class="k">N*</span><span class="v">' + b.n + '</span></span>' +
+          '<span class="stat"><span class="k">CLV*</span><span class="v pos">' + signed(b.clv,1) + '¢</span></span>' +
+          '<span class="stat"><span class="k">%ILE*</span><span class="v">' + ordinal(b.pct) + '</span></span>' +
+        '</span>' +
+        (below
+          ? '<span class="gate-flag">⚠ SAMPLE n &lt; 100 — would be excluded at launch</span>'
+          : '<span class="gate-flag ok">Sample n ≥ 100 — gate-sized illustration</span>');
+      btn.addEventListener("click", function(){
+        if (selected[b.id]) delete selected[b.id]; else selected[b.id] = true;
+        renderBuckets(); renderModel();
+      });
+      grid.appendChild(btn);
+    });
+    if (!grid.children.length){
+      grid.innerHTML = '<p style="color:var(--muted)">No sample buckets in this league.</p>';
+    }
+  }
+
+  function renderModel(){
+    var chosen = BUCKETS.filter(function(b){ return selected[b.id]; });
+    if (!chosen.length){
+      modelBody.innerHTML = '<div class="empty-model">Your stack is empty. Tap a sample bucket to start building — that’s the whole idea.</div><div style="height:16px"></div>';
+      return;
+    }
+    var totalN = 0, roiW = 0, clvW = 0, pctW = 0;
+    chosen.forEach(function(b){ totalN += b.n; roiW += b.roi * b.n; clvW += b.clv * b.n; pctW += b.pct * b.n; });
+    var roi = roiW / totalN, clv = clvW / totalN, pct = pctW / totalN;
+    var below = chosen.filter(function(b){ return b.n < 100; });
+
+    var chips = chosen.map(function(b){
+      return '<li>' + b.name.replace("Sample ","") +
+        '<button type="button" data-remove="' + b.id + '" aria-label="Remove ' + b.name + '">×</button></li>';
+    }).join("");
+
+    modelBody.innerHTML =
+      '<div class="big-roi">' + signed(roi,1) + '%<small>BLENDED SAMPLE ROI*</small></div>' +
+      '<div class="model-stats">' +
+        '<div class="cell"><span class="k">SAMPLE N*</span><span class="v">' + totalN + '</span></div>' +
+        '<div class="cell"><span class="k">BUCKETS</span><span class="v">' + chosen.length + '</span></div>' +
+        '<div class="cell"><span class="k">AVG CLV*</span><span class="v">' + signed(clv,1) + '¢</span></div>' +
+        '<div class="cell"><span class="k">AVG %ILE*</span><span class="v">' + ordinal(pct) + '</span></div>' +
+      '</div>' +
+      '<ul class="chips">' + chips + '</ul>' +
+      (below.length
+        ? '<p class="model-warn">⚠ ' + below.map(function(b){return b.name;}).join(", ") +
+          ' sit' + (below.length > 1 ? "" : "s") + ' below the n ≥ 100 proof gate in this sample — at launch, buckets like that could not be selected until proven.</p>'
+        : '<p class="model-warn" style="color:var(--teal);background:#0a2420;border-color:var(--teal-dim)">All selected sample buckets are gate-sized (n ≥ 100) in this illustration.</p>');
+
+    Array.prototype.forEach.call(modelBody.querySelectorAll("[data-remove]"), function(btn){
+      btn.addEventListener("click", function(){
+        delete selected[btn.getAttribute("data-remove")];
+        renderBuckets(); renderModel();
+      });
+    });
+  }
+
+  function reset(){
+    selected = {};
+    DEFAULTS.forEach(function(id){ selected[id] = true; });
+    renderBuckets(); renderModel();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".filter-btn"), function(btn){
+    btn.addEventListener("click", function(){
+      filter = btn.getAttribute("data-filter");
+      Array.prototype.forEach.call(document.querySelectorAll(".filter-btn"), function(b){
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+      renderBuckets();
+    });
+  });
+  document.getElementById("resetBtn").addEventListener("click", reset);
+  reset();
+
+})();
+</script>
+</body>
+</html>
