@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:38:41.258944+00:00",
+ "generated_at": "2026-12-28T03:40:39.074631+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,9 +39,9 @@
    "sport": "NBA",
    "espn_id": "401910205",
    "name": "Philadelphia 76ers at LA Clippers",
-   "detail": "3:00 - 3rd Quarter",
+   "detail": "2:09 - 3rd Quarter",
    "period": 3,
-   "clock": "3:00",
+   "clock": "2:09",
    "teams": [
     {
      "name": "LA Clippers",
@@ -53,33 +53,33 @@
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 82,
+     "score": 85,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Kentavious Caldwell-Pope enters the game for Jaylen Brown",
-   "last_play_id": "401910205443",
+   "last_play": "Jalen Pickett enters the game for Max Strus",
+   "last_play_id": "401910205455",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.235,
-    "awayWinPercentage": 0.765
+    "homeWinPercentage": 0.18,
+    "awayWinPercentage": 0.8200000000000001
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910206",
    "name": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "7:01 - 3rd Quarter",
+   "detail": "6:45 - 3rd Quarter",
    "period": 3,
-   "clock": "7:01",
+   "clock": "6:45",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 63,
+     "score": 66,
      "home_away": "home",
      "id": "13"
     },
@@ -93,21 +93,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Walker Kessler defensive rebound",
-   "last_play_id": "401910206430",
+   "last_play": "(06:45) [Grizzlies] REF-INITIATED REVIEW (CALL OVERTURNED)",
+   "last_play_id": "401910206439",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.474,
-    "awayWinPercentage": 0.526
+    "homeWinPercentage": 0.575,
+    "awayWinPercentage": 0.42500000000000004
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873154",
    "name": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "5:15 - 3rd Quarter",
+   "detail": "4:30 - 3rd Quarter",
    "period": 3,
-   "clock": "5:15",
+   "clock": "4:30",
    "teams": [
     {
      "name": "Dallas Cowboys",
@@ -124,81 +124,19 @@
      "id": "30"
     }
    ],
-   "possession": "Dallas Cowboys",
-   "down_distance": "3rd & 9 at DAL 21",
-   "last_play": "(Shotgun) D.Prescott pass incomplete deep left to G.Pickens.",
-   "last_play_id": "4018731543062",
+   "possession": "Jacksonville Jaguars",
+   "down_distance": "1st & 10 at JAX 12",
+   "last_play": "Official Timeout at 04:30.",
+   "last_play_id": "4018731543128",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5674,
-    "awayWinPercentage": 0.4326,
+    "homeWinPercentage": 0.601,
+    "awayWinPercentage": 0.399,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T03:34:42.040802+00:00",
-   "type": "score",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "team": "Minnesota Timberwolves",
-   "from": 91,
-   "to": 93,
-   "detail": "5:37 - 4th Quarter",
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-28T03:34:42.040828+00:00",
-   "type": "play",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "5:37 - 4th Quarter",
-   "possession": null,
-   "last_play": "Timberwolves Full timeout"
-  },
-  {
-   "ts": "2026-12-28T03:34:42.040833+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "team": "LA Clippers",
-   "from": 71,
-   "to": 72,
-   "detail": "4:00 - 3rd Quarter",
-   "last_play": "76ers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-28T03:34:42.040836+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "detail": "4:00 - 3rd Quarter",
-   "possession": null,
-   "last_play": "76ers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-28T03:34:42.040839+00:00",
-   "type": "score",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 59,
-   "to": 61,
-   "detail": "7:56 - 3rd Quarter",
-   "last_play": "Austin Reaves makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-28T03:34:42.040842+00:00",
-   "type": "play",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "7:56 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Austin Reaves makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-28T03:34:42.040845+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "5:51 - 3rd Quarter",
-   "possession": "Dallas Cowboys",
-   "last_play": "Official Timeout at 05:51."
-  },
   {
    "ts": "2026-12-28T03:36:45.151572+00:00",
    "type": "score",
@@ -286,6 +224,50 @@
    "detail": "5:15 - 3rd Quarter",
    "possession": "Dallas Cowboys",
    "last_play": "(Shotgun) D.Prescott pass incomplete deep left to G.Pickens."
+  },
+  {
+   "ts": "2026-12-28T03:40:38.370222+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "team": "Philadelphia 76ers",
+   "from": 82,
+   "to": 85,
+   "detail": "2:09 - 3rd Quarter",
+   "last_play": "Jalen Pickett enters the game for Max Strus"
+  },
+  {
+   "ts": "2026-12-28T03:40:38.370250+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "detail": "2:09 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Jalen Pickett enters the game for Max Strus"
+  },
+  {
+   "ts": "2026-12-28T03:40:38.370255+00:00",
+   "type": "score",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 63,
+   "to": 66,
+   "detail": "6:45 - 3rd Quarter",
+   "last_play": "(06:45) [Grizzlies] REF-INITIATED REVIEW (CALL OVERTURNED)"
+  },
+  {
+   "ts": "2026-12-28T03:40:38.370259+00:00",
+   "type": "play",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "detail": "6:45 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(06:45) [Grizzlies] REF-INITIATED REVIEW (CALL OVERTURNED)"
+  },
+  {
+   "ts": "2026-12-28T03:40:38.370262+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "detail": "4:30 - 3rd Quarter",
+   "possession": "Jacksonville Jaguars",
+   "last_play": "Official Timeout at 04:30."
   }
  ],
  "price_velocity": [],
@@ -294,31 +276,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAFGAME-26DEC28DUKEARIZ-DUKE",
-   "ts": "2026-12-28T03:38:40.865618+00:00",
+   "ts": "2026-12-28T03:40:38.385271+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
    "near_bid_usd": 22235.44,
-   "near_ask_usd": 686780.76,
+   "near_ask_usd": 685117.74,
    "near_bid_qty": 99069.51,
-   "near_ask_qty": 934358.46,
+   "near_ask_qty": 932048.86,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 709016.2,
+   "total_near_usd": 707353.18,
    "bid_share": 0.0314,
    "share_basis": "usd",
    "bid_share_usd": 0.0314,
-   "bid_share_qty": 0.0959,
+   "bid_share_qty": 0.0961,
    "dominant_side": "ask",
    "side_share": 0.9686,
    "one_sided": false,
-   "full_bid_share_usd": 0.095,
-   "full_total_usd": 1095042.94,
+   "full_bid_share_usd": 0.0952,
+   "full_total_usd": 1093379.92,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 392,
+   "latency_ms": 324,
    "game": "Duke Blue Devils @ Arizona Wildcats",
    "side": "Duke Blue Devils",
    "sport": "americanfootball_ncaaf",
@@ -334,31 +316,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-duke-arz-2026-12-28",
-   "ts": "2026-12-28T03:38:40.866054+00:00",
+   "ts": "2026-12-28T03:40:38.385689+00:00",
    "best_bid": 0.245,
    "best_ask": 0.25,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 171718.75,
-   "near_ask_usd": 579218.51,
-   "near_bid_qty": 732489.29,
-   "near_ask_qty": 779949.9,
+   "near_bid_usd": 171681.69,
+   "near_ask_usd": 579208.0,
+   "near_bid_qty": 732338.01,
+   "near_ask_qty": 779935.62,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 750937.26,
-   "bid_share": 0.2287,
+   "total_near_usd": 750889.68,
+   "bid_share": 0.2286,
    "share_basis": "usd",
-   "bid_share_usd": 0.2287,
+   "bid_share_usd": 0.2286,
    "bid_share_qty": 0.4843,
    "dominant_side": "ask",
-   "side_share": 0.7713,
+   "side_share": 0.7714,
    "one_sided": false,
    "full_bid_share_usd": 0.2414,
-   "full_total_usd": 835193.49,
+   "full_total_usd": 835151.47,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 392,
+   "latency_ms": 688,
    "game": "Duke Blue Devils @ Arizona Wildcats",
    "side": "Duke Blue Devils",
    "sport": "americanfootball_ncaaf",
@@ -368,14 +350,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Duke",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2287,
+   "candidate_side_share": 0.2286,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1200,
-  "NCAAB": 585,
-  "NBA": 733,
-  "NFL": 781
+  "NCAAF": 869,
+  "NCAAB": 694,
+  "NBA": 825,
+  "NFL": 742
  }
 }
