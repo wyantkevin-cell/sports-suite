@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:12:41.899610+00:00",
+ "generated_at": "2026-12-28T00:14:41.573039+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -72,33 +72,33 @@
    "sport": "NBA",
    "espn_id": "401910198",
    "name": "Brooklyn Nets at New York Knicks",
-   "detail": "1:02 - 2nd Quarter",
+   "detail": "25.7 - 2nd Quarter",
    "period": 2,
-   "clock": "1:02",
+   "clock": "25.7",
    "teams": [
     {
      "name": "New York Knicks",
      "abbr": "NY",
-     "score": 54,
+     "score": 56,
      "home_away": "home",
      "id": "18"
     },
     {
      "name": "Brooklyn Nets",
      "abbr": "BKN",
-     "score": 57,
+     "score": 58,
      "home_away": "away",
      "id": "17"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Danny Wolf defensive rebound",
-   "last_play_id": "401910198336",
+   "last_play": "makes 3-foot shot",
+   "last_play_id": "401910198350",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.621,
-    "awayWinPercentage": 0.379
+    "homeWinPercentage": 0.656,
+    "awayWinPercentage": 0.344
    }
   },
   {
@@ -171,14 +171,14 @@
    "sport": "NBA",
    "espn_id": "401910201",
    "name": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "10:37 - 1st Quarter",
+   "detail": "9:27 - 1st Quarter",
    "period": 1,
-   "clock": "10:37",
+   "clock": "9:27",
    "teams": [
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 0,
+     "score": 4,
      "home_away": "home",
      "id": "8"
     },
@@ -192,45 +192,45 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Toumani Camara makes 24-foot three point jumper (Deni Avdija assists)",
-   "last_play_id": "40191020115",
+   "last_play": "Daniss Jenkins personal foul",
+   "last_play_id": "40191020136",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.521,
-    "awayWinPercentage": 0.479
+    "homeWinPercentage": 0.595,
+    "awayWinPercentage": 0.405
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910202",
    "name": "Atlanta Hawks at San Antonio Spurs",
-   "detail": "10:01 - 1st Quarter",
+   "detail": "8:37 - 1st Quarter",
    "period": 1,
-   "clock": "10:01",
+   "clock": "8:37",
    "teams": [
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 3,
+     "score": 5,
      "home_away": "home",
      "id": "24"
     },
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 2,
+     "score": 4,
      "home_away": "away",
      "id": "1"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Onyeka Okongwu defensive rebound",
-   "last_play_id": "40191020219",
+   "last_play": "Hawks defensive team rebound",
+   "last_play_id": "40191020234",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.61,
-    "awayWinPercentage": 0.39
+    "homeWinPercentage": 0.609,
+    "awayWinPercentage": 0.391
    }
   },
   {
@@ -257,9 +257,9 @@
     }
    ],
    "possession": "San Francisco 49ers",
-   "down_distance": "3rd & 35 at SF 10",
-   "last_play": "Two-Minute Warning",
-   "last_play_id": "4018731533943",
+   "down_distance": "4th & 40 at SF 5",
+   "last_play": " (Shotgun) B.Purdy sacked at SF 5 for -5 yards (A.Gillotte).",
+   "last_play_id": "4018731533961",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -269,124 +269,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T00:08:40.397419+00:00",
-   "type": "score",
-   "game": "Washington Wizards at Cleveland Cavaliers",
-   "team": "Cleveland Cavaliers",
-   "from": 47,
-   "to": 53,
-   "detail": "52.3 - 2nd Quarter",
-   "last_play": "Anthony Davis makes tip in dunk"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397445+00:00",
-   "type": "score",
-   "game": "Washington Wizards at Cleveland Cavaliers",
-   "team": "Washington Wizards",
-   "from": 46,
-   "to": 50,
-   "detail": "52.3 - 2nd Quarter",
-   "last_play": "Anthony Davis makes tip in dunk"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397450+00:00",
-   "type": "play",
-   "game": "Washington Wizards at Cleveland Cavaliers",
-   "detail": "52.3 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Anthony Davis makes tip in dunk"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397455+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Miami Heat",
-   "team": "Miami Heat",
-   "from": 66,
-   "to": 68,
-   "detail": "22.1 - 2nd Quarter",
-   "last_play": "Andrew Wiggins defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397458+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Miami Heat",
-   "team": "Charlotte Hornets",
-   "from": 62,
-   "to": 64,
-   "detail": "22.1 - 2nd Quarter",
-   "last_play": "Andrew Wiggins defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397461+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Miami Heat",
-   "detail": "22.1 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Andrew Wiggins defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397464+00:00",
-   "type": "score",
-   "game": "Brooklyn Nets at New York Knicks",
-   "team": "New York Knicks",
-   "from": 49,
-   "to": 54,
-   "detail": "3:08 - 2nd Quarter",
-   "last_play": "Nets Full timeout"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397466+00:00",
-   "type": "score",
-   "game": "Brooklyn Nets at New York Knicks",
-   "team": "Brooklyn Nets",
-   "from": 51,
-   "to": 52,
-   "detail": "3:08 - 2nd Quarter",
-   "last_play": "Nets Full timeout"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397468+00:00",
-   "type": "play",
-   "game": "Brooklyn Nets at New York Knicks",
-   "detail": "3:08 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Nets Full timeout"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397472+00:00",
-   "type": "play",
-   "game": "Milwaukee Bucks at Orlando Magic",
-   "detail": "3.5 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Ryan Rollins misses free throw 1 of 3"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397475+00:00",
-   "type": "score",
-   "game": "Utah Jazz at Sacramento Kings",
-   "team": "Utah Jazz",
-   "from": 73,
-   "to": 75,
-   "detail": "Halftime",
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397477+00:00",
-   "type": "play",
-   "game": "Utah Jazz at Sacramento Kings",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-28T00:08:40.397480+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "3:22 - 4th Quarter",
-   "possession": "San Francisco 49ers",
-   "last_play": " (Shotgun) B.Purdy pass short right to D.Robinson to SF 35 for 6 yards (C.Roland-Wallace)."
-  },
   {
    "ts": "2026-12-28T00:10:39.659111+00:00",
    "type": "score",
@@ -472,14 +354,96 @@
    "detail": "1:56 - 4th Quarter",
    "possession": "San Francisco 49ers",
    "last_play": "Two-Minute Warning"
+  },
+  {
+   "ts": "2026-12-28T00:14:41.568050+00:00",
+   "type": "score",
+   "game": "Brooklyn Nets at New York Knicks",
+   "team": "New York Knicks",
+   "from": 54,
+   "to": 56,
+   "detail": "25.7 - 2nd Quarter",
+   "last_play": "makes 3-foot shot"
+  },
+  {
+   "ts": "2026-12-28T00:14:41.568078+00:00",
+   "type": "score",
+   "game": "Brooklyn Nets at New York Knicks",
+   "team": "Brooklyn Nets",
+   "from": 57,
+   "to": 58,
+   "detail": "25.7 - 2nd Quarter",
+   "last_play": "makes 3-foot shot"
+  },
+  {
+   "ts": "2026-12-28T00:14:41.568082+00:00",
+   "type": "play",
+   "game": "Brooklyn Nets at New York Knicks",
+   "detail": "25.7 - 2nd Quarter",
+   "possession": null,
+   "last_play": "makes 3-foot shot"
+  },
+  {
+   "ts": "2026-12-28T00:14:41.568089+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "team": "Detroit Pistons",
+   "from": 0,
+   "to": 4,
+   "detail": "9:27 - 1st Quarter",
+   "last_play": "Daniss Jenkins personal foul"
+  },
+  {
+   "ts": "2026-12-28T00:14:41.568092+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "detail": "9:27 - 1st Quarter",
+   "possession": null,
+   "last_play": "Daniss Jenkins personal foul"
+  },
+  {
+   "ts": "2026-12-28T00:14:41.568096+00:00",
+   "type": "score",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "team": "San Antonio Spurs",
+   "from": 3,
+   "to": 5,
+   "detail": "8:37 - 1st Quarter",
+   "last_play": "Hawks defensive team rebound"
+  },
+  {
+   "ts": "2026-12-28T00:14:41.568098+00:00",
+   "type": "score",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "team": "Atlanta Hawks",
+   "from": 2,
+   "to": 4,
+   "detail": "8:37 - 1st Quarter",
+   "last_play": "Hawks defensive team rebound"
+  },
+  {
+   "ts": "2026-12-28T00:14:41.568100+00:00",
+   "type": "play",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "detail": "8:37 - 1st Quarter",
+   "possession": null,
+   "last_play": "Hawks defensive team rebound"
+  },
+  {
+   "ts": "2026-12-28T00:14:41.568104+00:00",
+   "type": "play",
+   "game": "San Francisco 49ers at Kansas City Chiefs",
+   "detail": "1:56 - 4th Quarter",
+   "possession": "San Francisco 49ers",
+   "last_play": " (Shotgun) B.Purdy sacked at SF 5 for -5 yards (A.Gillotte)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1074,
-  "NCAAB": 745,
-  "NBA": 677,
-  "NFL": 572
+  "NCAAF": 1303,
+  "NCAAB": 729,
+  "NBA": 769,
+  "NFL": 624
  }
 }
