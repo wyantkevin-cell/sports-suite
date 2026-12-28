@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T20:22:44.544317+00:00",
+ "generated_at": "2026-12-28T20:24:44.672006+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "0:59 - 2nd Quarter",
+   "detail": "0:57 - 2nd Quarter",
    "period": 2,
-   "clock": "0:59",
+   "clock": "0:57",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -27,25 +27,17 @@
    ],
    "possession": "Army Black Knights",
    "down_distance": null,
-   "last_play": "Timeout Virginia Tech, clock 01:06",
-   "last_play_id": "401874423304",
+   "last_play": "Timeout Virginia Tech, clock 00:57",
+   "last_play_id": "401874423314",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2166,
-    "awayWinPercentage": 0.7834,
-    "secondsLeft": 1864
+    "homeWinPercentage": 0.2159,
+    "awayWinPercentage": 0.7841,
+    "secondsLeft": 1857
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T20:18:54.249183+00:00",
-   "type": "play",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "1:15 - 2nd Quarter",
-   "possession": "Virginia Tech Hokies",
-   "last_play": "Timeout Army, clock 01:15"
-  },
   {
    "ts": "2026-12-28T20:20:42.266176+00:00",
    "type": "score",
@@ -71,14 +63,22 @@
    "detail": "0:59 - 2nd Quarter",
    "possession": "Army Black Knights",
    "last_play": "Timeout Virginia Tech, clock 01:06"
+  },
+  {
+   "ts": "2026-12-28T20:24:44.671366+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "0:57 - 2nd Quarter",
+   "possession": "Army Black Knights",
+   "last_play": "Timeout Virginia Tech, clock 00:57"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1207,
-  "NCAAB": 629,
-  "NBA": 596,
-  "NFL": 723
+  "NCAAF": 1146,
+  "NCAAB": 642,
+  "NBA": 548,
+  "NFL": 695
  }
 }
