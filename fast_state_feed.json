@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T21:04:44.267077+00:00",
+ "generated_at": "2026-12-28T21:06:42.338595+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "11:11 - 3rd Quarter",
+   "detail": "10:28 - 3rd Quarter",
    "period": 3,
-   "clock": "11:11",
+   "clock": "10:28",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -25,27 +25,19 @@
      "id": "349"
     }
    ],
-   "possession": "Virginia Tech Hokies",
-   "down_distance": "3rd & 7 at VT 20",
-   "last_play": "(11:12) Shotgun #17 E.Grunkemeyer pass incomplete short left",
-   "last_play_id": "401874423397",
+   "possession": "Army Black Knights",
+   "down_distance": "1st & 10 at 50",
+   "last_play": "(10:31) #95 N.Totten punt 33 yards to the VT50",
+   "last_play_id": "401874423404",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.095,
-    "awayWinPercentage": 0.905,
-    "secondsLeft": 1571
+    "homeWinPercentage": 0.0713,
+    "awayWinPercentage": 0.9287,
+    "secondsLeft": 1528
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T21:00:39.781001+00:00",
-   "type": "play",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "12:19 - 3rd Quarter",
-   "possession": "Virginia Tech Hokies",
-   "last_play": "(12:31) Shotgun #16 J.Overton, Jr. rush middle for 2 yards gain to the VT08 (#52 K.Harris-Miller; #13 C.Williams). #52 K.Harris-Miller injured on the play"
-  },
   {
    "ts": "2026-12-28T21:04:44.266397+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "11:11 - 3rd Quarter",
    "possession": "Virginia Tech Hokies",
    "last_play": "(11:12) Shotgun #17 E.Grunkemeyer pass incomplete short left"
+  },
+  {
+   "ts": "2026-12-28T21:06:42.338026+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "10:28 - 3rd Quarter",
+   "possession": "Army Black Knights",
+   "last_play": "(10:31) #95 N.Totten punt 33 yards to the VT50"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 2183,
-  "NCAAB": 1419,
-  "NBA": 1331,
-  "NFL": 1464
+  "NCAAF": 1583,
+  "NCAAB": 1070,
+  "NBA": 656,
+  "NFL": 1297
  }
 }
