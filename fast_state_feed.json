@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T22:24:51.405104+00:00",
+ "generated_at": "2026-12-28T22:26:43.335241+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "9:26 - 1st Quarter",
+   "detail": "7:54 - 1st Quarter",
    "period": 1,
-   "clock": "9:26",
+   "clock": "7:54",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Arizona Wildcats",
-   "down_distance": "1st & 10 at ARIZ 15",
-   "last_play": "(09:26) #25 G.Strange field goal attempt from 32 yards NO GOOD (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald), clock 09:26",
-   "last_play_id": "40191545363",
+   "down_distance": "1st & 10 at DUKE 40",
+   "last_play": "(08:29) Shotgun #17 I.Mizell rush left for 24 yards gain to the DUKE40 (#9 C.Ojarikre), out of bounds, 1ST DOWN",
+   "last_play_id": "40191545378",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.6236,
-    "awayWinPercentage": 0.37639999999999996,
-    "secondsLeft": 3266
+    "homeWinPercentage": 0.677,
+    "awayWinPercentage": 0.32299999999999995,
+    "secondsLeft": 3207
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T22:20:40.953125+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "10:12 - 1st Quarter",
-   "possession": "Duke Blue Devils",
-   "last_play": "(10:17) Shotgun #10 D.Mahan rush right for 0 yards to the ARIZ15 (#6 T.Brown)"
-  },
   {
    "ts": "2026-12-28T22:22:48.289766+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "9:26 - 1st Quarter",
    "possession": "Arizona Wildcats",
    "last_play": "(09:26) #25 G.Strange field goal attempt from 32 yards NO GOOD (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald), clock 09:26"
+  },
+  {
+   "ts": "2026-12-28T22:26:43.334648+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "7:54 - 1st Quarter",
+   "possession": "Arizona Wildcats",
+   "last_play": "(08:29) Shotgun #17 I.Mizell rush left for 24 yards gain to the DUKE40 (#9 C.Ojarikre), out of bounds, 1ST DOWN"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1623,
-  "NCAAB": 1095,
-  "NBA": 946,
-  "NFL": 1259
+  "NCAAF": 1440,
+  "NCAAB": 784,
+  "NBA": 851,
+  "NFL": 1130
  }
 }
