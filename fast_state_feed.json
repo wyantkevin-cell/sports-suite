@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T22:20:40.963285+00:00",
+ "generated_at": "2026-12-28T22:22:48.293114+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "10:12 - 1st Quarter",
+   "detail": "9:26 - 1st Quarter",
    "period": 1,
-   "clock": "10:12",
+   "clock": "9:26",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -25,27 +25,19 @@
      "id": "150"
     }
    ],
-   "possession": "Duke Blue Devils",
-   "down_distance": "3rd & 12 at ARIZ 15",
-   "last_play": "(10:17) Shotgun #10 D.Mahan rush right for 0 yards to the ARIZ15 (#6 T.Brown)",
-   "last_play_id": "40191545356",
+   "possession": "Arizona Wildcats",
+   "down_distance": "1st & 10 at ARIZ 15",
+   "last_play": "(09:26) #25 G.Strange field goal attempt from 32 yards NO GOOD (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald), clock 09:26",
+   "last_play_id": "40191545363",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5553,
-    "awayWinPercentage": 0.4447,
-    "secondsLeft": 3312
+    "homeWinPercentage": 0.6236,
+    "awayWinPercentage": 0.37639999999999996,
+    "secondsLeft": 3266
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T22:16:40.098301+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "12:30 - 1st Quarter",
-   "possession": "Duke Blue Devils",
-   "last_play": "(12:33) No Huddle-Shotgun #10 D.Mahan rush left for 2 yards loss to the ARIZ36 (#38 K.Moorer Jr.), out of bounds"
-  },
   {
    "ts": "2026-12-28T22:18:43.052752+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "10:12 - 1st Quarter",
    "possession": "Duke Blue Devils",
    "last_play": "(10:17) Shotgun #10 D.Mahan rush right for 0 yards to the ARIZ15 (#6 T.Brown)"
+  },
+  {
+   "ts": "2026-12-28T22:22:48.289766+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "9:26 - 1st Quarter",
+   "possession": "Arizona Wildcats",
+   "last_play": "(09:26) #25 G.Strange field goal attempt from 32 yards NO GOOD (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald), clock 09:26"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1385,
-  "NCAAB": 884,
-  "NBA": 1153,
-  "NFL": 977
+  "NCAAF": 2418,
+  "NCAAB": 2943,
+  "NBA": 2594,
+  "NFL": 3108
  }
 }
