@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T23:18:45.373835+00:00",
+ "generated_at": "2026-12-28T23:20:44.779607+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "4:11 - 2nd Quarter",
+   "detail": "3:38 - 2nd Quarter",
    "period": 2,
-   "clock": "4:11",
+   "clock": "3:38",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Arizona Wildcats",
-   "down_distance": "1st & 10 at ARIZ 14",
-   "last_play": "(04:13) #25 G.Strange field goal attempt from 32 yards NO GOOD (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald), clock 04:11",
-   "last_play_id": "401915453277",
+   "down_distance": "2nd & 10 at ARIZ 20",
+   "last_play": "(03:47) Shotgun #1 N.Fifita pass complete short right to #20 C.Smith caught at ARIZ10, for 8 yards to the ARIZ20 (#0 D.Flowers)",
+   "last_play_id": "401915453286",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5899,
-    "awayWinPercentage": 0.4101,
-    "secondsLeft": 2051
+    "homeWinPercentage": 0.5844,
+    "awayWinPercentage": 0.41559999999999997,
+    "secondsLeft": 2018
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T23:14:41.591884+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "5:17 - 2nd Quarter",
-   "possession": "Duke Blue Devils",
-   "last_play": "(05:29) Shotgun #10 D.Mahan pass complete short left to #0 C.Campbell Jr. caught at ARIZ13, for 0 yards to the ARIZ07 PENALTY DUKE Holding (#15 J.Taylor) 10 yards from ARIZ07 to ARIZ17"
-  },
   {
    "ts": "2026-12-28T23:16:41.546051+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "4:11 - 2nd Quarter",
    "possession": "Arizona Wildcats",
    "last_play": "(04:13) #25 G.Strange field goal attempt from 32 yards NO GOOD (H: #41 K.Reynoldson, LS: #52 J.Fitzgerald), clock 04:11"
+  },
+  {
+   "ts": "2026-12-28T23:20:44.776396+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "3:38 - 2nd Quarter",
+   "possession": "Arizona Wildcats",
+   "last_play": "(03:47) Shotgun #1 N.Fifita pass complete short right to #20 C.Smith caught at ARIZ10, for 8 yards to the ARIZ20 (#0 D.Flowers)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1830,
-  "NCAAB": 1739,
-  "NBA": 1289,
-  "NFL": 1523
+  "NCAAF": 2835,
+  "NCAAB": 1768,
+  "NBA": 1638,
+  "NFL": 1689
  }
 }
