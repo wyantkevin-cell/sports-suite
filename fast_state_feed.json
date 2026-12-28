@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T22:54:44.852510+00:00",
+ "generated_at": "2026-12-28T22:56:45.127332+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "10:49 - 2nd Quarter",
+   "detail": "9:49 - 2nd Quarter",
    "period": 2,
-   "clock": "10:49",
+   "clock": "9:49",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Duke Blue Devils",
-   "down_distance": "2nd & 10 at ARIZ 37",
-   "last_play": "(10:52) Shotgun #10 D.Mahan pass incomplete deep left to #4 J.Solomon thrown to ARIZ07",
-   "last_play_id": "401915453203",
+   "down_distance": "4th & 10 at ARIZ 37",
+   "last_play": "(10:04) Shotgun #10 D.Mahan pass incomplete short left broken up by #48 C.Blomstrom QB hurried by #48 C.Blomstrom",
+   "last_play_id": "401915453210",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5448,
-    "awayWinPercentage": 0.45520000000000005,
-    "secondsLeft": 2449
+    "homeWinPercentage": 0.5989,
+    "awayWinPercentage": 0.4011,
+    "secondsLeft": 2399
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T22:50:46.513294+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "14:15 - 2nd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(14:59) Shotgun #1 N.Fifita sacked for loss of 10 yards to the ARIZ26 (#95 P.Watson)"
-  },
   {
    "ts": "2026-12-28T22:52:45.938522+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "10:49 - 2nd Quarter",
    "possession": "Duke Blue Devils",
    "last_play": "(10:52) Shotgun #10 D.Mahan pass incomplete deep left to #4 J.Solomon thrown to ARIZ07"
+  },
+  {
+   "ts": "2026-12-28T22:56:45.117817+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "9:49 - 2nd Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(10:04) Shotgun #10 D.Mahan pass incomplete short left broken up by #48 C.Blomstrom QB hurried by #48 C.Blomstrom"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1662,
-  "NCAAB": 1847,
-  "NBA": 1299,
-  "NFL": 2121
+  "NCAAF": 1523,
+  "NCAAB": 1224,
+  "NBA": 1141,
+  "NFL": 1311
  }
 }
