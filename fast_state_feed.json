@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-28T04:22:38.652035+00:00",
+ "generated_at": "2026-12-28T04:24:40.401558+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910205",
    "name": "Philadelphia 76ers at LA Clippers",
-   "detail": "9.6 - 4th Quarter",
+   "detail": "1.6 - 4th Quarter",
    "period": 4,
-   "clock": "9.6",
+   "clock": "1.6",
    "teams": [
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 114,
+     "score": 117,
      "home_away": "home",
      "id": "12"
     },
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 118,
+     "score": 119,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Brook Lopez enters the game for Cam Christie",
-   "last_play_id": "401910205635",
+   "last_play": "76ers Full timeout",
+   "last_play_id": "401910205643",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.017,
-    "awayWinPercentage": 0.983
+    "homeWinPercentage": 0.024,
+    "awayWinPercentage": 0.976
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910206",
    "name": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "1:29 - 4th Quarter",
+   "detail": "52.2 - 4th Quarter",
    "period": 4,
-   "clock": "1:29",
+   "clock": "52.2",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -53,28 +53,28 @@
     {
      "name": "Memphis Grizzlies",
      "abbr": "MEM",
-     "score": 94,
+     "score": 98,
      "home_away": "away",
      "id": "29"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Quentin Grimes makes free throw 1 of 1",
-   "last_play_id": "401910206686",
+   "last_play": "Grizzlies Full timeout",
+   "last_play_id": "401910206698",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.997,
-    "awayWinPercentage": 0.0030000000000000027
+    "homeWinPercentage": 0.99,
+    "awayWinPercentage": 0.010000000000000009
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873154",
    "name": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "4:42 - 4th Quarter",
+   "detail": "4:33 - 4th Quarter",
    "period": 4,
-   "clock": "4:42",
+   "clock": "4:33",
    "teams": [
     {
      "name": "Dallas Cowboys",
@@ -86,78 +86,24 @@
     {
      "name": "Jacksonville Jaguars",
      "abbr": "JAX",
-     "score": 27,
+     "score": 30,
      "home_away": "away",
      "id": "30"
     }
    ],
    "possession": "Jacksonville Jaguars",
-   "down_distance": "4th & 5 at DAL 36",
-   "last_play": " (Shotgun) T.Lawrence pass incomplete short right to C.Rodriguez (Q.Williams).",
-   "last_play_id": "4018731544124",
+   "down_distance": null,
+   "last_play": "Official Timeout at 04:33.",
+   "last_play_id": "4018731544157",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2403,
-    "awayWinPercentage": 0.7597,
+    "homeWinPercentage": 0.1783,
+    "awayWinPercentage": 0.8217,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T04:18:38.100743+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "team": "LA Clippers",
-   "from": 111,
-   "to": 113,
-   "detail": "10.9 - 4th Quarter",
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-28T04:18:38.100782+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "detail": "10.9 - 4th Quarter",
-   "possession": null,
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-28T04:18:38.100788+00:00",
-   "type": "score",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 99,
-   "to": 101,
-   "detail": "3:10 - 4th Quarter",
-   "last_play": "Cameron Boozer enters the game for Isaiah Stewart"
-  },
-  {
-   "ts": "2026-12-28T04:18:38.100792+00:00",
-   "type": "score",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "team": "Memphis Grizzlies",
-   "from": 87,
-   "to": 92,
-   "detail": "3:10 - 4th Quarter",
-   "last_play": "Cameron Boozer enters the game for Isaiah Stewart"
-  },
-  {
-   "ts": "2026-12-28T04:18:38.100795+00:00",
-   "type": "play",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "3:10 - 4th Quarter",
-   "possession": null,
-   "last_play": "Cameron Boozer enters the game for Isaiah Stewart"
-  },
-  {
-   "ts": "2026-12-28T04:18:38.100799+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "7:04 - 4th Quarter",
-   "possession": "Dallas Cowboys",
-   "last_play": " (Shotgun) K.Turpin left end to DAL 36 for no gain (W.Williams)."
-  },
   {
    "ts": "2026-12-28T04:20:39.498968+00:00",
    "type": "play",
@@ -255,6 +201,70 @@
    "detail": "4:42 - 4th Quarter",
    "possession": "Jacksonville Jaguars",
    "last_play": " (Shotgun) T.Lawrence pass incomplete short right to C.Rodriguez (Q.Williams)."
+  },
+  {
+   "ts": "2026-12-28T04:24:39.677986+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "team": "LA Clippers",
+   "from": 114,
+   "to": 117,
+   "detail": "1.6 - 4th Quarter",
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-28T04:24:39.678012+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "team": "Philadelphia 76ers",
+   "from": 118,
+   "to": 119,
+   "detail": "1.6 - 4th Quarter",
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-28T04:24:39.678017+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "detail": "1.6 - 4th Quarter",
+   "possession": null,
+   "last_play": "76ers Full timeout"
+  },
+  {
+   "ts": "2026-12-28T04:24:39.678022+00:00",
+   "type": "score",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "team": "Memphis Grizzlies",
+   "from": 94,
+   "to": 98,
+   "detail": "52.2 - 4th Quarter",
+   "last_play": "Grizzlies Full timeout"
+  },
+  {
+   "ts": "2026-12-28T04:24:39.678025+00:00",
+   "type": "play",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "detail": "52.2 - 4th Quarter",
+   "possession": null,
+   "last_play": "Grizzlies Full timeout"
+  },
+  {
+   "ts": "2026-12-28T04:24:39.678028+00:00",
+   "type": "score",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "team": "Jacksonville Jaguars",
+   "from": 27,
+   "to": 30,
+   "detail": "4:33 - 4th Quarter",
+   "last_play": "Official Timeout at 04:33."
+  },
+  {
+   "ts": "2026-12-28T04:24:39.678031+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "detail": "4:33 - 4th Quarter",
+   "possession": "Jacksonville Jaguars",
+   "last_play": "Official Timeout at 04:33."
   }
  ],
  "price_velocity": [],
@@ -263,31 +273,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAFGAME-26DEC28DUKEARIZ-DUKE",
-   "ts": "2026-12-28T04:22:38.032219+00:00",
+   "ts": "2026-12-28T04:24:39.707720+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 18089.34,
-   "near_ask_usd": 619563.32,
-   "near_bid_qty": 82372.72,
-   "near_ask_qty": 842004.14,
+   "near_bid_usd": 18070.94,
+   "near_ask_usd": 617446.96,
+   "near_bid_qty": 82292.72,
+   "near_ask_qty": 839091.14,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 637652.66,
+   "total_near_usd": 635517.9,
    "bid_share": 0.0284,
    "share_basis": "usd",
    "bid_share_usd": 0.0284,
-   "bid_share_qty": 0.0891,
+   "bid_share_qty": 0.0893,
    "dominant_side": "ask",
    "side_share": 0.9716,
    "one_sided": false,
-   "full_bid_share_usd": 0.097,
-   "full_total_usd": 1076861.76,
+   "full_bid_share_usd": 0.0971,
+   "full_total_usd": 1074722.65,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 372,
+   "latency_ms": 644,
    "game": "Duke Blue Devils @ Arizona Wildcats",
    "side": "Duke Blue Devils",
    "sport": "americanfootball_ncaaf",
@@ -303,31 +313,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-duke-arz-2026-12-28",
-   "ts": "2026-12-28T04:22:38.032701+00:00",
+   "ts": "2026-12-28T04:24:39.708287+00:00",
    "best_bid": 0.24,
    "best_ask": 0.245,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 176640.44,
+   "near_bid_usd": 176648.04,
    "near_ask_usd": 584260.34,
-   "near_bid_qty": 773857.76,
+   "near_bid_qty": 773887.71,
    "near_ask_qty": 781889.56,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 760900.78,
-   "bid_share": 0.2321,
+   "total_near_usd": 760908.38,
+   "bid_share": 0.2322,
    "share_basis": "usd",
-   "bid_share_usd": 0.2321,
+   "bid_share_usd": 0.2322,
    "bid_share_qty": 0.4974,
    "dominant_side": "ask",
-   "side_share": 0.7679,
+   "side_share": 0.7678,
    "one_sided": false,
    "full_bid_share_usd": 0.2498,
-   "full_total_usd": 871086.37,
+   "full_total_usd": 871093.97,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 619,
+   "latency_ms": 692,
    "game": "Duke Blue Devils @ Arizona Wildcats",
    "side": "Duke Blue Devils",
    "sport": "americanfootball_ncaaf",
@@ -337,14 +347,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Duke",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2321,
+   "candidate_side_share": 0.2322,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1163,
-  "NCAAB": 631,
-  "NBA": 705,
-  "NFL": 741
+  "NCAAF": 948,
+  "NCAAB": 812,
+  "NBA": 541,
+  "NFL": 452
  }
 }
