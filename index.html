@@ -1122,7 +1122,7 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
 <div class="ss-nameplate"><span class="the">THE</span>Sim Says</div>
 <p class="ss-brandline">Everyone else sells picks. <b>We publish evidence.</b></p>
 </div><div class="ss-dateline"><span>Fremont, California</span><span id="ssDateline">Morning Edition</span><span>Vol. I &middot; No. 4</span></div></header>
-<div class="ss-tape" aria-label="Desk ticker"><span class="run" id="ssTape">DESK LIVE &middot; $2 MAX/TRADE &middot; $10 MAX LOSS/DAY/ACCOUNT &middot; FEE-ADJUSTED VS SHARP FAIR &middot; CLV IS THE SCOREBOARD &middot; </span></div>
+<div class="ss-tape" aria-label="Desk ticker"><span class="run" id="ssTape">DESK LIVE &middot; $2 MAX/TRADE &middot; $10 MAX LOSS/DAY/ACCOUNT &middot; FEE-ADJUSTED VS SHARP FAIR &middot; ROI IS THE SCOREBOARD · CLV DIAGNOSTIC ONLY &middot; </span></div>
 <script>
 (function(){
  var d=new Date();
@@ -1131,7 +1131,7 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
  if(t)t.addEventListener("click",function(){var cur=document.documentElement.getAttribute("data-theme");var next=cur==="dark"?"classic":"dark";if(typeof setTheme==="function")setTheme(next);else document.documentElement.setAttribute("data-theme",next);});
  function tape(txt){var el=document.getElementById("ssTape");el.textContent=txt+txt;}
  fetch("https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json?v="+Date.now()).then(function(r){return r.json();}).then(function(f){
-   var t=f.totals||{};var cash=t.cash_balance_usd,openStake=t.open_stake_at_risk_usd,port=(cash==null||openStake==null)?null:Number(cash)+Number(openStake);var s="DESK CASH "+(cash==null?"—":"$"+Number(cash).toFixed(2))+" · OPEN STAKE AT RISK "+(openStake==null?"—":"$"+Number(openStake).toFixed(2))+" · PORTFOLIO AT COST "+(port==null?"—":"$"+port.toFixed(2))+" · "+(t.open_positions==null?"—":t.open_positions)+" OPEN (SIDES AFTER EXIT) · $2 MAX/TRADE · $10 MAX LOSS/DAY/ACCOUNT · CLV IS THE SCOREBOARD · ";
+   var t=f.totals||{};var cash=t.cash_balance_usd,openStake=t.open_stake_at_risk_usd,port=(cash==null||openStake==null)?null:Number(cash)+Number(openStake);var s="DESK CASH "+(cash==null?"—":"$"+Number(cash).toFixed(2))+" · OPEN STAKE AT RISK "+(openStake==null?"—":"$"+Number(openStake).toFixed(2))+" · PORTFOLIO AT COST "+(port==null?"—":"$"+port.toFixed(2))+" · "+(t.open_positions==null?"—":t.open_positions)+" OPEN (SIDES AFTER EXIT) · $2 MAX/TRADE · $10 MAX LOSS/DAY/ACCOUNT · ROI IS THE SCOREBOARD · CLV DIAGNOSTIC ONLY · ";
    fetch("https://thesimsays.com/stale_line_flags_feed.json?v="+Date.now()).then(function(r){return r.json();}).then(function(fl){tape(s+(fl.flags||[]).length+" LIVE FLAGS (SIDES AFTER GRADING) · ");}).catch(function(){tape(s);});
  }).catch(function(){});
 })();
@@ -1191,9 +1191,9 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
           var clv=d.clv||t.clv||null;
           var meta="";
           if(clv&&clv.net_fees_pct!=null){
-            meta+=row("CLV net of fees","n="+(clv.n==null?"—":clv.n)+" fills, real fill prices",Number(clv.net_fees_pct).toFixed(2)+"%");
+            meta+=row("CLV net of fees","n="+(clv.n==null?"—":clv.n)+" fills, real fill prices · diagnostic only, capture rate beside every CLV",Number(clv.net_fees_pct).toFixed(2)+"%");
           }else{
-            meta+=row("CLV net of fees","the scoreboard &mdash; fills graded against the sharp close","Grading in progress");
+            meta+=row("CLV net of fees","diagnostic only &mdash; fills graded against the sharp close; capture rate beside every CLV, no verdict below gate","Grading in progress");
           }
           document.getElementById("deskMeta").innerHTML=meta;
           var gen=d.generated_at?new Date(d.generated_at):null;
@@ -1239,7 +1239,7 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
 
     <section class="block" aria-label="Record teaser">
       <h2>Where things stand</h2>
-      <p class="sub">Live bot desk, December settled: <b>+$7.23</b> net of fees. CLV Pinnacle &minus;1.77pp (n=9) &middot; Circa &minus;1.09pp (n=6) &mdash; no edge shown yet.</p>
+      <p class="sub">Live bot desk, December settled: <b>+$7.23</b> net of fees. CLV (diagnostic only, below gate, no verdict) Pinnacle &minus;1.77pp (n=9) &middot; Circa &minus;1.09pp (n=6) &mdash; no edge shown yet.</p>
       <p class="note"><a href="#record" data-goto="record">Full record, every tracking area &rarr;</a></p>
     </section>
 
@@ -1260,12 +1260,13 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
 <!-- ============ RECORD REBUILD (rework step 2, Dec 14 2026) ============ -->
     <div class="ss" id="ssRecordClv">
       <div class="ss-head"><span class="no">§01</span><h2>Closing-line value</h2>
-      <span class="ss-infowrap"><button type="button" class="ss-info" aria-expanded="false" aria-label="About The scoreboard">i</button><span class="ss-pop"><span class="pt">The scoreboard</span>CLV measures whether our fill prices beat the sharp closing line, net of fees both ways. <b>Split by reference book, never pooled.</b> First read at n≥50 per reference; verdict at n=200. P&amp;L is secondary and always shown with n. Reference book is named; Pinnacle and Circa strata are never mixed silently.</span></span>
-      <span class="note">CLV first · P&amp;L second</span></div>
+      <span class="ss-infowrap"><button type="button" class="ss-info" aria-expanded="false" aria-label="About The scoreboard">i</button><span class="ss-pop"><span class="pt">ROI scoreboard, CLV diagnostic</span>ROI is the scoreboard. CLV is diagnostic only, and only on clean capture, with the capture rate beside every CLV figure and no verdict below its gate. CLV measures whether our fill prices beat the sharp closing line, net of fees both ways. <b>Split by reference book, never pooled.</b> First read at n≥50 per reference; verdict at n=200. ROI/P&amp;L is shown with n. Reference book is named; Pinnacle and Circa strata are never mixed silently.</span></span>
+      <span class="note">ROI scoreboard · CLV diagnostic only</span></div>
       <div class="ss-box">
-        <div class="ss-label">CLV net of fees · real fill prices</div>
+        <div class="ss-label">CLV net of fees · real fill prices · diagnostic only</div>
         <div class="ss-big" id="ssClvNum">Pinnacle −1.77pp<small> n=9</small> · Circa −1.09pp<small> n=6</small></div>
         <p id="ssClvNote">Bot fills Dec 12–16, net of fees, split by reference book — never pooled. Descriptive only: first read at n≥50 per reference, verdict at n=200. Zones: mean ≤−0.8pp at n=50 pauses the scanner; −0.8 to +0.8pp stays micro $2 to n=200; ≥+0.8pp encouraging, no size up before 200. No edge shown yet.</p>
+        <p class="note"><b>CLV capture audit, Dec 28, 2026 (entire-slate paper CLV, separate from the bot-fill CLV above):</b> capture was only ~61% Dec 25&ndash;27 (30 captured / 19 missing); all-time 1,258 closed / 1,085 missing = 53.7% capture, so those CLV reads were not clean. Root cause: missing team aliases (VT, GB, NO, BKN, MTL, JMU, NU, UVA, PITT) causing event-not-found, plus bulk More Plays rows. Fixes: aliases + preflight added; moved-line rows are a separate stratum excluded from the headline; daily auto-backfill at 07:50 PT approved. Backfill recovered 17/19; Dec 25&ndash;27 capture is now 15/15, 16/18, 16/16 = 96%, with MTL vs TOR (x2) still missing. Rule going forward: ROI is the scoreboard, CLV is diagnostic only on clean capture, capture rate beside every CLV, no verdict below gate.</p>
       </div>
       <div class="ss-head"><span class="no">§02</span><h2>The killed list</h2>
       <span class="ss-infowrap"><button type="button" class="ss-info" aria-expanded="false" aria-label="About Public and permanent">i</button><span class="ss-pop"><span class="pt">Public and permanent</span>Every dead strategy stays visible with the number that killed it. <b>Nothing quietly disappears.</b> Killed by pre-registered rules where they exist; forward paper samples labeled with n.</span></span>
@@ -1285,7 +1286,7 @@ html[data-style="modern3d"] h2{transform:translateZ(26px)}
           var clv=d.clv||(d.totals||{}).clv||null;
           if(clv&&clv.net_fees_pct!=null){
             document.getElementById("ssClvNum").textContent=Number(clv.net_fees_pct).toFixed(2)+"%";
-            document.getElementById("ssClvNote").textContent="n="+(clv.n==null?"—":clv.n)+" fills graded against the sharp close, net of fees on real fill prices.";
+            document.getElementById("ssClvNote").textContent="n="+(clv.n==null?"—":clv.n)+" fills graded against the sharp close, net of fees on real fill prices. Diagnostic only: capture rate beside every CLV, no verdict below gate.";
           }
         }).catch(function(){});
     })();
@@ -1317,7 +1318,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.dis
         <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Portfolio at cost</b><span>cash + open stake at risk (not mark-to-market)</span></div><div style="text-align:right"><div class="num" style="font-size:20px" id="recordPortfolio">$213.39</div></div></div>
         <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>December bot PnL (Dec 12&ndash;16 settled)</b><span>Dec 17 pending settlement</span></div><div style="text-align:right"><div class="num" style="font-size:20px">+$7.23</div><div style="font-size:12px;color:var(--muted)">net of fees</div></div></div>
         <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>Daily bot PnL</b><span>Dec 12 +$4.18 &middot; Dec 13 +$4.84 &middot; Dec 14 +$5.24 &middot; Dec 15 &minus;$1.57 &middot; Dec 16 &minus;$5.47 &middot; Dec 17 pending</span></div><div style="text-align:right"><div class="num" style="font-size:18px">5 settled days</div></div></div>
-        <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>CLV by reference book</b><span>never pooled &middot; descriptive only, no edge shown yet</span></div><div style="text-align:right"><div class="num" style="font-size:18px">Pinnacle &minus;1.77pp (n=9) &middot; Circa &minus;1.09pp (n=6)</div><div style="font-size:12px;color:var(--muted)">first read n&ge;50/reference &middot; verdict n=200</div></div></div>
+        <div class="trow" style="grid-template-columns:minmax(0,1fr) auto"><div class="who"><b>CLV by reference book</b><span>never pooled &middot; diagnostic only, below gate, no verdict, no edge shown yet</span></div><div style="text-align:right"><div class="num" style="font-size:18px">Pinnacle &minus;1.77pp (n=9) &middot; Circa &minus;1.09pp (n=6)</div><div style="font-size:12px;color:var(--muted)">first read n&ge;50/reference &middot; verdict n=200</div></div></div>
       </div>
       <h3 style="margin-top:22px">Tracking records by area</h3>
       <p class="sub">Paper tracks never place a bet. Live tracks are labeled LIVE. Every number carries its n; small samples prove nothing.</p>
@@ -1503,7 +1504,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.dis
     <h1>How it works, <em>in plain words.</em></h1>
     <p class="lede">Professionals win on price, not prediction. We bet only when a fillable exchange price beats the de-vigged sharp reference after fees, and we grade every fill by closing-line value (CLV), split by reference book.</p>
     <h3 id="doc-concepts">Methods</h3>
-    <p><b>CLV first, P&amp;L second.</b> Pinnacle is the primary reference, Circa the approved fallback; strata are never pooled. First read at n≥50 per reference, verdict at n=200 (max extension 300). Zones pre-registered Dec 16.</p>
+    <p><b>ROI is the scoreboard; CLV is diagnostic only, and only on clean capture.</b> Capture rate sits beside every CLV figure, and there is no CLV verdict below its gate. Pinnacle is the primary reference, Circa the approved fallback; strata are never pooled. First read at n≥50 per reference, verdict at n=200 (max extension 300). Zones pre-registered Dec 16.</p>
     <p><b>Fees decide.</b> At 50¢ taker cost per 100 contracts: Kalshi $1.75, Novig $0.75, ProphetX $0.625 (verified Dec 10); Gemini is the fifth desk venue, fees booked per fill. A flag that does not clear fees is not an edge.</p>
     <p><b>Models are baseline only.</b> Game forecasts and sims never justify a bet alone — the board-as-edge era died Dec 7. Paper tracks stay labeled paper until they earn promotion; micro-live exceptions are labeled forced.</p>
     <p><b>Freshness gate.</b> No pick or number is built from stale data; every number carries its date and n.</p>
