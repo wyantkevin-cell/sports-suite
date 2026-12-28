@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T20:10:41.543879+00:00",
+ "generated_at": "2026-12-28T20:12:43.213172+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "1:54 - 2nd Quarter",
+   "detail": "1:40 - 2nd Quarter",
    "period": 2,
-   "clock": "1:54",
+   "clock": "1:40",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Virginia Tech Hokies",
-   "down_distance": "2nd & 6 at ARMY 40",
-   "last_play": "(02:13) No Huddle-Shotgun #16 J.Overton, Jr. rush left for 4 yards gain to the Army40 (#6 J.Porter)",
-   "last_play_id": "401874423259",
+   "down_distance": "2nd & 21 at ARMY 37",
+   "last_play": "(01:45) No Huddle-Shotgun #16 J.Overton, Jr. rush middle for 4 yards gain to the Army22 (#13 C.Williams) PENALTY VT Personal Foul (#85 L.Reynolds) 15 yards from Army22 to Army37",
+   "last_play_id": "401874423267",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2007,
-    "awayWinPercentage": 0.7993,
-    "secondsLeft": 1927
+    "homeWinPercentage": 0.2372,
+    "awayWinPercentage": 0.7628,
+    "secondsLeft": 1900
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T20:06:42.254550+00:00",
-   "type": "play",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "3:10 - 2nd Quarter",
-   "possession": null,
-   "last_play": "(03:12) #95 D.Jones kickoff 44 yards to the VT21 muffed by #13 J.Hairston at VT21 recovered by VT #4 T.Denmark at VT21, End Of Play"
-  },
   {
    "ts": "2026-12-28T20:08:48.266635+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "2:00 - 2nd Quarter",
    "possession": "Virginia Tech Hokies",
    "last_play": "(02:13) No Huddle-Shotgun #16 J.Overton, Jr. rush left for 4 yards gain to the Army40 (#6 J.Porter)"
+  },
+  {
+   "ts": "2026-12-28T20:12:43.212486+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "1:40 - 2nd Quarter",
+   "possession": "Virginia Tech Hokies",
+   "last_play": "(01:45) No Huddle-Shotgun #16 J.Overton, Jr. rush middle for 4 yards gain to the Army22 (#13 C.Williams) PENALTY VT Personal Foul (#85 L.Reynolds) 15 yards from Army22 to Army37"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1189,
-  "NCAAB": 493,
-  "NBA": 931,
-  "NFL": 1223
+  "NCAAF": 934,
+  "NCAAB": 507,
+  "NBA": 1037,
+  "NFL": 732
  }
 }
