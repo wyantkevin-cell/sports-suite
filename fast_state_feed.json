@@ -1,14 +1,49 @@
 {
- "generated_at": "2026-12-28T19:02:36.972021+00:00",
+ "generated_at": "2026-12-28T19:04:37.608350+00:00",
  "source": "fast_state_espn",
- "live_games": [],
+ "live_games": [
+  {
+   "sport": "NCAAF",
+   "espn_id": "401874423",
+   "name": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "14:08 - 1st Quarter",
+   "period": 1,
+   "clock": "14:08",
+   "teams": [
+    {
+     "name": "Virginia Tech Hokies",
+     "abbr": "VT",
+     "score": 0,
+     "home_away": "home",
+     "id": "259"
+    },
+    {
+     "name": "Army Black Knights",
+     "abbr": "ARMY",
+     "score": 0,
+     "home_away": "away",
+     "id": "349"
+    }
+   ],
+   "possession": "Virginia Tech Hokies",
+   "down_distance": "3rd & 4 at VT 31",
+   "last_play": "(14:38) No Huddle-Shotgun #17 E.Grunkemeyer pass complete short right to #3 Q.Brown caught at VT25, for 5 yards to the VT31 (#10 C.Searight)",
+   "last_play_id": "40187442317",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.596,
+    "awayWinPercentage": 0.404,
+    "secondsLeft": 3571
+   }
+  }
+ ],
  "events": [],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1061,
-  "NCAAB": 772,
-  "NBA": 658,
-  "NFL": 721
+  "NCAAF": 922,
+  "NCAAB": 644,
+  "NBA": 632,
+  "NFL": 1069
  }
 }
