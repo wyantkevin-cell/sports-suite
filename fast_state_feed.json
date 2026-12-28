@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T20:00:42.480204+00:00",
+ "generated_at": "2026-12-28T20:02:39.971031+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "4:25 - 2nd Quarter",
+   "detail": "3:12 - 2nd Quarter",
    "period": 2,
-   "clock": "4:25",
+   "clock": "3:12",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -20,32 +20,19 @@
     {
      "name": "Army Black Knights",
      "abbr": "ARMY",
-     "score": 14,
+     "score": 21,
      "home_away": "away",
      "id": "349"
     }
    ],
-   "possession": "Army Black Knights",
-   "down_distance": "2nd & 8 at VT 36",
-   "last_play": "(04:28) Shotgun #7 G.Nwawuihe rush middle for 2 yards gain to the VT36 (#56 D.Jennings)",
-   "last_play_id": "401874423228",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.286,
-    "awayWinPercentage": 0.714,
-    "secondsLeft": 2065
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(D. Jones KICK)",
+   "last_play_id": "-90059984",
+   "win_prob": {}
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T19:56:42.859666+00:00",
-   "type": "play",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "7:40 - 2nd Quarter",
-   "possession": "Army Black Knights",
-   "last_play": "(08:26) Shotgun #3 C.Hellums rush middle for 5 yards gain to the Army43 (#3 K.Spencer)"
-  },
   {
    "ts": "2026-12-28T19:58:38.939159+00:00",
    "type": "play",
@@ -61,14 +48,32 @@
    "detail": "4:25 - 2nd Quarter",
    "possession": "Army Black Knights",
    "last_play": "(04:28) Shotgun #7 G.Nwawuihe rush middle for 2 yards gain to the VT36 (#56 D.Jennings)"
+  },
+  {
+   "ts": "2026-12-28T20:02:39.967241+00:00",
+   "type": "score",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "team": "Army Black Knights",
+   "from": 14,
+   "to": 21,
+   "detail": "3:12 - 2nd Quarter",
+   "last_play": "(D. Jones KICK)"
+  },
+  {
+   "ts": "2026-12-28T20:02:39.967269+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "3:12 - 2nd Quarter",
+   "possession": null,
+   "last_play": "(D. Jones KICK)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 874,
-  "NCAAB": 535,
-  "NBA": 613,
-  "NFL": 774
+  "NCAAF": 1178,
+  "NCAAB": 825,
+  "NBA": 467,
+  "NFL": 1074
  }
 }
