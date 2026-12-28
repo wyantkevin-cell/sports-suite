@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T19:18:38.718487+00:00",
+ "generated_at": "2026-12-28T19:20:40.853893+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "7:34 - 1st Quarter",
+   "detail": "5:19 - 1st Quarter",
    "period": 1,
-   "clock": "7:34",
+   "clock": "5:19",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Virginia Tech Hokies",
-   "down_distance": "1st & 10 at ARMY 43",
-   "last_play": "(07:42) Shotgun #16 J.Overton, Jr. rush middle for 16 yards gain to the Army43 (#99 J.Bousum; #50 D.Miller), 1ST DOWN",
-   "last_play_id": "40187442374",
+   "down_distance": "2nd & 6 at ARMY 24",
+   "last_play": "(05:40) Shotgun #26 M.Mickens rush middle for 4 yards gain to the Army24 (#96 D.Stowers)",
+   "last_play_id": "40187442386",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4648,
-    "awayWinPercentage": 0.5352,
-    "secondsLeft": 3154
+    "homeWinPercentage": 0.4893,
+    "awayWinPercentage": 0.5106999999999999,
+    "secondsLeft": 3036
    }
   }
  ],
@@ -45,14 +45,22 @@
    "detail": "7:34 - 1st Quarter",
    "possession": "Virginia Tech Hokies",
    "last_play": "(07:42) Shotgun #16 J.Overton, Jr. rush middle for 16 yards gain to the Army43 (#99 J.Bousum; #50 D.Miller), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-28T19:20:40.847333+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "5:19 - 1st Quarter",
+   "possession": "Virginia Tech Hokies",
+   "last_play": "(05:40) Shotgun #26 M.Mickens rush middle for 4 yards gain to the Army24 (#96 D.Stowers)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1053,
-  "NCAAB": 856,
-  "NBA": 933,
-  "NFL": 578
+  "NCAAF": 1320,
+  "NCAAB": 609,
+  "NBA": 621,
+  "NFL": 887
  }
 }
