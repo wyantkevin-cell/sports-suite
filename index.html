@@ -47,7 +47,7 @@ footer a{color:var(--gold)}
 <script>
 /* Root swap Dec 28: old board deep links (/#panel-...) go to /board.html */
 (function(){var h=location.hash.slice(1);if(!h)return;
-var landing={mission:1,sample:1,access:1,contact:1,email:1,waitlist:1,joinBtn:1,intentMsg:1};
+var landing={mission:1,sample:1,evidence:1,clv:1,access:1,contact:1,email:1,waitlist:1,joinBtn:1,intentMsg:1};
 if(!landing[h]&&/^(panel-|tab-|desk|record|ss[A-Z]|props|experiment|settled|support|doc-)/.test(h)){location.replace('board.html#'+h);}})();
 </script>
 </head>
@@ -55,7 +55,7 @@ if(!landing[h]&&/^(panel-|tab-|desk|record|ss[A-Z]|props|experiment|settled|supp
 <div class="wrap">
 <header class="sans">
   <div class="brand"><img src="logo-v2-transparent.png" alt="" width="34" height="34"><div class="wordmark">SIM <span>SAYS</span></div></div>
-  <nav><a href="board.html">Board</a><a href="#mission">Mission</a><a href="#sample">Sample</a><a href="#access">Early access</a><a href="#contact">Contact</a></nav>
+  <nav><a href="board.html">Board</a><a href="#mission">Mission</a><a href="#evidence">Evidence</a><a href="#clv">CLV Audit</a><a href="#access">Early access</a><a href="#contact">Contact</a></nav>
 </header>
 
 <div class="hero">
@@ -73,14 +73,26 @@ if(!landing[h]&&/^(panel-|tab-|desk|record|ss[A-Z]|props|experiment|settled|supp
   <p><strong>Proof gate:</strong> nothing is for sale until a strategy clears it — at least 100 forward-graded results, ROI above zero after fees. That gate has <strong>not</strong> been met yet, so nothing on this page is for sale.</p>
 </section>
 
-<section id="sample">
-  <h2>What we're building <span class="tag sans">Sample only</span></h2>
-  <p>Don't buy picks. Build your own model. The bucket builder lets you define a strategy, grade it forward, and see the evidence — sample below, not a record and not a promise.</p>
+<section id="evidence">
+  <h2>A — Evidence Scoreboard <span class="tag sans">Core</span></h2>
+  <p>Every strategy family we run, graded <strong>forward</strong> and published whether it flatters us or not. ROI after fees is the headline, sample size beside every number, backtests labeled and never pooled with forward results.</p>
   <div class="grid sans">
-    <div class="card"><span class="tag">Sample</span><h3 style="margin-top:12px">Example bucket</h3><div class="metric">n = 0 forward</div><p>Forward grading starts when the bucket is registered. Past tests are labeled past tests, never pooled with forward results.</p></div>
-    <div class="card"><span class="tag">Sample</span><h3 style="margin-top:12px">Evidence card</h3><div class="metric">ROI &middot; CLV &middot; n</div><p>Every claim carries its sample size, its capture rate, and its fees. No number without its denominator.</p></div>
-    <div class="card"><span class="tag">Sample</span><h3 style="margin-top:12px">Proof gate</h3><div class="metric">Not yet met</div><p>Until the gate clears, access is a waitlist — not a checkout.</p></div>
+    <div class="card"><span class="tag">Forward only</span><h3 style="margin-top:12px">Graded families</h3><div class="metric">ROI &middot; W-L &middot; n</div><p>Losers shown too. No cherry-picked windows, no deleted records.</p></div>
+    <div class="card"><span class="tag">Honest denominator</span><h3 style="margin-top:12px">CLV + capture rate</h3><div class="metric">No naked CLV</div><p>Closing-line value is only reported with the share of closes actually captured. Dirty capture is labeled dirty.</p></div>
+    <div class="card"><span class="tag">Proof gate</span><h3 style="margin-top:12px">Not yet met</h3><div class="metric">0 gate-clear</div><p>Gate: n &ge; 100 forward, ROI &gt; 0 after fees, CLV &ge; 0 with clean capture. Until then, nothing is for sale.</p></div>
   </div>
+  <p class="note sans">Free: headline records and the proof gate. $20/mo test: full history, CLV detail, alerts. Checkout disabled — see early access below.</p>
+</section>
+
+<section id="clv">
+  <h2>E — CLV Audit <span class="tag sans">Core</span></h2>
+  <p>Bring your own bets. We grade them against the <strong>de-vigged sharp close</strong> — the price the market settled at — and tell you plainly whether you're beating it or paying for variance. Capture rate reported beside every CLV number; missing closes are named, never fabricated.</p>
+  <div class="grid sans">
+    <div class="card"><span class="tag">Your bets</span><h3 style="margin-top:12px">Upload &amp; grade</h3><div class="metric">CLV per bet</div><p>Entry price vs sharp close, fees included, by market and book.</p></div>
+    <div class="card"><span class="tag">No spin</span><h3 style="margin-top:12px">Capture honesty</h3><div class="metric">Capture % shown</div><p>If we only captured part of your closes, the report says so and no verdict is issued below the capture gate.</p></div>
+    <div class="card"><span class="tag">Verdict</span><h3 style="margin-top:12px">Edge or variance?</h3><div class="metric">ROI + CLV</div><p>ROI is the scoreboard, CLV is the diagnostic. Both, with n — never one dressed up as the other.</p></div>
+  </div>
+  <p class="note sans">Part of the $20/mo test below. Checkout disabled, no charges, no payment details collected.</p>
 </section>
 
 <section id="access">
@@ -88,6 +100,11 @@ if(!landing[h]&&/^(panel-|tab-|desk|record|ss[A-Z]|props|experiment|settled|supp
   <div class="gate">
     <p class="sans" style="margin-top:0"><span class="tag">Test only &middot; checkout disabled &middot; no charges</span></p>
     <p>We're testing whether this is worth paying for before we build the paywall. The test price below is <strong>not an offer</strong> — checkout is disabled and no payment details are collected.</p>
+    <p><strong>Help decide what we build third.</strong> A + E are the core. Two candidates are being tested for the third slot — join the waitlist for the one you'd actually use. Intent only; checkout disabled for both.</p>
+    <div class="grid sans">
+      <div class="card"><span class="tag">Variant B</span><h3 style="margin-top:12px">Bucket Builder</h3><p>Define your own strategy bucket, pre-register it, and grade it forward with guardrails against noise-mining — multiple-testing warnings and a random control beside every result.</p><p class="price">$20<span style="font-size:1rem;color:var(--muted)">/month test</span></p><button type="button" class="variantBtn" data-variant="B_bucket_builder">Waitlist — Bucket Builder</button></div>
+      <div class="card"><span class="tag">Variant G</span><h3 style="margin-top:12px">Prop Pricer</h3><p>Bring a pick'em slip. We price each leg at its true de-vigged sharp odds and the slip as a whole — take-or-pass at a named price, no picks sold.</p><p class="price">$20<span style="font-size:1rem;color:var(--muted)">/month test</span></p><button type="button" class="variantBtn" data-variant="G_prop_pricer">Waitlist — Prop Pricer</button></div>
+    </div>
     <p class="price sans">$20<span style="font-size:1rem;color:var(--muted)">/month — test price</span></p>
     <form id="waitlist" class="sans">
       <label for="email" class="note">Email for the waitlist</label><br>
@@ -120,14 +137,23 @@ if(!landing[h]&&/^(panel-|tab-|desk|record|ss[A-Z]|props|experiment|settled|supp
       localStorage.setItem(KEY,JSON.stringify(rows));
     }catch(e){}
   }
+  var variant='core_AE';
+  document.querySelectorAll('.variantBtn').forEach(function(b){
+    b.addEventListener('click',function(){
+      variant=b.getAttribute('data-variant');
+      logIntent('variant_'+variant);
+      document.getElementById('intentMsg').textContent='Selected: '+b.textContent.replace('Waitlist — ','')+'. Enter your email below to join that waitlist.';
+      document.getElementById('email').focus();
+    });
+  });
   document.getElementById('waitlist').addEventListener('submit',function(ev){
     ev.preventDefault();
     var email=document.getElementById('email').value.trim();
     if(!email)return;
-    logIntent('waitlist_join');
+    logIntent('waitlist_join_'+variant);
     document.getElementById('intentMsg').textContent='Opening your email app to confirm — that send is your waitlist signup.';
-    var subject=encodeURIComponent('Sim Says waitlist — $20/mo test price intent');
-    var body=encodeURIComponent('Add me to the Sim Says early-access waitlist.\nEmail: '+email+'\nTest price shown: $20/month (checkout disabled, no charge).\n');
+    var subject=encodeURIComponent('Sim Says waitlist — '+variant+' — $20/mo test price intent');
+    var body=encodeURIComponent('Add me to the Sim Says early-access waitlist.\nEmail: '+email+'\nVariant: '+variant+'\nTest price shown: $20/month (checkout disabled, no charge).\n');
     window.location.href='mailto:hello@thesimsays.com?subject='+subject+'&body='+body;
   });
 })();
