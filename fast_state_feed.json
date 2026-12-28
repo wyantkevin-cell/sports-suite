@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T19:58:38.940060+00:00",
+ "generated_at": "2026-12-28T20:00:42.480204+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "6:07 - 2nd Quarter",
+   "detail": "4:25 - 2nd Quarter",
    "period": 2,
-   "clock": "6:07",
+   "clock": "4:25",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Army Black Knights",
-   "down_distance": "3rd & 4 at VT 46",
-   "last_play": "(06:16) #6 B.Luter rush middle for 3 yards gain to the VT46 (#3 K.Spencer; #45 E.Mensah)",
-   "last_play_id": "401874423217",
+   "down_distance": "2nd & 8 at VT 36",
+   "last_play": "(04:28) Shotgun #7 G.Nwawuihe rush middle for 2 yards gain to the VT36 (#56 D.Jennings)",
+   "last_play_id": "401874423228",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3128,
-    "awayWinPercentage": 0.6872,
-    "secondsLeft": 2167
+    "homeWinPercentage": 0.286,
+    "awayWinPercentage": 0.714,
+    "secondsLeft": 2065
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "6:07 - 2nd Quarter",
    "possession": "Army Black Knights",
    "last_play": "(06:16) #6 B.Luter rush middle for 3 yards gain to the VT46 (#3 K.Spencer; #45 E.Mensah)"
+  },
+  {
+   "ts": "2026-12-28T20:00:42.474255+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "4:25 - 2nd Quarter",
+   "possession": "Army Black Knights",
+   "last_play": "(04:28) Shotgun #7 G.Nwawuihe rush middle for 2 yards gain to the VT36 (#56 D.Jennings)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1083,
-  "NCAAB": 410,
-  "NBA": 607,
-  "NFL": 433
+  "NCAAF": 874,
+  "NCAAB": 535,
+  "NBA": 613,
+  "NFL": 774
  }
 }
