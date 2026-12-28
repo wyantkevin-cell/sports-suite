@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:34:39.651527+00:00",
+ "generated_at": "2026-12-28T01:36:40.427193+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Grayson Allen offensive foul turnover",
-   "last_play_id": "401910197627",
+   "last_play": "Grayson Allen away from play foul",
+   "last_play_id": "401910197625",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.016,
@@ -60,59 +60,59 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Knicks Full timeout",
-   "last_play_id": "401910198735",
+   "last_play": "Tyler Bilodeau misses free throw 1 of 2",
+   "last_play_id": "401910198737",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.982,
-    "awayWinPercentage": 0.018000000000000016
+    "homeWinPercentage": 0.97,
+    "awayWinPercentage": 0.030000000000000027
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910201",
    "name": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "10:57 - 3rd Quarter",
+   "detail": "9:33 - 3rd Quarter",
    "period": 3,
-   "clock": "10:57",
+   "clock": "9:33",
    "teams": [
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 65,
+     "score": 68,
      "home_away": "home",
      "id": "8"
     },
     {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "score": 42,
+     "score": 44,
      "home_away": "away",
      "id": "22"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ausar Thompson offensive rebound",
-   "last_play_id": "401910201419",
+   "last_play": "Ausar Thompson misses free throw 1 of 2",
+   "last_play_id": "401910201438",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.987,
-    "awayWinPercentage": 0.013000000000000012
+    "homeWinPercentage": 0.992,
+    "awayWinPercentage": 0.008000000000000007
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910202",
    "name": "Atlanta Hawks at San Antonio Spurs",
-   "detail": "4:23 - 3rd Quarter",
+   "detail": "3:17 - 3rd Quarter",
    "period": 3,
-   "clock": "4:23",
+   "clock": "3:17",
    "teams": [
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 90,
+     "score": 93,
      "home_away": "home",
      "id": "24"
     },
@@ -126,12 +126,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zuby Ejiofor makes 1-foot running dunk (Kingston Flemings assists)",
-   "last_play_id": "401910202415",
+   "last_play": "Hawks offensive team rebound",
+   "last_play_id": "401910202438",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.998,
-    "awayWinPercentage": 0.0020000000000000018
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
    }
   },
   {
@@ -171,9 +171,9 @@
    "sport": "NFL",
    "espn_id": "401873154",
    "name": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "12:04 - 1st Quarter",
+   "detail": "11:59 - 1st Quarter",
    "period": 1,
-   "clock": "12:04",
+   "clock": "11:59",
    "teams": [
     {
      "name": "Dallas Cowboys",
@@ -190,112 +190,19 @@
      "id": "30"
     }
    ],
-   "possession": "Jacksonville Jaguars",
-   "down_distance": null,
-   "last_play": "(Cam Little Kick)",
-   "last_play_id": "-568484",
-   "win_prob": {}
+   "possession": null,
+   "down_distance": "1st & 10 at DAL 28",
+   "last_play": "C.Little kicks 65 yards from JAX 35 to DAL 0. K.Turpin to DAL 28 for 28 yards (W.Williams; J.Mcleod).",
+   "last_play_id": "401873154344",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.2393,
+    "awayWinPercentage": 0.7606999999999999,
+    "secondsLeft": 0
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T01:30:40.589940+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Miami Heat",
-   "team": "Miami Heat",
-   "from": 117,
-   "to": 122,
-   "detail": "19.7 - 4th Quarter",
-   "last_play": "Davion Mitchell makes running layup"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.589970+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Miami Heat",
-   "team": "Charlotte Hornets",
-   "from": 124,
-   "to": 127,
-   "detail": "19.7 - 4th Quarter",
-   "last_play": "Davion Mitchell makes running layup"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.589975+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Miami Heat",
-   "detail": "19.7 - 4th Quarter",
-   "possession": null,
-   "last_play": "Davion Mitchell makes running layup"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.589981+00:00",
-   "type": "play",
-   "game": "Brooklyn Nets at New York Knicks",
-   "detail": "3:22 - 4th Quarter",
-   "possession": null,
-   "last_play": "Karl-Anthony Towns defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.589984+00:00",
-   "type": "score",
-   "game": "Utah Jazz at Sacramento Kings",
-   "team": "Utah Jazz",
-   "from": 120,
-   "to": 122,
-   "detail": "0.1 - 4th Quarter",
-   "last_play": "(00:00) [Jazz] COACH'S CHALLENGE (CALL REPLAYCENTER)"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.589988+00:00",
-   "type": "play",
-   "game": "Utah Jazz at Sacramento Kings",
-   "detail": "0.1 - 4th Quarter",
-   "possession": null,
-   "last_play": "(00:00) [Jazz] COACH'S CHALLENGE (CALL REPLAYCENTER)"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.589991+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "11:33 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Jayson Kent defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.589995+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "team": "Denver Nuggets",
-   "from": 28,
-   "to": 30,
-   "detail": "2:13 - 1st Quarter",
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.589997+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "team": "Indiana Pacers",
-   "from": 18,
-   "to": 20,
-   "detail": "2:13 - 1st Quarter",
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.590000+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "detail": "2:13 - 1st Quarter",
-   "possession": null,
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-28T01:30:40.590003+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "12:13 - 1st Quarter",
-   "possession": "Jacksonville Jaguars",
-   "last_play": "R.Hainsey reported in as eligible. ** Injury Update: DAL-J.Porter has returned to the game.  PENALTY on DAL-M.Lawrence, Neutral Zone Infraction, 5 yards, enforced at DAL 23 - No Play."
-  },
   {
    "ts": "2026-12-28T01:32:40.892356+00:00",
    "type": "score",
@@ -501,14 +408,84 @@
    "detail": "12:04 - 1st Quarter",
    "possession": "Jacksonville Jaguars",
    "last_play": "(Cam Little Kick)"
+  },
+  {
+   "ts": "2026-12-28T01:36:40.422954+00:00",
+   "type": "play",
+   "game": "Charlotte Hornets at Miami Heat",
+   "detail": "19.7 - 4th Quarter",
+   "possession": null,
+   "last_play": "Grayson Allen away from play foul"
+  },
+  {
+   "ts": "2026-12-28T01:36:40.422987+00:00",
+   "type": "play",
+   "game": "Brooklyn Nets at New York Knicks",
+   "detail": "47.4 - 4th Quarter",
+   "possession": null,
+   "last_play": "Tyler Bilodeau misses free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-28T01:36:40.422992+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "team": "Detroit Pistons",
+   "from": 65,
+   "to": 68,
+   "detail": "9:33 - 3rd Quarter",
+   "last_play": "Ausar Thompson misses free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-28T01:36:40.422995+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "team": "Portland Trail Blazers",
+   "from": 42,
+   "to": 44,
+   "detail": "9:33 - 3rd Quarter",
+   "last_play": "Ausar Thompson misses free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-28T01:36:40.422998+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "detail": "9:33 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Ausar Thompson misses free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-28T01:36:40.423001+00:00",
+   "type": "score",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "team": "San Antonio Spurs",
+   "from": 90,
+   "to": 93,
+   "detail": "3:17 - 3rd Quarter",
+   "last_play": "Hawks offensive team rebound"
+  },
+  {
+   "ts": "2026-12-28T01:36:40.423004+00:00",
+   "type": "play",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "detail": "3:17 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Hawks offensive team rebound"
+  },
+  {
+   "ts": "2026-12-28T01:36:40.423010+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "detail": "11:59 - 1st Quarter",
+   "possession": null,
+   "last_play": "C.Little kicks 65 yards from JAX 35 to DAL 0. K.Turpin to DAL 28 for 28 yards (W.Williams; J.Mcleod)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1296,
-  "NCAAB": 761,
-  "NBA": 722,
-  "NFL": 624
+  "NCAAF": 896,
+  "NCAAB": 546,
+  "NBA": 630,
+  "NFL": 628
  }
 }
