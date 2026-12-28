@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T22:14:42.849901+00:00",
+ "generated_at": "2026-12-28T22:16:40.098889+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "14:32 - 1st Quarter",
+   "detail": "12:30 - 1st Quarter",
    "period": 1,
-   "clock": "14:32",
+   "clock": "12:30",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,24 +26,33 @@
     }
    ],
    "possession": "Duke Blue Devils",
-   "down_distance": "2nd & 2 at DUKE 44",
-   "last_play": "(14:35) Shotgun #20 N.Sheppard rush left for 8 yards gain to the DUKE44 (#13 C.Chapa)",
-   "last_play_id": "40191545316",
+   "down_distance": "3rd & 8 at ARIZ 36",
+   "last_play": "(12:33) No Huddle-Shotgun #10 D.Mahan rush left for 2 yards loss to the ARIZ36 (#38 K.Moorer Jr.), out of bounds",
+   "last_play_id": "40191545335",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5879,
-    "awayWinPercentage": 0.4121,
-    "secondsLeft": 3572
+    "homeWinPercentage": 0.5865,
+    "awayWinPercentage": 0.4135,
+    "secondsLeft": 3450
    }
   }
  ],
- "events": [],
+ "events": [
+  {
+   "ts": "2026-12-28T22:16:40.098301+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "12:30 - 1st Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(12:33) No Huddle-Shotgun #10 D.Mahan rush left for 2 yards loss to the ARIZ36 (#38 K.Moorer Jr.), out of bounds"
+  }
+ ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1910,
-  "NCAAB": 1449,
-  "NBA": 1117,
-  "NFL": 1438
+  "NCAAF": 1854,
+  "NCAAB": 1114,
+  "NBA": 961,
+  "NFL": 1090
  }
 }
