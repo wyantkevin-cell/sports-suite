@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:34:44.135559+00:00",
+ "generated_at": "2026-12-28T19:36:42.135462+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Army Black Knights",
-   "down_distance": "2nd & 6 at VT 26",
-   "last_play": "(00:36) #7 G.Nwawuihe rush middle for 4 yards gain to the VT26 (#44 B.Clatterbaugh)",
-   "last_play_id": "401874423131",
+   "down_distance": "2nd & 10 at VT 26",
+   "last_play": "End of 1st quarter.",
+   "last_play_id": "401874423137",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.4935,
-    "awayWinPercentage": 0.5065,
-    "secondsLeft": 2727
+    "homeWinPercentage": 0.4927,
+    "awayWinPercentage": 0.5073,
+    "secondsLeft": 2700
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T19:30:39.325204+00:00",
-   "type": "play",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "4:02 - 1st Quarter",
-   "possession": "Army Black Knights",
-   "last_play": "(04:06) Shotgun #7 G.Nwawuihe rush middle for 1 yard gain to the Army26 (#56 D.Jennings; #45 E.Mensah)"
-  },
   {
    "ts": "2026-12-28T19:32:42.275945+00:00",
    "type": "play",
@@ -61,14 +53,22 @@
    "detail": "End of 1st Quarter",
    "possession": "Army Black Knights",
    "last_play": "(00:36) #7 G.Nwawuihe rush middle for 4 yards gain to the VT26 (#44 B.Clatterbaugh)"
+  },
+  {
+   "ts": "2026-12-28T19:36:42.120826+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "End of 1st Quarter",
+   "possession": "Army Black Knights",
+   "last_play": "End of 1st quarter."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1528,
-  "NCAAB": 1083,
-  "NBA": 682,
-  "NFL": 810
+  "NCAAF": 1583,
+  "NCAAB": 978,
+  "NBA": 699,
+  "NFL": 735
  }
 }
