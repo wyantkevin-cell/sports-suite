@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-28T03:40:39.074631+00:00",
+ "generated_at": "2026-12-28T03:42:50.785274+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910204",
    "name": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "5:11 - 4th Quarter",
+   "detail": "3:13 - 4th Quarter",
    "period": 4,
-   "clock": "5:11",
+   "clock": "3:13",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 90,
+     "score": 98,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 95,
+     "score": 101,
      "home_away": "away",
      "id": "16"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Warriors Full timeout",
-   "last_play_id": "401910204656",
+   "last_play": "Rudy Gobert offensive rebound",
+   "last_play_id": "401910204672",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.092,
-    "awayWinPercentage": 0.908
+    "homeWinPercentage": 0.179,
+    "awayWinPercentage": 0.821
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910205",
    "name": "Philadelphia 76ers at LA Clippers",
-   "detail": "2:09 - 3rd Quarter",
+   "detail": "1:15 - 3rd Quarter",
    "period": 3,
-   "clock": "2:09",
+   "clock": "1:15",
    "teams": [
     {
      "name": "LA Clippers",
      "abbr": "LAC",
-     "score": 77,
+     "score": 80,
      "home_away": "home",
      "id": "12"
     },
@@ -60,45 +60,45 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jalen Pickett enters the game for Max Strus",
-   "last_play_id": "401910205455",
+   "last_play": "Yanic Konan Niederhauser makes free throw 2 of 2",
+   "last_play_id": "401910205467",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.18,
-    "awayWinPercentage": 0.8200000000000001
+    "homeWinPercentage": 0.148,
+    "awayWinPercentage": 0.852
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910206",
    "name": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "6:45 - 3rd Quarter",
+   "detail": "5:25 - 3rd Quarter",
    "period": 3,
-   "clock": "6:45",
+   "clock": "5:25",
    "teams": [
     {
      "name": "Los Angeles Lakers",
      "abbr": "LAL",
-     "score": 66,
+     "score": 76,
      "home_away": "home",
      "id": "13"
     },
     {
      "name": "Memphis Grizzlies",
      "abbr": "MEM",
-     "score": 62,
+     "score": 64,
      "home_away": "away",
      "id": "29"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(06:45) [Grizzlies] REF-INITIATED REVIEW (CALL OVERTURNED)",
-   "last_play_id": "401910206439",
+   "last_play": "Grizzlies Full timeout",
+   "last_play_id": "401910206449",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.575,
-    "awayWinPercentage": 0.42500000000000004
+    "homeWinPercentage": 0.847,
+    "awayWinPercentage": 0.15300000000000002
    }
   },
   {
@@ -125,44 +125,18 @@
     }
    ],
    "possession": "Jacksonville Jaguars",
-   "down_distance": "1st & 10 at JAX 12",
-   "last_play": "Official Timeout at 04:30.",
-   "last_play_id": "4018731543128",
+   "down_distance": "1st & 5 at JAX 17",
+   "last_play": " PENALTY on DAL-E.Garcia, Encroachment, 5 yards, enforced at JAX 12 - No Play.",
+   "last_play_id": "4018731543145",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.601,
-    "awayWinPercentage": 0.399,
+    "homeWinPercentage": 0.5884,
+    "awayWinPercentage": 0.41159999999999997,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T03:36:45.151572+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "team": "LA Clippers",
-   "from": 72,
-   "to": 77,
-   "detail": "3:19 - 3rd Quarter",
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-28T03:36:45.151598+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "detail": "3:19 - 3rd Quarter",
-   "possession": null,
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-28T03:36:45.151604+00:00",
-   "type": "play",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "7:47 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Lakers Full timeout"
-  },
   {
    "ts": "2026-12-28T03:38:40.852594+00:00",
    "type": "score",
@@ -268,6 +242,88 @@
    "detail": "4:30 - 3rd Quarter",
    "possession": "Jacksonville Jaguars",
    "last_play": "Official Timeout at 04:30."
+  },
+  {
+   "ts": "2026-12-28T03:42:50.080778+00:00",
+   "type": "score",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 90,
+   "to": 98,
+   "detail": "3:13 - 4th Quarter",
+   "last_play": "Rudy Gobert offensive rebound"
+  },
+  {
+   "ts": "2026-12-28T03:42:50.080804+00:00",
+   "type": "score",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "team": "Minnesota Timberwolves",
+   "from": 95,
+   "to": 101,
+   "detail": "3:13 - 4th Quarter",
+   "last_play": "Rudy Gobert offensive rebound"
+  },
+  {
+   "ts": "2026-12-28T03:42:50.080808+00:00",
+   "type": "play",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "detail": "3:13 - 4th Quarter",
+   "possession": null,
+   "last_play": "Rudy Gobert offensive rebound"
+  },
+  {
+   "ts": "2026-12-28T03:42:50.080812+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "team": "LA Clippers",
+   "from": 77,
+   "to": 80,
+   "detail": "1:15 - 3rd Quarter",
+   "last_play": "Yanic Konan Niederhauser makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-28T03:42:50.080815+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "detail": "1:15 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Yanic Konan Niederhauser makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-28T03:42:50.080819+00:00",
+   "type": "score",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "team": "Los Angeles Lakers",
+   "from": 66,
+   "to": 76,
+   "detail": "5:25 - 3rd Quarter",
+   "last_play": "Grizzlies Full timeout"
+  },
+  {
+   "ts": "2026-12-28T03:42:50.080821+00:00",
+   "type": "score",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "team": "Memphis Grizzlies",
+   "from": 62,
+   "to": 64,
+   "detail": "5:25 - 3rd Quarter",
+   "last_play": "Grizzlies Full timeout"
+  },
+  {
+   "ts": "2026-12-28T03:42:50.080823+00:00",
+   "type": "play",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "detail": "5:25 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Grizzlies Full timeout"
+  },
+  {
+   "ts": "2026-12-28T03:42:50.080827+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "detail": "4:30 - 3rd Quarter",
+   "possession": "Jacksonville Jaguars",
+   "last_play": " PENALTY on DAL-E.Garcia, Encroachment, 5 yards, enforced at JAX 12 - No Play."
   }
  ],
  "price_velocity": [],
@@ -276,31 +332,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAFGAME-26DEC28DUKEARIZ-DUKE",
-   "ts": "2026-12-28T03:40:38.385271+00:00",
+   "ts": "2026-12-28T03:42:50.101102+00:00",
    "best_bid": 0.24,
    "best_ask": 0.25,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 22235.44,
-   "near_ask_usd": 685117.74,
-   "near_bid_qty": 99069.51,
-   "near_ask_qty": 932048.86,
+   "near_bid_usd": 22335.42,
+   "near_ask_usd": 660800.35,
+   "near_bid_qty": 99524.51,
+   "near_ask_qty": 899331.76,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 707353.18,
-   "bid_share": 0.0314,
+   "total_near_usd": 683135.77,
+   "bid_share": 0.0327,
    "share_basis": "usd",
-   "bid_share_usd": 0.0314,
-   "bid_share_qty": 0.0961,
+   "bid_share_usd": 0.0327,
+   "bid_share_qty": 0.0996,
    "dominant_side": "ask",
-   "side_share": 0.9686,
+   "side_share": 0.9673,
    "one_sided": false,
-   "full_bid_share_usd": 0.0952,
-   "full_total_usd": 1093379.92,
+   "full_bid_share_usd": 0.0954,
+   "full_total_usd": 1091561.83,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 324,
+   "latency_ms": 395,
    "game": "Duke Blue Devils @ Arizona Wildcats",
    "side": "Duke Blue Devils",
    "sport": "americanfootball_ncaaf",
@@ -309,38 +365,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0314,
+   "candidate_side_share": 0.0327,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cfb-duke-arz-2026-12-28",
-   "ts": "2026-12-28T03:40:38.385689+00:00",
+   "ts": "2026-12-28T03:42:50.101582+00:00",
    "best_bid": 0.245,
    "best_ask": 0.25,
    "spread": 0.005,
    "band": 0.05,
-   "near_bid_usd": 171681.69,
-   "near_ask_usd": 579208.0,
-   "near_bid_qty": 732338.01,
-   "near_ask_qty": 779935.62,
+   "near_bid_usd": 171681.79,
+   "near_ask_usd": 571059.15,
+   "near_bid_qty": 732338.73,
+   "near_ask_qty": 769374.62,
    "near_bid_levels": 11,
    "near_ask_levels": 11,
-   "total_near_usd": 750889.68,
-   "bid_share": 0.2286,
+   "total_near_usd": 742740.94,
+   "bid_share": 0.2311,
    "share_basis": "usd",
-   "bid_share_usd": 0.2286,
-   "bid_share_qty": 0.4843,
+   "bid_share_usd": 0.2311,
+   "bid_share_qty": 0.4877,
    "dominant_side": "ask",
-   "side_share": 0.7714,
+   "side_share": 0.7689,
    "one_sided": false,
-   "full_bid_share_usd": 0.2414,
-   "full_total_usd": 835151.47,
+   "full_bid_share_usd": 0.2393,
+   "full_total_usd": 842576.35,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 688,
+   "latency_ms": 683,
    "game": "Duke Blue Devils @ Arizona Wildcats",
    "side": "Duke Blue Devils",
    "sport": "americanfootball_ncaaf",
@@ -350,14 +406,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Duke",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.2286,
+   "candidate_side_share": 0.2311,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 869,
-  "NCAAB": 694,
-  "NBA": 825,
-  "NFL": 742
+  "NCAAF": 1118,
+  "NCAAB": 690,
+  "NBA": 677,
+  "NFL": 723
  }
 }
