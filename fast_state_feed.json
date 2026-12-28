@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T22:52:45.951388+00:00",
+ "generated_at": "2026-12-28T22:54:44.852510+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "12:52 - 2nd Quarter",
+   "detail": "10:49 - 2nd Quarter",
    "period": 2,
-   "clock": "12:52",
+   "clock": "10:49",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,14 +26,14 @@
     }
    ],
    "possession": "Duke Blue Devils",
-   "down_distance": "1st & 10 at DUKE 47",
-   "last_play": "(13:32) Shotgun #10 D.Mahan pass complete short right to #1 J.Little caught at DUKE47, for 14 yards to the DUKE47 (#12 D.Bootle II), out of bounds, 1ST DOWN",
-   "last_play_id": "401915453185",
+   "down_distance": "2nd & 10 at ARIZ 37",
+   "last_play": "(10:52) Shotgun #10 D.Mahan pass incomplete deep left to #4 J.Solomon thrown to ARIZ07",
+   "last_play_id": "401915453203",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5564,
-    "awayWinPercentage": 0.4436,
-    "secondsLeft": 2600
+    "homeWinPercentage": 0.5448,
+    "awayWinPercentage": 0.45520000000000005,
+    "secondsLeft": 2449
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "12:52 - 2nd Quarter",
    "possession": "Duke Blue Devils",
    "last_play": "(13:32) Shotgun #10 D.Mahan pass complete short right to #1 J.Little caught at DUKE47, for 14 yards to the DUKE47 (#12 D.Bootle II), out of bounds, 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-28T22:54:44.847022+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "10:49 - 2nd Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(10:52) Shotgun #10 D.Mahan pass incomplete deep left to #4 J.Solomon thrown to ARIZ07"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1492,
-  "NCAAB": 2016,
-  "NBA": 2746,
-  "NFL": 2833
+  "NCAAF": 1662,
+  "NCAAB": 1847,
+  "NBA": 1299,
+  "NFL": 2121
  }
 }
