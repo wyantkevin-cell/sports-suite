@@ -1,67 +1,67 @@
 {
- "generated_at": "2026-12-28T01:42:42.792762+00:00",
+ "generated_at": "2026-12-28T01:44:41.424004+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NBA",
    "espn_id": "401910201",
    "name": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "7:47 - 3rd Quarter",
+   "detail": "6:39 - 3rd Quarter",
    "period": 3,
-   "clock": "7:47",
+   "clock": "6:39",
    "teams": [
     {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "score": 71,
+     "score": 73,
      "home_away": "home",
      "id": "8"
     },
     {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "score": 46,
+     "score": 49,
      "home_away": "away",
      "id": "22"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Trail Blazers offensive team rebound",
-   "last_play_id": "401910201463",
+   "last_play": "Ja Morant defensive rebound",
+   "last_play_id": "401910201481",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.993,
-    "awayWinPercentage": 0.007000000000000006
+    "homeWinPercentage": 0.992,
+    "awayWinPercentage": 0.008000000000000007
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910202",
    "name": "Atlanta Hawks at San Antonio Spurs",
-   "detail": "41.0 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "41.0",
+   "clock": "0.0",
    "teams": [
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 101,
+     "score": 103,
      "home_away": "home",
      "id": "24"
     },
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 70,
+     "score": 72,
      "home_away": "away",
      "id": "1"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Zuby Ejiofor defensive rebound",
-   "last_play_id": "401910202469",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910202481",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -72,9 +72,9 @@
    "sport": "NBA",
    "espn_id": "401910203",
    "name": "Indiana Pacers at Denver Nuggets",
-   "detail": "11:39 - 2nd Quarter",
+   "detail": "10:44 - 2nd Quarter",
    "period": 2,
-   "clock": "11:39",
+   "clock": "10:44",
    "teams": [
     {
      "name": "Denver Nuggets",
@@ -93,8 +93,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bryce Hopkins offensive rebound",
-   "last_play_id": "401910203165",
+   "last_play": "Blake Wesley personal foul",
+   "last_play_id": "401910203175",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.94,
@@ -102,12 +102,45 @@
    }
   },
   {
+   "sport": "NBA",
+   "espn_id": "401910204",
+   "name": "Minnesota Timberwolves at Golden State Warriors",
+   "detail": "11:06 - 1st Quarter",
+   "period": 1,
+   "clock": "11:06",
+   "teams": [
+    {
+     "name": "Golden State Warriors",
+     "abbr": "GS",
+     "score": 1,
+     "home_away": "home",
+     "id": "9"
+    },
+    {
+     "name": "Minnesota Timberwolves",
+     "abbr": "MIN",
+     "score": 2,
+     "home_away": "away",
+     "id": "16"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Yaxel Lendeborg defensive rebound",
+   "last_play_id": "40191020416",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.313,
+    "awayWinPercentage": 0.687
+   }
+  },
+  {
    "sport": "NFL",
    "espn_id": "401873154",
    "name": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "9:56 - 1st Quarter",
+   "detail": "9:31 - 1st Quarter",
    "period": 1,
-   "clock": "9:56",
+   "clock": "9:31",
    "teams": [
     {
      "name": "Dallas Cowboys",
@@ -125,108 +158,18 @@
     }
    ],
    "possession": "Jacksonville Jaguars",
-   "down_distance": "3rd & 13 at JAX 30",
-   "last_play": " (Shotgun) T.Lawrence pass incomplete short left to Bri.Thomas [Q.Williams].",
-   "last_play_id": "401873154470",
+   "down_distance": "4th & 1 at JAX 42",
+   "last_play": "Official Timeout at 09:31.",
+   "last_play_id": "401873154507",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2322,
-    "awayWinPercentage": 0.7678,
+    "homeWinPercentage": 0.2329,
+    "awayWinPercentage": 0.7671,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T01:38:42.117790+00:00",
-   "type": "score",
-   "game": "Charlotte Hornets at Miami Heat",
-   "team": "Miami Heat",
-   "from": 122,
-   "to": 123,
-   "detail": "19.7 - 4th Quarter",
-   "last_play": "Heat Full timeout"
-  },
-  {
-   "ts": "2026-12-28T01:38:42.117820+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Miami Heat",
-   "detail": "19.7 - 4th Quarter",
-   "possession": null,
-   "last_play": "Heat Full timeout"
-  },
-  {
-   "ts": "2026-12-28T01:38:42.117827+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Detroit Pistons",
-   "team": "Detroit Pistons",
-   "from": 68,
-   "to": 71,
-   "detail": "8:36 - 3rd Quarter",
-   "last_play": "Trail Blazers Full timeout"
-  },
-  {
-   "ts": "2026-12-28T01:38:42.117831+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "8:36 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Trail Blazers Full timeout"
-  },
-  {
-   "ts": "2026-12-28T01:38:42.117835+00:00",
-   "type": "score",
-   "game": "Atlanta Hawks at San Antonio Spurs",
-   "team": "San Antonio Spurs",
-   "from": 93,
-   "to": 95,
-   "detail": "2:31 - 3rd Quarter",
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-28T01:38:42.117837+00:00",
-   "type": "score",
-   "game": "Atlanta Hawks at San Antonio Spurs",
-   "team": "Atlanta Hawks",
-   "from": 62,
-   "to": 65,
-   "detail": "2:31 - 3rd Quarter",
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-28T01:38:42.117840+00:00",
-   "type": "play",
-   "game": "Atlanta Hawks at San Antonio Spurs",
-   "detail": "2:31 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-28T01:38:42.117843+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "team": "Denver Nuggets",
-   "from": 31,
-   "to": 36,
-   "detail": "0.0 - 1st Quarter",
-   "last_play": "Bryce Hopkins offensive rebound"
-  },
-  {
-   "ts": "2026-12-28T01:38:42.117845+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "detail": "0.0 - 1st Quarter",
-   "possession": null,
-   "last_play": "Bryce Hopkins offensive rebound"
-  },
-  {
-   "ts": "2026-12-28T01:38:42.117849+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "10:34 - 1st Quarter",
-   "possession": "Dallas Cowboys",
-   "last_play": "J.Williams left tackle to DAL 41 for 5 yards (A.Armstead)."
-  },
   {
    "ts": "2026-12-28T01:40:41.683601+00:00",
    "type": "play",
@@ -330,14 +273,86 @@
    "detail": "9:56 - 1st Quarter",
    "possession": "Jacksonville Jaguars",
    "last_play": " (Shotgun) T.Lawrence pass incomplete short left to Bri.Thomas [Q.Williams]."
+  },
+  {
+   "ts": "2026-12-28T01:44:41.417697+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "team": "Detroit Pistons",
+   "from": 71,
+   "to": 73,
+   "detail": "6:39 - 3rd Quarter",
+   "last_play": "Ja Morant defensive rebound"
+  },
+  {
+   "ts": "2026-12-28T01:44:41.417726+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "team": "Portland Trail Blazers",
+   "from": 46,
+   "to": 49,
+   "detail": "6:39 - 3rd Quarter",
+   "last_play": "Ja Morant defensive rebound"
+  },
+  {
+   "ts": "2026-12-28T01:44:41.417731+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "detail": "6:39 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Ja Morant defensive rebound"
+  },
+  {
+   "ts": "2026-12-28T01:44:41.417736+00:00",
+   "type": "score",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "team": "San Antonio Spurs",
+   "from": 101,
+   "to": 103,
+   "detail": "End of 3rd Quarter",
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-28T01:44:41.417738+00:00",
+   "type": "score",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "team": "Atlanta Hawks",
+   "from": 70,
+   "to": 72,
+   "detail": "End of 3rd Quarter",
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-28T01:44:41.417741+00:00",
+   "type": "play",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-28T01:44:41.417745+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Denver Nuggets",
+   "detail": "10:44 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Blake Wesley personal foul"
+  },
+  {
+   "ts": "2026-12-28T01:44:41.417749+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "detail": "9:31 - 1st Quarter",
+   "possession": "Jacksonville Jaguars",
+   "last_play": "Official Timeout at 09:31."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1447,
-  "NCAAB": 1041,
-  "NBA": 549,
-  "NFL": 895
+  "NCAAF": 1227,
+  "NCAAB": 1055,
+  "NBA": 501,
+  "NFL": 1207
  }
 }
