@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T20:56:40.811021+00:00",
+ "generated_at": "2026-12-28T20:58:42.138064+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401874423",
    "name": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "14:30 - 3rd Quarter",
+   "detail": "12:33 - 3rd Quarter",
    "period": 3,
-   "clock": "14:30",
+   "clock": "12:33",
    "teams": [
     {
      "name": "Virginia Tech Hokies",
@@ -25,15 +25,15 @@
      "id": "349"
     }
    ],
-   "possession": "Army Black Knights",
-   "down_distance": "2nd & 7 at ARMY 31",
-   "last_play": "#7 G.Nwawuihe rush middle for 3 yards gain to the Army31 (#37 M.Williams)",
-   "last_play_id": "401874423369",
+   "possession": "Virginia Tech Hokies",
+   "down_distance": "1st & 10 at VT 6",
+   "last_play": "(12:43) #46 J.Wagenseller punt 58 yards to the VT06",
+   "last_play_id": "401874423381",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.1114,
-    "awayWinPercentage": 0.8886000000000001,
-    "secondsLeft": 1800
+    "homeWinPercentage": 0.1042,
+    "awayWinPercentage": 0.8958,
+    "secondsLeft": 1653
    }
   }
  ],
@@ -45,14 +45,22 @@
    "detail": "14:30 - 3rd Quarter",
    "possession": "Army Black Knights",
    "last_play": "#7 G.Nwawuihe rush middle for 3 yards gain to the Army31 (#37 M.Williams)"
+  },
+  {
+   "ts": "2026-12-28T20:58:42.124921+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "12:33 - 3rd Quarter",
+   "possession": "Virginia Tech Hokies",
+   "last_play": "(12:43) #46 J.Wagenseller punt 58 yards to the VT06"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1160,
-  "NCAAB": 565,
-  "NBA": 454,
-  "NFL": 543
+  "NCAAF": 780,
+  "NCAAB": 640,
+  "NBA": 622,
+  "NFL": 1280
  }
 }
