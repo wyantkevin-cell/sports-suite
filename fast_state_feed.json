@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:34:41.079892+00:00",
+ "generated_at": "2026-12-28T02:36:39.343460+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -39,33 +39,33 @@
    "sport": "NBA",
    "espn_id": "401910204",
    "name": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "1:27 - 2nd Quarter",
+   "detail": "42.8 - 2nd Quarter",
    "period": 2,
-   "clock": "1:27",
+   "clock": "42.8",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 52,
+     "score": 55,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 43,
+     "score": 46,
      "home_away": "away",
      "id": "16"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Yaxel Lendeborg lost ball turnover (Isaiah Evans steals)",
-   "last_play_id": "401910204327",
+   "last_play": "Timberwolves offensive team rebound",
+   "last_play_id": "401910204344",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.718,
-    "awayWinPercentage": 0.28200000000000003
+    "homeWinPercentage": 0.668,
+    "awayWinPercentage": 0.33199999999999996
    }
   },
   {
@@ -105,9 +105,9 @@
    "sport": "NBA",
    "espn_id": "401910206",
    "name": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "2:54 - 1st Quarter",
+   "detail": "2:07 - 1st Quarter",
    "period": 1,
-   "clock": "2:54",
+   "clock": "2:07",
    "teams": [
     {
      "name": "Los Angeles Lakers",
@@ -119,28 +119,28 @@
     {
      "name": "Memphis Grizzlies",
      "abbr": "MEM",
-     "score": 17,
+     "score": 20,
      "home_away": "away",
      "id": "29"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Grizzlies Full timeout",
-   "last_play_id": "401910206144",
+   "last_play": "Taylor Hendricks makes 26-foot three point jumper (Javon Small assists)",
+   "last_play_id": "401910206151",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.421,
-    "awayWinPercentage": 0.579
+    "homeWinPercentage": 0.368,
+    "awayWinPercentage": 0.632
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873154",
    "name": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "4:54 - 2nd Quarter",
+   "detail": "3:56 - 2nd Quarter",
    "period": 2,
-   "clock": "4:54",
+   "clock": "3:56",
    "teams": [
     {
      "name": "Dallas Cowboys",
@@ -158,118 +158,18 @@
     }
    ],
    "possession": "Jacksonville Jaguars",
-   "down_distance": "1st & 10 at JAX 43",
-   "last_play": " R.Hainsey reported in as eligible.  C.Rodriguez up the middle to JAX 43 for 2 yards (C.Downs).",
-   "last_play_id": "4018731541752",
+   "down_distance": "3rd & 6 at JAX 47",
+   "last_play": " J.Dobbins right tackle to JAX 47 for 2 yards (J.Barham).",
+   "last_play_id": "4018731541839",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2525,
-    "awayWinPercentage": 0.7475,
+    "homeWinPercentage": 0.2669,
+    "awayWinPercentage": 0.7331,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T02:30:40.481971+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "team": "Denver Nuggets",
-   "from": 67,
-   "to": 70,
-   "detail": "End of 3rd Quarter",
-   "last_play": "Pacers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482000+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "detail": "End of 3rd Quarter",
-   "possession": null,
-   "last_play": "Pacers offensive team rebound"
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482006+00:00",
-   "type": "score",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "team": "Minnesota Timberwolves",
-   "from": 33,
-   "to": 36,
-   "detail": "3:49 - 2nd Quarter",
-   "last_play": "Georges Niang bad pass\nturnover (Rudy Gobert steals)"
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482010+00:00",
-   "type": "play",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "3:49 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Georges Niang bad pass\nturnover (Rudy Gobert steals)"
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482013+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "team": "LA Clippers",
-   "from": 27,
-   "to": 30,
-   "detail": "3:03 - 1st Quarter",
-   "last_play": "Gradey Dick defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482017+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "detail": "3:03 - 1st Quarter",
-   "possession": null,
-   "last_play": "Gradey Dick defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482020+00:00",
-   "type": "score",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "team": "Los Angeles Lakers",
-   "from": 12,
-   "to": 17,
-   "detail": "3:33 - 1st Quarter",
-   "last_play": "Adou Thiero shooting foul"
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482022+00:00",
-   "type": "score",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "team": "Memphis Grizzlies",
-   "from": 15,
-   "to": 16,
-   "detail": "3:33 - 1st Quarter",
-   "last_play": "Adou Thiero shooting foul"
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482024+00:00",
-   "type": "play",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "3:33 - 1st Quarter",
-   "possession": null,
-   "last_play": "Adou Thiero shooting foul"
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482027+00:00",
-   "type": "score",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "team": "Dallas Cowboys",
-   "from": 9,
-   "to": 10,
-   "detail": "6:50 - 2nd Quarter",
-   "last_play": "Official Timeout at 06:50."
-  },
-  {
-   "ts": "2026-12-28T02:30:40.482030+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "6:50 - 2nd Quarter",
-   "possession": "Dallas Cowboys",
-   "last_play": "Official Timeout at 06:50."
-  },
   {
    "ts": "2026-12-28T02:32:38.837966+00:00",
    "type": "score",
@@ -449,14 +349,68 @@
    "detail": "4:54 - 2nd Quarter",
    "possession": "Jacksonville Jaguars",
    "last_play": " R.Hainsey reported in as eligible.  C.Rodriguez up the middle to JAX 43 for 2 yards (C.Downs)."
+  },
+  {
+   "ts": "2026-12-28T02:36:39.334155+00:00",
+   "type": "score",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 52,
+   "to": 55,
+   "detail": "42.8 - 2nd Quarter",
+   "last_play": "Timberwolves offensive team rebound"
+  },
+  {
+   "ts": "2026-12-28T02:36:39.334184+00:00",
+   "type": "score",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "team": "Minnesota Timberwolves",
+   "from": 43,
+   "to": 46,
+   "detail": "42.8 - 2nd Quarter",
+   "last_play": "Timberwolves offensive team rebound"
+  },
+  {
+   "ts": "2026-12-28T02:36:39.334188+00:00",
+   "type": "play",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "detail": "42.8 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Timberwolves offensive team rebound"
+  },
+  {
+   "ts": "2026-12-28T02:36:39.334196+00:00",
+   "type": "score",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "team": "Memphis Grizzlies",
+   "from": 17,
+   "to": 20,
+   "detail": "2:07 - 1st Quarter",
+   "last_play": "Taylor Hendricks makes 26-foot three point jumper (Javon Small assists)"
+  },
+  {
+   "ts": "2026-12-28T02:36:39.334199+00:00",
+   "type": "play",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "detail": "2:07 - 1st Quarter",
+   "possession": null,
+   "last_play": "Taylor Hendricks makes 26-foot three point jumper (Javon Small assists)"
+  },
+  {
+   "ts": "2026-12-28T02:36:39.334203+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "detail": "3:56 - 2nd Quarter",
+   "possession": "Jacksonville Jaguars",
+   "last_play": " J.Dobbins right tackle to JAX 47 for 2 yards (J.Barham)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 997,
-  "NCAAB": 622,
-  "NBA": 750,
-  "NFL": 982
+  "NCAAF": 1094,
+  "NCAAB": 607,
+  "NBA": 813,
+  "NFL": 988
  }
 }
