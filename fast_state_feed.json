@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T22:44:40.934341+00:00",
+ "generated_at": "2026-12-28T22:46:42.758745+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "0:19 - 1st Quarter",
+   "detail": "End of 1st Quarter",
    "period": 1,
-   "clock": "0:19",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Arizona Wildcats",
-   "down_distance": "1st & 10 at ARIZ 34",
-   "last_play": "(00:20) Shotgun #10 D.Mahan pass incomplete short middle to #4 J.Solomon thrown to ARIZ25, TURNOVER ON DOWNS",
-   "last_play_id": "401915453154",
+   "down_distance": "3rd & 8 at ARIZ 36",
+   "last_play": "End of 1st quarter.",
+   "last_play_id": "401915453167",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.639,
-    "awayWinPercentage": 0.361,
-    "secondsLeft": 2719
+    "homeWinPercentage": 0.614,
+    "awayWinPercentage": 0.386,
+    "secondsLeft": 2700
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T22:40:43.358921+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "0:52 - 1st Quarter",
-   "possession": "Duke Blue Devils",
-   "last_play": "(00:55) Shotgun #0 C.Campbell Jr. rush middle for 6 yards gain to the ARIZ34 (#16 E.Roussaw Jr.)"
-  },
   {
    "ts": "2026-12-28T22:42:42.464998+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "0:19 - 1st Quarter",
    "possession": "Arizona Wildcats",
    "last_play": "(00:20) Shotgun #10 D.Mahan pass incomplete short middle to #4 J.Solomon thrown to ARIZ25, TURNOVER ON DOWNS"
+  },
+  {
+   "ts": "2026-12-28T22:46:42.756037+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "End of 1st Quarter",
+   "possession": "Arizona Wildcats",
+   "last_play": "End of 1st quarter."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1532,
-  "NCAAB": 1182,
-  "NBA": 806,
-  "NFL": 1095
+  "NCAAF": 1137,
+  "NCAAB": 1263,
+  "NBA": 1214,
+  "NFL": 1411
  }
 }
