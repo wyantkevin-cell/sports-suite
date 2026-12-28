@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T22:38:41.662260+00:00",
+ "generated_at": "2026-12-28T22:40:43.359522+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "2:32 - 1st Quarter",
+   "detail": "0:52 - 1st Quarter",
    "period": 1,
-   "clock": "2:32",
+   "clock": "0:52",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,26 +26,18 @@
     }
    ],
    "possession": "Duke Blue Devils",
-   "down_distance": "1st & 5 at ARIZ 34",
-   "last_play": "(03:23) Shotgun #20 N.Sheppard rush right for 1 yard gain to the ARIZ38 (#6 T.Brown; #38 K.Moorer Jr.) PENALTY ARIZ Illegal Substitution 5 yards from ARIZ39 to ARIZ34. NO PLAY",
-   "last_play_id": "401915453128",
+   "down_distance": "4th & 5 at ARIZ 34",
+   "last_play": "(00:55) Shotgun #0 C.Campbell Jr. rush middle for 6 yards gain to the ARIZ34 (#16 E.Roussaw Jr.)",
+   "last_play_id": "401915453150",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.5578,
-    "awayWinPercentage": 0.44220000000000004,
-    "secondsLeft": 2901
+    "homeWinPercentage": 0.6066,
+    "awayWinPercentage": 0.39339999999999997,
+    "secondsLeft": 2754
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T22:34:41.878544+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "4:47 - 1st Quarter",
-   "possession": "Duke Blue Devils",
-   "last_play": "PENALTY DUKE False Start (#44 N.Kurisky) 5 yards from DUKE22 to DUKE17. NO PLAY"
-  },
   {
    "ts": "2026-12-28T22:36:41.836616+00:00",
    "type": "play",
@@ -53,14 +45,22 @@
    "detail": "3:21 - 1st Quarter",
    "possession": "Duke Blue Devils",
    "last_play": "(03:23) Shotgun #20 N.Sheppard rush right for 1 yard gain to the ARIZ38 (#6 T.Brown; #38 K.Moorer Jr.)"
+  },
+  {
+   "ts": "2026-12-28T22:40:43.358921+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "0:52 - 1st Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(00:55) Shotgun #0 C.Campbell Jr. rush middle for 6 yards gain to the ARIZ34 (#16 E.Roussaw Jr.)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1615,
-  "NCAAB": 734,
-  "NBA": 1020,
-  "NFL": 834
+  "NCAAF": 2098,
+  "NCAAB": 1453,
+  "NBA": 1510,
+  "NFL": 1599
  }
 }
