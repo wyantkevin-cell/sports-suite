@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:42:53.315361+00:00",
+ "generated_at": "2026-12-28T21:44:45.201467+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,21 +26,18 @@
     }
    ],
    "possession": "Army Black Knights",
-   "down_distance": null,
-   "last_play": "(07:43) #22 B.Baker sacked for loss of 0 yards to the Army21 (), TURNOVER ON DOWNS",
+   "down_distance": "1st & 10 at ARMY 30",
+   "last_play": "(07:43) #22 B.Baker sacked for loss of 9 yards to the Army30 (#99 J.Bousum), TURNOVER ON DOWNS",
    "last_play_id": "401874423555",
-   "win_prob": {}
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.001,
+    "awayWinPercentage": 0.999,
+    "secondsLeft": 457
+   }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T21:38:44.462249+00:00",
-   "type": "play",
-   "game": "Army Black Knights at Virginia Tech Hokies",
-   "detail": "9:51 - 4th Quarter",
-   "possession": "Virginia Tech Hokies",
-   "last_play": "Timeout Virginia Tech, clock 09:51"
-  },
   {
    "ts": "2026-12-28T21:40:53.806042+00:00",
    "type": "play",
@@ -61,9 +58,9 @@
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1166,
-  "NCAAB": 982,
-  "NBA": 956,
-  "NFL": 1253
+  "NCAAF": 2237,
+  "NCAAB": 1985,
+  "NBA": 1820,
+  "NFL": 2049
  }
 }
