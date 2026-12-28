@@ -2,118 +2,29 @@
   "armed_families": [],
   "entries_note": "STRICT PULSE PAUSE: armed NONE, no new entries; flags are shadow-logging only",
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-29T01:15:00Z",
-      "edge_pp": 1.43,
-      "edge_pp_shrunk": 0.715,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.6378,
-        "novig_taker": 0.1352,
-        "prophetx_taker": 0.2318
-      },
-      "ev_pct": 5.47,
-      "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "25-35",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": 0.3,
-        "novig_taker": 3.26,
-        "prophetx_taker": 3.62
-      },
-      "flagged_at": "2026-12-28T15:17:34.780694+00:00",
-      "game": "New York Giants @ Detroit Lions",
-      "gate_qualifies_pp": false,
-      "id": "452b4b7740771801",
-      "last_flagged_at": "2026-12-28T15:17:34.780694+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.2761,
-      "pinnacle_last_update": "2026-12-28T15:17:22Z",
-      "pinnacle_quote_age_secs": 12.8,
-      "point": null,
-      "rank_score_pp": 0.2318,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "New York Giants",
-      "soft_book": "draftkings",
-      "soft_implied_prob": 0.2618,
-      "soft_price_american": 282,
-      "sport": "americanfootball_nfl",
-      "taker_viable_venues": [
-        "kalshi_taker",
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    },
-    {
-      "admission": "ev",
-      "commence_time": "2026-12-29T01:15:00Z",
-      "edge_pp": 0.94,
-      "edge_pp_shrunk": 0.47,
-      "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.899,
-        "novig_taker": -0.1167,
-        "prophetx_taker": -0.0189
-      },
-      "ev_pct": 3.53,
-      "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-      "execution_tier": "taker_viable",
-      "fair_bucket": "25-35",
-      "fee_adj_ev_pct": {
-        "kalshi_taker": -1.6,
-        "novig_taker": 1.33,
-        "prophetx_taker": 1.7
-      },
-      "flagged_at": "2026-12-28T15:17:34.780694+00:00",
-      "game": "New York Giants @ Detroit Lions",
-      "gate_qualifies_pp": false,
-      "id": "295eddadf53ee91c",
-      "last_flagged_at": "2026-12-28T15:17:34.780694+00:00",
-      "market": "h2h",
-      "pinnacle_fair_prob": 0.2761,
-      "pinnacle_last_update": "2026-12-28T15:17:22Z",
-      "pinnacle_quote_age_secs": 12.8,
-      "point": null,
-      "rank_score_pp": -0.0189,
-      "rank_venue": "prophetx_taker",
-      "reference_book": "pinnacle",
-      "side": "New York Giants",
-      "soft_book": "fanduel",
-      "soft_implied_prob": 0.2667,
-      "soft_price_american": 275,
-      "sport": "americanfootball_nfl",
-      "taker_viable_venues": [
-        "novig_taker",
-        "prophetx_taker"
-      ]
-    }
-  ],
-  "generated_at": "2026-12-28T15:17:39.665647+00:00",
+  "flags": [],
+  "generated_at": "2026-12-28T15:32:42.661427+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {
-      "25-35": 2
-    },
+    "buckets_after_cap": {},
     "buckets_before_cap": {
       "20-25": 1,
-      "25-35": 2,
       "<20": 1
     },
     "dropped_lt25_fair": 2,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 2,
-    "flags_before_cap": 4,
+    "flags_after_cap": 0,
+    "flags_before_cap": 2,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": 0.0,
+    "lt25_frac_after_cap": null,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-28T15:17:36.884842+00:00",
+  "snapshot_generated_at": "2026-12-28T15:32:36.240903+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
