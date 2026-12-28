@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:14:41.573039+00:00",
+ "generated_at": "2026-12-28T00:16:41.156894+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -72,9 +72,9 @@
    "sport": "NBA",
    "espn_id": "401910198",
    "name": "Brooklyn Nets at New York Knicks",
-   "detail": "25.7 - 2nd Quarter",
+   "detail": "Halftime",
    "period": 2,
-   "clock": "25.7",
+   "clock": "0.1",
    "teams": [
     {
      "name": "New York Knicks",
@@ -86,19 +86,19 @@
     {
      "name": "Brooklyn Nets",
      "abbr": "BKN",
-     "score": 58,
+     "score": 60,
      "home_away": "away",
      "id": "17"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "makes 3-foot shot",
-   "last_play_id": "401910198350",
+   "last_play": "End of the 2nd Quarter",
+   "last_play_id": "401910198364",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.656,
-    "awayWinPercentage": 0.344
+    "homeWinPercentage": 0.606,
+    "awayWinPercentage": 0.394
    }
   },
   {
@@ -171,9 +171,9 @@
    "sport": "NBA",
    "espn_id": "401910201",
    "name": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "9:27 - 1st Quarter",
+   "detail": "8:36 - 1st Quarter",
    "period": 1,
-   "clock": "9:27",
+   "clock": "8:36",
    "teams": [
     {
      "name": "Detroit Pistons",
@@ -185,52 +185,52 @@
     {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "score": 3,
+     "score": 4,
      "home_away": "away",
      "id": "22"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Daniss Jenkins personal foul",
-   "last_play_id": "40191020136",
+   "last_play": "Deni Avdija offensive foul turnover",
+   "last_play_id": "40191020152",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.595,
-    "awayWinPercentage": 0.405
+    "homeWinPercentage": 0.594,
+    "awayWinPercentage": 0.406
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910202",
    "name": "Atlanta Hawks at San Antonio Spurs",
-   "detail": "8:37 - 1st Quarter",
+   "detail": "6:28 - 1st Quarter",
    "period": 1,
-   "clock": "8:37",
+   "clock": "6:28",
    "teams": [
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 5,
+     "score": 10,
      "home_away": "home",
      "id": "24"
     },
     {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "score": 4,
+     "score": 6,
      "home_away": "away",
      "id": "1"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Hawks defensive team rebound",
-   "last_play_id": "40191020234",
+   "last_play": "Hawks Full timeout",
+   "last_play_id": "40191020259",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.609,
-    "awayWinPercentage": 0.391
+    "homeWinPercentage": 0.68,
+    "awayWinPercentage": 0.31999999999999995
    }
   },
   {
@@ -258,7 +258,7 @@
    ],
    "possession": "San Francisco 49ers",
    "down_distance": "4th & 40 at SF 5",
-   "last_play": " (Shotgun) B.Purdy sacked at SF 5 for -5 yards (A.Gillotte).",
+   "last_play": "(Shotgun) B.Purdy sacked at SF 5 for -5 yards (A.Gillotte). Kansas City challenged the passer was down by contact ruling, and the play was REVERSED. (Shotgun) B.Purdy sacked at SF 5 for -5 yards (A.Gillotte). FUMBLES (A.Gillotte) [A.Gillotte], touched at SF 5, RECOVERED by KC-D.Tranquill at SF 4.",
    "last_play_id": "4018731533961",
    "win_prob": {
     "tiePercentage": 0.0,
@@ -269,66 +269,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T00:10:39.659111+00:00",
-   "type": "score",
-   "game": "Washington Wizards at Cleveland Cavaliers",
-   "team": "Washington Wizards",
-   "from": 50,
-   "to": 52,
-   "detail": "Halftime",
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-28T00:10:39.659140+00:00",
-   "type": "play",
-   "game": "Washington Wizards at Cleveland Cavaliers",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-28T00:10:39.659148+00:00",
-   "type": "play",
-   "game": "Charlotte Hornets at Miami Heat",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-28T00:10:39.659152+00:00",
-   "type": "play",
-   "game": "Brooklyn Nets at New York Knicks",
-   "detail": "2:44 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Jose Alvarado enters the game for Landry Shamet"
-  },
-  {
-   "ts": "2026-12-28T00:10:39.659155+00:00",
-   "type": "score",
-   "game": "Milwaukee Bucks at Orlando Magic",
-   "team": "Milwaukee Bucks",
-   "from": 45,
-   "to": 47,
-   "detail": "Halftime",
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-28T00:10:39.659158+00:00",
-   "type": "play",
-   "game": "Milwaukee Bucks at Orlando Magic",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "End of the 2nd Quarter"
-  },
-  {
-   "ts": "2026-12-28T00:10:39.659162+00:00",
-   "type": "play",
-   "game": "San Francisco 49ers at Kansas City Chiefs",
-   "detail": "2:35 - 4th Quarter",
-   "possession": "San Francisco 49ers",
-   "last_play": " (No Huddle, Shotgun) B.Purdy sacked at SF 20 for -10 yards (X.Nwankpa)."
-  },
   {
    "ts": "2026-12-28T00:12:41.896630+00:00",
    "type": "score",
@@ -436,14 +376,78 @@
    "detail": "1:56 - 4th Quarter",
    "possession": "San Francisco 49ers",
    "last_play": " (Shotgun) B.Purdy sacked at SF 5 for -5 yards (A.Gillotte)."
+  },
+  {
+   "ts": "2026-12-28T00:16:41.141055+00:00",
+   "type": "score",
+   "game": "Brooklyn Nets at New York Knicks",
+   "team": "Brooklyn Nets",
+   "from": 58,
+   "to": 60,
+   "detail": "Halftime",
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-28T00:16:41.141083+00:00",
+   "type": "play",
+   "game": "Brooklyn Nets at New York Knicks",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of the 2nd Quarter"
+  },
+  {
+   "ts": "2026-12-28T00:16:41.141092+00:00",
+   "type": "score",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "team": "Portland Trail Blazers",
+   "from": 3,
+   "to": 4,
+   "detail": "8:36 - 1st Quarter",
+   "last_play": "Deni Avdija offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-28T00:16:41.141095+00:00",
+   "type": "play",
+   "game": "Portland Trail Blazers at Detroit Pistons",
+   "detail": "8:36 - 1st Quarter",
+   "possession": null,
+   "last_play": "Deni Avdija offensive foul turnover"
+  },
+  {
+   "ts": "2026-12-28T00:16:41.141098+00:00",
+   "type": "score",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "team": "San Antonio Spurs",
+   "from": 5,
+   "to": 10,
+   "detail": "6:28 - 1st Quarter",
+   "last_play": "Hawks Full timeout"
+  },
+  {
+   "ts": "2026-12-28T00:16:41.141100+00:00",
+   "type": "score",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "team": "Atlanta Hawks",
+   "from": 4,
+   "to": 6,
+   "detail": "6:28 - 1st Quarter",
+   "last_play": "Hawks Full timeout"
+  },
+  {
+   "ts": "2026-12-28T00:16:41.141102+00:00",
+   "type": "play",
+   "game": "Atlanta Hawks at San Antonio Spurs",
+   "detail": "6:28 - 1st Quarter",
+   "possession": null,
+   "last_play": "Hawks Full timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1303,
-  "NCAAB": 729,
-  "NBA": 769,
-  "NFL": 624
+  "NCAAF": 1044,
+  "NCAAB": 446,
+  "NBA": 992,
+  "NFL": 1202
  }
 }
