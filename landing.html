@@ -41,12 +41,18 @@ footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--muted);f
 footer a{color:var(--gold)}
 @media(max-width:640px){nav{display:none}.hero{padding:48px 0 40px}button,.btn{width:100%;text-align:center}input[type=email]{max-width:none}}
 </style>
+<script>
+/* Root swap Dec 28: old board deep links (/#panel-...) go to /board.html */
+(function(){var h=location.hash.slice(1);if(!h)return;
+var landing={mission:1,sample:1,access:1,contact:1,email:1,waitlist:1,joinBtn:1,intentMsg:1};
+if(!landing[h]&&/^(panel-|tab-|desk|record|ss[A-Z]|props|experiment|settled|support|doc-)/.test(h)){location.replace('board.html#'+h);}})();
+</script>
 </head>
 <body>
 <div class="wrap">
 <header class="sans">
   <div class="wordmark">SIM <span>SAYS</span></div>
-  <nav><a href="#mission">Mission</a><a href="#sample">Sample</a><a href="#access">Early access</a><a href="#contact">Contact</a></nav>
+  <nav><a href="board.html">Board</a><a href="#mission">Mission</a><a href="#sample">Sample</a><a href="#access">Early access</a><a href="#contact">Contact</a></nav>
 </header>
 
 <div class="hero">
@@ -98,7 +104,7 @@ footer a{color:var(--gold)}
 </section>
 
 <footer class="sans">
-  &copy; 2026 Sim Says. Nothing on this page is a pick, a record, or a promise. Nothing is for sale.
+  &copy; 2026 Sim Says. Nothing on this page is a pick, a record, or a promise. Nothing is for sale. <a href="board.html">View the board</a>
 </footer>
 </div>
 <script>
