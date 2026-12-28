@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:50:44.108638+00:00",
+ "generated_at": "2026-12-28T21:52:42.645823+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -25,15 +25,15 @@
      "id": "349"
     }
    ],
-   "possession": "Army Black Knights",
-   "down_distance": null,
-   "last_play": "Timeout Army, clock 05:00",
-   "last_play_id": "401874423578",
+   "possession": "Virginia Tech Hokies",
+   "down_distance": "1st & 10 at VT 47",
+   "last_play": "(04:57) Shotgun #6 B.Luter rush left for 0 yards to the VT47 (#32 D.Dandy; #44 B.Clatterbaugh), TURNOVER ON DOWNS",
+   "last_play_id": "401874423576",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.0012,
     "awayWinPercentage": 0.9988,
-    "secondsLeft": 300
+    "secondsLeft": 294
    }
   }
  ],
@@ -53,14 +53,22 @@
    "detail": "4:54 - 4th Quarter",
    "possession": "Army Black Knights",
    "last_play": "Timeout Army, clock 05:00"
+  },
+  {
+   "ts": "2026-12-28T21:52:42.645253+00:00",
+   "type": "play",
+   "game": "Army Black Knights at Virginia Tech Hokies",
+   "detail": "4:54 - 4th Quarter",
+   "possession": "Virginia Tech Hokies",
+   "last_play": "(04:57) Shotgun #6 B.Luter rush left for 0 yards to the VT47 (#32 D.Dandy; #44 B.Clatterbaugh), TURNOVER ON DOWNS"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1897,
-  "NCAAB": 1834,
-  "NBA": 852,
-  "NFL": 944
+  "NCAAF": 1468,
+  "NCAAB": 1621,
+  "NBA": 1168,
+  "NFL": 1808
  }
 }
