@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:32:38.839016+00:00",
+ "generated_at": "2026-12-28T02:34:41.079892+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -8,7 +8,7 @@
    "name": "Indiana Pacers at Denver Nuggets",
    "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "7:06",
+   "clock": "6:20",
    "teams": [
     {
      "name": "Denver Nuggets",
@@ -20,61 +20,61 @@
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 52,
+     "score": 55,
      "home_away": "away",
      "id": "11"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Derrick Jones Jr. makes 3-foot layup (Kris Dunn assists)",
-   "last_play_id": "401910203398",
+   "last_play": "Nuggets Full timeout",
+   "last_play_id": "401910203414",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.991,
-    "awayWinPercentage": 0.009000000000000008
+    "homeWinPercentage": 0.976,
+    "awayWinPercentage": 0.02400000000000002
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910204",
    "name": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "3:19 - 2nd Quarter",
+   "detail": "1:27 - 2nd Quarter",
    "period": 2,
-   "clock": "3:19",
+   "clock": "1:27",
    "teams": [
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 50,
+     "score": 52,
      "home_away": "home",
      "id": "9"
     },
     {
      "name": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "score": 39,
+     "score": 43,
      "home_away": "away",
      "id": "16"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Yaxel Lendeborg enters the game for Georges Niang",
-   "last_play_id": "401910204313",
+   "last_play": "Yaxel Lendeborg lost ball turnover (Isaiah Evans steals)",
+   "last_play_id": "401910204327",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.741,
-    "awayWinPercentage": 0.259
+    "homeWinPercentage": 0.718,
+    "awayWinPercentage": 0.28200000000000003
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910205",
    "name": "Philadelphia 76ers at LA Clippers",
-   "detail": "1:14 - 1st Quarter",
+   "detail": "End of 1st Quarter",
    "period": 1,
-   "clock": "1:14",
+   "clock": "0.0",
    "teams": [
     {
      "name": "LA Clippers",
@@ -86,19 +86,19 @@
     {
      "name": "Philadelphia 76ers",
      "abbr": "PHI",
-     "score": 28,
+     "score": 34,
      "home_away": "away",
      "id": "20"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "violation",
-   "last_play_id": "401910205133",
+   "last_play": "End of the 1st Quarter",
+   "last_play_id": "401910205145",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.3,
-    "awayWinPercentage": 0.7
+    "homeWinPercentage": 0.171,
+    "awayWinPercentage": 0.829
    }
   },
   {
@@ -126,21 +126,21 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Adou Thiero defensive rebound",
-   "last_play_id": "401910206142",
+   "last_play": "Grizzlies Full timeout",
+   "last_play_id": "401910206144",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.448,
-    "awayWinPercentage": 0.552
+    "homeWinPercentage": 0.421,
+    "awayWinPercentage": 0.579
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873154",
    "name": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "6:45 - 2nd Quarter",
+   "detail": "4:54 - 2nd Quarter",
    "period": 2,
-   "clock": "6:45",
+   "clock": "4:54",
    "teams": [
     {
      "name": "Dallas Cowboys",
@@ -157,127 +157,19 @@
      "id": "30"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at JAX 32",
-   "last_play": "B.Aubrey kicks 64 yards from DAL 35 to JAX 1. J.Cameron pushed ob at JAX 32 for 31 yards (A.Clark).",
-   "last_play_id": "4018731541673",
+   "possession": "Jacksonville Jaguars",
+   "down_distance": "1st & 10 at JAX 43",
+   "last_play": " R.Hainsey reported in as eligible.  C.Rodriguez up the middle to JAX 43 for 2 yards (C.Downs).",
+   "last_play_id": "4018731541752",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.2654,
-    "awayWinPercentage": 0.7345999999999999,
+    "homeWinPercentage": 0.2525,
+    "awayWinPercentage": 0.7475,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-28T02:28:39.197534+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Detroit Pistons",
-   "team": "Detroit Pistons",
-   "from": 98,
-   "to": 102,
-   "detail": "1:16 - 4th Quarter",
-   "last_play": "Kevin Huerter defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197567+00:00",
-   "type": "score",
-   "game": "Portland Trail Blazers at Detroit Pistons",
-   "team": "Portland Trail Blazers",
-   "from": 88,
-   "to": 94,
-   "detail": "1:16 - 4th Quarter",
-   "last_play": "Kevin Huerter defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197572+00:00",
-   "type": "play",
-   "game": "Portland Trail Blazers at Detroit Pistons",
-   "detail": "1:16 - 4th Quarter",
-   "possession": null,
-   "last_play": "Kevin Huerter defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197577+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "team": "Denver Nuggets",
-   "from": 58,
-   "to": 67,
-   "detail": "End of 3rd Quarter",
-   "last_play": "Kris Dunn makes 2-foot shot (Nikola Jokic assists)"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197581+00:00",
-   "type": "score",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "team": "Indiana Pacers",
-   "from": 42,
-   "to": 47,
-   "detail": "End of 3rd Quarter",
-   "last_play": "Kris Dunn makes 2-foot shot (Nikola Jokic assists)"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197584+00:00",
-   "type": "play",
-   "game": "Indiana Pacers at Denver Nuggets",
-   "detail": "End of 3rd Quarter",
-   "possession": null,
-   "last_play": "Kris Dunn makes 2-foot shot (Nikola Jokic assists)"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197589+00:00",
-   "type": "play",
-   "game": "Minnesota Timberwolves at Golden State Warriors",
-   "detail": "4:32 - 2nd Quarter",
-   "possession": null,
-   "last_play": "foul"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197593+00:00",
-   "type": "score",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "team": "LA Clippers",
-   "from": 25,
-   "to": 27,
-   "detail": "3:40 - 1st Quarter",
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197596+00:00",
-   "type": "play",
-   "game": "Philadelphia 76ers at LA Clippers",
-   "detail": "3:40 - 1st Quarter",
-   "possession": null,
-   "last_play": "76ers Full timeout"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197602+00:00",
-   "type": "play",
-   "game": "Memphis Grizzlies at Los Angeles Lakers",
-   "detail": "4:10 - 1st Quarter",
-   "possession": null,
-   "last_play": "Adou Thiero defensive rebound"
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197606+00:00",
-   "type": "score",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "team": "Dallas Cowboys",
-   "from": 3,
-   "to": 9,
-   "detail": "6:50 - 2nd Quarter",
-   "last_play": " (Shotgun) D.Prescott pass short right to G.Pickens for 4 yards, TOUCHDOWN."
-  },
-  {
-   "ts": "2026-12-28T02:28:39.197609+00:00",
-   "type": "play",
-   "game": "Jacksonville Jaguars at Dallas Cowboys",
-   "detail": "6:50 - 2nd Quarter",
-   "possession": null,
-   "last_play": " (Shotgun) D.Prescott pass short right to G.Pickens for 4 yards, TOUCHDOWN."
-  },
   {
    "ts": "2026-12-28T02:30:40.481971+00:00",
    "type": "score",
@@ -477,14 +369,94 @@
    "detail": "6:45 - 2nd Quarter",
    "possession": null,
    "last_play": "B.Aubrey kicks 64 yards from DAL 35 to JAX 1. J.Cameron pushed ob at JAX 32 for 31 yards (A.Clark)."
+  },
+  {
+   "ts": "2026-12-28T02:34:41.077451+00:00",
+   "type": "score",
+   "game": "Indiana Pacers at Denver Nuggets",
+   "team": "Indiana Pacers",
+   "from": 52,
+   "to": 55,
+   "detail": "End of 3rd Quarter",
+   "last_play": "Nuggets Full timeout"
+  },
+  {
+   "ts": "2026-12-28T02:34:41.077483+00:00",
+   "type": "play",
+   "game": "Indiana Pacers at Denver Nuggets",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "Nuggets Full timeout"
+  },
+  {
+   "ts": "2026-12-28T02:34:41.077491+00:00",
+   "type": "score",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "team": "Golden State Warriors",
+   "from": 50,
+   "to": 52,
+   "detail": "1:27 - 2nd Quarter",
+   "last_play": "Yaxel Lendeborg lost ball turnover (Isaiah Evans steals)"
+  },
+  {
+   "ts": "2026-12-28T02:34:41.077495+00:00",
+   "type": "score",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "team": "Minnesota Timberwolves",
+   "from": 39,
+   "to": 43,
+   "detail": "1:27 - 2nd Quarter",
+   "last_play": "Yaxel Lendeborg lost ball turnover (Isaiah Evans steals)"
+  },
+  {
+   "ts": "2026-12-28T02:34:41.077500+00:00",
+   "type": "play",
+   "game": "Minnesota Timberwolves at Golden State Warriors",
+   "detail": "1:27 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Yaxel Lendeborg lost ball turnover (Isaiah Evans steals)"
+  },
+  {
+   "ts": "2026-12-28T02:34:41.077505+00:00",
+   "type": "score",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "team": "Philadelphia 76ers",
+   "from": 28,
+   "to": 34,
+   "detail": "End of 1st Quarter",
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-28T02:34:41.077509+00:00",
+   "type": "play",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "detail": "End of 1st Quarter",
+   "possession": null,
+   "last_play": "End of the 1st Quarter"
+  },
+  {
+   "ts": "2026-12-28T02:34:41.077531+00:00",
+   "type": "play",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "detail": "2:54 - 1st Quarter",
+   "possession": null,
+   "last_play": "Grizzlies Full timeout"
+  },
+  {
+   "ts": "2026-12-28T02:34:41.077536+00:00",
+   "type": "play",
+   "game": "Jacksonville Jaguars at Dallas Cowboys",
+   "detail": "4:54 - 2nd Quarter",
+   "possession": "Jacksonville Jaguars",
+   "last_play": " R.Hainsey reported in as eligible.  C.Rodriguez up the middle to JAX 43 for 2 yards (C.Downs)."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1062,
-  "NCAAB": 724,
-  "NBA": 1132,
-  "NFL": 726
+  "NCAAF": 997,
+  "NCAAB": 622,
+  "NBA": 750,
+  "NFL": 982
  }
 }
