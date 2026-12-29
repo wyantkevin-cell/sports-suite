@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T00:42:40.889033+00:00",
+ "generated_at": "2026-12-29T00:44:39.069555+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "0:27 - 3rd Quarter",
+   "detail": "0:14 - 3rd Quarter",
    "period": 3,
-   "clock": "0:27",
+   "clock": "0:14",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -25,62 +25,29 @@
      "id": "150"
     }
    ],
-   "possession": "Arizona Wildcats",
-   "down_distance": "4th & 20 at ARIZ 13",
-   "last_play": "(00:32) Shotgun #1 N.Fifita pass complete short left to #5 G.Richardson caught at ARIZ14, for 4 yards loss to the ARIZ13 lateral to #24 Q.Craig for 2 yards gain to the ARIZ13 (#0 D.Flowers)",
-   "last_play_id": "401915453537",
+   "possession": "Duke Blue Devils",
+   "down_distance": "1st & 10 at DUKE 44",
+   "last_play": "(00:19) #37 C.Ridley punt 43 yards to the DUKE44, out of bounds at DUKE44",
+   "last_play_id": "401915453543",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8623,
-    "awayWinPercentage": 0.13770000000000004,
-    "secondsLeft": 927
-   }
-  },
-  {
-   "sport": "NCAAB",
-   "espn_id": "401921138",
-   "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "detail": "15:25 - 1st Half",
-   "period": 1,
-   "clock": "15:25",
-   "teams": [
-    {
-     "name": "Texas Tech Red Raiders",
-     "abbr": "TTU",
-     "score": 14,
-     "home_away": "home",
-     "id": "2641"
-    },
-    {
-     "name": "Mississippi Valley State Delta Devils",
-     "abbr": "MVSU",
-     "score": 7,
-     "home_away": "away",
-     "id": "2400"
-    }
-   ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "Technical Foul on Mississippi Valley State.",
-   "last_play_id": "401921138123518578",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
+    "homeWinPercentage": 0.8718,
+    "awayWinPercentage": 0.12819999999999998,
+    "secondsLeft": 914
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921041",
    "name": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "3:14 - 1st Half",
+   "detail": "2:06 - 1st Half",
    "period": 1,
-   "clock": "3:14",
+   "clock": "2:06",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 34,
+     "score": 36,
      "home_away": "home",
      "id": "145"
     },
@@ -94,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Patton Pinkins misses 24-foot three point jumper",
-   "last_play_id": "401921041123518612",
+   "last_play": "Foul on Blake Nettles.",
+   "last_play_id": "401921041123518766",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -106,14 +73,14 @@
    "sport": "NCAAB",
    "espn_id": "401911400",
    "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "1:33 - 1st Half",
+   "detail": "Halftime",
    "period": 1,
-   "clock": "1:33",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 37,
+     "score": 39,
      "home_away": "home",
      "id": "96"
     },
@@ -127,70 +94,78 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Sam Nosakhare subbing in for Gardner-Webb",
-   "last_play_id": "401911400123518583",
+   "last_play": "End of 1st half",
+   "last_play_id": "401911400123518817",
+   "win_prob": {}
+  },
+  {
+   "sport": "NCAAB",
+   "espn_id": "401921138",
+   "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "detail": "13:35 - 1st Half",
+   "period": 1,
+   "clock": "13:35",
+   "teams": [
+    {
+     "name": "Texas Tech Red Raiders",
+     "abbr": "TTU",
+     "score": 18,
+     "home_away": "home",
+     "id": "2641"
+    },
+    {
+     "name": "Mississippi Valley State Delta Devils",
+     "abbr": "MVSU",
+     "score": 10,
+     "home_away": "away",
+     "id": "2400"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Matt Anglo makes 25-foot three point jumper",
+   "last_play_id": "401921138123518811",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.993,
-    "awayWinPercentage": 0.007000000000000006
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
+   }
+  },
+  {
+   "sport": "NBA",
+   "espn_id": "401910207",
+   "name": "New Orleans Pelicans at Toronto Raptors",
+   "detail": "10:17 - 1st Quarter",
+   "period": 1,
+   "clock": "10:17",
+   "teams": [
+    {
+     "name": "Toronto Raptors",
+     "abbr": "TOR",
+     "score": 4,
+     "home_away": "home",
+     "id": "28"
+    },
+    {
+     "name": "New Orleans Pelicans",
+     "abbr": "NO",
+     "score": 0,
+     "home_away": "away",
+     "id": "3"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Ja'Kobe Walter defensive rebound",
+   "last_play_id": "40191020719",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.685,
+    "awayWinPercentage": 0.31499999999999995
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:38:39.187210+00:00",
-   "type": "score",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "team": "Duke Blue Devils",
-   "from": 0,
-   "to": 7,
-   "detail": "1:26 - 3rd Quarter",
-   "last_play": "(G. Strange KICK)"
-  },
-  {
-   "ts": "2026-12-29T00:38:39.187242+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "1:26 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(G. Strange KICK)"
-  },
-  {
-   "ts": "2026-12-29T00:38:39.187250+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 30,
-   "to": 32,
-   "detail": "4:07 - 1st Half",
-   "last_play": "Ebo Wilson turnover"
-  },
-  {
-   "ts": "2026-12-29T00:38:39.187256+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "4:07 - 1st Half",
-   "possession": null,
-   "last_play": "Ebo Wilson turnover"
-  },
-  {
-   "ts": "2026-12-29T00:38:39.187263+00:00",
-   "type": "score",
-   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "team": "Texas Tech Red Raiders",
-   "from": 11,
-   "to": 14,
-   "detail": "15:25 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-29T00:38:39.187268+00:00",
-   "type": "play",
-   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "detail": "15:25 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-29T00:40:39.537924+00:00",
    "type": "play",
@@ -276,14 +251,86 @@
    "detail": "1:33 - 1st Half",
    "possession": null,
    "last_play": "Sam Nosakhare subbing in for Gardner-Webb"
+  },
+  {
+   "ts": "2026-12-29T00:44:39.066375+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "0:14 - 3rd Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(00:19) #37 C.Ridley punt 43 yards to the DUKE44, out of bounds at DUKE44"
+  },
+  {
+   "ts": "2026-12-29T00:44:39.066406+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 34,
+   "to": 36,
+   "detail": "2:06 - 1st Half",
+   "last_play": "Foul on Blake Nettles."
+  },
+  {
+   "ts": "2026-12-29T00:44:39.066413+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "2:06 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Blake Nettles."
+  },
+  {
+   "ts": "2026-12-29T00:44:39.066418+00:00",
+   "type": "score",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 37,
+   "to": 39,
+   "detail": "Halftime",
+   "last_play": "End of 1st half"
+  },
+  {
+   "ts": "2026-12-29T00:44:39.066423+00:00",
+   "type": "play",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of 1st half"
+  },
+  {
+   "ts": "2026-12-29T00:44:39.066427+00:00",
+   "type": "score",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "team": "Texas Tech Red Raiders",
+   "from": 14,
+   "to": 18,
+   "detail": "13:35 - 1st Half",
+   "last_play": "Matt Anglo makes 25-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:44:39.066431+00:00",
+   "type": "score",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "team": "Mississippi Valley State Delta Devils",
+   "from": 7,
+   "to": 10,
+   "detail": "13:35 - 1st Half",
+   "last_play": "Matt Anglo makes 25-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:44:39.066434+00:00",
+   "type": "play",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "detail": "13:35 - 1st Half",
+   "possession": null,
+   "last_play": "Matt Anglo makes 25-foot three point jumper"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1380,
-  "NCAAB": 1086,
-  "NBA": 647,
-  "NFL": 1012
+  "NCAAF": 993,
+  "NCAAB": 831,
+  "NBA": 689,
+  "NFL": 1044
  }
 }
