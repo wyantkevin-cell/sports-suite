@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:28:42.682450+00:00",
+ "generated_at": "2026-12-29T00:30:42.857466+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -13,7 +13,7 @@
     {
      "name": "Arizona Wildcats",
      "abbr": "ARIZ",
-     "score": 16,
+     "score": 17,
      "home_away": "home",
      "id": "12"
     },
@@ -27,14 +27,9 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "(05:10) #24 Q.Craig rush right for 1 yard gain to the DUKE00 TOUCHDOWN, clock 05:07",
-   "last_play_id": "401915453474",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9673,
-    "awayWinPercentage": 0.03269999999999995,
-    "secondsLeft": 1207
-   }
+   "last_play": "(M. Salgado-Medina KICK)",
+   "last_play_id": "-90060961",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
@@ -61,8 +56,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jackson State Deadball Team Rebound.",
-   "last_play_id": "401921041123516866",
+   "last_play": "Tamarion Hoover traveling turnover",
+   "last_play_id": "401921041123516910",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -73,9 +68,9 @@
    "sport": "NCAAB",
    "espn_id": "401911400",
    "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "7:47 - 1st Half",
+   "detail": "6:28 - 1st Half",
    "period": 1,
-   "clock": "7:47",
+   "clock": "6:28",
    "teams": [
     {
      "name": "Kentucky Wildcats",
@@ -94,60 +89,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Sam Nosakhare subbing in for Gardner-Webb",
-   "last_play_id": "401911400123516902",
+   "last_play": "Foul on Seth Brown.",
+   "last_play_id": "401911400123517131",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.991,
-    "awayWinPercentage": 0.009000000000000008
+    "homeWinPercentage": 0.992,
+    "awayWinPercentage": 0.008000000000000007
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:24:43.398142+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "7:50 - 3rd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(07:51) Shotgun #1 N.Fifita pass complete short right to #17 I.Mizell caught at ARIZ39, for 1 yard to the ARIZ39 (#4 E.Smith), out of bounds PENALTY ARIZ Ineligible Downfield on Pass (#8 S.King) 5 yards from ARIZ38 to ARIZ33. NO PLAY"
-  },
-  {
-   "ts": "2026-12-29T00:24:43.398176+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 18,
-   "to": 21,
-   "detail": "8:49 - 1st Half",
-   "last_play": "AT Manyuon Offensive Rebound."
-  },
-  {
-   "ts": "2026-12-29T00:24:43.398185+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "8:49 - 1st Half",
-   "possession": null,
-   "last_play": "AT Manyuon Offensive Rebound."
-  },
-  {
-   "ts": "2026-12-29T00:24:43.398191+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 23,
-   "to": 24,
-   "detail": "8:23 - 1st Half",
-   "last_play": "Foul on Mikhail Pocknett."
-  },
-  {
-   "ts": "2026-12-29T00:24:43.398196+00:00",
-   "type": "play",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "8:23 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Mikhail Pocknett."
-  },
   {
    "ts": "2026-12-29T00:26:39.611189+00:00",
    "type": "play",
@@ -255,14 +206,48 @@
    "detail": "7:47 - 1st Half",
    "possession": null,
    "last_play": "Sam Nosakhare subbing in for Gardner-Webb"
+  },
+  {
+   "ts": "2026-12-29T00:30:42.856507+00:00",
+   "type": "score",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "team": "Arizona Wildcats",
+   "from": 16,
+   "to": 17,
+   "detail": "5:07 - 3rd Quarter",
+   "last_play": "(M. Salgado-Medina KICK)"
+  },
+  {
+   "ts": "2026-12-29T00:30:42.856538+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "5:07 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(M. Salgado-Medina KICK)"
+  },
+  {
+   "ts": "2026-12-29T00:30:42.856547+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "7:46 - 1st Half",
+   "possession": null,
+   "last_play": "Tamarion Hoover traveling turnover"
+  },
+  {
+   "ts": "2026-12-29T00:30:42.856553+00:00",
+   "type": "play",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "detail": "6:28 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Seth Brown."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1589,
-  "NCAAB": 641,
-  "NBA": 1032,
-  "NFL": 993
+  "NCAAF": 1309,
+  "NCAAB": 938,
+  "NBA": 969,
+  "NFL": 756
  }
 }
