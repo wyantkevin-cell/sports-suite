@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:22:41.500205+00:00",
+ "generated_at": "2026-12-29T02:24:44.770484+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,12 +27,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "LSU Timeout",
-   "last_play_id": "401921814123529038",
+   "last_play": "Mohamed Sankhe subbing in for Washington State",
+   "last_play_id": "401921814123529210",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
+    "homeWinPercentage": 0.998,
+    "awayWinPercentage": 0.0020000000000000018
    }
   },
   {
@@ -60,8 +60,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401909749123529017",
+   "last_play": "Arizona Deadball Team Rebound.",
+   "last_play_id": "401909749123529193",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -72,14 +72,14 @@
    "sport": "NBA",
    "espn_id": "401910207",
    "name": "New Orleans Pelicans at Toronto Raptors",
-   "detail": "1:30 - 3rd Quarter",
+   "detail": "1:15 - 3rd Quarter",
    "period": 3,
-   "clock": "1:30",
+   "clock": "1:15",
    "teams": [
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 79,
+     "score": 80,
      "home_away": "home",
      "id": "28"
     },
@@ -93,12 +93,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Raptors Full timeout",
-   "last_play_id": "401910207516",
+   "last_play": "Trendon Watford personal foul",
+   "last_play_id": "401910207517",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.957,
-    "awayWinPercentage": 0.04300000000000004
+    "homeWinPercentage": 0.971,
+    "awayWinPercentage": 0.029000000000000026
    }
   },
   {
@@ -138,9 +138,9 @@
    "sport": "NBA",
    "espn_id": "401910209",
    "name": "Golden State Warriors at Phoenix Suns",
-   "detail": "5:12 - 1st Quarter",
+   "detail": "4:48 - 1st Quarter",
    "period": 1,
-   "clock": "5:12",
+   "clock": "4:48",
    "teams": [
     {
      "name": "Phoenix Suns",
@@ -159,8 +159,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Khaman Maluach defensive rebound",
-   "last_play_id": "40191020973",
+   "last_play": "Suns Full timeout",
+   "last_play_id": "40191020978",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.851,
@@ -190,119 +190,19 @@
      "id": "19"
     }
    ],
-   "possession": "New York Giants",
-   "down_distance": "4th & 2 at DET 27",
-   "last_play": "Timeout #2 by NYG at 03:58.",
-   "last_play_id": "4018731551620",
+   "possession": "Detroit Lions",
+   "down_distance": "1st & 10 at DET 27",
+   "last_play": "(Shotgun) J.McCarthy pass incomplete short left to I.Likely (R.McCreary). ** Injury Update: NYG-F.Mauigoa has returned to the game.",
+   "last_play_id": "4018731551635",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8205,
-    "awayWinPercentage": 0.1795,
+    "homeWinPercentage": 0.8575,
+    "awayWinPercentage": 0.14249999999999996,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T02:18:38.450477+00:00",
-   "type": "score",
-   "game": "Washington State Cougars at LSU Tigers",
-   "team": "LSU Tigers",
-   "from": 59,
-   "to": 61,
-   "detail": "12:39 - 2nd Half",
-   "last_play": "Foul on Ladji Dembele."
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450505+00:00",
-   "type": "score",
-   "game": "Washington State Cougars at LSU Tigers",
-   "team": "Washington State Cougars",
-   "from": 39,
-   "to": 42,
-   "detail": "12:39 - 2nd Half",
-   "last_play": "Foul on Ladji Dembele."
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450510+00:00",
-   "type": "play",
-   "game": "Washington State Cougars at LSU Tigers",
-   "detail": "12:39 - 2nd Half",
-   "possession": null,
-   "last_play": "Foul on Ladji Dembele."
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450515+00:00",
-   "type": "score",
-   "game": "Incarnate Word Cardinals at Arizona Wildcats",
-   "team": "Arizona Wildcats",
-   "from": 27,
-   "to": 29,
-   "detail": "12:15 - 1st Half",
-   "last_play": "Foul on Derek Dixon."
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450518+00:00",
-   "type": "play",
-   "game": "Incarnate Word Cardinals at Arizona Wildcats",
-   "detail": "12:15 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Derek Dixon."
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450537+00:00",
-   "type": "score",
-   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "team": "Mississippi Valley State Delta Devils",
-   "from": 51,
-   "to": 53,
-   "detail": "0:46 - 2nd Half",
-   "last_play": "Matt Anglo Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450539+00:00",
-   "type": "play",
-   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "detail": "0:46 - 2nd Half",
-   "possession": null,
-   "last_play": "Matt Anglo Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450543+00:00",
-   "type": "play",
-   "game": "New Orleans Pelicans at Toronto Raptors",
-   "detail": "2:51 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Saddiq Bey defensive rebound"
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450548+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Phoenix Suns",
-   "team": "Phoenix Suns",
-   "from": 8,
-   "to": 11,
-   "detail": "8:18 - 1st Quarter",
-   "last_play": "Yaxel Lendeborg makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450550+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Phoenix Suns",
-   "team": "Golden State Warriors",
-   "from": 0,
-   "to": 4,
-   "detail": "8:18 - 1st Quarter",
-   "last_play": "Yaxel Lendeborg makes free throw 1 of 2"
-  },
-  {
-   "ts": "2026-12-29T02:18:38.450552+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Phoenix Suns",
-   "detail": "8:18 - 1st Quarter",
-   "possession": null,
-   "last_play": "Yaxel Lendeborg makes free throw 1 of 2"
-  },
   {
    "ts": "2026-12-29T02:20:39.566662+00:00",
    "type": "score",
@@ -482,6 +382,56 @@
    "detail": "3:58 - 2nd Quarter",
    "possession": "New York Giants",
    "last_play": "Timeout #2 by NYG at 03:58."
+  },
+  {
+   "ts": "2026-12-29T02:24:43.795695+00:00",
+   "type": "play",
+   "game": "Washington State Cougars at LSU Tigers",
+   "detail": "10:52 - 2nd Half",
+   "possession": null,
+   "last_play": "Mohamed Sankhe subbing in for Washington State"
+  },
+  {
+   "ts": "2026-12-29T02:24:43.795728+00:00",
+   "type": "play",
+   "game": "Incarnate Word Cardinals at Arizona Wildcats",
+   "detail": "10:42 - 1st Half",
+   "possession": null,
+   "last_play": "Arizona Deadball Team Rebound."
+  },
+  {
+   "ts": "2026-12-29T02:24:43.795735+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "team": "Toronto Raptors",
+   "from": 79,
+   "to": 80,
+   "detail": "1:15 - 3rd Quarter",
+   "last_play": "Trendon Watford personal foul"
+  },
+  {
+   "ts": "2026-12-29T02:24:43.795740+00:00",
+   "type": "play",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "detail": "1:15 - 3rd Quarter",
+   "possession": null,
+   "last_play": "Trendon Watford personal foul"
+  },
+  {
+   "ts": "2026-12-29T02:24:43.795747+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Phoenix Suns",
+   "detail": "4:48 - 1st Quarter",
+   "possession": null,
+   "last_play": "Suns Full timeout"
+  },
+  {
+   "ts": "2026-12-29T02:24:43.795752+00:00",
+   "type": "play",
+   "game": "New York Giants at Detroit Lions",
+   "detail": "3:58 - 2nd Quarter",
+   "possession": "Detroit Lions",
+   "last_play": "(Shotgun) J.McCarthy pass incomplete short left to I.Likely (R.McCreary). ** Injury Update: NYG-F.Mauigoa has returned to the game."
   }
  ],
  "price_velocity": [],
@@ -490,31 +440,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC29ILSTEVAN-EVAN",
-   "ts": "2026-12-29T02:22:40.700638+00:00",
+   "ts": "2026-12-29T02:24:43.895707+00:00",
    "best_bid": 0.26,
    "best_ask": 0.27,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 3843.11,
-   "near_ask_usd": 15490.31,
+   "near_bid_usd": 3843.21,
+   "near_ask_usd": 15469.31,
    "near_bid_qty": 16475.93,
-   "near_ask_qty": 22145.97,
+   "near_ask_qty": 22115.97,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 19333.42,
-   "bid_share": 0.1988,
+   "total_near_usd": 19312.52,
+   "bid_share": 0.199,
    "share_basis": "usd",
-   "bid_share_usd": 0.1988,
-   "bid_share_qty": 0.4266,
+   "bid_share_usd": 0.199,
+   "bid_share_qty": 0.4269,
    "dominant_side": "ask",
-   "side_share": 0.8012,
+   "side_share": 0.801,
    "one_sided": false,
-   "full_bid_share_usd": 0.1734,
-   "full_total_usd": 49219.93,
+   "full_bid_share_usd": 0.1735,
+   "full_total_usd": 49199.03,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 512,
+   "latency_ms": 663,
    "game": "Illinois St Redbirds @ Evansville Purple Aces",
    "side": "Evansville Purple Aces",
    "sport": "basketball_ncaab",
@@ -523,38 +473,38 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.1988,
+   "candidate_side_share": 0.199,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-illst-evans-2026-12-29",
-   "ts": "2026-12-29T02:22:40.701103+00:00",
+   "ts": "2026-12-29T02:24:43.896899+00:00",
    "best_bid": 0.73,
    "best_ask": 0.74,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 9904.55,
+   "near_bid_usd": 9886.55,
    "near_ask_usd": 3631.29,
-   "near_bid_qty": 14115.72,
+   "near_bid_qty": 14090.72,
    "near_ask_qty": 15394.83,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 13535.84,
-   "bid_share": 0.7317,
+   "total_near_usd": 13517.84,
+   "bid_share": 0.7314,
    "share_basis": "usd",
-   "bid_share_usd": 0.7317,
-   "bid_share_qty": 0.4783,
+   "bid_share_usd": 0.7314,
+   "bid_share_qty": 0.4779,
    "dominant_side": "bid",
-   "side_share": 0.7317,
+   "side_share": 0.7314,
    "one_sided": false,
-   "full_bid_share_usd": 0.7528,
-   "full_total_usd": 25558.36,
+   "full_bid_share_usd": 0.7526,
+   "full_total_usd": 25540.36,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 522,
+   "latency_ms": 819,
    "game": "Illinois St Redbirds @ Evansville Purple Aces",
    "side": "Evansville Purple Aces",
    "sport": "basketball_ncaab",
@@ -564,14 +514,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Redbirds",
    "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.2683,
+   "candidate_side_share": 0.2686,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC29UNIBEL-UNI",
-   "ts": "2026-12-29T02:22:40.701538+00:00",
+   "ts": "2026-12-29T02:24:43.904782+00:00",
    "best_bid": 0.29,
    "best_ask": 0.30000000000000004,
    "spread": 0.01,
@@ -595,7 +545,7 @@
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 490,
+   "latency_ms": 452,
    "game": "Northern Iowa Panthers @ Belmont Bruins",
    "side": "Northern Iowa Panthers",
    "sport": "basketball_ncaab",
@@ -611,7 +561,7 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-niowa-belm-2026-12-29",
-   "ts": "2026-12-29T02:22:40.702673+00:00",
+   "ts": "2026-12-29T02:24:43.962516+00:00",
    "best_bid": 0.29,
    "best_ask": 0.3,
    "spread": 0.01,
@@ -635,7 +585,7 @@
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 796,
+   "latency_ms": 807,
    "game": "Northern Iowa Panthers @ Belmont Bruins",
    "side": "Northern Iowa Panthers",
    "sport": "basketball_ncaab",
@@ -650,9 +600,9 @@
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1296,
-  "NCAAB": 669,
-  "NBA": 883,
-  "NFL": 967
+  "NCAAF": 1366,
+  "NCAAB": 1092,
+  "NBA": 543,
+  "NFL": 940
  }
 }
