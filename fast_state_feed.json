@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T00:44:39.069555+00:00",
+ "generated_at": "2026-12-29T00:46:38.464827+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "0:14 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "0:14",
+   "clock": "0:00",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -26,28 +26,61 @@
     }
    ],
    "possession": "Duke Blue Devils",
-   "down_distance": "1st & 10 at DUKE 44",
-   "last_play": "(00:19) #37 C.Ridley punt 43 yards to the DUKE44, out of bounds at DUKE44",
-   "last_play_id": "401915453543",
+   "down_distance": "2nd & 10 at 50",
+   "last_play": "End of 3rd quarter.",
+   "last_play_id": "401915453554",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8718,
-    "awayWinPercentage": 0.12819999999999998,
-    "secondsLeft": 914
+    "homeWinPercentage": 0.8692,
+    "awayWinPercentage": 0.13080000000000003,
+    "secondsLeft": 900
+   }
+  },
+  {
+   "sport": "NCAAB",
+   "espn_id": "401921138",
+   "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "detail": "12:55 - 1st Half",
+   "period": 1,
+   "clock": "12:55",
+   "teams": [
+    {
+     "name": "Texas Tech Red Raiders",
+     "abbr": "TTU",
+     "score": 23,
+     "home_away": "home",
+     "id": "2641"
+    },
+    {
+     "name": "Mississippi Valley State Delta Devils",
+     "abbr": "MVSU",
+     "score": 10,
+     "home_away": "away",
+     "id": "2400"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "DaKari Spear makes 1-foot dunk (Darrion Williams assists)",
+   "last_play_id": "401921138123518908",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921041",
    "name": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "2:06 - 1st Half",
+   "detail": "1:54 - 1st Half",
    "period": 1,
-   "clock": "2:06",
+   "clock": "1:54",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 36,
+     "score": 37,
      "home_away": "home",
      "id": "145"
     },
@@ -61,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Blake Nettles.",
-   "last_play_id": "401921041123518766",
+   "last_play": "Patton Pinkins makes free throw 2 of 2",
+   "last_play_id": "401921041123519008",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -99,117 +132,40 @@
    "win_prob": {}
   },
   {
-   "sport": "NCAAB",
-   "espn_id": "401921138",
-   "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "detail": "13:35 - 1st Half",
-   "period": 1,
-   "clock": "13:35",
-   "teams": [
-    {
-     "name": "Texas Tech Red Raiders",
-     "abbr": "TTU",
-     "score": 18,
-     "home_away": "home",
-     "id": "2641"
-    },
-    {
-     "name": "Mississippi Valley State Delta Devils",
-     "abbr": "MVSU",
-     "score": 10,
-     "home_away": "away",
-     "id": "2400"
-    }
-   ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "Matt Anglo makes 25-foot three point jumper",
-   "last_play_id": "401921138123518811",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
-   }
-  },
-  {
    "sport": "NBA",
    "espn_id": "401910207",
    "name": "New Orleans Pelicans at Toronto Raptors",
-   "detail": "10:17 - 1st Quarter",
+   "detail": "9:15 - 1st Quarter",
    "period": 1,
-   "clock": "10:17",
+   "clock": "9:15",
    "teams": [
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 4,
+     "score": 8,
      "home_away": "home",
      "id": "28"
     },
     {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "score": 0,
+     "score": 5,
      "home_away": "away",
      "id": "3"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Ja'Kobe Walter defensive rebound",
-   "last_play_id": "40191020719",
+   "last_play": "Immanuel Quickley makes 13-foot driving floating jump shot (Jakob Poeltl assists)",
+   "last_play_id": "40191020727",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.685,
-    "awayWinPercentage": 0.31499999999999995
+    "homeWinPercentage": 0.684,
+    "awayWinPercentage": 0.31599999999999995
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:40:39.537924+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "1:16 - 3rd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(01:20) #1 N.Fifita pass incomplete deep left to #5 G.Richardson thrown to DUKE50 broken up by #4 E.Smith PENALTY ARIZ Ineligible Downfield on Pass 5 yards from ARIZ23 to ARIZ18. NO PLAY"
-  },
-  {
-   "ts": "2026-12-29T00:40:39.537957+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 32,
-   "to": 34,
-   "detail": "3:14 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-29T00:40:39.537965+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "3:14 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-29T00:40:39.537971+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 35,
-   "to": 37,
-   "detail": "2:57 - 1st Half",
-   "last_play": "Milan Momcilovic makes free throw 2 of 2"
-  },
-  {
-   "ts": "2026-12-29T00:40:39.537975+00:00",
-   "type": "play",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "2:57 - 1st Half",
-   "possession": null,
-   "last_play": "Milan Momcilovic makes free throw 2 of 2"
-  },
   {
    "ts": "2026-12-29T00:42:40.888093+00:00",
    "type": "play",
@@ -323,14 +279,86 @@
    "detail": "13:35 - 1st Half",
    "possession": null,
    "last_play": "Matt Anglo makes 25-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:46:38.463606+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "End of 3rd Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "End of 3rd quarter."
+  },
+  {
+   "ts": "2026-12-29T00:46:38.463654+00:00",
+   "type": "score",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "team": "Texas Tech Red Raiders",
+   "from": 18,
+   "to": 23,
+   "detail": "12:55 - 1st Half",
+   "last_play": "DaKari Spear makes 1-foot dunk (Darrion Williams assists)"
+  },
+  {
+   "ts": "2026-12-29T00:46:38.463662+00:00",
+   "type": "play",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "detail": "12:55 - 1st Half",
+   "possession": null,
+   "last_play": "DaKari Spear makes 1-foot dunk (Darrion Williams assists)"
+  },
+  {
+   "ts": "2026-12-29T00:46:38.463667+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 36,
+   "to": 37,
+   "detail": "1:54 - 1st Half",
+   "last_play": "Patton Pinkins makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-29T00:46:38.463671+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "1:54 - 1st Half",
+   "possession": null,
+   "last_play": "Patton Pinkins makes free throw 2 of 2"
+  },
+  {
+   "ts": "2026-12-29T00:46:38.463679+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "team": "Toronto Raptors",
+   "from": 4,
+   "to": 8,
+   "detail": "9:15 - 1st Quarter",
+   "last_play": "Immanuel Quickley makes 13-foot driving floating jump shot (Jakob Poeltl assists)"
+  },
+  {
+   "ts": "2026-12-29T00:46:38.463682+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "team": "New Orleans Pelicans",
+   "from": 0,
+   "to": 5,
+   "detail": "9:15 - 1st Quarter",
+   "last_play": "Immanuel Quickley makes 13-foot driving floating jump shot (Jakob Poeltl assists)"
+  },
+  {
+   "ts": "2026-12-29T00:46:38.463686+00:00",
+   "type": "play",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "detail": "9:15 - 1st Quarter",
+   "possession": null,
+   "last_play": "Immanuel Quickley makes 13-foot driving floating jump shot (Jakob Poeltl assists)"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 993,
-  "NCAAB": 831,
-  "NBA": 689,
-  "NFL": 1044
+  "NCAAF": 1028,
+  "NCAAB": 502,
+  "NBA": 1177,
+  "NFL": 617
  }
 }
