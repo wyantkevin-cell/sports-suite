@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T00:18:39.600590+00:00",
+ "generated_at": "2026-12-29T00:20:40.225567+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "9:30 - 3rd Quarter",
+   "detail": "8:06 - 3rd Quarter",
    "period": 3,
-   "clock": "9:30",
+   "clock": "8:06",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -25,24 +25,29 @@
      "id": "150"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(M. Salgado-Medina KICK)",
-   "last_play_id": "-90060897",
-   "win_prob": {}
+   "possession": "Duke Blue Devils",
+   "down_distance": "4th & 8 at DUKE 27",
+   "last_play": "(08:11) Shotgun #10 D.Mahan pass incomplete deep right to #6 J.Burton thrown to ARIZ43 QB hurried by #7 C.Kennedy",
+   "last_play_id": "401915453436",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.893,
+    "awayWinPercentage": 0.10699999999999998,
+    "secondsLeft": 1386
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921041",
    "name": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "11:06 - 1st Half",
+   "detail": "10:46 - 1st Half",
    "period": 1,
-   "clock": "11:06",
+   "clock": "10:46",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 17,
+     "score": 18,
      "home_away": "home",
      "id": "145"
     },
@@ -56,26 +61,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921041123515719",
+   "last_play": "Santiago Trouet subbing in for Ole Miss",
+   "last_play_id": "401921041123516070",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.997,
-    "awayWinPercentage": 0.0030000000000000027
+    "homeWinPercentage": 0.998,
+    "awayWinPercentage": 0.0020000000000000018
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401911400",
    "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "11:27 - 1st Half",
+   "detail": "10:41 - 1st Half",
    "period": 1,
-   "clock": "11:27",
+   "clock": "10:41",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 19,
+     "score": 21,
      "home_away": "home",
      "id": "96"
     },
@@ -89,70 +94,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401911400123515784",
+   "last_play": "Kam Williams Defensive Rebound.",
+   "last_play_id": "401911400123516050",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.99,
-    "awayWinPercentage": 0.010000000000000009
+    "homeWinPercentage": 0.992,
+    "awayWinPercentage": 0.008000000000000007
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:14:40.428512+00:00",
-   "type": "score",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "team": "Arizona Wildcats",
-   "from": 3,
-   "to": 10,
-   "detail": "9:30 - 3rd Quarter",
-   "last_play": "(M. Salgado-Medina KICK)"
-  },
-  {
-   "ts": "2026-12-29T00:14:40.428544+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "9:30 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(M. Salgado-Medina KICK)"
-  },
-  {
-   "ts": "2026-12-29T00:14:40.428552+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Jackson State Tigers",
-   "from": 5,
-   "to": 7,
-   "detail": "13:08 - 1st Half",
-   "last_play": "Mike Williams makes 17-foot step back jumpshot"
-  },
-  {
-   "ts": "2026-12-29T00:14:40.428557+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "13:08 - 1st Half",
-   "possession": null,
-   "last_play": "Mike Williams makes 17-foot step back jumpshot"
-  },
-  {
-   "ts": "2026-12-29T00:14:40.428562+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Gardner-Webb Runnin' Bulldogs",
-   "from": 11,
-   "to": 15,
-   "detail": "12:40 - 1st Half",
-   "last_play": "Mason Williams misses shot"
-  },
-  {
-   "ts": "2026-12-29T00:14:40.428567+00:00",
-   "type": "play",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "12:40 - 1st Half",
-   "possession": null,
-   "last_play": "Mason Williams misses shot"
-  },
   {
    "ts": "2026-12-29T00:16:45.196029+00:00",
    "type": "score",
@@ -208,14 +159,58 @@
    "detail": "11:27 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-29T00:20:40.224322+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "8:06 - 3rd Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(08:11) Shotgun #10 D.Mahan pass incomplete deep right to #6 J.Burton thrown to ARIZ43 QB hurried by #7 C.Kennedy"
+  },
+  {
+   "ts": "2026-12-29T00:20:40.224358+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 17,
+   "to": 18,
+   "detail": "10:46 - 1st Half",
+   "last_play": "Santiago Trouet subbing in for Ole Miss"
+  },
+  {
+   "ts": "2026-12-29T00:20:40.224364+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "10:46 - 1st Half",
+   "possession": null,
+   "last_play": "Santiago Trouet subbing in for Ole Miss"
+  },
+  {
+   "ts": "2026-12-29T00:20:40.224369+00:00",
+   "type": "score",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 19,
+   "to": 21,
+   "detail": "10:41 - 1st Half",
+   "last_play": "Kam Williams Defensive Rebound."
+  },
+  {
+   "ts": "2026-12-29T00:20:40.224373+00:00",
+   "type": "play",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "detail": "10:41 - 1st Half",
+   "possession": null,
+   "last_play": "Kam Williams Defensive Rebound."
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1090,
-  "NCAAB": 653,
-  "NBA": 727,
-  "NFL": 870
+  "NCAAF": 1021,
+  "NCAAB": 897,
+  "NBA": 556,
+  "NFL": 951
  }
 }
