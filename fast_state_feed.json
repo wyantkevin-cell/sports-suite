@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T00:32:43.729652+00:00",
+ "generated_at": "2026-12-29T00:34:44.764623+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "5:07 - 3rd Quarter",
+   "detail": "3:26 - 3rd Quarter",
    "period": 3,
-   "clock": "5:07",
+   "clock": "3:26",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -25,29 +25,29 @@
      "id": "150"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at DUKE 25",
-   "last_play": "(05:07) #19 M.Salgado-Medina kickoff 65 yards to the DUKE00, Touchback",
-   "last_play_id": "401915453481",
+   "possession": "Duke Blue Devils",
+   "down_distance": "2nd & 8 at ARIZ 10",
+   "last_play": "(03:29) Shotgun #20 N.Sheppard rush left for 2 yards gain to the ARIZ10 (#44 P.Williams; #7 C.Kennedy)",
+   "last_play_id": "401915453499",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9674,
-    "awayWinPercentage": 0.03259999999999996,
-    "secondsLeft": 1207
+    "homeWinPercentage": 0.9329,
+    "awayWinPercentage": 0.06710000000000005,
+    "secondsLeft": 1106
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921041",
    "name": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "6:43 - 1st Half",
+   "detail": "5:38 - 1st Half",
    "period": 1,
-   "clock": "6:43",
+   "clock": "5:38",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 25,
+     "score": 29,
      "home_away": "home",
      "id": "145"
     },
@@ -61,26 +61,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Dorian McMillian makes 24-foot three point jumper (Blake Nettles assists)",
-   "last_play_id": "401921041123517363",
+   "last_play": "Santiago Trouet makes free throw 1 of 2",
+   "last_play_id": "401921041123517620",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.998,
-    "awayWinPercentage": 0.0020000000000000018
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401911400",
    "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "5:21 - 1st Half",
+   "detail": "4:44 - 1st Half",
    "period": 1,
-   "clock": "5:21",
+   "clock": "4:44",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 26,
+     "score": 30,
      "home_away": "home",
      "id": "96"
     },
@@ -94,103 +94,49 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Jackson Skipper makes 25-foot three point jumper",
-   "last_play_id": "401911400123517349",
+   "last_play": "team  misses 24-foot three point jumper",
+   "last_play_id": "401911400123517654",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.986,
-    "awayWinPercentage": 0.014000000000000012
+    "homeWinPercentage": 0.991,
+    "awayWinPercentage": 0.009000000000000008
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921138",
    "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "detail": "19:40 - 1st Half",
+   "detail": "17:51 - 1st Half",
    "period": 1,
-   "clock": "19:40",
+   "clock": "17:51",
    "teams": [
     {
      "name": "Texas Tech Red Raiders",
      "abbr": "TTU",
-     "score": 0,
+     "score": 6,
      "home_away": "home",
      "id": "2641"
     },
     {
      "name": "Mississippi Valley State Delta Devils",
      "abbr": "MVSU",
-     "score": 0,
+     "score": 5,
      "home_away": "away",
      "id": "2400"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Eli Pippins bad pass\nturnover",
-   "last_play_id": "401921138123517379",
+   "last_play": "Dra Gibbs-Lawhorn makes 27-foot three point jumper",
+   "last_play_id": "401921138123517648",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.998,
-    "awayWinPercentage": 0.0020000000000000018
+    "homeWinPercentage": 0.997,
+    "awayWinPercentage": 0.0030000000000000027
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:28:42.681642+00:00",
-   "type": "score",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "team": "Arizona Wildcats",
-   "from": 10,
-   "to": 16,
-   "detail": "5:07 - 3rd Quarter",
-   "last_play": "(05:10) #24 Q.Craig rush right for 1 yard gain to the DUKE00 TOUCHDOWN, clock 05:07"
-  },
-  {
-   "ts": "2026-12-29T00:28:42.681698+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "5:07 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(05:10) #24 Q.Craig rush right for 1 yard gain to the DUKE00 TOUCHDOWN, clock 05:07"
-  },
-  {
-   "ts": "2026-12-29T00:28:42.681707+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 23,
-   "to": 25,
-   "detail": "7:46 - 1st Half",
-   "last_play": "Jackson State Deadball Team Rebound."
-  },
-  {
-   "ts": "2026-12-29T00:28:42.681712+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Jackson State Tigers",
-   "from": 9,
-   "to": 11,
-   "detail": "7:46 - 1st Half",
-   "last_play": "Jackson State Deadball Team Rebound."
-  },
-  {
-   "ts": "2026-12-29T00:28:42.681717+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "7:46 - 1st Half",
-   "possession": null,
-   "last_play": "Jackson State Deadball Team Rebound."
-  },
-  {
-   "ts": "2026-12-29T00:28:42.681723+00:00",
-   "type": "play",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "7:47 - 1st Half",
-   "possession": null,
-   "last_play": "Sam Nosakhare subbing in for Gardner-Webb"
-  },
   {
    "ts": "2026-12-29T00:30:42.856507+00:00",
    "type": "score",
@@ -268,14 +214,86 @@
    "detail": "5:21 - 1st Half",
    "possession": null,
    "last_play": "Jackson Skipper makes 25-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:34:44.757825+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "3:26 - 3rd Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(03:29) Shotgun #20 N.Sheppard rush left for 2 yards gain to the ARIZ10 (#44 P.Williams; #7 C.Kennedy)"
+  },
+  {
+   "ts": "2026-12-29T00:34:44.757858+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 25,
+   "to": 29,
+   "detail": "5:38 - 1st Half",
+   "last_play": "Santiago Trouet makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-29T00:34:44.757866+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "5:38 - 1st Half",
+   "possession": null,
+   "last_play": "Santiago Trouet makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-29T00:34:44.757871+00:00",
+   "type": "score",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 26,
+   "to": 30,
+   "detail": "4:44 - 1st Half",
+   "last_play": "team  misses 24-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:34:44.757876+00:00",
+   "type": "play",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "detail": "4:44 - 1st Half",
+   "possession": null,
+   "last_play": "team  misses 24-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:34:44.757880+00:00",
+   "type": "score",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "team": "Texas Tech Red Raiders",
+   "from": 0,
+   "to": 6,
+   "detail": "17:51 - 1st Half",
+   "last_play": "Dra Gibbs-Lawhorn makes 27-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:34:44.757884+00:00",
+   "type": "score",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "team": "Mississippi Valley State Delta Devils",
+   "from": 0,
+   "to": 5,
+   "detail": "17:51 - 1st Half",
+   "last_play": "Dra Gibbs-Lawhorn makes 27-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:34:44.757888+00:00",
+   "type": "play",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "detail": "17:51 - 1st Half",
+   "possession": null,
+   "last_play": "Dra Gibbs-Lawhorn makes 27-foot three point jumper"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1127,
-  "NCAAB": 648,
-  "NBA": 1147,
-  "NFL": 970
+  "NCAAF": 875,
+  "NCAAB": 917,
+  "NBA": 1081,
+  "NFL": 752
  }
 }
