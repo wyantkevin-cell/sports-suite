@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T00:10:41.598711+00:00",
+ "generated_at": "2026-12-29T00:12:41.046163+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "9:36 - 3rd Quarter",
+   "detail": "9:30 - 3rd Quarter",
    "period": 3,
-   "clock": "9:36",
+   "clock": "9:30",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -25,29 +25,29 @@
      "id": "150"
     }
    ],
-   "possession": "Arizona Wildcats",
-   "down_distance": "4th & Goal at DUKE 2",
-   "last_play": "(09:39) #1 N.Fifita pass incomplete short left to #8 S.King broken up by #42 K.Johnson",
-   "last_play_id": "401915453405",
+   "possession": "Duke Blue Devils",
+   "down_distance": "1st & 10 at DUKE 2",
+   "last_play": "(09:34) Shotgun #1 N.Fifita pass incomplete short right to #11 C.Hunter thrown to DUKE00, TURNOVER ON DOWNS",
+   "last_play_id": "401915453408",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7566,
-    "awayWinPercentage": 0.24339999999999995,
-    "secondsLeft": 1476
+    "homeWinPercentage": 0.6966,
+    "awayWinPercentage": 0.3034,
+    "secondsLeft": 1470
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921041",
    "name": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "15:18 - 1st Half",
+   "detail": "14:33 - 1st Half",
    "period": 1,
-   "clock": "15:18",
+   "clock": "14:33",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 12,
+     "score": 15,
      "home_away": "home",
      "id": "145"
     },
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Nikk Williams makes layup",
-   "last_play_id": "401921041123514996",
+   "last_play": "Nikk Williams misses layup",
+   "last_play_id": "401921041123515213",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.998,
@@ -73,14 +73,14 @@
    "sport": "NCAAB",
    "espn_id": "401911400",
    "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "14:39 - 1st Half",
+   "detail": "14:15 - 1st Half",
    "period": 1,
-   "clock": "14:39",
+   "clock": "14:15",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 12,
+     "score": 15,
      "home_away": "home",
      "id": "96"
     },
@@ -94,70 +94,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Malachi Moreno Offensive Rebound.",
-   "last_play_id": "401911400123515023",
+   "last_play": "Mason Williams subbing in for Kentucky",
+   "last_play_id": "401911400123515179",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.992,
-    "awayWinPercentage": 0.008000000000000007
+    "homeWinPercentage": 0.995,
+    "awayWinPercentage": 0.0050000000000000044
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:06:42.732429+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "13:09 - 3rd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(13:16) Shotgun #1 N.Fifita pass complete short right to #3 K.Reescano caught at ARIZ41, for 6 yards to the ARIZ48 (#42 K.Johnson)"
-  },
-  {
-   "ts": "2026-12-29T00:06:42.732457+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 5,
-   "to": 10,
-   "detail": "16:14 - 1st Half",
-   "last_play": "Nikk Williams subbing in for Jackson State"
-  },
-  {
-   "ts": "2026-12-29T00:06:42.732464+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "16:14 - 1st Half",
-   "possession": null,
-   "last_play": "Nikk Williams subbing in for Jackson State"
-  },
-  {
-   "ts": "2026-12-29T00:06:42.732470+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 7,
-   "to": 10,
-   "detail": "15:47 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-29T00:06:42.732474+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Gardner-Webb Runnin' Bulldogs",
-   "from": 2,
-   "to": 7,
-   "detail": "15:47 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-29T00:06:42.732477+00:00",
-   "type": "play",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "15:47 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-29T00:08:42.780099+00:00",
    "type": "play",
@@ -237,6 +183,50 @@
    "detail": "14:39 - 1st Half",
    "possession": null,
    "last_play": "Malachi Moreno Offensive Rebound."
+  },
+  {
+   "ts": "2026-12-29T00:12:40.496667+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "9:30 - 3rd Quarter",
+   "possession": "Duke Blue Devils",
+   "last_play": "(09:34) Shotgun #1 N.Fifita pass incomplete short right to #11 C.Hunter thrown to DUKE00, TURNOVER ON DOWNS"
+  },
+  {
+   "ts": "2026-12-29T00:12:40.496701+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 12,
+   "to": 15,
+   "detail": "14:33 - 1st Half",
+   "last_play": "Nikk Williams misses layup"
+  },
+  {
+   "ts": "2026-12-29T00:12:40.496710+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "14:33 - 1st Half",
+   "possession": null,
+   "last_play": "Nikk Williams misses layup"
+  },
+  {
+   "ts": "2026-12-29T00:12:40.496715+00:00",
+   "type": "score",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 12,
+   "to": 15,
+   "detail": "14:15 - 1st Half",
+   "last_play": "Mason Williams subbing in for Kentucky"
+  },
+  {
+   "ts": "2026-12-29T00:12:40.496721+00:00",
+   "type": "play",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "detail": "14:15 - 1st Half",
+   "possession": null,
+   "last_play": "Mason Williams subbing in for Kentucky"
   }
  ],
  "price_velocity": [],
@@ -245,31 +235,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC28UWFLTARL-UWFL",
-   "ts": "2026-12-29T00:10:41.071023+00:00",
+   "ts": "2026-12-29T00:12:40.517578+00:00",
    "best_bid": 0.23,
    "best_ask": 0.24,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 11387.62,
-   "near_ask_usd": 140063.07,
-   "near_bid_qty": 54135.6,
-   "near_ask_qty": 191632.7,
+   "near_bid_usd": 11407.85,
+   "near_ask_usd": 140058.64,
+   "near_bid_qty": 54089.41,
+   "near_ask_qty": 191658.7,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 151450.69,
-   "bid_share": 0.0752,
+   "total_near_usd": 151466.48,
+   "bid_share": 0.0753,
    "share_basis": "usd",
-   "bid_share_usd": 0.0752,
-   "bid_share_qty": 0.2203,
+   "bid_share_usd": 0.0753,
+   "bid_share_qty": 0.2201,
    "dominant_side": "ask",
-   "side_share": 0.9248,
+   "side_share": 0.9247,
    "one_sided": false,
-   "full_bid_share_usd": 0.1149,
-   "full_total_usd": 338117.24,
+   "full_bid_share_usd": 0.1139,
+   "full_total_usd": 337925.56,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 526,
+   "latency_ms": 527,
    "game": "West Florida Argonauts @ Tarleton State Texans",
    "side": "West Florida Argonauts",
    "sport": "basketball_ncaab",
@@ -278,14 +268,14 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.0752,
+   "candidate_side_share": 0.0753,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1321,
-  "NCAAB": 813,
-  "NBA": 708,
-  "NFL": 834
+  "NCAAF": 1178,
+  "NCAAB": 1064,
+  "NBA": 615,
+  "NFL": 1043
  }
 }
