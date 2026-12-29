@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:26:41.689985+00:00",
+ "generated_at": "2026-12-29T02:28:41.075828+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -27,8 +27,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401921814123529270",
+   "last_play": "Mo Dioubate Steal.",
+   "last_play_id": "401921814123529484",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -39,29 +39,29 @@
    "sport": "NCAAB",
    "espn_id": "401909749",
    "name": "Incarnate Word Cardinals at Arizona Wildcats",
-   "detail": "9:38 - 1st Half",
+   "detail": "9:02 - 1st Half",
    "period": 1,
-   "clock": "9:38",
+   "clock": "9:02",
    "teams": [
     {
      "name": "Arizona Wildcats",
      "abbr": "ARIZ",
-     "score": 35,
+     "score": 37,
      "home_away": "home",
      "id": "12"
     },
     {
      "name": "Incarnate Word Cardinals",
      "abbr": "UIW",
-     "score": 7,
+     "score": 8,
      "home_away": "away",
      "id": "2916"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Brandon McCreesh subbing in for Incarnate Word",
-   "last_play_id": "401909749123529352",
+   "last_play": "Mekhi Connor turnover",
+   "last_play_id": "401909749123529505",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -72,14 +72,14 @@
    "sport": "NBA",
    "espn_id": "401910207",
    "name": "New Orleans Pelicans at Toronto Raptors",
-   "detail": "7.1 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "7.1",
+   "clock": "0.1",
    "teams": [
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 83,
+     "score": 86,
      "home_away": "home",
      "id": "28"
     },
@@ -93,12 +93,12 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Allen Graves defensive rebound",
-   "last_play_id": "401910207528",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910207530",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.973,
-    "awayWinPercentage": 0.027000000000000024
+    "homeWinPercentage": 0.986,
+    "awayWinPercentage": 0.014000000000000012
    }
   },
   {
@@ -138,9 +138,9 @@
    "sport": "NBA",
    "espn_id": "401910209",
    "name": "Golden State Warriors at Phoenix Suns",
-   "detail": "4:06 - 1st Quarter",
+   "detail": "2:56 - 1st Quarter",
    "period": 1,
-   "clock": "4:06",
+   "clock": "2:56",
    "teams": [
     {
      "name": "Phoenix Suns",
@@ -152,28 +152,28 @@
     {
      "name": "Golden State Warriors",
      "abbr": "GS",
-     "score": 10,
+     "score": 12,
      "home_away": "away",
      "id": "9"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Devin Booker makes 12-foot two point shot",
-   "last_play_id": "40191020995",
+   "last_play": "foul",
+   "last_play_id": "401910209114",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.865,
-    "awayWinPercentage": 0.135
+    "homeWinPercentage": 0.835,
+    "awayWinPercentage": 0.16500000000000004
    }
   },
   {
    "sport": "NFL",
    "espn_id": "401873155",
    "name": "New York Giants at Detroit Lions",
-   "detail": "2:34 - 2nd Quarter",
+   "detail": "2:00 - 2nd Quarter",
    "period": 2,
-   "clock": "2:34",
+   "clock": "2:00",
    "teams": [
     {
      "name": "Detroit Lions",
@@ -191,88 +191,18 @@
     }
    ],
    "possession": "Detroit Lions",
-   "down_distance": "1st & 10 at NYG 40",
-   "last_play": " (Shotgun) J.Goff pass deep middle to A.St. Brown ran ob at NYG 40 for 30 yards (C.Hood).",
-   "last_play_id": "4018731551723",
+   "down_distance": "2nd & 5 at NYG 35",
+   "last_play": "Two-Minute Warning",
+   "last_play_id": "4018731551764",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.8843,
-    "awayWinPercentage": 0.11570000000000003,
+    "homeWinPercentage": 0.8883,
+    "awayWinPercentage": 0.11170000000000002,
     "secondsLeft": 0
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T02:22:40.677908+00:00",
-   "type": "score",
-   "game": "Washington State Cougars at LSU Tigers",
-   "team": "Washington State Cougars",
-   "from": 44,
-   "to": 47,
-   "detail": "10:52 - 2nd Half",
-   "last_play": "LSU Timeout"
-  },
-  {
-   "ts": "2026-12-29T02:22:40.677936+00:00",
-   "type": "play",
-   "game": "Washington State Cougars at LSU Tigers",
-   "detail": "10:52 - 2nd Half",
-   "possession": null,
-   "last_play": "LSU Timeout"
-  },
-  {
-   "ts": "2026-12-29T02:22:40.677944+00:00",
-   "type": "play",
-   "game": "Incarnate Word Cardinals at Arizona Wildcats",
-   "detail": "10:42 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-29T02:22:40.677947+00:00",
-   "type": "score",
-   "game": "New Orleans Pelicans at Toronto Raptors",
-   "team": "New Orleans Pelicans",
-   "from": 61,
-   "to": 66,
-   "detail": "1:30 - 3rd Quarter",
-   "last_play": "Raptors Full timeout"
-  },
-  {
-   "ts": "2026-12-29T02:22:40.677950+00:00",
-   "type": "play",
-   "game": "New Orleans Pelicans at Toronto Raptors",
-   "detail": "1:30 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Raptors Full timeout"
-  },
-  {
-   "ts": "2026-12-29T02:22:40.677955+00:00",
-   "type": "score",
-   "game": "Golden State Warriors at Phoenix Suns",
-   "team": "Golden State Warriors",
-   "from": 8,
-   "to": 10,
-   "detail": "5:12 - 1st Quarter",
-   "last_play": "Khaman Maluach defensive rebound"
-  },
-  {
-   "ts": "2026-12-29T02:22:40.677958+00:00",
-   "type": "play",
-   "game": "Golden State Warriors at Phoenix Suns",
-   "detail": "5:12 - 1st Quarter",
-   "possession": null,
-   "last_play": "Khaman Maluach defensive rebound"
-  },
-  {
-   "ts": "2026-12-29T02:22:40.677961+00:00",
-   "type": "play",
-   "game": "New York Giants at Detroit Lions",
-   "detail": "3:58 - 2nd Quarter",
-   "possession": "New York Giants",
-   "last_play": "Timeout #2 by NYG at 03:58."
-  },
   {
    "ts": "2026-12-29T02:24:43.795695+00:00",
    "type": "play",
@@ -422,6 +352,86 @@
    "detail": "2:34 - 2nd Quarter",
    "possession": "Detroit Lions",
    "last_play": " (Shotgun) J.Goff pass deep middle to A.St. Brown ran ob at NYG 40 for 30 yards (C.Hood)."
+  },
+  {
+   "ts": "2026-12-29T02:28:40.209660+00:00",
+   "type": "play",
+   "game": "Washington State Cougars at LSU Tigers",
+   "detail": "10:07 - 2nd Half",
+   "possession": null,
+   "last_play": "Mo Dioubate Steal."
+  },
+  {
+   "ts": "2026-12-29T02:28:40.209690+00:00",
+   "type": "score",
+   "game": "Incarnate Word Cardinals at Arizona Wildcats",
+   "team": "Arizona Wildcats",
+   "from": 35,
+   "to": 37,
+   "detail": "9:02 - 1st Half",
+   "last_play": "Mekhi Connor turnover"
+  },
+  {
+   "ts": "2026-12-29T02:28:40.209695+00:00",
+   "type": "score",
+   "game": "Incarnate Word Cardinals at Arizona Wildcats",
+   "team": "Incarnate Word Cardinals",
+   "from": 7,
+   "to": 8,
+   "detail": "9:02 - 1st Half",
+   "last_play": "Mekhi Connor turnover"
+  },
+  {
+   "ts": "2026-12-29T02:28:40.209698+00:00",
+   "type": "play",
+   "game": "Incarnate Word Cardinals at Arizona Wildcats",
+   "detail": "9:02 - 1st Half",
+   "possession": null,
+   "last_play": "Mekhi Connor turnover"
+  },
+  {
+   "ts": "2026-12-29T02:28:40.209702+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "team": "Toronto Raptors",
+   "from": 83,
+   "to": 86,
+   "detail": "End of 3rd Quarter",
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-29T02:28:40.209706+00:00",
+   "type": "play",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-29T02:28:40.209710+00:00",
+   "type": "score",
+   "game": "Golden State Warriors at Phoenix Suns",
+   "team": "Golden State Warriors",
+   "from": 10,
+   "to": 12,
+   "detail": "2:56 - 1st Quarter",
+   "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-29T02:28:40.209712+00:00",
+   "type": "play",
+   "game": "Golden State Warriors at Phoenix Suns",
+   "detail": "2:56 - 1st Quarter",
+   "possession": null,
+   "last_play": "foul"
+  },
+  {
+   "ts": "2026-12-29T02:28:40.209715+00:00",
+   "type": "play",
+   "game": "New York Giants at Detroit Lions",
+   "detail": "2:00 - 2nd Quarter",
+   "possession": "Detroit Lions",
+   "last_play": "Two-Minute Warning"
   }
  ],
  "price_velocity": [],
@@ -430,7 +440,7 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC29ILSTEVAN-EVAN",
-   "ts": "2026-12-29T02:26:40.729296+00:00",
+   "ts": "2026-12-29T02:28:40.225091+00:00",
    "best_bid": 0.26,
    "best_ask": 0.27,
    "spread": 0.01,
@@ -454,7 +464,7 @@
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 955,
+   "latency_ms": 528,
    "game": "Illinois St Redbirds @ Evansville Purple Aces",
    "side": "Evansville Purple Aces",
    "sport": "basketball_ncaab",
@@ -470,31 +480,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-illst-evans-2026-12-29",
-   "ts": "2026-12-29T02:26:40.729834+00:00",
+   "ts": "2026-12-29T02:28:40.225556+00:00",
    "best_bid": 0.73,
    "best_ask": 0.74,
    "spread": 0.01,
    "band": 0.05,
    "near_bid_usd": 9887.27,
-   "near_ask_usd": 3631.29,
+   "near_ask_usd": 3834.57,
    "near_bid_qty": 14091.72,
-   "near_ask_qty": 15394.83,
+   "near_ask_qty": 16241.83,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 13518.56,
-   "bid_share": 0.7314,
+   "total_near_usd": 13721.84,
+   "bid_share": 0.7205,
    "share_basis": "usd",
-   "bid_share_usd": 0.7314,
-   "bid_share_qty": 0.4779,
+   "bid_share_usd": 0.7205,
+   "bid_share_qty": 0.4646,
    "dominant_side": "bid",
-   "side_share": 0.7314,
+   "side_share": 0.7205,
    "one_sided": false,
-   "full_bid_share_usd": 0.7526,
-   "full_total_usd": 25541.08,
+   "full_bid_share_usd": 0.7467,
+   "full_total_usd": 25744.36,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 770,
+   "latency_ms": 481,
    "game": "Illinois St Redbirds @ Evansville Purple Aces",
    "side": "Evansville Purple Aces",
    "sport": "basketball_ncaab",
@@ -504,14 +514,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Redbirds",
    "candidate_is_yes_or_long": false,
-   "candidate_side_share": 0.2686,
+   "candidate_side_share": 0.2795,
    "favors_candidate": false
   },
   {
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC29UNIBEL-UNI",
-   "ts": "2026-12-29T02:26:40.730332+00:00",
+   "ts": "2026-12-29T02:28:40.225985+00:00",
    "best_bid": 0.29,
    "best_ask": 0.30000000000000004,
    "spread": 0.01,
@@ -535,7 +545,7 @@
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 689,
+   "latency_ms": 849,
    "game": "Northern Iowa Panthers @ Belmont Bruins",
    "side": "Northern Iowa Panthers",
    "sport": "basketball_ncaab",
@@ -551,31 +561,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-niowa-belm-2026-12-29",
-   "ts": "2026-12-29T02:26:40.731293+00:00",
+   "ts": "2026-12-29T02:28:40.226507+00:00",
    "best_bid": 0.29,
    "best_ask": 0.3,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 4602.01,
-   "near_ask_usd": 8142.89,
-   "near_bid_qty": 17020.82,
-   "near_ask_qty": 12183.89,
+   "near_bid_usd": 4658.71,
+   "near_ask_usd": 8145.61,
+   "near_bid_qty": 17230.82,
+   "near_ask_qty": 12187.89,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 12744.91,
-   "bid_share": 0.3611,
+   "total_near_usd": 12804.33,
+   "bid_share": 0.3638,
    "share_basis": "usd",
-   "bid_share_usd": 0.3611,
-   "bid_share_qty": 0.5828,
+   "bid_share_usd": 0.3638,
+   "bid_share_qty": 0.5857,
    "dominant_side": "ask",
-   "side_share": 0.6389,
+   "side_share": 0.6362,
    "one_sided": false,
-   "full_bid_share_usd": 0.314,
-   "full_total_usd": 28975.45,
+   "full_bid_share_usd": 0.3154,
+   "full_total_usd": 29034.87,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 725,
+   "latency_ms": 758,
    "game": "Northern Iowa Panthers @ Belmont Bruins",
    "side": "Northern Iowa Panthers",
    "sport": "basketball_ncaab",
@@ -585,14 +595,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Panthers",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3611,
+   "candidate_side_share": 0.3638,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 839,
-  "NCAAB": 676,
-  "NBA": 772,
-  "NFL": 949
+  "NCAAF": 1143,
+  "NCAAB": 741,
+  "NBA": 651,
+  "NFL": 660
  }
 }
