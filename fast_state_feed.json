@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-29T00:26:39.611963+00:00",
+ "generated_at": "2026-12-29T00:28:42.682450+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "6:32 - 3rd Quarter",
+   "detail": "5:07 - 3rd Quarter",
    "period": 3,
-   "clock": "6:32",
+   "clock": "5:07",
    "teams": [
     {
      "name": "Arizona Wildcats",
      "abbr": "ARIZ",
-     "score": 10,
+     "score": 16,
      "home_away": "home",
      "id": "12"
     },
@@ -25,44 +25,44 @@
      "id": "150"
     }
    ],
-   "possession": "Arizona Wildcats",
-   "down_distance": "2nd & 10 at DUKE 45",
-   "last_play": "(06:33) Shotgun #1 N.Fifita pass incomplete short left to #5 G.Richardson thrown to ARIZ44 broken up by #18 K.Smith",
-   "last_play_id": "401915453461",
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(05:10) #24 Q.Craig rush right for 1 yard gain to the DUKE00 TOUCHDOWN, clock 05:07",
+   "last_play_id": "401915453474",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9023,
-    "awayWinPercentage": 0.09770000000000001,
-    "secondsLeft": 1292
+    "homeWinPercentage": 0.9673,
+    "awayWinPercentage": 0.03269999999999995,
+    "secondsLeft": 1207
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921041",
    "name": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "8:40 - 1st Half",
+   "detail": "7:46 - 1st Half",
    "period": 1,
-   "clock": "8:40",
+   "clock": "7:46",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 23,
+     "score": 25,
      "home_away": "home",
      "id": "145"
     },
     {
      "name": "Jackson State Tigers",
      "abbr": "JKST",
-     "score": 9,
+     "score": 11,
      "home_away": "away",
      "id": "2296"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Blake Nettles.",
-   "last_play_id": "401921041123516710",
+   "last_play": "Jackson State Deadball Team Rebound.",
+   "last_play_id": "401921041123516866",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -94,8 +94,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Official TV Timeout",
-   "last_play_id": "401911400123516650",
+   "last_play": "Sam Nosakhare subbing in for Gardner-Webb",
+   "last_play_id": "401911400123516902",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.991,
@@ -104,50 +104,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:22:39.536963+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "7:56 - 3rd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(08:04) #41 K.Reynoldson punt 42 yards to the ARIZ31 #20 C.Smith return 7 yards to the ARIZ38 (#0 C.Campbell Jr.)"
-  },
-  {
-   "ts": "2026-12-29T00:22:39.536996+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "10:08 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Delyle Williams."
-  },
-  {
-   "ts": "2026-12-29T00:22:39.537003+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 21,
-   "to": 23,
-   "detail": "9:24 - 1st Half",
-   "last_play": "Braydon Hawthorne Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-29T00:22:39.537008+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Gardner-Webb Runnin' Bulldogs",
-   "from": 18,
-   "to": 20,
-   "detail": "9:24 - 1st Half",
-   "last_play": "Braydon Hawthorne Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-29T00:22:39.537012+00:00",
-   "type": "play",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "9:24 - 1st Half",
-   "possession": null,
-   "last_play": "Braydon Hawthorne Defensive Rebound."
-  },
   {
    "ts": "2026-12-29T00:24:43.398142+00:00",
    "type": "play",
@@ -245,14 +201,68 @@
    "detail": "7:47 - 1st Half",
    "possession": null,
    "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-29T00:28:42.681642+00:00",
+   "type": "score",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "team": "Arizona Wildcats",
+   "from": 10,
+   "to": 16,
+   "detail": "5:07 - 3rd Quarter",
+   "last_play": "(05:10) #24 Q.Craig rush right for 1 yard gain to the DUKE00 TOUCHDOWN, clock 05:07"
+  },
+  {
+   "ts": "2026-12-29T00:28:42.681698+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "5:07 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(05:10) #24 Q.Craig rush right for 1 yard gain to the DUKE00 TOUCHDOWN, clock 05:07"
+  },
+  {
+   "ts": "2026-12-29T00:28:42.681707+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 23,
+   "to": 25,
+   "detail": "7:46 - 1st Half",
+   "last_play": "Jackson State Deadball Team Rebound."
+  },
+  {
+   "ts": "2026-12-29T00:28:42.681712+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Jackson State Tigers",
+   "from": 9,
+   "to": 11,
+   "detail": "7:46 - 1st Half",
+   "last_play": "Jackson State Deadball Team Rebound."
+  },
+  {
+   "ts": "2026-12-29T00:28:42.681717+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "7:46 - 1st Half",
+   "possession": null,
+   "last_play": "Jackson State Deadball Team Rebound."
+  },
+  {
+   "ts": "2026-12-29T00:28:42.681723+00:00",
+   "type": "play",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "detail": "7:47 - 1st Half",
+   "possession": null,
+   "last_play": "Sam Nosakhare subbing in for Gardner-Webb"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1392,
-  "NCAAB": 731,
-  "NBA": 659,
-  "NFL": 665
+  "NCAAF": 1589,
+  "NCAAB": 641,
+  "NBA": 1032,
+  "NFL": 993
  }
 }
