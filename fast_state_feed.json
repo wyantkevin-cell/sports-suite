@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T00:04:40.605404+00:00",
+ "generated_at": "2026-12-29T00:06:43.277010+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "14:53 - 3rd Quarter",
+   "detail": "13:09 - 3rd Quarter",
    "period": 3,
-   "clock": "14:53",
+   "clock": "13:09",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -25,29 +25,29 @@
      "id": "150"
     }
    ],
-   "possession": null,
-   "down_distance": "1st & 10 at ARIZ 32",
-   "last_play": "(15:00) #25 G.Strange kickoff 50 yards to the ARIZ15 #20 C.Smith return 17 yards to the ARIZ32 (#21 K.Cotton)",
-   "last_play_id": "401915453355",
+   "possession": "Arizona Wildcats",
+   "down_distance": "2nd & 4 at ARIZ 48",
+   "last_play": "(13:16) Shotgun #1 N.Fifita pass complete short right to #3 K.Reescano caught at ARIZ41, for 6 yards to the ARIZ48 (#42 K.Johnson)",
+   "last_play_id": "401915453375",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.7186,
-    "awayWinPercentage": 0.2814,
-    "secondsLeft": 1795
+    "homeWinPercentage": 0.7261,
+    "awayWinPercentage": 0.27390000000000003,
+    "secondsLeft": 1689
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921041",
    "name": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "17:43 - 1st Half",
+   "detail": "16:14 - 1st Half",
    "period": 1,
-   "clock": "17:43",
+   "clock": "16:14",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 5,
+     "score": 10,
      "home_away": "home",
      "id": "145"
     },
@@ -61,65 +61,49 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "team  shot clock turnover ",
-   "last_play_id": "401921041123514357",
+   "last_play": "Nikk Williams subbing in for Jackson State",
+   "last_play_id": "401921041123514633",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.996,
-    "awayWinPercentage": 0.0040000000000000036
+    "homeWinPercentage": 0.997,
+    "awayWinPercentage": 0.0030000000000000027
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401911400",
    "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "17:23 - 1st Half",
+   "detail": "15:47 - 1st Half",
    "period": 1,
-   "clock": "17:23",
+   "clock": "15:47",
    "teams": [
     {
      "name": "Kentucky Wildcats",
      "abbr": "UK",
-     "score": 7,
+     "score": 10,
      "home_away": "home",
      "id": "96"
     },
     {
      "name": "Gardner-Webb Runnin' Bulldogs",
      "abbr": "GWEB",
-     "score": 2,
+     "score": 7,
      "home_away": "away",
      "id": "2241"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Alex Wilkins makes 27-foot three point jumper",
-   "last_play_id": "401911400123514435",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401911400123514595",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.995,
-    "awayWinPercentage": 0.0050000000000000044
+    "homeWinPercentage": 0.994,
+    "awayWinPercentage": 0.006000000000000005
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:00:45.429082+00:00",
-   "type": "orderbook_imbalance",
-   "venue": "kalshi",
-   "market_id": "KXNCAAMBGAME-26DEC28UWFLTARL-UWFL",
-   "game": "West Florida Argonauts @ Tarleton State Texans",
-   "side": "West Florida Argonauts",
-   "dominant_side": "ask",
-   "side_share": 0.9268,
-   "bid_share": 0.0732,
-   "total_near_usd": 153224.46,
-   "best_bid": 0.23,
-   "best_ask": 0.24,
-   "favors_candidate": false,
-   "candidate_side_share": 0.0732
-  },
   {
    "ts": "2026-12-29T00:04:39.950774+00:00",
    "type": "play",
@@ -173,6 +157,60 @@
    "detail": "17:23 - 1st Half",
    "possession": null,
    "last_play": "Alex Wilkins makes 27-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:06:42.732429+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "13:09 - 3rd Quarter",
+   "possession": "Arizona Wildcats",
+   "last_play": "(13:16) Shotgun #1 N.Fifita pass complete short right to #3 K.Reescano caught at ARIZ41, for 6 yards to the ARIZ48 (#42 K.Johnson)"
+  },
+  {
+   "ts": "2026-12-29T00:06:42.732457+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 5,
+   "to": 10,
+   "detail": "16:14 - 1st Half",
+   "last_play": "Nikk Williams subbing in for Jackson State"
+  },
+  {
+   "ts": "2026-12-29T00:06:42.732464+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "16:14 - 1st Half",
+   "possession": null,
+   "last_play": "Nikk Williams subbing in for Jackson State"
+  },
+  {
+   "ts": "2026-12-29T00:06:42.732470+00:00",
+   "type": "score",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "team": "Kentucky Wildcats",
+   "from": 7,
+   "to": 10,
+   "detail": "15:47 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-29T00:06:42.732474+00:00",
+   "type": "score",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "team": "Gardner-Webb Runnin' Bulldogs",
+   "from": 2,
+   "to": 7,
+   "detail": "15:47 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-29T00:06:42.732477+00:00",
+   "type": "play",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "detail": "15:47 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
@@ -181,31 +219,31 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC28UWFLTARL-UWFL",
-   "ts": "2026-12-29T00:04:39.976992+00:00",
+   "ts": "2026-12-29T00:06:42.763422+00:00",
    "best_bid": 0.23,
    "best_ask": 0.24,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 11299.05,
-   "near_ask_usd": 141371.65,
-   "near_bid_qty": 53750.17,
-   "near_ask_qty": 193299.01,
+   "near_bid_usd": 11303.25,
+   "near_ask_usd": 142764.5,
+   "near_bid_qty": 53770.19,
+   "near_ask_qty": 195181.08,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 152670.69,
-   "bid_share": 0.074,
+   "total_near_usd": 154067.75,
+   "bid_share": 0.0734,
    "share_basis": "usd",
-   "bid_share_usd": 0.074,
-   "bid_share_qty": 0.2176,
+   "bid_share_usd": 0.0734,
+   "bid_share_qty": 0.216,
    "dominant_side": "ask",
-   "side_share": 0.926,
+   "side_share": 0.9266,
    "one_sided": false,
-   "full_bid_share_usd": 0.1142,
-   "full_total_usd": 339779.97,
+   "full_bid_share_usd": 0.1151,
+   "full_total_usd": 338145.01,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 627,
+   "latency_ms": 513,
    "game": "West Florida Argonauts @ Tarleton State Texans",
    "side": "West Florida Argonauts",
    "sport": "basketball_ncaab",
@@ -214,14 +252,14 @@
    "source": "flag_feed",
    "match": "matched_both_teams+side",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.074,
+   "candidate_side_share": 0.0734,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1222,
-  "NCAAB": 607,
-  "NBA": 574,
-  "NFL": 970
+  "NCAAF": 1810,
+  "NCAAB": 1143,
+  "NBA": 1037,
+  "NFL": 980
  }
 }
