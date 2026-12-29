@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:30:42.857466+00:00",
+ "generated_at": "2026-12-29T00:32:43.729652+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -26,18 +26,23 @@
     }
    ],
    "possession": null,
-   "down_distance": null,
-   "last_play": "(M. Salgado-Medina KICK)",
-   "last_play_id": "-90060961",
-   "win_prob": {}
+   "down_distance": "1st & 10 at DUKE 25",
+   "last_play": "(05:07) #19 M.Salgado-Medina kickoff 65 yards to the DUKE00, Touchback",
+   "last_play_id": "401915453481",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.9674,
+    "awayWinPercentage": 0.03259999999999996,
+    "secondsLeft": 1207
+   }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921041",
    "name": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "7:46 - 1st Half",
+   "detail": "6:43 - 1st Half",
    "period": 1,
-   "clock": "7:46",
+   "clock": "6:43",
    "teams": [
     {
      "name": "Ole Miss Rebels",
@@ -49,28 +54,28 @@
     {
      "name": "Jackson State Tigers",
      "abbr": "JKST",
-     "score": 11,
+     "score": 14,
      "home_away": "away",
      "id": "2296"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tamarion Hoover traveling turnover",
-   "last_play_id": "401921041123516910",
+   "last_play": "Dorian McMillian makes 24-foot three point jumper (Blake Nettles assists)",
+   "last_play_id": "401921041123517363",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.999,
-    "awayWinPercentage": 0.0010000000000000009
+    "homeWinPercentage": 0.998,
+    "awayWinPercentage": 0.0020000000000000018
    }
   },
   {
    "sport": "NCAAB",
    "espn_id": "401911400",
    "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "6:28 - 1st Half",
+   "detail": "5:21 - 1st Half",
    "period": 1,
-   "clock": "6:28",
+   "clock": "5:21",
    "teams": [
     {
      "name": "Kentucky Wildcats",
@@ -82,77 +87,56 @@
     {
      "name": "Gardner-Webb Runnin' Bulldogs",
      "abbr": "GWEB",
-     "score": 22,
+     "score": 25,
      "home_away": "away",
      "id": "2241"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Foul on Seth Brown.",
-   "last_play_id": "401911400123517131",
+   "last_play": "Jackson Skipper makes 25-foot three point jumper",
+   "last_play_id": "401911400123517349",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.992,
-    "awayWinPercentage": 0.008000000000000007
+    "homeWinPercentage": 0.986,
+    "awayWinPercentage": 0.014000000000000012
+   }
+  },
+  {
+   "sport": "NCAAB",
+   "espn_id": "401921138",
+   "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "detail": "19:40 - 1st Half",
+   "period": 1,
+   "clock": "19:40",
+   "teams": [
+    {
+     "name": "Texas Tech Red Raiders",
+     "abbr": "TTU",
+     "score": 0,
+     "home_away": "home",
+     "id": "2641"
+    },
+    {
+     "name": "Mississippi Valley State Delta Devils",
+     "abbr": "MVSU",
+     "score": 0,
+     "home_away": "away",
+     "id": "2400"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "Eli Pippins bad pass\nturnover",
+   "last_play_id": "401921138123517379",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.998,
+    "awayWinPercentage": 0.0020000000000000018
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:26:39.611189+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "6:32 - 3rd Quarter",
-   "possession": "Arizona Wildcats",
-   "last_play": "(06:33) Shotgun #1 N.Fifita pass incomplete short left to #5 G.Richardson thrown to ARIZ44 broken up by #18 K.Smith"
-  },
-  {
-   "ts": "2026-12-29T00:26:39.611221+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 21,
-   "to": 23,
-   "detail": "8:40 - 1st Half",
-   "last_play": "Foul on Blake Nettles."
-  },
-  {
-   "ts": "2026-12-29T00:26:39.611234+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "8:40 - 1st Half",
-   "possession": null,
-   "last_play": "Foul on Blake Nettles."
-  },
-  {
-   "ts": "2026-12-29T00:26:39.611239+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Kentucky Wildcats",
-   "from": 24,
-   "to": 26,
-   "detail": "7:47 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-29T00:26:39.611244+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Gardner-Webb Runnin' Bulldogs",
-   "from": 20,
-   "to": 22,
-   "detail": "7:47 - 1st Half",
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-29T00:26:39.611248+00:00",
-   "type": "play",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "7:47 - 1st Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
   {
    "ts": "2026-12-29T00:28:42.681642+00:00",
    "type": "score",
@@ -240,14 +224,58 @@
    "detail": "6:28 - 1st Half",
    "possession": null,
    "last_play": "Foul on Seth Brown."
+  },
+  {
+   "ts": "2026-12-29T00:32:43.728903+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "5:07 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(05:07) #19 M.Salgado-Medina kickoff 65 yards to the DUKE00, Touchback"
+  },
+  {
+   "ts": "2026-12-29T00:32:43.728934+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Jackson State Tigers",
+   "from": 11,
+   "to": 14,
+   "detail": "6:43 - 1st Half",
+   "last_play": "Dorian McMillian makes 24-foot three point jumper (Blake Nettles assists)"
+  },
+  {
+   "ts": "2026-12-29T00:32:43.728941+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "6:43 - 1st Half",
+   "possession": null,
+   "last_play": "Dorian McMillian makes 24-foot three point jumper (Blake Nettles assists)"
+  },
+  {
+   "ts": "2026-12-29T00:32:43.728945+00:00",
+   "type": "score",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "team": "Gardner-Webb Runnin' Bulldogs",
+   "from": 22,
+   "to": 25,
+   "detail": "5:21 - 1st Half",
+   "last_play": "Jackson Skipper makes 25-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:32:43.728949+00:00",
+   "type": "play",
+   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+   "detail": "5:21 - 1st Half",
+   "possession": null,
+   "last_play": "Jackson Skipper makes 25-foot three point jumper"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1309,
-  "NCAAB": 938,
-  "NBA": 969,
-  "NFL": 756
+  "NCAAF": 1127,
+  "NCAAB": 648,
+  "NBA": 1147,
+  "NFL": 970
  }
 }
