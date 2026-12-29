@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:54:40.041958+00:00",
+ "generated_at": "2026-12-29T00:56:39.479907+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -40,14 +40,14 @@
    "sport": "NCAAB",
    "espn_id": "401921138",
    "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "detail": "9:31 - 1st Half",
+   "detail": "7:47 - 1st Half",
    "period": 1,
-   "clock": "9:31",
+   "clock": "7:47",
    "teams": [
     {
      "name": "Texas Tech Red Raiders",
      "abbr": "TTU",
-     "score": 25,
+     "score": 29,
      "home_away": "home",
      "id": "2641"
     },
@@ -61,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Damarion Dennis misses 23-foot three point jumper",
-   "last_play_id": "401921138123519601",
+   "last_play": "Foul on Mykayle McCoy.",
+   "last_play_id": "401921138123519709",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -131,99 +131,37 @@
    "sport": "NBA",
    "espn_id": "401910207",
    "name": "New Orleans Pelicans at Toronto Raptors",
-   "detail": "7:08 - 1st Quarter",
+   "detail": "5:54 - 1st Quarter",
    "period": 1,
-   "clock": "7:08",
+   "clock": "5:54",
    "teams": [
     {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "score": 12,
+     "score": 17,
      "home_away": "home",
      "id": "28"
     },
     {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "score": 9,
+     "score": 11,
      "home_away": "away",
      "id": "3"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Raptors Full timeout",
-   "last_play_id": "40191020758",
+   "last_play": "Jakob Poeltl makes dunk (Immanuel Quickley assists)",
+   "last_play_id": "40191020769",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.707,
-    "awayWinPercentage": 0.29300000000000004
+    "homeWinPercentage": 0.749,
+    "awayWinPercentage": 0.251
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:50:38.044480+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "14:52 - 4th Quarter",
-   "possession": "Duke Blue Devils",
-   "last_play": "(14:59) Shotgun #10 D.Mahan pass incomplete short thrown to ARIZ45 broken up by #48 C.Blomstrom PENALTY ARIZ Personal Foul (#48 C.Blomstrom) 15 yards from DUKE50 to ARIZ35, 1ST DOWN. NO PLAY"
-  },
-  {
-   "ts": "2026-12-29T00:50:38.044510+00:00",
-   "type": "play",
-   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "detail": "10:49 - 1st Half",
-   "possession": null,
-   "last_play": "Dra Gibbs-Lawhorn subbing in for Texas Tech"
-  },
-  {
-   "ts": "2026-12-29T00:50:38.044516+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Ole Miss Rebels",
-   "from": 40,
-   "to": 42,
-   "detail": "0:27 - 1st Half",
-   "last_play": "Jayden Williams subbing in for Jackson State"
-  },
-  {
-   "ts": "2026-12-29T00:50:38.044522+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "0:27 - 1st Half",
-   "possession": null,
-   "last_play": "Jayden Williams subbing in for Jackson State"
-  },
-  {
-   "ts": "2026-12-29T00:50:38.044528+00:00",
-   "type": "score",
-   "game": "New Orleans Pelicans at Toronto Raptors",
-   "team": "Toronto Raptors",
-   "from": 8,
-   "to": 12,
-   "detail": "7:40 - 1st Quarter",
-   "last_play": "Jalen Green makes 2-foot two point shot (Jeremiah Fears assists)"
-  },
-  {
-   "ts": "2026-12-29T00:50:38.044531+00:00",
-   "type": "score",
-   "game": "New Orleans Pelicans at Toronto Raptors",
-   "team": "New Orleans Pelicans",
-   "from": 5,
-   "to": 7,
-   "detail": "7:40 - 1st Quarter",
-   "last_play": "Jalen Green makes 2-foot two point shot (Jeremiah Fears assists)"
-  },
-  {
-   "ts": "2026-12-29T00:50:38.044534+00:00",
-   "type": "play",
-   "game": "New Orleans Pelicans at Toronto Raptors",
-   "detail": "7:40 - 1st Quarter",
-   "possession": null,
-   "last_play": "Jalen Green makes 2-foot two point shot (Jeremiah Fears assists)"
-  },
   {
    "ts": "2026-12-29T00:52:38.786955+00:00",
    "type": "play",
@@ -301,6 +239,52 @@
    "detail": "9:31 - 1st Half",
    "possession": null,
    "last_play": "Damarion Dennis misses 23-foot three point jumper"
+  },
+  {
+   "ts": "2026-12-29T00:56:38.663987+00:00",
+   "type": "score",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "team": "Texas Tech Red Raiders",
+   "from": 25,
+   "to": 29,
+   "detail": "7:47 - 1st Half",
+   "last_play": "Foul on Mykayle McCoy."
+  },
+  {
+   "ts": "2026-12-29T00:56:38.664022+00:00",
+   "type": "play",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "detail": "7:47 - 1st Half",
+   "possession": null,
+   "last_play": "Foul on Mykayle McCoy."
+  },
+  {
+   "ts": "2026-12-29T00:56:38.664035+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "team": "Toronto Raptors",
+   "from": 12,
+   "to": 17,
+   "detail": "5:54 - 1st Quarter",
+   "last_play": "Jakob Poeltl makes dunk (Immanuel Quickley assists)"
+  },
+  {
+   "ts": "2026-12-29T00:56:38.664039+00:00",
+   "type": "score",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "team": "New Orleans Pelicans",
+   "from": 9,
+   "to": 11,
+   "detail": "5:54 - 1st Quarter",
+   "last_play": "Jakob Poeltl makes dunk (Immanuel Quickley assists)"
+  },
+  {
+   "ts": "2026-12-29T00:56:38.664043+00:00",
+   "type": "play",
+   "game": "New Orleans Pelicans at Toronto Raptors",
+   "detail": "5:54 - 1st Quarter",
+   "possession": null,
+   "last_play": "Jakob Poeltl makes dunk (Immanuel Quickley assists)"
   }
  ],
  "price_velocity": [],
@@ -309,18 +293,18 @@
    "type": "orderbook_imbalance",
    "venue": "kalshi",
    "market_id": "KXNCAAMBGAME-26DEC29UNIBEL-UNI",
-   "ts": "2026-12-29T00:54:39.319524+00:00",
+   "ts": "2026-12-29T00:56:38.683208+00:00",
    "best_bid": 0.29,
    "best_ask": 0.30000000000000004,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 5156.25,
-   "near_ask_usd": 12322.94,
-   "near_bid_qty": 19441.67,
-   "near_ask_qty": 18514.62,
+   "near_bid_usd": 5160.31,
+   "near_ask_usd": 12332.46,
+   "near_bid_qty": 19455.67,
+   "near_ask_qty": 18528.62,
    "near_bid_levels": 6,
    "near_ask_levels": 6,
-   "total_near_usd": 17479.18,
+   "total_near_usd": 17492.76,
    "bid_share": 0.295,
    "share_basis": "usd",
    "bid_share_usd": 0.295,
@@ -329,11 +313,11 @@
    "side_share": 0.705,
    "one_sided": false,
    "full_bid_share_usd": 0.2366,
-   "full_total_usd": 35558.1,
+   "full_total_usd": 35571.68,
    "signal": true,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 676,
+   "latency_ms": 548,
    "game": "Northern Iowa Panthers @ Belmont Bruins",
    "side": "Northern Iowa Panthers",
    "sport": "basketball_ncaab",
@@ -349,31 +333,31 @@
    "type": "orderbook_imbalance",
    "venue": "polymarket_us",
    "market_id": "aec-cbb-niowa-belm-2026-12-29",
-   "ts": "2026-12-29T00:54:39.320203+00:00",
+   "ts": "2026-12-29T00:56:38.683941+00:00",
    "best_bid": 0.29,
    "best_ask": 0.3,
    "spread": 0.01,
    "band": 0.05,
-   "near_bid_usd": 2651.32,
-   "near_ask_usd": 4805.74,
-   "near_bid_qty": 9875.98,
-   "near_ask_qty": 7110.89,
+   "near_bid_usd": 3073.4,
+   "near_ask_usd": 5795.74,
+   "near_bid_qty": 11436.98,
+   "near_ask_qty": 8610.89,
    "near_bid_levels": 5,
    "near_ask_levels": 6,
-   "total_near_usd": 7457.07,
-   "bid_share": 0.3555,
+   "total_near_usd": 8869.15,
+   "bid_share": 0.3465,
    "share_basis": "usd",
-   "bid_share_usd": 0.3555,
-   "bid_share_qty": 0.5814,
+   "bid_share_usd": 0.3465,
+   "bid_share_qty": 0.5705,
    "dominant_side": "ask",
-   "side_share": 0.6445,
+   "side_share": 0.6535,
    "one_sided": false,
-   "full_bid_share_usd": 0.316,
-   "full_total_usd": 20041.98,
+   "full_bid_share_usd": 0.3149,
+   "full_total_usd": 21454.06,
    "signal": false,
    "min_notional": 50.0,
    "threshold": 0.7,
-   "latency_ms": 720,
+   "latency_ms": 795,
    "game": "Northern Iowa Panthers @ Belmont Bruins",
    "side": "Northern Iowa Panthers",
    "sport": "basketball_ncaab",
@@ -383,14 +367,14 @@
    "match": "matched_search+moneyline",
    "long_team": "Panthers",
    "candidate_is_yes_or_long": true,
-   "candidate_side_share": 0.3555,
+   "candidate_side_share": 0.3465,
    "favors_candidate": false
   }
  ],
  "espn_latency_ms": {
-  "NCAAF": 1265,
-  "NCAAB": 933,
-  "NBA": 764,
-  "NFL": 754
+  "NCAAF": 1139,
+  "NCAAB": 837,
+  "NBA": 898,
+  "NFL": 852
  }
 }
