@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-29T00:36:41.137079+00:00",
+ "generated_at": "2026-12-29T00:38:39.196253+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
    "sport": "NCAAF",
    "espn_id": "401915453",
    "name": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "2:06 - 3rd Quarter",
+   "detail": "1:26 - 3rd Quarter",
    "period": 3,
-   "clock": "2:06",
+   "clock": "1:26",
    "teams": [
     {
      "name": "Arizona Wildcats",
@@ -20,34 +20,29 @@
     {
      "name": "Duke Blue Devils",
      "abbr": "DUKE",
-     "score": 0,
+     "score": 7,
      "home_away": "away",
      "id": "150"
     }
    ],
-   "possession": "Duke Blue Devils",
-   "down_distance": "4th & 2 at ARIZ 4",
-   "last_play": "(02:12) Shotgun #10 D.Mahan rush right for 4 yards gain to the ARIZ04 (#30 X.Hiler), out of bounds",
-   "last_play_id": "401915453509",
-   "win_prob": {
-    "tiePercentage": 0.0,
-    "homeWinPercentage": 0.9643,
-    "awayWinPercentage": 0.035699999999999954,
-    "secondsLeft": 1026
-   }
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(G. Strange KICK)",
+   "last_play_id": "-90060987",
+   "win_prob": {}
   },
   {
    "sport": "NCAAB",
    "espn_id": "401921041",
    "name": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "4:49 - 1st Half",
+   "detail": "4:07 - 1st Half",
    "period": 1,
-   "clock": "4:49",
+   "clock": "4:07",
    "teams": [
     {
      "name": "Ole Miss Rebels",
      "abbr": "MISS",
-     "score": 30,
+     "score": 32,
      "home_away": "home",
      "id": "145"
     },
@@ -61,8 +56,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Corey Stephenson makes free throw 1 of 2",
-   "last_play_id": "401921041123517858",
+   "last_play": "Ebo Wilson turnover",
+   "last_play_id": "401921041123518112",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -106,14 +101,14 @@
    "sport": "NCAAB",
    "espn_id": "401921138",
    "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
-   "detail": "16:14 - 1st Half",
+   "detail": "15:25 - 1st Half",
    "period": 1,
-   "clock": "16:14",
+   "clock": "15:25",
    "teams": [
     {
      "name": "Texas Tech Red Raiders",
      "abbr": "TTU",
-     "score": 11,
+     "score": 14,
      "home_away": "home",
      "id": "2641"
     },
@@ -127,60 +122,16 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Donovan Atwell makes 23-foot three point jumper (Dra Gibbs-Lawhorn assists)",
-   "last_play_id": "401921138123517854",
+   "last_play": "Official TV Timeout",
+   "last_play_id": "401921138123517971",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.998,
-    "awayWinPercentage": 0.0020000000000000018
+    "homeWinPercentage": 0.999,
+    "awayWinPercentage": 0.0010000000000000009
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-29T00:32:43.728903+00:00",
-   "type": "play",
-   "game": "Duke Blue Devils at Arizona Wildcats",
-   "detail": "5:07 - 3rd Quarter",
-   "possession": null,
-   "last_play": "(05:07) #19 M.Salgado-Medina kickoff 65 yards to the DUKE00, Touchback"
-  },
-  {
-   "ts": "2026-12-29T00:32:43.728934+00:00",
-   "type": "score",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "team": "Jackson State Tigers",
-   "from": 11,
-   "to": 14,
-   "detail": "6:43 - 1st Half",
-   "last_play": "Dorian McMillian makes 24-foot three point jumper (Blake Nettles assists)"
-  },
-  {
-   "ts": "2026-12-29T00:32:43.728941+00:00",
-   "type": "play",
-   "game": "Jackson State Tigers at Ole Miss Rebels",
-   "detail": "6:43 - 1st Half",
-   "possession": null,
-   "last_play": "Dorian McMillian makes 24-foot three point jumper (Blake Nettles assists)"
-  },
-  {
-   "ts": "2026-12-29T00:32:43.728945+00:00",
-   "type": "score",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "team": "Gardner-Webb Runnin' Bulldogs",
-   "from": 22,
-   "to": 25,
-   "detail": "5:21 - 1st Half",
-   "last_play": "Jackson Skipper makes 25-foot three point jumper"
-  },
-  {
-   "ts": "2026-12-29T00:32:43.728949+00:00",
-   "type": "play",
-   "game": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
-   "detail": "5:21 - 1st Half",
-   "possession": null,
-   "last_play": "Jackson Skipper makes 25-foot three point jumper"
-  },
   {
    "ts": "2026-12-29T00:34:44.757825+00:00",
    "type": "play",
@@ -334,14 +285,68 @@
    "detail": "16:14 - 1st Half",
    "possession": null,
    "last_play": "Donovan Atwell makes 23-foot three point jumper (Dra Gibbs-Lawhorn assists)"
+  },
+  {
+   "ts": "2026-12-29T00:38:39.187210+00:00",
+   "type": "score",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "team": "Duke Blue Devils",
+   "from": 0,
+   "to": 7,
+   "detail": "1:26 - 3rd Quarter",
+   "last_play": "(G. Strange KICK)"
+  },
+  {
+   "ts": "2026-12-29T00:38:39.187242+00:00",
+   "type": "play",
+   "game": "Duke Blue Devils at Arizona Wildcats",
+   "detail": "1:26 - 3rd Quarter",
+   "possession": null,
+   "last_play": "(G. Strange KICK)"
+  },
+  {
+   "ts": "2026-12-29T00:38:39.187250+00:00",
+   "type": "score",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "team": "Ole Miss Rebels",
+   "from": 30,
+   "to": 32,
+   "detail": "4:07 - 1st Half",
+   "last_play": "Ebo Wilson turnover"
+  },
+  {
+   "ts": "2026-12-29T00:38:39.187256+00:00",
+   "type": "play",
+   "game": "Jackson State Tigers at Ole Miss Rebels",
+   "detail": "4:07 - 1st Half",
+   "possession": null,
+   "last_play": "Ebo Wilson turnover"
+  },
+  {
+   "ts": "2026-12-29T00:38:39.187263+00:00",
+   "type": "score",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "team": "Texas Tech Red Raiders",
+   "from": 11,
+   "to": 14,
+   "detail": "15:25 - 1st Half",
+   "last_play": "Official TV Timeout"
+  },
+  {
+   "ts": "2026-12-29T00:38:39.187268+00:00",
+   "type": "play",
+   "game": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+   "detail": "15:25 - 1st Half",
+   "possession": null,
+   "last_play": "Official TV Timeout"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 1074,
-  "NCAAB": 1232,
-  "NBA": 1134,
-  "NFL": 1168
+  "NCAAF": 1329,
+  "NCAAB": 1010,
+  "NBA": 689,
+  "NFL": 1296
  }
 }
