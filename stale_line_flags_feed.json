@@ -6,33 +6,33 @@
     {
       "admission": "ev",
       "commence_time": "2026-12-30T03:10:00Z",
-      "edge_pp": 0.74,
-      "edge_pp_shrunk": 0.37,
+      "edge_pp": 0.73,
+      "edge_pp_shrunk": 0.365,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9209,
-        "novig_taker": -0.1832,
-        "prophetx_taker": -0.091
+        "kalshi_taker": -0.9259,
+        "novig_taker": -0.1882,
+        "prophetx_taker": -0.096
       },
-      "ev_pct": 3.04,
+      "ev_pct": 2.99,
       "event_id": "c8bd3a929fd86a39fe412323fdc811af",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -2.25,
-        "novig_taker": 0.77,
-        "prophetx_taker": 1.15
+        "kalshi_taker": -2.3,
+        "novig_taker": 0.72,
+        "prophetx_taker": 1.1
       },
       "flagged_at": "2026-12-29T21:02:34.320683+00:00",
       "game": "Philadelphia 76ers @ Sacramento Kings",
       "gate_qualifies_pp": false,
       "id": "c6212a312c5980c4",
-      "last_flagged_at": "2026-12-30T02:02:27.242355+00:00",
+      "last_flagged_at": "2026-12-30T02:17:28.187063+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.2513,
-      "pinnacle_last_update": "2026-12-30T02:02:10Z",
-      "pinnacle_quote_age_secs": 17.2,
+      "pinnacle_fair_prob": 0.2512,
+      "pinnacle_last_update": "2026-12-30T02:17:25Z",
+      "pinnacle_quote_age_secs": 3.2,
       "point": null,
-      "rank_score_pp": -0.091,
+      "rank_score_pp": -0.096,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
       "side": "Sacramento Kings",
@@ -46,7 +46,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-30T02:02:32.346853+00:00",
+  "generated_at": "2026-12-30T02:17:34.493837+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -56,12 +56,12 @@
     "buckets_before_cap": {
       "20-25": 2,
       "25-35": 1,
-      "<20": 1
+      "<20": 2
     },
-    "dropped_lt25_fair": 3,
+    "dropped_lt25_fair": 4,
     "favorites_gt50_kept": 0,
     "flags_after_cap": 1,
-    "flags_before_cap": 4,
+    "flags_before_cap": 5,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": 0.0,
@@ -70,7 +70,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-30T02:02:30.225322+00:00",
+  "snapshot_generated_at": "2026-12-30T02:17:30.840336+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
