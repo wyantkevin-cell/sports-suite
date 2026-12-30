@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:58:42.058356+00:00",
+ "generated_at": "2026-12-30T02:00:38.285106+00:00",
  "source": "fast_state_espn",
  "live_games": [
   {
@@ -25,11 +25,16 @@
      "id": "197"
     }
    ],
-   "possession": null,
-   "down_distance": null,
-   "last_play": "(B. Bradley Run For Two-point Conversion)",
-   "last_play_id": "-90063028",
-   "win_prob": {}
+   "possession": "Clemson Tigers",
+   "down_distance": "1st & 10 at OKST 29",
+   "last_play": "No Huddle-Shotgun #5 B.Bradley pass complete short left to #12 B.Wesco Jr. caught at CLEM50, for 27 yards to the OSU29 (#95 J.Johnson), 1ST DOWN",
+   "last_play_id": "401874425807",
+   "win_prob": {
+    "tiePercentage": 0.0,
+    "homeWinPercentage": 0.001,
+    "awayWinPercentage": 0.999,
+    "secondsLeft": 128
+   }
   },
   {
    "sport": "NCAAB",
@@ -56,8 +61,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tomislav Ivisic Offensive Rebound.",
-   "last_play_id": "401913534123583737",
+   "last_play": "Seattle U Coach's Challenge (Overturned) Seattle U retains its timeout",
+   "last_play_id": "401913534123583979",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.999,
@@ -238,17 +243,17 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Texas A&M Deadball Team Rebound.",
-   "last_play_id": "401920815123583576",
+   "last_play": "End of 1st half",
+   "last_play_id": "401920815123583879",
    "win_prob": {}
   },
   {
    "sport": "NBA",
    "espn_id": "401910211",
    "name": "Chicago Bulls at Atlanta Hawks",
-   "detail": "8:13 - 4th Quarter",
+   "detail": "7:15 - 4th Quarter",
    "period": 4,
-   "clock": "8:13",
+   "clock": "7:15",
    "teams": [
     {
      "name": "Atlanta Hawks",
@@ -260,28 +265,28 @@
     {
      "name": "Chicago Bulls",
      "abbr": "CHI",
-     "score": 82,
+     "score": 91,
      "home_away": "away",
      "id": "4"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "foul",
-   "last_play_id": "401910211619",
+   "last_play": "Hawks Full timeout",
+   "last_play_id": "401910211640",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.863,
-    "awayWinPercentage": 0.137
+    "homeWinPercentage": 0.459,
+    "awayWinPercentage": 0.5409999999999999
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910212",
    "name": "Orlando Magic at Charlotte Hornets",
-   "detail": "0.1 - 3rd Quarter",
+   "detail": "End of 3rd Quarter",
    "period": 3,
-   "clock": "0.1",
+   "clock": "0.0",
    "teams": [
     {
      "name": "Charlotte Hornets",
@@ -300,26 +305,26 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "makes 6-foot shot",
-   "last_play_id": "401910212526",
+   "last_play": "End of the 3rd Quarter",
+   "last_play_id": "401910212530",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.989,
-    "awayWinPercentage": 0.01100000000000001
+    "homeWinPercentage": 0.983,
+    "awayWinPercentage": 0.017000000000000015
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910213",
    "name": "LA Clippers at Indiana Pacers",
-   "detail": "9:44 - 4th Quarter",
+   "detail": "9:25 - 4th Quarter",
    "period": 4,
-   "clock": "9:44",
+   "clock": "9:25",
    "teams": [
     {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "score": 87,
+     "score": 89,
      "home_away": "home",
      "id": "11"
     },
@@ -333,8 +338,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Pacers Full timeout",
-   "last_play_id": "401910213512",
+   "last_play": "Aaron Nesmith enters the game for Blake Wesley",
+   "last_play_id": "401910213516",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.021,
@@ -366,8 +371,8 @@
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Mavericks Full timeout",
-   "last_play_id": "401910214254",
+   "last_play": "Giannis Antetokounmpo enters the game for Bam Adebayo",
+   "last_play_id": "401910214264",
    "win_prob": {
     "tiePercentage": 0.0,
     "homeWinPercentage": 0.95,
@@ -378,314 +383,70 @@
    "sport": "NBA",
    "espn_id": "401910215",
    "name": "San Antonio Spurs at Memphis Grizzlies",
-   "detail": "4:31 - 2nd Quarter",
+   "detail": "3:58 - 2nd Quarter",
    "period": 2,
-   "clock": "4:31",
+   "clock": "3:58",
    "teams": [
     {
      "name": "Memphis Grizzlies",
      "abbr": "MEM",
-     "score": 26,
+     "score": 28,
      "home_away": "home",
      "id": "29"
     },
     {
      "name": "San Antonio Spurs",
      "abbr": "SA",
-     "score": 49,
+     "score": 50,
      "home_away": "away",
      "id": "24"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Tobias Harris defensive rebound",
-   "last_play_id": "401910215286",
+   "last_play": "Stephon Castle makes free throw 1 of 2",
+   "last_play_id": "401910215307",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.02,
-    "awayWinPercentage": 0.98
+    "homeWinPercentage": 0.014,
+    "awayWinPercentage": 0.986
    }
   },
   {
    "sport": "NBA",
    "espn_id": "401910216",
    "name": "Milwaukee Bucks at Oklahoma City Thunder",
-   "detail": "2:35 - 2nd Quarter",
+   "detail": "1:48 - 2nd Quarter",
    "period": 2,
-   "clock": "2:35",
+   "clock": "1:48",
    "teams": [
     {
      "name": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "score": 55,
+     "score": 56,
      "home_away": "home",
      "id": "25"
     },
     {
      "name": "Milwaukee Bucks",
      "abbr": "MIL",
-     "score": 41,
+     "score": 44,
      "home_away": "away",
      "id": "15"
     }
    ],
    "possession": null,
    "down_distance": null,
-   "last_play": "Bucks Full timeout",
-   "last_play_id": "401910216281",
+   "last_play": "Aday Mara makes free throw 1 of 2",
+   "last_play_id": "401910216290",
    "win_prob": {
     "tiePercentage": 0.0,
-    "homeWinPercentage": 0.964,
-    "awayWinPercentage": 0.03600000000000003
+    "homeWinPercentage": 0.963,
+    "awayWinPercentage": 0.03700000000000003
    }
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-30T01:54:37.495041+00:00",
-   "type": "play",
-   "game": "Oklahoma State Cowboys at Clemson Tigers",
-   "detail": "5:32 - 4th Quarter",
-   "possession": "Clemson Tigers",
-   "last_play": "No Huddle-Shotgun #5 B.Bradley pass complete short left to #12 B.Wesco Jr. caught at OSU18, for 2 yards to the OSU18 (#14 K.Foreman)"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495078+00:00",
-   "type": "play",
-   "game": "Seattle U Redhawks at Illinois Fighting Illini",
-   "detail": "3:53 - 2nd Half",
-   "possession": null,
-   "last_play": "Official TV Timeout"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495086+00:00",
-   "type": "score",
-   "game": "Pennsylvania Quakers at Michigan State Spartans",
-   "team": "Michigan State Spartans",
-   "from": 57,
-   "to": 61,
-   "detail": "Halftime",
-   "last_play": "Jordan Scott makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495091+00:00",
-   "type": "score",
-   "game": "Pennsylvania Quakers at Michigan State Spartans",
-   "team": "Pennsylvania Quakers",
-   "from": 27,
-   "to": 30,
-   "detail": "Halftime",
-   "last_play": "Jordan Scott makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495094+00:00",
-   "type": "play",
-   "game": "Pennsylvania Quakers at Michigan State Spartans",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "Jordan Scott makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495098+00:00",
-   "type": "score",
-   "game": "Alcorn State Braves at Vanderbilt Commodores",
-   "team": "Vanderbilt Commodores",
-   "from": 53,
-   "to": 55,
-   "detail": "0:09 - 1st Half",
-   "last_play": "Tyler Tanner bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495102+00:00",
-   "type": "play",
-   "game": "Alcorn State Braves at Vanderbilt Commodores",
-   "detail": "0:09 - 1st Half",
-   "possession": null,
-   "last_play": "Tyler Tanner bad pass\nturnover"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495108+00:00",
-   "type": "play",
-   "game": "NC State Wolfpack at Miami Hurricanes",
-   "detail": "Halftime",
-   "possession": null,
-   "last_play": "End of 1st half"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495112+00:00",
-   "type": "score",
-   "game": "Prairie View A&M Panthers at Texas A&M Aggies",
-   "team": "Texas A&M Aggies",
-   "from": 59,
-   "to": 61,
-   "detail": "0:30 - 1st Half",
-   "last_play": "Eddie Page makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495115+00:00",
-   "type": "score",
-   "game": "Prairie View A&M Panthers at Texas A&M Aggies",
-   "team": "Prairie View A&M Panthers",
-   "from": 29,
-   "to": 32,
-   "detail": "0:30 - 1st Half",
-   "last_play": "Eddie Page makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495119+00:00",
-   "type": "play",
-   "game": "Prairie View A&M Panthers at Texas A&M Aggies",
-   "detail": "0:30 - 1st Half",
-   "possession": null,
-   "last_play": "Eddie Page makes 0-foot tip in layup"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495122+00:00",
-   "type": "score",
-   "game": "Norfolk State Spartans at Tennessee Volunteers",
-   "team": "Tennessee Volunteers",
-   "from": 76,
-   "to": 77,
-   "detail": "1:01 - 2nd Half",
-   "last_play": "DeWayne Brown II Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495126+00:00",
-   "type": "play",
-   "game": "Norfolk State Spartans at Tennessee Volunteers",
-   "detail": "1:01 - 2nd Half",
-   "possession": null,
-   "last_play": "DeWayne Brown II Defensive Rebound."
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495131+00:00",
-   "type": "score",
-   "game": "Chicago Bulls at Atlanta Hawks",
-   "team": "Chicago Bulls",
-   "from": 72,
-   "to": 74,
-   "detail": "11:04 - 4th Quarter",
-   "last_play": "Dyson Daniels personal foul"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495135+00:00",
-   "type": "play",
-   "game": "Chicago Bulls at Atlanta Hawks",
-   "detail": "11:04 - 4th Quarter",
-   "possession": null,
-   "last_play": "Dyson Daniels personal foul"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495138+00:00",
-   "type": "score",
-   "game": "Orlando Magic at Charlotte Hornets",
-   "team": "Charlotte Hornets",
-   "from": 70,
-   "to": 72,
-   "detail": "2:03 - 3rd Quarter",
-   "last_play": "Naz Reid defensive rebound"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495142+00:00",
-   "type": "play",
-   "game": "Orlando Magic at Charlotte Hornets",
-   "detail": "2:03 - 3rd Quarter",
-   "possession": null,
-   "last_play": "Naz Reid defensive rebound"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495145+00:00",
-   "type": "score",
-   "game": "LA Clippers at Indiana Pacers",
-   "team": "Indiana Pacers",
-   "from": 80,
-   "to": 82,
-   "detail": "11:03 - 4th Quarter",
-   "last_play": "Johnny Furphy makes layup (Obi Toppin assists)"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495149+00:00",
-   "type": "score",
-   "game": "LA Clippers at Indiana Pacers",
-   "team": "LA Clippers",
-   "from": 97,
-   "to": 100,
-   "detail": "11:03 - 4th Quarter",
-   "last_play": "Johnny Furphy makes layup (Obi Toppin assists)"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495152+00:00",
-   "type": "play",
-   "game": "LA Clippers at Indiana Pacers",
-   "detail": "11:03 - 4th Quarter",
-   "possession": null,
-   "last_play": "Johnny Furphy makes layup (Obi Toppin assists)"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495156+00:00",
-   "type": "score",
-   "game": "Miami Heat at Dallas Mavericks",
-   "team": "Miami Heat",
-   "from": 24,
-   "to": 28,
-   "detail": "7:57 - 2nd Quarter",
-   "last_play": "Santi Aldama shooting foul"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495159+00:00",
-   "type": "play",
-   "game": "Miami Heat at Dallas Mavericks",
-   "detail": "7:57 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Santi Aldama shooting foul"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495162+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at Memphis Grizzlies",
-   "team": "Memphis Grizzlies",
-   "from": 23,
-   "to": 26,
-   "detail": "5:22 - 2nd Quarter",
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495166+00:00",
-   "type": "score",
-   "game": "San Antonio Spurs at Memphis Grizzlies",
-   "team": "San Antonio Spurs",
-   "from": 40,
-   "to": 45,
-   "detail": "5:22 - 2nd Quarter",
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495169+00:00",
-   "type": "play",
-   "game": "San Antonio Spurs at Memphis Grizzlies",
-   "detail": "5:22 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Spurs Full timeout"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495173+00:00",
-   "type": "score",
-   "game": "Milwaukee Bucks at Oklahoma City Thunder",
-   "team": "Oklahoma City Thunder",
-   "from": 47,
-   "to": 48,
-   "detail": "4:17 - 2nd Quarter",
-   "last_play": "Nate Ament personal foul"
-  },
-  {
-   "ts": "2026-12-30T01:54:37.495177+00:00",
-   "type": "play",
-   "game": "Milwaukee Bucks at Oklahoma City Thunder",
-   "detail": "4:17 - 2nd Quarter",
-   "possession": null,
-   "last_play": "Nate Ament personal foul"
-  },
   {
    "ts": "2026-12-30T01:56:37.456593+00:00",
    "type": "play",
@@ -1075,14 +836,146 @@
    "detail": "2:35 - 2nd Quarter",
    "possession": null,
    "last_play": "Bucks Full timeout"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.277966+00:00",
+   "type": "play",
+   "game": "Oklahoma State Cowboys at Clemson Tigers",
+   "detail": "2:12 - 4th Quarter",
+   "possession": "Clemson Tigers",
+   "last_play": "No Huddle-Shotgun #5 B.Bradley pass complete short left to #12 B.Wesco Jr. caught at CLEM50, for 27 yards to the OSU29 (#95 J.Johnson), 1ST DOWN"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.277996+00:00",
+   "type": "play",
+   "game": "Seattle U Redhawks at Illinois Fighting Illini",
+   "detail": "2:05 - 2nd Half",
+   "possession": null,
+   "last_play": "Seattle U Coach's Challenge (Overturned) Seattle U retains its timeout"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278019+00:00",
+   "type": "play",
+   "game": "Prairie View A&M Panthers at Texas A&M Aggies",
+   "detail": "Halftime",
+   "possession": null,
+   "last_play": "End of 1st half"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278023+00:00",
+   "type": "score",
+   "game": "Chicago Bulls at Atlanta Hawks",
+   "team": "Chicago Bulls",
+   "from": 82,
+   "to": 91,
+   "detail": "7:15 - 4th Quarter",
+   "last_play": "Hawks Full timeout"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278026+00:00",
+   "type": "play",
+   "game": "Chicago Bulls at Atlanta Hawks",
+   "detail": "7:15 - 4th Quarter",
+   "possession": null,
+   "last_play": "Hawks Full timeout"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278030+00:00",
+   "type": "play",
+   "game": "Orlando Magic at Charlotte Hornets",
+   "detail": "End of 3rd Quarter",
+   "possession": null,
+   "last_play": "End of the 3rd Quarter"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278033+00:00",
+   "type": "score",
+   "game": "LA Clippers at Indiana Pacers",
+   "team": "Indiana Pacers",
+   "from": 87,
+   "to": 89,
+   "detail": "9:25 - 4th Quarter",
+   "last_play": "Aaron Nesmith enters the game for Blake Wesley"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278035+00:00",
+   "type": "play",
+   "game": "LA Clippers at Indiana Pacers",
+   "detail": "9:25 - 4th Quarter",
+   "possession": null,
+   "last_play": "Aaron Nesmith enters the game for Blake Wesley"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278038+00:00",
+   "type": "play",
+   "game": "Miami Heat at Dallas Mavericks",
+   "detail": "6:39 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Giannis Antetokounmpo enters the game for Bam Adebayo"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278040+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at Memphis Grizzlies",
+   "team": "Memphis Grizzlies",
+   "from": 26,
+   "to": 28,
+   "detail": "3:58 - 2nd Quarter",
+   "last_play": "Stephon Castle makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278042+00:00",
+   "type": "score",
+   "game": "San Antonio Spurs at Memphis Grizzlies",
+   "team": "San Antonio Spurs",
+   "from": 49,
+   "to": 50,
+   "detail": "3:58 - 2nd Quarter",
+   "last_play": "Stephon Castle makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278044+00:00",
+   "type": "play",
+   "game": "San Antonio Spurs at Memphis Grizzlies",
+   "detail": "3:58 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Stephon Castle makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278047+00:00",
+   "type": "score",
+   "game": "Milwaukee Bucks at Oklahoma City Thunder",
+   "team": "Oklahoma City Thunder",
+   "from": 55,
+   "to": 56,
+   "detail": "1:48 - 2nd Quarter",
+   "last_play": "Aday Mara makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278049+00:00",
+   "type": "score",
+   "game": "Milwaukee Bucks at Oklahoma City Thunder",
+   "team": "Milwaukee Bucks",
+   "from": 41,
+   "to": 44,
+   "detail": "1:48 - 2nd Quarter",
+   "last_play": "Aday Mara makes free throw 1 of 2"
+  },
+  {
+   "ts": "2026-12-30T02:00:38.278051+00:00",
+   "type": "play",
+   "game": "Milwaukee Bucks at Oklahoma City Thunder",
+   "detail": "1:48 - 2nd Quarter",
+   "possession": null,
+   "last_play": "Aday Mara makes free throw 1 of 2"
   }
  ],
  "price_velocity": [],
  "book_signals": [],
  "espn_latency_ms": {
-  "NCAAF": 992,
-  "NCAAB": 662,
-  "NBA": 935,
-  "NFL": 577
+  "NCAAF": 936,
+  "NCAAB": 943,
+  "NBA": 732,
+  "NFL": 835
  }
 }
