@@ -2,28 +2,117 @@
   "armed_families": [],
   "entries_note": "STRICT PULSE PAUSE: armed NONE, no new entries; flags are shadow-logging only",
   "favorite_pp_gate_pp_shrunk_net": 1.0,
-  "flags": [],
-  "generated_at": "2026-12-31T01:32:48.759492+00:00",
+  "flags": [
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-31T19:00:00Z",
+      "edge_pp": 0.91,
+      "edge_pp_shrunk": 0.455,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.8575,
+        "novig_taker": -0.1075,
+        "prophetx_taker": -0.0138
+      },
+      "ev_pct": 3.65,
+      "event_id": "97730fb83023e1b378cbd0b44b0a85a4",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "25-35",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.6,
+        "novig_taker": 1.4,
+        "prophetx_taker": 1.77
+      },
+      "flagged_at": "2026-12-31T03:32:44.273978+00:00",
+      "game": "North Carolina A&T Aggies @ Elon Phoenix",
+      "gate_qualifies_pp": false,
+      "id": "2b4fa4f8c8aef86c",
+      "last_flagged_at": "2026-12-31T03:32:44.273978+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.2591,
+      "pinnacle_last_update": "2026-12-31T03:32:36Z",
+      "pinnacle_quote_age_secs": 8.3,
+      "point": null,
+      "rank_score_pp": -0.0138,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "North Carolina A&T Aggies",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.25,
+      "soft_price_american": 300,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    },
+    {
+      "admission": "ev",
+      "commence_time": "2026-12-31T21:00:00Z",
+      "edge_pp": 0.9,
+      "edge_pp_shrunk": 0.45,
+      "edge_pp_shrunk_net_fees": {
+        "kalshi_taker": -0.8625,
+        "novig_taker": -0.1125,
+        "prophetx_taker": -0.0187
+      },
+      "ev_pct": 3.6,
+      "event_id": "dc83a8422cf53c31693c45e12069ad76",
+      "execution_tier": "taker_viable",
+      "fair_bucket": "25-35",
+      "fee_adj_ev_pct": {
+        "kalshi_taker": -1.65,
+        "novig_taker": 1.35,
+        "prophetx_taker": 1.73
+      },
+      "flagged_at": "2026-12-31T03:32:44.273978+00:00",
+      "game": "Northeastern Huskies @ Charleston Cougars",
+      "gate_qualifies_pp": false,
+      "id": "5728e61397fe8f44",
+      "last_flagged_at": "2026-12-31T03:32:44.273978+00:00",
+      "market": "h2h",
+      "pinnacle_fair_prob": 0.259,
+      "pinnacle_last_update": "2026-12-31T03:32:36Z",
+      "pinnacle_quote_age_secs": 8.3,
+      "point": null,
+      "rank_score_pp": -0.0187,
+      "rank_venue": "prophetx_taker",
+      "reference_book": "pinnacle",
+      "side": "Northeastern Huskies",
+      "soft_book": "hardrockbet",
+      "soft_implied_prob": 0.25,
+      "soft_price_american": 300,
+      "sport": "basketball_ncaab",
+      "taker_viable_venues": [
+        "novig_taker",
+        "prophetx_taker"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-31T03:32:54.837768+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
-    "buckets_after_cap": {},
-    "buckets_before_cap": {
-      "<20": 4
+    "buckets_after_cap": {
+      "25-35": 2
     },
-    "dropped_lt25_fair": 4,
+    "buckets_before_cap": {
+      "20-25": 2,
+      "25-35": 2,
+      "<20": 3
+    },
+    "dropped_lt25_fair": 5,
     "favorites_gt50_kept": 0,
-    "flags_after_cap": 0,
-    "flags_before_cap": 4,
+    "flags_after_cap": 2,
+    "flags_before_cap": 7,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
-    "lt25_frac_after_cap": null,
+    "lt25_frac_after_cap": 0.0,
     "method": "pp_edge_shrunk_net_fees",
     "protected_favorites_kept": 0,
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2026-12-31T01:32:45.447961+00:00",
+  "snapshot_generated_at": "2026-12-31T03:32:44.823254+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
