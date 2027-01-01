@@ -1,14 +1,103 @@
 {
- "generated_at": "2027-01-01T16:18:08.398623+00:00",
+ "generated_at": "2027-01-01T18:18:08.882265+00:00",
  "source": "fast_state_espn",
- "live_games": [],
- "events": [],
+ "live_games": [
+  {
+   "sport": "NCAAF",
+   "espn_id": "401874320",
+   "name": "Iowa Hawkeyes at Notre Dame Fighting Irish",
+   "detail": "5:38 - 2nd Quarter",
+   "period": 2,
+   "clock": "5:38",
+   "teams": [
+    {
+     "name": "Notre Dame Fighting Irish",
+     "abbr": "ND",
+     "score": 21,
+     "home_away": "home",
+     "id": "87"
+    },
+    {
+     "name": "Iowa Hawkeyes",
+     "abbr": "IOWA",
+     "score": 6,
+     "home_away": "away",
+     "id": "2294"
+    }
+   ],
+   "possession": null,
+   "down_distance": null,
+   "last_play": "(S. Porath KICK)",
+   "last_play_id": "-90070164",
+   "win_prob": {}
+  }
+ ],
+ "events": [
+  {
+   "ts": "2027-01-01T18:18:08.882241+00:00",
+   "type": "orderbook_imbalance",
+   "venue": "polymarket_us",
+   "market_id": "aec-nba-orl-det-2027-01-01-v2",
+   "game": "Orlando Magic @ Detroit Pistons",
+   "side": "Orlando Magic",
+   "dominant_side": "ask",
+   "side_share": 0.7156,
+   "bid_share": 0.2844,
+   "total_near_usd": 118954.27,
+   "best_bid": 0.288,
+   "best_ask": 0.289,
+   "favors_candidate": false,
+   "candidate_side_share": 0.2844
+  }
+ ],
  "price_velocity": [],
- "book_signals": [],
+ "book_signals": [
+  {
+   "type": "orderbook_imbalance",
+   "venue": "polymarket_us",
+   "market_id": "aec-nba-orl-det-2027-01-01-v2",
+   "ts": "2027-01-01T18:18:08.305550+00:00",
+   "best_bid": 0.288,
+   "best_ask": 0.289,
+   "spread": 0.001,
+   "band": 0.05,
+   "near_bid_usd": 33826.7,
+   "near_ask_usd": 85127.57,
+   "near_bid_qty": 122709.8,
+   "near_ask_qty": 123953.76,
+   "near_bid_levels": 18,
+   "near_ask_levels": 28,
+   "total_near_usd": 118954.27,
+   "bid_share": 0.2844,
+   "share_basis": "usd",
+   "bid_share_usd": 0.2844,
+   "bid_share_qty": 0.4975,
+   "dominant_side": "ask",
+   "side_share": 0.7156,
+   "one_sided": false,
+   "full_bid_share_usd": 0.2745,
+   "full_total_usd": 192601.96,
+   "signal": true,
+   "min_notional": 50.0,
+   "threshold": 0.7,
+   "latency_ms": 576,
+   "game": "Orlando Magic @ Detroit Pistons",
+   "side": "Orlando Magic",
+   "sport": "basketball_nba",
+   "commence_time": "2027-01-02T00:40:00Z",
+   "fair": 0.31,
+   "source": "flag_feed",
+   "match": "matched_search+moneyline",
+   "long_team": "Magic",
+   "candidate_is_yes_or_long": true,
+   "candidate_side_share": 0.2844,
+   "favors_candidate": false
+  }
+ ],
  "espn_latency_ms": {
-  "NCAAF": 972,
-  "NCAAB": 1345,
-  "NBA": 2101,
-  "NFL": 1933
+  "NCAAF": 1499,
+  "NCAAB": 1092,
+  "NBA": 1192,
+  "NFL": 1224
  }
 }
