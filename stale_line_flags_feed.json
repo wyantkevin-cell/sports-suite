@@ -5,48 +5,48 @@
   "flags": [
     {
       "admission": "ev",
-      "commence_time": "2027-01-01T19:00:00Z",
-      "edge_pp": 1.17,
-      "edge_pp_shrunk": 0.585,
+      "commence_time": "2027-01-02T00:40:00Z",
+      "edge_pp": 1.15,
+      "edge_pp_shrunk": 0.575,
       "edge_pp_shrunk_net_fees": {
-        "kalshi_taker": -0.9447,
-        "novig_taker": -0.0706,
-        "prophetx_taker": 0.0387
+        "kalshi_taker": -0.8908,
+        "novig_taker": -0.0532,
+        "prophetx_taker": 0.0515
       },
-      "ev_pct": 3.64,
-      "event_id": "8ac5a8398bd1a495f71ebd50357ecf93",
+      "ev_pct": 3.84,
+      "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
       "execution_tier": "taker_viable",
       "fair_bucket": "25-35",
       "fee_adj_ev_pct": {
-        "kalshi_taker": -1.1,
-        "novig_taker": 1.61,
-        "prophetx_taker": 1.95
+        "kalshi_taker": -1.07,
+        "novig_taker": 1.74,
+        "prophetx_taker": 2.09
       },
-      "flagged_at": "2027-01-01T15:32:42.317798+00:00",
-      "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+      "flagged_at": "2027-01-01T17:32:43.844635+00:00",
+      "game": "Orlando Magic @ Detroit Pistons",
       "gate_qualifies_pp": false,
-      "id": "c9d5d43f8a617fbf",
-      "last_flagged_at": "2027-01-01T15:32:42.317798+00:00",
+      "id": "7d3764fa62653203",
+      "last_flagged_at": "2027-01-01T17:32:43.844635+00:00",
       "market": "h2h",
-      "pinnacle_fair_prob": 0.3343,
-      "pinnacle_last_update": "2027-01-01T15:32:25Z",
-      "pinnacle_quote_age_secs": 17.3,
+      "pinnacle_fair_prob": 0.31,
+      "pinnacle_last_update": "2027-01-01T17:32:24Z",
+      "pinnacle_quote_age_secs": 19.8,
       "point": null,
-      "rank_score_pp": 0.0387,
+      "rank_score_pp": 0.0515,
       "rank_venue": "prophetx_taker",
       "reference_book": "pinnacle",
-      "side": "Niagara Purple Eagles",
-      "soft_book": "hardrockbet",
-      "soft_implied_prob": 0.3226,
-      "soft_price_american": 210,
-      "sport": "basketball_ncaab",
+      "side": "Orlando Magic",
+      "soft_book": "betrivers",
+      "soft_implied_prob": 0.2985,
+      "soft_price_american": 235,
+      "sport": "basketball_nba",
       "taker_viable_venues": [
         "novig_taker",
         "prophetx_taker"
       ]
     }
   ],
-  "generated_at": "2027-01-01T15:32:46.104127+00:00",
+  "generated_at": "2027-01-01T17:32:49.233289+00:00",
   "paused": true,
   "ranking": {
     "bucket_cap_max_frac_lt25_fair": 0.25,
@@ -54,14 +54,13 @@
       "25-35": 1
     },
     "buckets_before_cap": {
-      "20-25": 2,
       "25-35": 1,
-      "<20": 13
+      "<20": 8
     },
-    "dropped_lt25_fair": 15,
+    "dropped_lt25_fair": 8,
     "favorites_gt50_kept": 0,
     "flags_after_cap": 1,
-    "flags_before_cap": 16,
+    "flags_before_cap": 9,
     "gate_pp_shrunk_net": 1.0,
     "gate_qualifying_kept": 0,
     "lt25_frac_after_cap": 0.0,
@@ -70,7 +69,7 @@
     "shrink_w": 0.5
   },
   "selection": "current_scan_snapshot",
-  "snapshot_generated_at": "2027-01-01T15:32:42.905142+00:00",
+  "snapshot_generated_at": "2027-01-01T17:32:46.509352+00:00",
   "source": "stale_line_scanner",
   "strict_pulse_pause": true,
   "threshold_ev_pct": 2.5
